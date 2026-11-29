@@ -232,6 +232,15 @@ export const STATIC_PAGES = [
     priority: "0.6",
   },
   {
+    path: "/pulse/2026-11-23",
+    title: "Weekly AI Founder Pulse: Week of November 23, 2026 | Ryan Winzenburg",
+    description: "The harness is the business. The model is a vendor.",
+    ogImage: "/images/articles/the-agent-layer-is-becoming-the-business-layer-hero.webp",
+    ogType: "article",
+    changefreq: "yearly",
+    priority: "0.5",
+  },
+  {
     path: "/pulse/2026-11-16",
     title: "Weekly AI Founder Pulse: Week of November 16, 2026 | Ryan Winzenburg",
     description: "The agent layer is becoming the business layer.",
