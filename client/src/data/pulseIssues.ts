@@ -17,6 +17,13 @@ export type PulseIssue = {
 
 export const allPulseIssues: PulseIssue[] = [
   {
+    slug: "2026-11-23",
+    title: "Weekly AI Founder Pulse: Week of November 23, 2026",
+    weekOf: "2026-11-23",
+    publishedAt: "2026-11-29",
+    centralSignal: "The harness is the business. The model is a vendor.",
+  },
+  {
     slug: "2026-11-16",
     title: "Weekly AI Founder Pulse: Week of November 16, 2026",
     weekOf: "2026-11-16",
