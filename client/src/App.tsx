@@ -146,6 +146,7 @@ const TheAgentLayerBusinessLayer = lazy(
 const MapTheWorkBeforeYouAutomate = lazy(
   () => import("./pages/articles/MapTheWorkBeforeYouAutomate"),
 );
+const Pulse20261207 = lazy(() => import("./pages/pulse/2026-12-07"));
 const Pulse20261123 = lazy(() => import("./pages/pulse/2026-11-23"));
 const Pulse20261116 = lazy(() => import("./pages/pulse/2026-11-16"));
 const Pulse20261109 = lazy(() => import("./pages/pulse/2026-11-09"));
@@ -368,6 +369,9 @@ function Router() {
         </Route>
         <Route path="/articles/map-the-work-before-you-automate-it">
           {() => <LazyRoute component={MapTheWorkBeforeYouAutomate} />}
+        </Route>
+        <Route path="/pulse/2026-12-07">
+          {() => <LazyRoute component={Pulse20261207} />}
         </Route>
         <Route path="/pulse/2026-11-23">
           {() => <LazyRoute component={Pulse20261123} />}
