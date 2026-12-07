@@ -17,6 +17,13 @@ export type PulseIssue = {
 
 export const allPulseIssues: PulseIssue[] = [
   {
+    slug: "2026-12-07",
+    title: "Weekly AI Founder Pulse: Week of December 7, 2026",
+    weekOf: "2026-12-07",
+    publishedAt: "2026-12-07",
+    centralSignal: "The agent layer is now the operating layer, and governance is the product.",
+  },
+  {
     slug: "2026-11-23",
     title: "Weekly AI Founder Pulse: Week of November 23, 2026",
     weekOf: "2026-11-23",
