@@ -20,6 +20,7 @@ type Stage = {
   name: string;
   offer: string;
   offerHref: string;
+  offerCta: string;
   question: string;
   body: string;
   meta: string;
@@ -51,6 +52,7 @@ const STAGES: Stage[] = [
     name: "Validate",
     offer: "AI Product Validation",
     offerHref: "/consulting#offer-ai-validation",
+    offerCta: "See AI Product Validation on consulting",
     question: "Does this AI workflow or feature hold up with real users?",
     body: "I test the bet with research and synthesis, then leave you with a go, no-go, or pivot call and a v1 hi-fi prototype. Feasibility and production engineering stay with your team.",
     meta: "3 to 4 weeks · starting at $16K · fixed fee",
@@ -62,6 +64,7 @@ const STAGES: Stage[] = [
     name: "Build",
     offer: "Fractional Product Strategist",
     offerHref: "/consulting#offer-fractional",
+    offerCta: "See Fractional Product Strategist on consulting",
     question: "Can the validated direction survive contact with delivery?",
     body: "Your engineers own the production build. I stay for product strategy, experience direction, and the mid-build calls that usually reopen the bet.",
     meta: "From $13K/month · billed monthly in advance · 30 days' notice",
@@ -71,13 +74,14 @@ const STAGES: Stage[] = [
   {
     slug: "scale",
     name: "Scale",
-    offer: "Fractional Product Strategist",
-    offerHref: "/consulting#offer-fractional",
+    offer: "Fractional Product Strategist, plus a design system when you need one",
+    offerHref: "/consulting#design-systems",
+    offerCta: "See design systems on consulting",
     question: "How do the next bets stay coherent as the org grows?",
-    body: "Roadmap input, operating-model clarity, research planning, and shared foundations when pattern drift shows up. No three-month minimum.",
-    meta: "From $13K/month · billed monthly in advance · 30 days' notice",
+    body: "After the first release, every new team starts rebuilding the same screens and re-arguing the same decisions. Scale is where that stops. I turn what you validated and built into a design system your teams share: the patterns, components and rules that let the next bet start from what already works. Your engineers own the code. I set the direction, decide what goes in first, and keep the system in service of the roadmap. Alongside it: roadmap input, operating-model clarity and research planning.",
+    meta: "Monthly, from $13K · design system work scoped per engagement",
     deliverable:
-      "Named weekly cadence and senior product strategy that holds after the first release.",
+      "A design system roadmap tied to your product bets, the first shared patterns in use, and senior product strategy that holds after the first release.",
   },
 ];
 
@@ -100,8 +104,9 @@ export default function HowItWorks() {
         lede={
           <>
             Validate tests the bet. Build keeps strategy in the room while your
-            engineers ship. Scale covers the next bets. Every stage ends in a
-            decision, and the documents follow from it.
+            engineers ship. Scale keeps the next bets coherent with a shared
+            design system. Every stage ends in a decision, and the documents
+            follow from it.
           </>
         }
         actions={
@@ -157,7 +162,7 @@ export default function HowItWorks() {
               className="flex flex-col rounded-xl border border-border/60 bg-background/40 p-6 scroll-mt-24 md:p-7"
             >
               <p className="font-display text-sm tracking-[0.18em] text-muted-foreground">
-                {String(index + 1).padStart(2, "0")}
+                {String(index + 1).padStart(2, "0")} · {stage.name}
               </p>
               <h3 className="mt-3 text-2xl font-bold tracking-tight text-foreground">
                 {stage.name}
@@ -180,7 +185,7 @@ export default function HowItWorks() {
                 href={stage.offerHref}
                 className="group mt-6 inline-flex items-center gap-1.5 text-sm font-medium text-primary transition-colors hover:text-primary/80"
               >
-                See {stage.offer} on consulting
+                {stage.offerCta}
                 <ArrowRight
                   className="h-4 w-4 motion-safe:transition-transform motion-safe:group-hover:translate-x-1"
                   aria-hidden="true"
