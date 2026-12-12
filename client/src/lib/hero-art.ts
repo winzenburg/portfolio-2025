@@ -20,6 +20,12 @@ export interface ResolvedHero extends HeroSpec {
 
 const HEROES: Record<string, HeroSpec> = {
   "/images/home-hero-climb.webp": { width: 2912, height: 2183, focus: "45% 50%" },
+  "/images/home-hero-map.webp": {
+    width: 796,
+    height: 645,
+    focus: "50% 50%",
+    responsive: false,
+  },
   "/images/home-hero-routes-temp.webp": {
     width: 2880,
     height: 1620,

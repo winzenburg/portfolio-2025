@@ -553,12 +553,19 @@ article > .container > div:has(> img:only-child) > img,
 }
 
 /*
- * The climb illustration is taller than the copy. Past 1536px the home
- * column would crop the team at the bottom, so the frame grows.
+ * Homepage split hero: compact desktop height so the credential strip and the
+ * top of AI Product Validation peek into a 1440x900 viewport.
  */
-@media (min-width: 1536px) {
+@media (min-width: 1024px) {
   .studio-home-hero > .relative.z-10 {
-    min-height: 57rem;
+    min-height: 31.25rem;
+    display: flex;
+    align-items: center;
+  }
+
+  .studio-home-hero > .relative.z-10 > div {
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
   }
 }
 

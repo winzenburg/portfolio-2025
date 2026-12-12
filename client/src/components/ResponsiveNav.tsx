@@ -178,7 +178,9 @@ export default function ResponsiveNav({ currentPage }: ResponsiveNavProps) {
                 href={CALENDLY_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => trackCalendlyClick("Book a call")}
+                onClick={() =>
+                  trackCalendlyClick("Book a call", { placement: "header" })
+                }
               >
                 Book a call
               </a>
@@ -245,7 +247,9 @@ export default function ResponsiveNav({ currentPage }: ResponsiveNavProps) {
                     href={CALENDLY_URL}
                     target="_blank"
                     rel="noopener noreferrer"
-                    onClick={() => trackCalendlyClick("Book a call")}
+                    onClick={() =>
+                  trackCalendlyClick("Book a call", { placement: "header" })
+                }
                   >
                     Book a call
                   </a>

@@ -6,7 +6,7 @@ import { CALENDLY_URL, trackCalendlyClick } from "@/lib/calendly";
 const AUTHOR_NAME = brandFacts.person.legalName;
 const AUTHOR_TITLE = brandFacts.person.jobTitle;
 const AUTHOR_BLURB =
-  "Ryan Winzenburg runs a product experience consultancy for enterprise B2B teams. He helps product leaders test a bet with real users before the build is funded, and writes about AI-enabled delivery and operating models from 25 years of product work.";
+  "Ryan Winzenburg runs a product experience consultancy for enterprise B2B teams. He helps product leaders test an AI workflow with real users before the build is funded, and writes about AI-enabled delivery and operating models from 25 years of product work.";
 
 /**
  * Visible E-E-A-T author block for every article.
@@ -36,7 +36,12 @@ export default function ArticleAuthorBio() {
             href={CALENDLY_URL}
             target="_blank"
             rel="noopener noreferrer"
-            onClick={() => trackCalendlyClick("Article next step")}
+            onClick={() =>
+              trackCalendlyClick("Book a strategy call", {
+                placement: "article-author-bio",
+                service: "ai-product-validation",
+              })
+            }
             className="font-medium text-primary underline underline-offset-2 transition-colors hover:text-primary/80"
           >
             Book a strategy call

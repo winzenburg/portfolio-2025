@@ -47,7 +47,7 @@ const aboutBrandHubJsonLd = [
     url: "https://winzenburg.com/about",
     name: "About Ryan Winzenburg",
     description:
-      "Ryan Winzenburg has spent 25 years on enterprise B2B product strategy, including Comcast, CVS Health / Aetna, and Pitney Bowes. He helps product leaders validate a bet before the build.",
+      "Ryan Winzenburg has spent 25 years on enterprise B2B product strategy, including Comcast, CVS Health / Aetna, and Pitney Bowes. He helps product leaders validate a workflow before the build.",
     dateModified: brandFacts.updated,
     about: { "@id": PERSON_ID },
     mainEntity: { "@id": PERSON_ID },
@@ -130,7 +130,7 @@ const capabilities = [
     summary:
       "What to build, for whom, and why now, when the system is complicated and the stakeholders disagree.",
     points: [
-      "B2B product bets across stakeholder layers",
+      "B2B product decisions across stakeholder layers",
       "Product, design, and engineering on one model",
       "Decisions grounded in real enterprise user behavior",
     ],
@@ -231,7 +231,7 @@ export default function About() {
     <SiteLayout currentPage="about">
       <PageSeo
         title="About Ryan Winzenburg | AI Product Validation and Fractional Product Strategy"
-        description="Ryan Winzenburg has spent 25 years on enterprise B2B product strategy, including Comcast, CVS Health / Aetna, and Pitney Bowes. He helps product leaders validate a bet before the build."
+        description="Ryan Winzenburg has spent 25 years on enterprise B2B product strategy, including Comcast, CVS Health / Aetna, and Pitney Bowes. He helps product leaders validate a workflow before the build."
         path="/about"
         ogImage="/images/about-hero.webp"
         ogType="profile"
@@ -265,9 +265,9 @@ export default function About() {
                 href={CALENDLY_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => trackCalendlyClick("Talk through your product bet")}
+                onClick={() => trackCalendlyClick("Book a strategy call", { placement: "about-hero" })}
               >
-                Talk through your product bet
+                Book a strategy call
               </a>
             </Button>
             <Button size="lg" variant="outline" asChild>
@@ -605,7 +605,7 @@ export default function About() {
       <Section labelledBy="about-cta-heading">
         <div className="mx-auto max-w-3xl text-center">
           <SectionTitle id="about-cta-heading" className="md:text-4xl">
-            Product bet you need to pressure-test?
+            Product decision you need to pressure-test?
           </SectionTitle>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
             Tell me what you&apos;re working on. If it&apos;s the kind of
@@ -617,9 +617,9 @@ export default function About() {
                 href={CALENDLY_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => trackCalendlyClick("Talk through your product bet")}
+                onClick={() => trackCalendlyClick("Book a strategy call", { placement: "about-final-cta" })}
               >
-                Talk through your product bet
+                Book a strategy call
               </a>
             </Button>
             <Button size="lg" variant="outline" asChild>

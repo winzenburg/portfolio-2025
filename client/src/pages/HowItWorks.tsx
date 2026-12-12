@@ -75,13 +75,13 @@ const STAGES: Stage[] = [
     slug: "scale",
     name: "Scale",
     offer: "Fractional Product Strategist, plus a design system when you need one",
-    offerHref: "/consulting#design-systems",
-    offerCta: "See design systems on consulting",
-    question: "How do the next bets stay coherent as the org grows?",
-    body: "After the first release, every new team starts rebuilding the same screens and re-arguing the same decisions. Scale is where that stops. I turn what you validated and built into a design system your teams share: the patterns, components and rules that let the next bet start from what already works. Your engineers own the code. I set the direction, decide what goes in first, and keep the system in service of the roadmap. Alongside it: roadmap input, operating-model clarity and research planning.",
+    offerHref: "/consulting#fractional-product-strategist",
+    offerCta: "See Fractional Product Strategist",
+    question: "How do the next initiatives stay coherent as the org grows?",
+    body: "After the first release, every new team starts rebuilding the same screens and re-arguing the same decisions. Scale is where that stops. I turn what you validated and built into a design system your teams share: the patterns, components and rules that let the next initiative start from what already works. Your engineers own the code. I set the direction, decide what goes in first, and keep the system in service of the roadmap. Alongside it: roadmap input, operating-model clarity and research planning.",
     meta: "Monthly, from $13K · design system work scoped per engagement",
     deliverable:
-      "A design system roadmap tied to your product bets, the first shared patterns in use, and senior product strategy that holds after the first release.",
+      "A design system roadmap tied to your product initiatives, the first shared patterns in use, and senior product strategy that holds after the first release.",
   },
 ];
 
@@ -116,9 +116,9 @@ export default function HowItWorks() {
                 href={CALENDLY_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => trackCalendlyClick("Talk through your product bet")}
+                onClick={() => trackCalendlyClick("Book a strategy call", { placement: "how-it-works-hero" })}
               >
-                Talk through your product bet
+                Book a strategy call
               </a>
             </Button>
             <Button size="lg" variant="outline" asChild>
@@ -214,9 +214,9 @@ export default function HowItWorks() {
                 href={CALENDLY_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => trackCalendlyClick("Talk through your product bet")}
+                onClick={() => trackCalendlyClick("Book a strategy call", { placement: "how-it-works-final-cta" })}
               >
-                Talk through your product bet
+                Book a strategy call
               </a>
             </Button>
             <Button size="lg" variant="outline" asChild>

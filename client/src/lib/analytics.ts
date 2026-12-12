@@ -14,11 +14,17 @@ function baseProperties() {
 }
 
 /** Track CTA button / link clicks */
-export function trackCTAClick(ctaText: string, destination?: string) {
+export function trackCTAClick(
+  ctaText: string,
+  destination?: string,
+  meta?: { placement?: string; service?: string },
+) {
   posthog.capture("cta_click", {
     ...baseProperties(),
     cta_text: ctaText,
     destination,
+    ...(meta?.placement ? { placement: meta.placement } : {}),
+    ...(meta?.service ? { service: meta.service } : {}),
   });
 }
 

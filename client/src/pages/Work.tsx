@@ -546,9 +546,13 @@ export default function Work() {
                 href={CALENDLY_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => trackCalendlyClick("Talk through your product bet")}
+                onClick={() =>
+                  trackCalendlyClick("Book a strategy call", {
+                    placement: "work-hero",
+                  })
+                }
               >
-                Talk through your product bet
+                Book a strategy call
               </a>
             </Button>
             <Button size="lg" variant="outline" asChild>
@@ -564,8 +568,8 @@ export default function Work() {
         <SectionHeading
           id="featured-heading"
           eyebrow="Client decisions"
-          title="Outcomes before methods"
-          lede="CVS/Aetna first, then Scale work at Comcast and Kinetic UI. Each case pairs the decision with what changed."
+          title="Product decisions and their results"
+          lede="Each case pairs the decision with what changed."
         />
         <div className="space-y-10 md:space-y-12">
           {clientProjects.map((project, index) => (
@@ -614,7 +618,7 @@ export default function Work() {
       <Section tone="muted" compact labelledBy="work-cta-heading">
         <div className="mx-auto max-w-3xl text-center">
           <SectionTitle id="work-cta-heading">
-            A product bet you need to test
+            A product decision you need to test
           </SectionTitle>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
             If your team is about to fund a direction and part of it is still a guess, tell me about it. I'll say whether I can help.
@@ -625,9 +629,13 @@ export default function Work() {
                 href={CALENDLY_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => trackCalendlyClick("Talk through your product bet")}
+                onClick={() =>
+                  trackCalendlyClick("Book a strategy call", {
+                    placement: "work-final-cta",
+                  })
+                }
               >
-                Talk through your product bet
+                Book a strategy call
               </a>
             </Button>
             <Button size="lg" variant="outline" asChild>
