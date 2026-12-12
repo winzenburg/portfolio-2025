@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import HeroImage from "@/components/HeroImage";
 import PageSeo from "@/components/PageSeo";
 import { CALENDLY_URL, trackCalendlyClick } from "@/lib/calendly";
 
@@ -9,7 +10,7 @@ const CASE_STUDY_TITLE =
   "Foundpath: Validating an AI-Assisted Interview | Ryan Winzenburg";
 const CASE_STUDY_DESCRIPTION =
   "Foundpath is a guided interview of about 45 minutes that ends in an AI-written report. Once the first version worked, I ran a free beta and chose coaches as the lead buyer from that evidence.";
-const CASE_STUDY_OG_IMAGE = "/images/08_interview_ui.webp";
+const CASE_STUDY_OG_IMAGE = "/images/foundpath-hero-2026.webp";
 
 const caseStudyJsonLd: Record<string, unknown>[] = [
   {
@@ -32,7 +33,7 @@ const caseStudyJsonLd: Record<string, unknown>[] = [
     headline: "Foundpath: Validating an AI-Assisted Interview",
     description: CASE_STUDY_DESCRIPTION,
     url: "https://winzenburg.com/case-study/foundpath",
-    image: "https://winzenburg.com/images/08_interview_ui.webp",
+    image: "https://winzenburg.com/images/foundpath-hero-2026.webp",
   },
 ];
 
@@ -51,7 +52,7 @@ export default function CaseStudyFoundpath() {
       <div className="fixed top-6 left-6 z-50">
         <Link
           href="/work"
-          className="flex items-center gap-2 rounded-full border border-border/50 bg-muted/80 px-4 py-2 text-muted-foreground backdrop-blur-sm transition-all duration-200 hover:border-amber-600/50 hover:text-amber-700"
+          className="flex items-center gap-2 rounded-full border border-ink/15 bg-paper px-4 py-2 text-ink shadow-sm transition-colors duration-200 hover:border-ink/35 hover:bg-studio-card"
         >
           <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path
@@ -65,12 +66,16 @@ export default function CaseStudyFoundpath() {
         </Link>
       </div>
 
-      <section className="studio-case-hero relative flex min-h-[70vh] items-center justify-center overflow-hidden">
+      <section
+        className="studio-case-hero studio-case-hero--framed relative flex min-h-[70vh] items-center justify-center overflow-hidden"
+        style={{ "--case-hero-matte": "#fbf6ea" } as React.CSSProperties}
+      >
         <div className="absolute inset-0">
-          <img
-            src={`${BASE}images/08_interview_ui.webp`}
-            alt="Foundpath interview screen with guided questions and coach reflection"
-            className="h-full w-full object-cover object-center opacity-25"
+          <HeroImage
+            src="/images/foundpath-hero-2026.webp"
+            alt="Foundpath homepage hero"
+            sizes="100vw"
+            className="h-full w-full object-contain"
           />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-background/20 via-background/60 to-background" />

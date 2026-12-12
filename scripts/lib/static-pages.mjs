@@ -149,7 +149,8 @@ export const STATIC_PAGES = [
     title: "Kinlet: AI-Powered Matching Platform | Ryan Winzenburg",
     description:
       "Product design and design system work for Kinlet, an AI-powered matching platform spanning onboarding, matching, and analytics.",
-    ogImage: "/images/kinlet-landing.webp",
+    ogImage: "/images/kinlet-hero-2026.webp",
+
     ogType: "article",
     changefreq: "monthly",
     priority: "0.8",
@@ -200,7 +201,8 @@ export const STATIC_PAGES = [
     title: "Foundpath: Validating an AI-Assisted Interview | Ryan Winzenburg",
     description:
       "Foundpath is a guided interview of about 45 minutes that ends in an AI-written report. Once the first version worked, I ran a free beta and chose coaches as the lead buyer from that evidence.",
-    ogImage: "/images/08_interview_ui.webp",
+    ogImage: "/images/foundpath-hero-2026.webp",
+
     ogType: "article",
     changefreq: "monthly",
     priority: "0.8",
@@ -210,7 +212,8 @@ export const STATIC_PAGES = [
     title: "Winzinvest: Execution Controls for RIAs | Ryan Winzenburg",
     description:
       "Systematic execution for RIAs and family offices. Every order across every client account must clear the same rules-based framework before it reaches Interactive Brokers.",
-    ogImage: "/images/winzinvest_01_homepage_hero.webp",
+    ogImage: "/images/winzinvest-hero-2026.webp",
+
     ogType: "article",
     changefreq: "monthly",
     priority: "0.8",

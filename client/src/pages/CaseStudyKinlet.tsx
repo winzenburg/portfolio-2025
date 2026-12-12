@@ -1,12 +1,13 @@
 import React from 'react';
 import { Link } from 'wouter';
+import HeroImage from "@/components/HeroImage";
 import PageSeo from "@/components/PageSeo";
 
 const CASE_STUDY_PATH = "/case-study/kinlet";
 const CASE_STUDY_TITLE = "Kinlet: AI-Powered Matching Platform | Ryan Winzenburg";
 const CASE_STUDY_DESCRIPTION =
   "Product design and design system work for Kinlet, an AI-powered matching platform spanning onboarding, matching, and analytics.";
-const CASE_STUDY_OG_IMAGE = "/images/kinlet-landing.webp";
+const CASE_STUDY_OG_IMAGE = "/images/kinlet-hero-2026.webp";
 
 const caseStudyJsonLd: Record<string, unknown>[] = [
   {
@@ -24,7 +25,7 @@ const caseStudyJsonLd: Record<string, unknown>[] = [
     headline: "Kinlet: AI-Powered Matching Platform",
     description: CASE_STUDY_DESCRIPTION,
     url: "https://winzenburg.com/case-study/kinlet",
-    image: "https://winzenburg.com/images/kinlet-landing.webp",
+    image: "https://winzenburg.com/images/kinlet-hero-2026.webp",
   },
 ];
 
@@ -41,7 +42,7 @@ const CaseStudyKinlet: React.FC = () => {
       />
       {/* Back Link */}
       <div className="fixed top-6 left-6 z-50">
-        <Link href="/work" className="flex items-center gap-2 px-4 py-2 bg-muted/80 backdrop-blur-sm border border-border/50 rounded-full text-muted-foreground hover:text-primary hover:border-primary/50 transition-all duration-200">
+        <Link href="/work" className="flex items-center gap-2 rounded-full border border-ink/15 bg-paper px-4 py-2 text-ink shadow-sm transition-colors duration-200 hover:border-ink/35 hover:bg-studio-card">
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
             </svg>
@@ -50,12 +51,16 @@ const CaseStudyKinlet: React.FC = () => {
       </div>
 
       {/* Hero Section */}
-      <section className="studio-case-hero relative h-[60vh] flex items-center justify-center overflow-hidden">
+      <section
+        className="studio-case-hero studio-case-hero--framed relative h-[60vh] flex items-center justify-center overflow-hidden"
+        style={{ "--case-hero-matte": "#f0d1a5" } as React.CSSProperties}
+      >
         <div className="absolute inset-0">
-          <img
-            src={`${import.meta.env.BASE_URL}images/kinlet-landing.webp`}
-            alt="Kinlet Landing Page"
-            className="h-full w-full object-cover opacity-20"
+          <HeroImage
+            src="/images/kinlet-hero-2026.webp"
+            alt="Kinlet landing page hero"
+            sizes="100vw"
+            className="h-full w-full object-contain"
           />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-background/30 via-background/60 to-background" />

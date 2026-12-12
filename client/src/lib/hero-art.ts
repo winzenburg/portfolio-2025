@@ -1,18 +1,21 @@
 /**
- * Hi-res hero art. Each file is about 2880–2912px wide and has a 1456px sibling
- * for smaller screens. Focal points keep heads inside a cover crop.
- * Paths are site-root paths (no base prefix).
+ * Hi-res hero art. Most files are about 2880–2912px wide and have a 1456px
+ * sibling for smaller screens. Focal points keep heads inside a cover crop.
+ * Framed case-study heroes (2400×1500) ship as a single file with no 1456w
+ * sibling. Paths are site-root paths (no base prefix).
  */
 export interface HeroSpec {
   width: number;
   height: number;
   /** CSS object-position, for example "50% 20%". */
   focus: string;
+  /** When false, skip the 1456w srcset sibling. Defaults to true. */
+  responsive?: boolean;
 }
 
 export interface ResolvedHero extends HeroSpec {
   src: string;
-  srcSet: string;
+  srcSet?: string;
 }
 
 const HEROES: Record<string, HeroSpec> = {
@@ -24,7 +27,24 @@ const HEROES: Record<string, HeroSpec> = {
   "/project-buildout-hero.webp": { width: 2880, height: 1886, focus: "60% 50%" },
   "/project-cvs-aetna-hero.webp": { width: 2880, height: 1886, focus: "70% 25%" },
   "/project-comcast-design-system.webp": { width: 2880, height: 2050, focus: "50% 0%" },
-  "/images/winzinvest_01_homepage_hero.webp": { width: 2880, height: 2477, focus: "50% 0%" },
+  "/images/kinlet-hero-2026.webp": {
+    width: 2400,
+    height: 1500,
+    focus: "50% 50%",
+    responsive: false,
+  },
+  "/images/foundpath-hero-2026.webp": {
+    width: 2400,
+    height: 1500,
+    focus: "50% 50%",
+    responsive: false,
+  },
+  "/images/winzinvest-hero-2026.webp": {
+    width: 2400,
+    height: 1500,
+    focus: "50% 50%",
+    responsive: false,
+  },
   "/images/articles/ai-augmented-workflow-hero.webp": { width: 2880, height: 1615, focus: "50% 45%" },
   "/images/articles/ai-coding-economics-hero.webp": { width: 2880, height: 1620, focus: "50% 55%" },
   "/images/articles/ai-cost-control-hero.webp": { width: 2880, height: 1615, focus: "45% 45%" },
@@ -100,6 +120,12 @@ export function heroSpec(src: string): ResolvedHero | null {
   const path = heroPath(src);
   const spec = HEROES[path];
   if (!spec) return null;
+  if (spec.responsive === false) {
+    return {
+      ...spec,
+      src: path,
+    };
+  }
   const variant = path.replace(/\.webp$/, "-1456w.webp");
   return {
     ...spec,
