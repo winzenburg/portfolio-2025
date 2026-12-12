@@ -8,17 +8,18 @@ import FactRow, { type Fact } from "@/components/FactRow";
 import Reveal from "@/components/Reveal";
 import SiteLayout from "@/components/SiteLayout";
 import { Eyebrow, Section, SectionHeading, SectionTitle } from "@/components/Section";
+import { CALENDLY_URL, trackCalendlyClick } from "@/lib/calendly";
 import { contactHref } from "@/lib/contact-intent";
 import { studioCard, tileBackground } from "@/lib/studio";
 import { cn } from "@/lib/utils";
 
-const consultingHref = contactHref({ intent: "consulting" });
+const formHref = contactHref({ intent: "consulting" });
 
 const heroFacts: Fact[] = [
   {
     label: "Experience",
     value: "25 years",
-    note: "Enterprise B2B product design",
+    note: "Enterprise B2B product strategy",
   },
   {
     label: "Scope",
@@ -28,7 +29,7 @@ const heroFacts: Fact[] = [
   {
     label: "You leave with",
     value: "A go, no-go, or pivot call",
-    note: "And a written scope your engineers can start",
+    note: "Plus a v1 hi-fi prototype",
   },
   {
     label: "You work with",
@@ -37,21 +38,21 @@ const heroFacts: Fact[] = [
   },
 ];
 
-/** Canonical capability order. Each point keeps its own one-line explanation. */
+/** Canonical capability order. Lead with product strategy and AI validation. */
 const capabilities = [
   {
     index: "01",
-    name: "Product Experience Leadership",
+    name: "Product Strategy",
     summary:
-      "Deciding what the experience should be when the system is complicated and the stakeholders disagree.",
+      "What to build, for whom, and why now, when the system is complicated and the stakeholders disagree.",
     points: [
       {
-        title: "B2B systems strategy",
-        detail: "Complex enterprise product decisions across stakeholder layers",
+        title: "B2B product bets",
+        detail: "Enterprise product decisions across stakeholder layers",
       },
       {
         title: "Cross-functional alignment",
-        detail: "Design, engineering, and product working from the same model",
+        detail: "Product, design, and engineering working from the same model",
       },
       {
         title: "Research and evidence",
@@ -61,21 +62,21 @@ const capabilities = [
   },
   {
     index: "02",
-    name: "Product Operating Model",
+    name: "AI Validation",
     summary:
-      "The structure underneath the output. Most experience problems turn out to be operating model problems.",
+      "Testing whether an AI workflow or feature holds up with real users before engineering spends a quarter building it.",
     points: [
       {
-        title: "Design system strategy",
-        detail: "One set of design decisions every team can reuse",
+        title: "Feasibility stays with your engineers",
+        detail: "Validation ends in a v1 hi-fi prototype, not production code",
       },
       {
-        title: "Design operations",
-        detail: "How design work moves from decision to release",
+        title: "Go, no-go, or pivot",
+        detail: "A clear call with the evidence behind it",
       },
       {
-        title: "Structure and governance",
-        detail: "Role clarity, decision rights, and contribution models",
+        title: "Written scope",
+        detail: "Assumptions and cuts named so the build can start cleanly",
       },
     ],
   },
@@ -83,7 +84,7 @@ const capabilities = [
     index: "03",
     name: "AI-enabled Execution",
     summary:
-      "Using AI where the work is already well defined, without making delivery fragile.",
+      "Using AI where the work is already well defined, without making delivery fragile. Design is an output of the strategy work.",
     points: [
       {
         title: "Workflow architecture",
@@ -104,28 +105,28 @@ const capabilities = [
 const engagementPaths = [
   {
     index: "01",
-    label: "Entry",
-    name: "AI Delivery Loop Sprint",
-    body: "For the bet you are about to fund. I test the direction with your stakeholders and users, cut what does not hold up, and hand engineering a scope they can start. AI speeds up synthesis and drafting. I review everything that reaches you.",
-    meta: "Typically 2–4 weeks · from $8,000",
+    label: "Validate",
+    name: "AI Validation",
+    body: "For the AI workflow or feature you are about to fund. I test whether it holds up with real users, cut what does not, and leave you with a v1 hi-fi prototype. Feasibility and production engineering stay with your engineers.",
+    meta: "3 to 4 weeks · starting at $16K · fixed fee",
   },
   {
     index: "02",
-    label: "Expansion",
-    name: "Embedded product-experience retainer",
-    body: "For when you need senior product-experience judgment every week. Roadmap input, research planning, design direction, and stakeholder alignment, inside the cadence your team already runs. Most retainers start after a sprint, once we both know the fit is right.",
-    meta: "Monthly · three-month minimum",
+    label: "Build and Scale",
+    name: "Fractional Product Strategist",
+    body: "For when you need senior product strategy every week. Roadmap calls, research planning, experience direction as an output of strategy, and stakeholder alignment inside the cadence your team already runs. Most fractional work starts after Validate, once we both know the fit is right.",
+    meta: "From $13K/month · billed monthly in advance · 30 days' notice",
   },
 ];
 
 const principles = [
   {
-    title: "The operating model before the output",
-    body: "Most product experience problems are actually operating model problems. Fix how decisions get made and the design output follows.",
+    title: "Strategy before the screens",
+    body: "Most product experience problems are strategy and operating-model problems. Fix how decisions get made and the design output follows.",
   },
   {
     title: "Systems, not heroics",
-    body: "Enterprise B2B doesn't scale on individual craft. It scales on design systems, decision frameworks, and team rituals that hold up under delivery pressure.",
+    body: "Enterprise B2B doesn't scale on individual craft. It scales on decision frameworks, shared foundations, and team rituals that hold up under delivery pressure.",
   },
   {
     title: "AI as execution depth",
@@ -158,19 +159,19 @@ const humanLayer = [
  */
 const environments = [
   { name: "Comcast", detail: "Telecom · Fortune 50", href: "/case-study/comcast-design-system" },
-  { name: "CVS Health / Aetna", detail: "Healthcare · Fortune 10", href: "/case-study/cvs-aetna" },
-  { name: "Life Time Fitness", detail: "Health and fitness" },
-  { name: "BuildOut", detail: "Commercial real estate · B2B SaaS", href: "/case-study/buildout" },
-  { name: "Series B to D SaaS", detail: "Venture-backed product orgs" },
-  { name: "PE-backed companies", detail: "Portfolio product teams" },
+  { name: "CVS Health / Aetna", detail: "Healthcare · Fortune 10 · 39M+ users", href: "/case-study/cvs-aetna" },
+  { name: "Pitney Bowes", detail: "Enterprise software · 300+ products" },
+  { name: "Kinlet", detail: "Recent · AI-native SaaS", href: "/case-study/kinlet" },
+  { name: "Foundpath", detail: "Recent · Coaching tech", href: "/case-study/undercurrent" },
+  { name: "Winzinvest", detail: "Recent · Fintech / RIAs", href: "/case-study/winzinvest" },
 ];
 
 export default function Home() {
   return (
     <SiteLayout currentPage="home">
       <PageSeo
-        title="Ryan Winzenburg | Product Experience Consulting for Enterprise B2B"
-        description="Find out if a product bet holds up with real users before your team commits a quarter of engineering time. For enterprise B2B product leaders."
+        title="AI Validation and Fractional Product Strategy for Enterprise B2B | Ryan Winzenburg"
+        description="Find out if a product bet holds up with real users before your team commits a quarter of engineering time. AI Validation and Fractional Product Strategy for enterprise B2B."
         path="/"
         ogImage="/images/about-hero.webp"
         ogType="website"
@@ -207,14 +208,21 @@ export default function Home() {
         actions={
           <>
             <Button size="lg" asChild>
-              <Link href={consultingHref}>Talk through your product bet</Link>
+              <a
+                href={CALENDLY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackCalendlyClick("Talk through your product bet")}
+              >
+                Talk through your product bet
+              </a>
             </Button>
             <Button size="lg" variant="outline" asChild>
-              <Link href="/consulting">See what the sprint includes</Link>
+              <Link href="/consulting">See AI Validation and Fractional</Link>
             </Button>
           </>
         }
-        footnote="25 years of enterprise B2B product work at Comcast, CVS Health / Aetna, and BuildOut."
+        footnote="25 years of enterprise B2B product work at Comcast, CVS Health / Aetna, and Pitney Bowes."
         meta={<FactRow facts={heroFacts} />}
       />
 
@@ -229,13 +237,13 @@ export default function Home() {
             The expensive product mistakes I see are delivery quarters spent
             on a direction nobody tested. If you are
             about to commit budget, the useful work is evidence, explicit cuts,
-            and a scope engineering can start. A two-to-four-week sprint is built for that.
+            and a v1 hi-fi prototype your engineers can take forward. AI Validation is built for that.
           </p>
           <Link
             href="/consulting"
             className="group mt-8 inline-flex items-center gap-2 text-sm font-medium text-primary transition-colors hover:text-primary/80"
           >
-            How the sprint and retainer work
+            How Validate, Build, and Scale work
             <ArrowRight
               className="h-4 w-4 transition-transform motion-safe:group-hover:translate-x-1"
               aria-hidden="true"
@@ -248,7 +256,9 @@ export default function Home() {
       <Section tone="navy" labelledBy="paths-heading">
         <SectionHeading
           id="paths-heading"
-          eyebrow="Two ways to work together" title="Start with one decision. Keep me on if it helps." lede="Most teams start with the decision in front of them. Some keep me on afterward for ongoing product-experience work."
+          eyebrow="Two ways to work together"
+          title="Start with one decision. Keep me on if it helps."
+          lede="Most teams start by validating the bet in front of them. Some keep me on afterward for ongoing product strategy through Build and Scale."
         />
         <div className="grid gap-6 md:grid-cols-2">
             {engagementPaths.map((path, index) => (
@@ -293,7 +303,7 @@ export default function Home() {
           id="capabilities-heading"
           eyebrow="What I bring"
           title="Three capabilities, rarely one at a time"
-          lede="Enterprise B2B product experience runs on all three. The work almost never separates cleanly into just one."
+          lede="Enterprise B2B product work runs on strategy, validation, and execution. Design shows up as an output of that work, not as the starting point."
           trailing={
             <Link
               href="/consulting"
@@ -307,8 +317,6 @@ export default function Home() {
             </Link>
           }
         />
-        {/* Subgrid keeps the index rule, title, summary and point list aligned
-            across all three cards regardless of copy length. */}
         <Reveal>
           <div className="grid gap-4 md:grid-cols-3 md:grid-rows-[auto_auto_1fr_auto]">
             {capabilities.map((capability, index) => (
@@ -400,7 +408,7 @@ export default function Home() {
           id="environments-heading"
           eyebrow="Where this work has happened"
           title="Selected environments"
-          lede="Fortune 50 product organizations, venture-backed SaaS, and private-equity portfolio teams. The case studies have the specifics."
+          lede="Fortune 50 product organizations, plus recent product engagements I founded. The case studies have the specifics."
           trailing={
             <Link
               href="/work"
@@ -465,10 +473,17 @@ export default function Home() {
           </p>
           <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
             <Button size="lg" asChild>
-              <Link href={consultingHref}>Talk through your product bet</Link>
+              <a
+                href={CALENDLY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackCalendlyClick("Talk through your product bet")}
+              >
+                Talk through your product bet
+              </a>
             </Button>
             <Button size="lg" variant="outline" asChild>
-              <Link href="/consulting">See how engagements work</Link>
+              <Link href={formHref}>Prefer the contact form</Link>
             </Button>
           </div>
         </div>

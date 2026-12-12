@@ -76,7 +76,7 @@ const CaseStudyComcast: React.FC = () => {
             Comcast Business Design System
           </h1>
           <p className="text-xl text-muted-foreground mb-8">
-            I owned the digital design system at Comcast Business. 62 components built in code, so designers could ship consistent prototypes without writing production UI themselves.
+            At Comcast Business I used AI tools to help build out the design system, designed Voice components, and was part of the review team for other products. I also rapidly prototyped the AI virtual assistant for Comcast Business.
           </p>
           
           {/* Key Metrics */}
@@ -121,7 +121,7 @@ const CaseStudyComcast: React.FC = () => {
           <h2 className="font-['Playfair_Display'] text-4xl font-bold mb-6">How I built it in four weeks</h2>
           <div className="prose prose-lg max-w-none mb-8">
             <p className="text-muted-foreground leading-relaxed">
-              I owned the digital design system at Comcast Business. I built the system in 4 weeks, using AI to draft components and documentation while I set the architecture and reviewed the output. 62 components were built in code, along with more than 171,000 lines of supporting system code.
+              At Comcast Business I used AI tools to help build out the design system. I designed some Voice components and was part of the review team for other products. I also rapidly prototyped the AI virtual assistant for Comcast Business. I did not own the design system; I contributed and reviewed inside the existing organization.
             </p>
           </div>
 

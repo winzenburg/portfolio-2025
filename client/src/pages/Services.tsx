@@ -12,10 +12,7 @@ import {
   SectionHeading,
   SectionTitle,
 } from "@/components/Section";
-import DoubleDiamondDiagram, {
-  PHASE_ACCENT,
-  type PhaseName,
-} from "@/components/DoubleDiamondDiagram";
+import { CALENDLY_URL, trackCalendlyClick } from "@/lib/calendly";
 import { contactHref } from "@/lib/contact-intent";
 import { studioCard, tileBackground } from "@/lib/studio";
 import { cn } from "@/lib/utils";
@@ -27,7 +24,7 @@ import {
   sprintServiceJsonLd,
 } from "@/lib/consulting-faq";
 
-const consultingHref = contactHref({ intent: "consulting" });
+const formHref = contactHref({ intent: "consulting" });
 
 type Situation = {
   title: string;
@@ -40,9 +37,9 @@ type Risk = {
   outcome: string;
 };
 
-type Phase = {
-  name: PhaseName;
-  mode: "Diverge" | "Converge";
+type MethodStage = {
+  name: string;
+  offer: string;
   question: string;
   body: string;
   deliverable: string;
@@ -53,7 +50,7 @@ type Capability = {
   body: string;
 };
 
-type Engagement = {
+type PathStage = {
   name: string;
   when: string;
   scope: string;
@@ -81,11 +78,11 @@ type Industry = {
  * whether the decision is the kind I handle, not what it costs.
  */
 const HERO_FACTS: Fact[] = [
-  { label: "First step", value: "30-minute call", note: "No deck, no pitch" },
+  { label: "First step", value: "30-minute call", note: "Book on Calendly" },
   {
     label: "You leave with",
     value: "A go, no-go, or pivot call",
-    note: "Plus a written scope, in 2 to 4 weeks",
+    note: "Plus a v1 hi-fi prototype, in 3 to 4 weeks",
   },
   {
     label: "Fee",
@@ -104,25 +101,25 @@ type OfferPath = {
 };
 
 /**
- * Dual-Track v2 public offer: sprint is the entry, retainer is the expansion.
- * Pricing restates the Investment block already on this page (from $8,000).
+ * Public offers: AI Validation entry, Fractional Product Strategist expansion.
+ * Pricing restates the Investment block (starting at $16K / from $13K/month).
  */
 const OFFER_PATHS: OfferPath[] = [
   {
-    label: "Entry",
-    name: "AI Delivery Loop Sprint",
-    body: "For the product bet you are about to fund. I test the direction with your stakeholders and users, name what to cut, and leave your team with a scope engineering can start. AI speeds up synthesis, prototyping, and specs where the work is well defined. I make the calls and review everything you receive.",
+    label: "Validate",
+    name: "AI Validation",
+    body: "For the AI workflow or feature you are about to fund. I test whether it holds up with real users, name what to cut, and leave you with a v1 hi-fi prototype. Feasibility and production engineering stay with your engineers. AI speeds up synthesis and prototyping where the work is well defined. I make the calls and review everything you receive.",
     includes:
-      "Stakeholder and customer research as needed, AI-assisted synthesis, a go / no-go / pivot call, and a written scope with stated assumptions.",
-    meta: "Typically 2–4 weeks · from $8,000 · fixed fee",
+      "Stakeholder and customer research as needed, AI-assisted synthesis, a go / no-go / pivot call, a v1 hi-fi prototype, and a written scope with stated assumptions.",
+    meta: "3 to 4 weeks · starting at $16K · fixed fee",
   },
   {
-    label: "Expansion",
-    name: "Embedded product-experience retainer",
-    body: "For when the need is ongoing. Senior product-experience and UX strategy inside your cadence: roadmap input, research planning, design direction, and stakeholder alignment. A sprint first lets both of us check the fit before a monthly commitment.",
+    label: "Build and Scale",
+    name: "Fractional Product Strategist",
+    body: "For when the need is ongoing. Senior product strategy inside your cadence: roadmap input, research planning, experience direction as an output of strategy, and stakeholder alignment. Validate first lets both of us check the fit before a monthly commitment.",
     includes:
-      "Named weekly cadence, decision rights clarity, and continuity across the product org rather than a handoff at the file.",
-    meta: "Monthly · three-month minimum",
+      "Named weekly cadence, decision rights clarity, and continuity across the product org. Billed monthly in advance with 30 days' notice. No three-month minimum.",
+    meta: "From $13K/month · billed monthly in advance · 30 days' notice",
   },
 ];
 
@@ -184,88 +181,72 @@ const RISKS: Risk[] = [
   },
 ];
 
-const PHASES: Phase[] = [
+const METHOD_STAGES: MethodStage[] = [
   {
-    name: "Discover",
-    mode: "Diverge",
-    question: "What is actually going on?",
-    body: "Interviews with stakeholders and customers, as the question needs, plus a review of what you already have: analytics, support tickets, competitive notes. A sprint uses the parts of this phase your decision needs.",
+    name: "Validate",
+    offer: "AI Validation",
+    question: "Does this AI workflow or feature hold up with real users?",
+    body: "Research, synthesis, and a v1 hi-fi prototype sized to the decision. Feasibility and production engineering stay with your engineers.",
     deliverable:
-      "A research synthesis, prioritized problem themes, and a clear statement of what we do and do not yet know.",
+      "A go / no-go / pivot call, a v1 hi-fi prototype, and a written scope with stated assumptions.",
   },
   {
-    name: "Define",
-    mode: "Converge",
-    question: "Which problem is worth solving?",
-    body: "Journey mapping, opportunity sizing, problem framing, and success metrics defined before anything gets designed.",
+    name: "Build",
+    offer: "Fractional Product Strategist (optional)",
+    question: "Can the validated direction survive contact with delivery?",
+    body: "Your engineers own the production build. I stay available for product strategy, experience direction, and the mid-build calls that usually reopen the bet.",
     deliverable:
-      "A problem statement, the metrics that will tell us it worked, and an agreed scope. This is where projects get cheaper, because this is where things get cut.",
+      "Ongoing product strategy through the release. Not production React or Angular from me.",
   },
   {
-    name: "Develop",
-    mode: "Diverge",
-    question: "What is the best way to solve it?",
-    body: "Concept exploration, information architecture, interaction design, and clickable prototypes at the fidelity the decision requires.",
+    name: "Scale",
+    offer: "Fractional Product Strategist",
+    question: "How do the next bets stay coherent as the org grows?",
+    body: "Roadmap input, operating-model clarity, research planning, and shared foundations when pattern drift shows up.",
     deliverable:
-      "Multiple viable directions, tested against each other rather than defended in a meeting.",
-  },
-  {
-    name: "Deliver",
-    mode: "Converge",
-    question: "Will it hold up, and can it be built?",
-    body: "Usability testing, iteration, accessibility review, high-fidelity design, and component and state specification. Building it is a separate engagement.",
-    deliverable:
-      "Implementation-ready design with edge cases and states documented, plus test evidence behind the decisions.",
+      "Named weekly cadence and senior product strategy that holds after the first release.",
   },
 ];
 
 /**
- * Secondary shapes only. Sprint + retainer live in OFFER_PATHS (#offer) above.
- * Assessment recommendations still use those primary names by exact string.
+ * Concise Validate → Build → Scale path. Primary offers live in OFFER_PATHS.
  */
-const ENGAGEMENTS: Engagement[] = [
+const PATH_STAGES: PathStage[] = [
   {
-    name: "UX Diagnostic",
-    when: "Something in the product is clearly costing you and nobody can name it.",
+    name: "Validate",
+    when: "You are about to fund an AI workflow or feature and need evidence first.",
     scope:
-      "Expert review, analytics review, stakeholder interviews, prioritized recommendations.",
-    duration: "2–3 weeks",
+      "AI Validation: research, synthesis, go / no-go / pivot, v1 hi-fi prototype, written scope.",
+    duration: "3–4 weeks · starting at $16K",
   },
   {
-    name: "Concept Validation",
-    when: "You need evidence behind a direction before engineering commits to it.",
-    scope: "Ideation, flows, prototype, usability testing, recommendations.",
-    duration: "3–6 weeks",
+    name: "Build",
+    when: "The direction held, and you want senior product strategy while your engineers ship.",
+    scope:
+      "Fractional Product Strategist through the release. Production code stays with your team.",
+    duration: "Monthly · from $13K",
   },
   {
-    name: "End-to-End Product Engagement",
-    when: "A product or major feature needs experience leadership from the decision through the build.",
+    name: "Scale",
+    when: "The product is live and the next bets need coherent product strategy.",
     scope:
-      "Discover through delivery: research, strategy, design, testing, implementation support.",
-    duration: "8–16 weeks",
-  },
-  {
-    name: "Design System Acceleration",
-    when: "The same decisions are being re-made by every team that ships a screen.",
-    scope:
-      "Component architecture, foundations, accessibility standards, documentation, governance.",
-    duration: "4–8 weeks",
+      "Ongoing fractional product strategy, roadmap input, and operating-model clarity.",
+    duration: "Monthly · 30 days' notice",
   },
 ];
 
 /**
  * Same three capabilities named on Home and About, written for the buying
- * decision rather than the identity statement. No new claims: the experience
- * span and the venture list both come from the canonical brand facts.
+ * decision rather than the identity statement.
  */
 const CAPABILITIES: Capability[] = [
   {
-    name: "Product experience leadership",
-    body: "Twenty-five years deciding what the experience should be when the system is complicated and the stakeholders disagree. Most of it inside Fortune 50 product organizations, where being wrong is expensive and slow to undo.",
+    name: "Product strategy",
+    body: "Twenty-five years deciding what to build when the system is complicated and the stakeholders disagree. Most of it inside Fortune 50 product organizations, where being wrong is expensive and slow to undo. Design is an output of that work.",
   },
   {
-    name: "Product operating model",
-    body: "A surprising number of product problems turn out to be decision-rights problems. I work on how the call actually gets made, so the direction survives contact with delivery instead of drifting the moment I leave.",
+    name: "AI validation",
+    body: "Testing whether an AI workflow or feature holds up with real users before engineering spends a quarter building it. The engagement ends in a v1 hi-fi prototype; feasibility and production stay with your engineers.",
   },
   {
     name: "AI-enabled execution",
@@ -276,50 +257,50 @@ const CAPABILITIES: Capability[] = [
 const SELECTED_WORK: WorkSample[] = [
   {
     name: "CVS / Aetna",
-    meta: "Healthcare · Enterprise UX and design systems",
-    body: "Enterprise UX and design system work across CVS and Aetna digital product domains, spanning multiple product teams and regulated healthcare workflows.",
+    meta: "Healthcare · 39M+ users · Enterprise product experience",
+    body: "Enterprise UX and design system work across CVS and Aetna digital product domains during the Aetna merger, spanning multiple product teams and regulated healthcare workflows.",
     result:
-      "Accessibility moved from a per-screen review gate into the component library. Pattern decisions were made once, centrally, instead of being re-argued by every team.",
+      "Task completion moved from 50% to 90% in the areas we restructured. Pattern decisions were made once, centrally, instead of being re-argued by every team.",
     href: "/case-study/cvs-aetna",
   },
   {
     name: "Comcast",
-    meta: "Telecom · Enterprise design system",
-    body: "Components, foundations, and governance for multi-product delivery at enterprise scale.",
+    meta: "Telecom · Design system and AI prototyping",
+    body: "Used AI tools to help build out the design system, designed Voice components, and was part of the review team for other products. Also rapidly prototyped the AI virtual assistant for Comcast Business.",
     result:
-      "Shared foundations teams could adopt because using them was easier than working around them. Governance made exceptions visible instead of letting divergence hide.",
+      "Shared foundations teams could adopt, plus a fast prototype path for the AI assistant. Never owned the design system; contributed and reviewed inside the existing organization.",
     href: "/case-study/comcast-design-system",
   },
   {
-    name: "Buildout",
-    meta: "Commercial real estate · Product design",
-    body: "UX and product design for commercial real estate workflows, including prospecting and map-driven experiences.",
+    name: "Pitney Bowes",
+    meta: "Enterprise software · 300+ products",
+    body: "Product experience work across a large enterprise software portfolio where shared decisions had to hold across many product lines.",
     result:
-      "Workflow-first product surfaces for people who use the tool all day.",
-    href: "/case-study/buildout",
+      "Development time cut by about 50% where shared foundations and clearer product decisions replaced repeated local reinvention.",
+    href: "/work#earlier-heading",
   },
   {
     name: "Kinlet",
-    meta: "Founder · AI matching platform · Product design and build",
-    body: "Product design and design system work spanning onboarding, matching, and analytics.",
+    meta: "Recent engagement · AI matching platform",
+    body: "Product strategy, UX, and full-stack MVP spanning onboarding, matching, and analytics.",
     result:
       "A coherent product surface across the matching workflow, instead of a pile of screens that each solved a local problem.",
     href: "/case-study/kinlet",
   },
   {
     name: "Winzinvest",
-    meta: "Fintech · Founder, product design and build",
-    body: "A fully automated stock and options trading platform that enforces rules-based execution across every client account, built for RIAs and family offices.",
+    meta: "Recent engagement · Fintech / RIAs",
+    body: "AI-assisted product development and GTM for a rules-based trade execution platform for RIAs and family offices. Trading and investment decisions stay rules-based; there is no AI in that path.",
     result:
-      "Strategy executes identically across accounts, independent of advisor attention. Shipped and operating as a live commercial product. I include it because I live with my own design decisions.",
+      "Rules execute identically across accounts, independent of advisor attention. Shipped as a live commercial product. I include it because I live with my own product decisions.",
     href: "/case-study/winzinvest",
   },
   {
-    name: "Undercurrent / Foundpath",
-    meta: "Founder · Career discovery · Product design and build",
-    body: "AI-powered discovery platforms that turn unstructured conversation into a usable written synthesis.",
+    name: "Foundpath",
+    meta: "Recent engagement · Career discovery",
+    body: "AI-powered discovery that turns unstructured conversation into a usable written synthesis for coaches and clients.",
     result:
-      "Current, hands-on work with AI-native product patterns. Coaches start from a written brief instead of a blank intake.",
+      "Hands-on work with AI-native product patterns. Coaches start from a written brief instead of a blank intake.",
     href: "/case-study/undercurrent",
   },
 ];
@@ -327,7 +308,7 @@ const SELECTED_WORK: WorkSample[] = [
 const INDUSTRIES: Industry[] = [
   {
     title: "Healthcare and health insurance",
-    body: "Regulated workflows, member and provider experiences, claims and benefits, accessibility as a requirement. CVS, Aetna.",
+    body: "Regulated workflows, member and provider experiences, claims and benefits, accessibility as a requirement. CVS / Aetna, 39M+ users.",
   },
   {
     title: "Financial services and fintech",
@@ -335,19 +316,15 @@ const INDUSTRIES: Industry[] = [
   },
   {
     title: "Telecom",
-    body: "Multi-product portfolios, large distributed design organizations, system governance at scale. Comcast.",
+    body: "Multi-product portfolios, design-system contribution, AI prototyping at scale. Comcast.",
   },
   {
     title: "B2B SaaS and enterprise software",
-    body: "Onboarding, activation, admin and permissions, analytics, and workflow tools built for people who use them eight hours a day.",
-  },
-  {
-    title: "Commercial real estate",
-    body: "Prospecting workflows and map-driven interfaces. Buildout.",
+    body: "Onboarding, activation, admin and permissions, analytics, and workflow tools built for people who use them eight hours a day. Pitney Bowes, 300+ products.",
   },
   {
     title: "AI-native products",
-    body: "Matching, synthesis, agent-assisted workflows, and the interface problems that come with probabilistic systems.",
+    body: "Matching, synthesis, agent-assisted workflows, and the interface problems that come with probabilistic systems. Kinlet, Foundpath.",
   },
 ];
 
@@ -378,8 +355,8 @@ export default function Services() {
   return (
     <SiteLayout currentPage="consulting">
       <PageSeo
-        title="Consulting | Test the Product Bet Before You Fund the Build | Ryan Winzenburg"
-        description="For enterprise B2B product leaders about to fund a product bet. Test it with real users first, then leave with a go, no-go, or pivot call and a scope your team can build."
+        title="AI Validation and Fractional Product Strategy | Consulting | Ryan Winzenburg"
+        description="For enterprise B2B product leaders about to fund an AI product bet. Validate it with real users first, then leave with a go, no-go, or pivot call and a v1 hi-fi prototype."
         path="/consulting"
         ogImage="/images/services-hero.webp"
         jsonLd={[consultingFaqJsonLd(), sprintServiceJsonLd()]}
@@ -402,28 +379,35 @@ export default function Services() {
         }
         lede={
           <>
-            The expensive product mistakes I get called into usually start before design. Someone commits engineering quarters to a direction nobody tested, and the bill arrives at launch. I help you test that direction first, in two to four weeks, so the build starts from evidence.
+            The expensive product mistakes I get called into usually start before anyone funds the build. Someone commits engineering quarters to a direction nobody tested, and the bill arrives at launch. I help you test that direction first, in three to four weeks, so the build starts from evidence.
           </>
         }
         actions={
           <>
             <Button size="lg" asChild>
-              <Link href={consultingHref}>Talk through your product bet</Link>
+              <a
+                href={CALENDLY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackCalendlyClick("Talk through your product bet")}
+              >
+                Talk through your product bet
+              </a>
             </Button>
             <Button size="lg" variant="outline" asChild>
-              <a href="#offer">See the sprint and retainer</a>
+              <a href="#offer">See AI Validation and Fractional</a>
             </Button>
           </>
         }
         footnote={
           <>
             <span className="block">
-              The form comes straight to me. I reply within a day and we find a time.
+              Book 30 minutes on Calendly. Prefer writing first? The contact form works too.
             </span>
             <span className="mt-2 block">
-              Twenty-five years of enterprise product experience across
+              Twenty-five years of enterprise product strategy across
               healthcare, financial services, telecom, and technology.
-              Previously design leadership at CVS/Aetna and Comcast.
+              Previously at CVS/Aetna, Comcast, and Pitney Bowes.
             </span>
           </>
         }
@@ -505,7 +489,7 @@ export default function Services() {
           </div>
         </div>
         <p className="mt-10 max-w-3xl text-sm leading-relaxed text-ink-muted">
-          AI handles the mechanical parts, which is how two to four weeks covers this much ground. If a full-time hire would serve you better, I will say so on the call.
+          AI handles the mechanical parts, which is how three to four weeks covers this much ground. If a full-time hire would serve you better, I will say so on the call.
         </p>
       </Section>
 
@@ -545,70 +529,44 @@ export default function Services() {
 
       {/* Process */}
       <Section id="how-i-work" tone="slate" labelledBy="process-heading">
-        <div className="grid gap-12 lg:grid-cols-12 lg:items-center lg:gap-16">
+        <div className="grid gap-12 lg:grid-cols-12 lg:items-start lg:gap-16">
           <div className="lg:col-span-5">
             <Eyebrow className="mb-4">How I work</Eyebrow>
             <SectionTitle id="process-heading">
-              How the work runs
+              Validate, Build, Scale
             </SectionTitle>
             <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-              I use the Double Diamond, a common design method: widen the problem, narrow it, then do the same for the solution. It keeps what we know apart from what we have not proven yet. Every phase ends in a decision, and the documents follow from it.
+              One method, two offers. Validate tests the bet. Build keeps strategy in the room while your engineers ship. Scale covers the next bets. Every stage ends in a decision, and the documents follow from it.
             </p>
           </div>
           <div className="lg:col-span-6 lg:col-start-7">
-            <DoubleDiamondDiagram />
-          </div>
-        </div>
-
-        <ol className="mt-16 border-t border-border/60">
-          {PHASES.map((phase, index) => {
-            const accent = PHASE_ACCENT[phase.name];
-            return (
-              <li
-                key={phase.name}
-                className="grid gap-x-12 gap-y-5 border-b border-border/60 py-8 lg:grid-cols-12"
-              >
-                <div className="lg:col-span-4">
-                  <div className="mb-4 flex items-center gap-3">
-                    <span
-                      aria-hidden="true"
-                      className="font-display text-lg text-muted-foreground"
-                    >
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-                    <span aria-hidden="true" className={`h-px w-8 ${accent.rule}`} />
-                    <span
-                      className={`rounded-full border px-2.5 py-0.5 text-[0.65rem] font-medium uppercase tracking-[0.16em] ${accent.border} ${accent.bg} ${accent.text}`}
-                    >
-                      {phase.mode}
-                    </span>
-                  </div>
-                  <h3 className="text-2xl font-bold tracking-tight text-foreground">
-                    {phase.name}
+            <ol className="divide-y divide-border/60 border-y border-border/60">
+              {METHOD_STAGES.map((stage, index) => (
+                <li key={stage.name} className="py-6">
+                  <p className="font-display text-sm tracking-[0.18em] text-verm-text">
+                    {String(index + 1).padStart(2, "0")}
+                  </p>
+                  <h3 className="mt-2 text-2xl font-bold tracking-tight text-foreground">
+                    {stage.name}
                   </h3>
-                  <p className={`mt-2 ${accent.text}`}>{phase.question}</p>
-                </div>
-                <div className="lg:col-span-7 lg:col-start-6">
-                  <p className="leading-relaxed text-muted-foreground">{phase.body}</p>
-                  <p className="mt-5 border-t border-border/60 pt-4 text-sm leading-relaxed text-muted-foreground">
+                  <p className="mt-1 text-sm font-medium text-primary">{stage.offer}</p>
+                  <p className="mt-3 text-foreground">{stage.question}</p>
+                  <p className="mt-3 leading-relaxed text-muted-foreground">{stage.body}</p>
+                  <p className="mt-4 border-t border-border/60 pt-4 text-sm leading-relaxed text-muted-foreground">
                     <span className="mr-2 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">
                       You get
                     </span>
-                    {phase.deliverable}
+                    {stage.deliverable}
                   </p>
-                </div>
-              </li>
-            );
-          })}
-        </ol>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </div>
 
         <div className="mt-12 rounded-xl border border-primary/30 bg-primary/10 p-7 md:p-8">
           <p className="max-w-3xl leading-relaxed text-foreground">
-            The sprint ends with a scope engineering can start. Staying through
-            implementation is retainer or larger-engagement work, not part of
-            the entry sprint fee. A validated direction nobody can build is
-            still a failure mode, which is why the written scope names
-            assumptions and cuts explicitly.
+            AI Validation ends with a v1 hi-fi prototype and a scope your engineers can start. Staying through Build and Scale is Fractional Product Strategist work, not part of the Validate fee. A validated direction nobody can build is still a failure mode, which is why the written scope names assumptions and cuts explicitly. I do not write production React or Angular in a validation engagement.
           </p>
           <Link
             href="/methodology"
@@ -647,11 +605,12 @@ export default function Services() {
               ))}
             </dl>
             <p className="mt-6 leading-relaxed text-muted-foreground">
-              I also build and run my own products. Winzinvest is live
-              commercial software for RIAs and family offices, and Foundpath and
-              Casimir Systems are active. Founding things keeps me honest about
-              what shipping actually costs, which is different knowledge from
-              reviewing somebody else&apos;s roadmap.
+              Recent engagements include Winzinvest, Kinlet, and Foundpath.
+              Founding those products keeps me honest about what shipping
+              actually costs, which is different knowledge from reviewing
+              somebody else&apos;s roadmap. Consulting buyers get my attention;
+              these are previous and recent product efforts, not a claim that I
+              am unavailable.
             </p>
           </div>
         </div>
@@ -662,8 +621,8 @@ export default function Services() {
         <SectionHeading
           id="work-heading"
           eyebrow="Proof"
-          title="Six projects, six different problems"
-          lede="Scope and decisions rather than headline numbers. Each one links to the full case study."
+          title="Enterprise proof and recent engagements"
+          lede="Scope and decisions rather than headline numbers. Enterprise work first, then recent product engagements I founded."
           trailing={
             <Link
               href="/work"
@@ -733,32 +692,32 @@ export default function Services() {
         </div>
       </Section>
 
-      {/* Engagements */}
+      {/* Validate, Build, Scale path */}
       <Section tone="slate" labelledBy="engagements-heading">
         <SectionHeading
           id="engagements-heading"
-          eyebrow="Other engagement shapes"
-          title="When the question is narrower or larger than the entry sprint"
-          lede="The Entry and Expansion cards above cover most buyers. These four shapes apply when the decision on the table is different: a named product cost, a concept that needs testing, a full product build, or a design-system problem."
+          eyebrow="Validate, Build, Scale"
+          title="The path after the first call"
+          lede="The two offers above cover most buyers. This is how they sequence when the question moves from evidence to shipping to the next bet."
         />
         <Reveal>
-          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-            {ENGAGEMENTS.map((engagement, index) => (
+          <div className="grid gap-4 md:grid-cols-3">
+            {PATH_STAGES.map((stage, index) => (
               <div
-                key={engagement.name}
+                key={stage.name}
                 className={cn(studioCard, "flex flex-col p-7", tileBackground(index))}
               >
                 <h3 className="text-xl font-bold leading-snug text-ink">
-                  {engagement.name}
+                  {stage.name}
                 </h3>
                 <p className="mt-3 leading-relaxed text-ink-muted">
-                  {engagement.when}
+                  {stage.when}
                 </p>
                 <p className="mt-3 flex-1 text-sm leading-relaxed text-ink-muted">
-                  {engagement.scope}
+                  {stage.scope}
                 </p>
                 <p className="mt-6 border-t-2 border-ink/20 pt-4 text-sm font-bold text-ink">
-                  {engagement.duration}
+                  {stage.duration}
                 </p>
               </div>
             ))}
@@ -770,9 +729,10 @@ export default function Services() {
             <h3 className="text-xl font-semibold text-foreground">Investment</h3>
             <div className="mt-5 space-y-4 leading-relaxed text-muted-foreground">
               <p>
-                AI Delivery Loop Sprints start from $8,000. Most larger product
-                engagements land between $20,000 and $150,000 depending on
-                scope. Embedded retainers are monthly.
+                AI Validation starts at $16,000 for three to four weeks, fixed
+                fee. Fractional Product Strategist starts at $13,000 per month,
+                billed monthly in advance, with 30 days&apos; notice. No
+                three-month minimum.
               </p>
               <p>
                 Workshops, standalone usability studies, and audits are
@@ -921,11 +881,21 @@ export default function Services() {
           <div className="lg:col-span-5">
             <div className="flex flex-col gap-3 sm:flex-row lg:justify-end">
               <Button size="lg" asChild>
-                <Link href={consultingHref}>Talk through your product bet</Link>
+                <a
+                  href={CALENDLY_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackCalendlyClick("Talk through your product bet")}
+                >
+                  Talk through your product bet
+                </a>
+              </Button>
+              <Button size="lg" variant="outline" asChild>
+                <Link href={formHref}>Or use the form</Link>
               </Button>
             </div>
             <p className="mt-3 text-sm leading-relaxed text-band-muted lg:text-right">
-              The form comes straight to me. I reply within a day and we find a time.
+              Calendly is the fastest path. The form comes straight to me if you prefer writing first.
             </p>
             <p className="mt-6 text-sm leading-relaxed text-band-muted lg:text-right">
               Prefer email?{" "}
@@ -936,7 +906,7 @@ export default function Services() {
                 ryan@winzenburg.com
               </a>
               <span className="mt-1 block">
-                Entry engagements can usually begin within two weeks.
+                AI Validation can usually begin within two weeks.
               </span>
             </p>
           </div>

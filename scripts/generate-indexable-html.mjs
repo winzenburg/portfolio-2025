@@ -316,7 +316,7 @@ function brandHubJsonLdFromFacts() {
       url: `${SITE_ORIGIN}/about`,
       name: "About Ryan Winzenburg",
       description:
-        "Ryan Winzenburg has spent 25 years on enterprise B2B product experience, including Comcast, CVS Health / Aetna, and BuildOut. He helps product leaders test a bet before the build.",
+        "Ryan Winzenburg has spent 25 years on enterprise B2B product strategy, including Comcast, CVS Health / Aetna, and Pitney Bowes. He helps product leaders validate a bet before the build.",
       dateModified: facts.updated,
       about: { "@id": personId },
       mainEntity: { "@id": personId },
@@ -410,18 +410,18 @@ function resolveStaticPageSeo(page) {
     jsonLdBlocks.push({
       "@context": "https://schema.org",
       "@type": "Service",
-      name: "AI Delivery Loop Sprint",
-      serviceType: "Product experience consulting",
+      name: "AI Validation",
+      serviceType: "AI product validation consulting",
       url: `${SITE_ORIGIN}/consulting`,
       provider: { "@id": `${SITE_ORIGIN}/#organization` },
       description:
-        "Fixed-fee sprint for enterprise B2B product leaders about to fund an unproven product bet. Typically 2 to 4 weeks. A go, no-go, or pivot recommendation and a written scope engineering can start. Research as needed.",
+        "Fixed-fee engagement for enterprise B2B product leaders about to fund an unproven AI workflow or feature. Typically 3 to 4 weeks, starting at $16,000. Ends in a v1 hi-fi prototype, a go, no-go, or pivot recommendation, and a written scope. Feasibility and production engineering stay with the client's engineers.",
       offers: {
         "@type": "Offer",
-        name: "AI Delivery Loop Sprint",
+        name: "AI Validation",
         priceSpecification: {
           "@type": "PriceSpecification",
-          minPrice: 8000,
+          minPrice: 16000,
           priceCurrency: "USD",
         },
       },

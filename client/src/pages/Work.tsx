@@ -9,6 +9,10 @@ import Reveal from "@/components/Reveal";
 import { Section, SectionHeading, SectionTitle } from "@/components/Section";
 import SiteLayout from "@/components/SiteLayout";
 import { trackCaseStudyClick, trackExternalLink } from "@/lib/analytics";
+import { CALENDLY_URL, trackCalendlyClick } from "@/lib/calendly";
+import { contactHref } from "@/lib/contact-intent";
+
+const formHref = contactHref({ intent: "consulting" });
 
 interface ProjectMetric {
   value: string;
@@ -40,7 +44,8 @@ interface Project {
 
 /** Earlier work carries a shorter recipe: summary plus a few leadership points. */
 interface EarlierProject {
-  slug: string;
+  /** Case study route when one exists. Omit for named engagements without a page. */
+  slug?: string;
   kicker: string;
   title: string;
   image: string;
@@ -59,22 +64,25 @@ const clientProjects: Project[] = [
     title: "Comcast Business Design System",
     image: "/project-comcast-design-system.webp",
     imageAlt: "Comcast Business Design System",
-    role: "Design system work across 12 product teams. Governance, a contribution model, and design-lead training.",
+    role: "Used AI tools to help build out the design system, designed Voice components, and was part of the review team for other products. Also rapidly prototyped the AI virtual assistant for Comcast Business. Contributed inside the existing organization; did not own the design system.",
     metricsLabel: "SCOPE",
     metrics: [
-      { value: "12 teams", label: "Product teams in the governance model" },
-      { value: "Governance", label: "Contribution model and review process" },
-      { value: "Training", label: "Design leads onboarded" },
+      { value: "Voice", label: "Components designed for Voice products" },
+      { value: "AI prototype", label: "Virtual assistant for Comcast Business" },
+      { value: "Review", label: "Part of the review team for other products" },
     ],
-    highlightsLabel: "WHAT I BUILT",
+    highlightsLabel: "WHAT I CONTRIBUTED",
     highlights: [
       {
-        title: "Governance Framework",
-        detail: "Contribution model, review process",
+        title: "AI-assisted system work",
+        detail: "Used AI tools to help build out the design system",
       },
-      { title: "Design Lead Training", detail: "12 team leads onboarded" },
-      { title: "Adoption Dashboard", detail: "Metrics tracking for leadership" },
-      { title: "Component Library", detail: "Shared across all 12 teams" },
+      { title: "Voice components", detail: "Designed selected Voice product components" },
+      { title: "Review team", detail: "Reviewed patterns for other product teams" },
+      {
+        title: "AI virtual assistant",
+        detail: "Rapid prototyping for Comcast Business",
+      },
     ],
     analyticsKey: "comcast-design-system",
   },
@@ -118,11 +126,11 @@ const clientProjects: Project[] = [
 const foundedProjects: Project[] = [
   {
     slug: "/case-study/winzinvest",
-    kicker: "FOUNDER · FINTECH · 2024 – PRESENT",
+    kicker: "RECENT ENGAGEMENT · FINTECH · 2024 – PRESENT",
     title: "Winzinvest: Execution Controls for RIAs",
     image: "/images/winzinvest_01_homepage_hero.webp",
     imageAlt: "Winzinvest execution platform for RIAs",
-    role: "Founder and product lead. Designed, built, and deployed a fully automated stock and options trading platform that enforces rules-based execution across every client account. Built for RIAs and family offices who need institutional-quality execution without an in-house trading desk.",
+    role: "Founder and product lead. AI-assisted product development and GTM for a rules-based trade execution platform for RIAs and family offices. Trading and investment decisions stay rules-based; there is no AI in that path.",
     metrics: [
       { value: "17", label: "Risk Gates / Order" },
       { value: "Live", label: "Rules-based execution product" },
@@ -151,7 +159,7 @@ const foundedProjects: Project[] = [
   },
   {
     slug: "/case-study/kinlet",
-    kicker: "FOUNDER · AI-NATIVE SAAS · 2026",
+    kicker: "RECENT ENGAGEMENT · AI-NATIVE SAAS · 2026",
     title: "Kinlet: AI-Native SaaS MVP",
     image: "/images/kinlet-landing.webp",
     imageAlt: "Kinlet - AI-Native SaaS MVP",
@@ -186,10 +194,10 @@ const foundedProjects: Project[] = [
   },
   {
     slug: "/case-study/undercurrent",
-    kicker: "FOUNDER · AI-NATIVE PRODUCT · 2026",
-    title: "Undercurrent: Career Discovery OS",
+    kicker: "RECENT ENGAGEMENT · AI-NATIVE PRODUCT · 2026",
+    title: "Foundpath",
     image: "/images/06_home_dashboard.webp",
-    imageAlt: "Undercurrent Career Discovery OS",
+    imageAlt: "Foundpath career discovery product",
     role: "Solo founder, product strategy, UX design, full-stack development, and AI orchestration. Designed and built a voice-first AI coaching platform that synthesizes 6 career clarity frameworks into a 45-60 minute guided interview, with automated report generation.",
     metricsLabel: "WHAT I BUILT",
     metrics: [
@@ -217,8 +225,8 @@ const foundedProjects: Project[] = [
         detail: "Save and resume across sessions",
       },
     ],
-    liveUrl: "https://undercurrent-brown.vercel.app/",
-    analyticsKey: "undercurrent",
+    liveUrl: "https://foundpath.app",
+    analyticsKey: "foundpath",
   },
 ];
 
@@ -226,36 +234,35 @@ const projects: Project[] = [...clientProjects, ...foundedProjects];
 
 const earlierProjects: EarlierProject[] = [
   {
-    slug: "/case-study/buildout",
-    kicker: "B2B SAAS · 2022-2023",
-    title: "BuildOut",
-    image: "/project-buildout-hero.webp",
-    imageAlt: "Commercial real estate towers, the market BuildOut serves",
-    summary:
-      "Built the design practice from scratch at this high-growth commercial real estate platform. Established design processes, hired the team's first designers, and led product design through successful acquisition.",
-    pointsLabel: "LEADERSHIP EXPERIENCE",
-    points: [
-      "Built design team from 0 → 4 designers",
-      "Established design process and culture",
-      "Led design through acquisition",
-    ],
-    analyticsKey: "buildout",
-  },
-  {
     slug: "/case-study/cvs-aetna",
     kicker: "FORTUNE 10 HEALTHCARE · 2018-2020",
-    title: "CVS Health/Aetna",
+    title: "CVS Health / Aetna",
     image: "/project-cvs-aetna-hero.webp",
     imageAlt: "A patient receiving care, the setting for the CVS Health and Aetna work",
     summary:
-      "Led UX across a 20+ person design org on healthcare apps with millions of users. Worked inside HIPAA requirements and got stakeholders across the company to agree on shared design standards.",
+      "Led UX across a 20+ person design org on healthcare apps serving 39M+ users during the Aetna merger. Task completion moved from 50% to 90% in the areas we restructured. Worked inside HIPAA requirements and got stakeholders across the company to agree on shared design standards.",
     pointsLabel: "LEADERSHIP EXPERIENCE",
     points: [
       "Led initiatives across 20+ person design org",
-      "Enterprise scale: millions of users",
-      "HIPAA compliance at Fortune 10 scale",
+      "39M+ users during the Aetna merger",
+      "Task completion 50% → 90% in restructured areas",
     ],
     analyticsKey: "cvs-aetna",
+  },
+  {
+    kicker: "ENTERPRISE SOFTWARE",
+    title: "Pitney Bowes",
+    image: "/images/work-hero.webp",
+    imageAlt: "Workshop tools and product surfaces, standing in for enterprise portfolio work",
+    summary:
+      "Product experience work across a large enterprise software portfolio of 300+ products, where shared decisions had to hold across many product lines.",
+    pointsLabel: "VERIFIED OUTCOMES",
+    points: [
+      "300+ products in the portfolio",
+      "About 50% less development time where shared foundations replaced repeated local reinvention",
+      "Enterprise portfolio, multi-product constraints",
+    ],
+    analyticsKey: "pitney-bowes",
   },
 ];
 
@@ -275,9 +282,9 @@ const heroFacts: Fact[] = [
   {
     label: "Sectors",
     value: "Telecom, healthcare, fintech",
-    note: "Commercial real estate, B2B SaaS",
+    note: "Enterprise software, B2B SaaS",
   },
-  { label: "Range", value: "Fortune 10 to solo founder" },
+  { label: "Range", value: "Fortune 10 to recent founder work" },
 ];
 
 function ProjectCard({ project }: { project: Project }) {
@@ -395,16 +402,12 @@ function ProjectCard({ project }: { project: Project }) {
 }
 
 /**
- * One `Link` wraps the whole card, so the accessible name is the card copy and
- * there is a single tab stop per project.
+ * When a case study route exists, one `Link` wraps the whole card so the
+ * accessible name is the card copy and there is a single tab stop per project.
  */
 function EarlierProjectCard({ project }: { project: EarlierProject }) {
-  return (
-    <Link
-      href={project.slug}
-      onClick={() => trackCaseStudyClick(project.analyticsKey, project.title)}
-      className="studio-lift group overflow-hidden rounded-sm border border-ink/15 bg-studio-card text-ink md:row-span-4 md:grid md:grid-rows-subgrid"
-    >
+  const body = (
+    <>
       <div className="aspect-video overflow-hidden border-b-[3px] border-ink bg-cream">
         <HeroImage
           src={project.image}
@@ -444,13 +447,37 @@ function EarlierProjectCard({ project }: { project: EarlierProject }) {
         </ul>
       </div>
 
-      <div className="flex items-center gap-2 border-t border-border/60 px-7 py-5 text-sm font-semibold text-primary">
-        View case study
-        <ArrowRight
-          className="h-4 w-4 transition-transform motion-safe:group-hover:translate-x-1"
-          aria-hidden="true"
-        />
-      </div>
+      {project.slug ? (
+        <div className="flex items-center gap-2 border-t border-border/60 px-7 py-5 text-sm font-semibold text-primary">
+          View case study
+          <ArrowRight
+            className="h-4 w-4 transition-transform motion-safe:group-hover:translate-x-1"
+            aria-hidden="true"
+          />
+        </div>
+      ) : (
+        <div className="border-t border-border/60 px-7 py-5 text-sm text-muted-foreground">
+          Named engagement · no separate case study page
+        </div>
+      )}
+    </>
+  );
+
+  if (!project.slug) {
+    return (
+      <article className="studio-lift overflow-hidden rounded-sm border border-ink/15 bg-studio-card text-ink md:row-span-4 md:grid md:grid-rows-subgrid">
+        {body}
+      </article>
+    );
+  }
+
+  return (
+    <Link
+      href={project.slug}
+      onClick={() => trackCaseStudyClick(project.analyticsKey, project.title)}
+      className="studio-lift group overflow-hidden rounded-sm border border-ink/15 bg-studio-card text-ink md:row-span-4 md:grid md:grid-rows-subgrid"
+    >
+      {body}
     </Link>
   );
 }
@@ -459,8 +486,8 @@ export default function Work() {
   return (
     <SiteLayout currentPage="work">
       <PageSeo
-        title="Case Studies | Product Experience Leadership, Enterprise B2B, Ryan Winzenburg"
-        description="Case studies in enterprise B2B product experience: experience direction, design systems, product operating model, and AI-enabled execution across Fortune 50 and venture-backed environments."
+        title="Case Studies | AI Validation and Product Strategy, Enterprise B2B | Ryan Winzenburg"
+        description="Case studies in enterprise B2B product strategy: AI validation, design systems, and product operating model across Fortune 50 and recent founder engagements."
         path="/work"
         ogImage="/images/work-hero.webp"
       />
@@ -475,19 +502,26 @@ export default function Work() {
           focus: "50% 18%",
           alt: "A suited figure holds a light bulb in one hand and a spotlight in the other, surrounded by bottles, screens, and workshop tools.",
         }}
-        title={<>What product experience leadership looks like in practice</>}
+        title={<>What product strategy looks like in practice</>}
         lede={
           <>
-            Enterprise B2B systems across telecom, healthcare, fintech,
-            commercial real estate, and venture-backed SaaS. Each case study
-            pairs the experience decisions I led with the operating model
-            changes that made them hold.
+            Enterprise B2B systems across telecom, healthcare, fintech, and
+            enterprise software, plus recent products I founded. Each case study
+            pairs the product decisions I led with the operating changes that
+            made them hold. Design shows up as an output of that work.
           </>
         }
         actions={
           <>
             <Button size="lg" asChild>
-              <Link href="/contact?intent=consulting">Talk through your product bet</Link>
+              <a
+                href={CALENDLY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackCalendlyClick("Talk through your product bet")}
+              >
+                Talk through your product bet
+              </a>
             </Button>
             <Button size="lg" variant="outline" asChild>
               <Link href="/methodology">How I work</Link>
@@ -502,7 +536,7 @@ export default function Work() {
         <SectionHeading
           id="featured-heading"
           eyebrow="Client work"
-          title="Product experience, at organization scale"
+          title="Product strategy, at organization scale"
           lede="Enterprise and Series C teams I worked inside, with the decisions I made in each."
         />
         <div className="space-y-10 md:space-y-12">
@@ -519,27 +553,27 @@ export default function Work() {
         <SectionHeading
           id="earlier-heading"
           eyebrow="Before that"
-          title="Earlier Career Leadership"
-          lede="Design leadership at a Fortune 10 healthcare company and a growth-stage SaaS company"
+          title="Earlier career leadership"
+          lede="Product and experience leadership at a Fortune 10 healthcare company and across a large enterprise software portfolio"
         />
         {/* Subgrid keeps the summary, point list and footer rules on the same
             baselines across both cards. */}
         <Reveal>
           <div className="grid gap-8 md:grid-cols-2 md:grid-rows-[auto_auto_1fr_auto] md:gap-y-0">
             {earlierProjects.map((project) => (
-              <EarlierProjectCard key={project.slug} project={project} />
+              <EarlierProjectCard key={project.analyticsKey} project={project} />
             ))}
           </div>
         </Reveal>
       </Section>
 
-      {/* Products I founded */}
+      {/* Recent engagements */}
       <Section tone="navy" labelledBy="founded-heading">
         <SectionHeading
           id="founded-heading"
-          eyebrow="Products I founded"
+          eyebrow="Recent engagements"
           title="Products I designed, built, and shipped"
-          lede="My own products, where I made the product calls and wrote the code."
+          lede="Previous and recent founder work. Consulting buyers get my attention; these are product efforts I already built."
         />
         <div className="space-y-10 md:space-y-12">
           {foundedProjects.map((project, index) => (
@@ -561,10 +595,17 @@ export default function Work() {
           </p>
           <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
             <Button size="lg" asChild>
-              <Link href="/contact?intent=consulting">Let&apos;s talk</Link>
+              <a
+                href={CALENDLY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackCalendlyClick("Talk through your product bet")}
+              >
+                Talk through your product bet
+              </a>
             </Button>
             <Button size="lg" variant="outline" asChild>
-              <Link href="/articles">Read my thinking</Link>
+              <Link href={formHref}>Or use the contact form</Link>
             </Button>
           </div>
         </div>

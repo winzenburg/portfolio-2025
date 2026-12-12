@@ -45,12 +45,12 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "How do we start?",
         answer:
-          "A 30-minute call. Bring the problem, not a brief. Most teams start with an AI Delivery Loop Sprint: a fixed engagement that puts evidence under a product bet before the build is funded. If the gap is ongoing senior judgment, we talk about an embedded product-experience retainer instead. If there is a fit, you get a scoped proposal with a fixed price and dates within three business days.",
+          "Book a 30-minute call on Calendly, or use the contact form if that is easier. Bring the problem, not a brief. Most teams start with AI Validation: a fixed engagement that tests whether an AI workflow or feature holds up with real users before engineering funds a quarter of build. If the need is ongoing senior product strategy, we talk about Fractional Product Strategist instead. If there is a fit, you get a scoped proposal with a fixed price and dates within three business days.",
       },
       {
-        question: "What is not included in the AI Delivery Loop Sprint?",
+        question: "What is not included in AI Validation?",
         answer:
-          "Build and implementation, design-system construction, and ongoing embedded leadership. Those are separate shapes. The sprint delivers the decision artifacts: research as needed, synthesis, a go / no-go / pivot recommendation, and a written scope with stated assumptions.",
+          "Feasibility and production engineering stay with your engineers. AI Validation ends in a v1 hi-fi prototype, a go / no-go / pivot call, and a written scope. Building production React or Angular, standing up a design system, and ongoing embedded leadership are outside that fee. Fractional Product Strategist covers ongoing judgment after Validate if you want it.",
       },
       {
         question: "Do you work alone?",
@@ -87,12 +87,12 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "How quickly can you start?",
         answer:
-          "Entry engagements can usually begin within two weeks. Larger engagements, three to four. If timing is tight, say so on the first call rather than at proposal.",
+          "AI Validation can usually begin within two weeks. Fractional Product Strategist starts on the first billed month after the proposal is signed. If timing is tight, say so on the first call rather than at proposal.",
       },
       {
         question: "How long do engagements take?",
         answer:
-          "AI Delivery Loop Sprints are typically two to four weeks. A UX Diagnostic runs two to three weeks. Concept validation is three to six. End-to-end product work is eight to sixteen. Embedded retainers are ongoing with a three-month minimum.",
+          "AI Validation runs three to four weeks. Fractional Product Strategist is billed monthly in advance with 30 days' notice to end. There is no three-month minimum. Validate, Build, and Scale describe the path, not a single bundled timeline.",
       },
       {
         question: "What happens if our side slips?",
@@ -147,7 +147,7 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "How does pricing work?",
         answer:
-          "Fixed fee for defined work, monthly for ongoing work, hourly only for approved changes in scope. The number in the proposal is the number on the invoice, and it does not vary with how long the work takes me. AI Delivery Loop Sprints start from $8,000. Most larger product engagements land between $20,000 and $150,000 depending on scope. Embedded retainers are monthly.",
+          "Fixed fee for AI Validation, monthly for Fractional Product Strategist, hourly only for approved changes in scope. The number in the proposal is the number on the invoice, and it does not vary with how long the work takes me. AI Validation starts at $16,000. Fractional Product Strategist starts at $13,000 per month.",
       },
       {
         question: "Do you work hourly?",
@@ -162,7 +162,7 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "What are the payment terms?",
         answer:
-          "50% on signature, 50% on delivery. Net 15. Monthly engagements billed monthly in advance. Scope changes go through a written change order, priced and approved before any work begins. Participant incentives, recruiting, and research tooling are billed at cost with no markup, estimated in the proposal, and anything above $500 is pre-approved in writing.",
+          "AI Validation: 50% on signature, 50% on delivery, Net 15. Fractional Product Strategist: billed monthly in advance, with 30 days' notice to end. Scope changes go through a written change order, priced and approved before any work begins. Participant incentives, recruiting, and research tooling are billed at cost with no markup, estimated in the proposal, and anything above $500 is pre-approved in writing.",
       },
     ],
   },
@@ -189,27 +189,27 @@ export const WORKING_TOGETHER = [
   },
   {
     title: "Fixed fee, in writing",
-    body: "50% on signature, 50% on delivery. Net 15. Scope changes get a written change order before any extra work starts.",
+    body: "AI Validation: 50% on signature, 50% on delivery, Net 15. Fractional: monthly in advance, 30 days' notice. Scope changes get a written change order before any extra work starts.",
   },
 ] as const;
 
-/** Service + Offer for the AI Delivery Loop Sprint. Public floor is from $8,000. */
+/** Service + Offer for AI Validation. Public floor is starting at $16,000. */
 export function sprintServiceJsonLd(): Record<string, unknown> {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: "AI Delivery Loop Sprint",
-    serviceType: "Product experience consulting",
+    name: "AI Validation",
+    serviceType: "AI product validation consulting",
     url: "https://winzenburg.com/consulting",
     provider: { "@id": "https://winzenburg.com/#organization" },
     description:
-      "Fixed-fee sprint for enterprise B2B product leaders about to fund an unproven product bet. Typically 2 to 4 weeks. A go, no-go, or pivot recommendation and a written scope engineering can start. Research as needed.",
+      "Fixed-fee engagement for enterprise B2B product leaders about to fund an unproven AI workflow or feature. Typically 3 to 4 weeks, starting at $16,000. Ends in a v1 hi-fi prototype, a go, no-go, or pivot recommendation, and a written scope. Feasibility and production engineering stay with the client's engineers.",
     offers: {
       "@type": "Offer",
-      name: "AI Delivery Loop Sprint",
+      name: "AI Validation",
       priceSpecification: {
         "@type": "PriceSpecification",
-        minPrice: 8000,
+        minPrice: 16000,
         priceCurrency: "USD",
       },
     },

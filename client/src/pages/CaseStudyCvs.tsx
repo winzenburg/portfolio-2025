@@ -71,7 +71,7 @@ export default function CaseStudyCvs() {
               CVS/Aetna: Health Insurance Apps
             </h1>
             <p className="text-xl md:text-2xl text-muted-foreground">
-              Health insurance apps reorganized around how members think. Task success went from below 50% in some areas to over 90%.
+              Health insurance apps for 39M+ users, reorganized around how members think during the Aetna merger. Task success went from below 50% in some areas to over 90%.
             </p>
           </div>
         </div>

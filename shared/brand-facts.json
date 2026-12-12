@@ -1,38 +1,36 @@
 {
   "$schema_note": "Canonical identity facts for winzenburg.com GEO. Keep identical to LinkedIn. No invented metrics. Ventures are entity stubs that link OUT to product sites. Canonical Brand Hub URL is /about.",
-  "updated": "2026-09-22",
+  "updated": "2026-12-12",
   "person": {
     "legalName": "Ryan Winzenburg",
     "url": "https://winzenburg.com",
     "brandHubUrl": "https://winzenburg.com/about",
     "@id": "https://winzenburg.com/#ryan-winzenburg",
-    "jobTitle": "Product Experience Leader, Enterprise B2B",
-    "linkedInHeadline": "Founder of Winzinvest (Rules-based trade execution software for RIAs), Casimir Systems, Kinlet.care, and Foundpath.",
-    "shortBio": "Product experience leader with 25 years designing enterprise B2B systems across healthcare, financial services, telecom, and technology. Founder of Winzinvest, Casimir Systems, and Foundpath.",
+    "jobTitle": "AI Validation and Fractional Product Strategy, Enterprise B2B",
+    "linkedInHeadline": "AI Validation and Fractional Product Strategy for Enterprise B2B. Founder of Winzinvest, Kinlet, and Foundpath.",
+    "shortBio": "Product strategist with 25 years in enterprise B2B across healthcare, financial services, telecom, and technology. Helps product leaders validate AI workflows and features before engineering funds the build. Recent product work includes Winzinvest, Kinlet, and Foundpath.",
     "location": {
       "addressLocality": "Wheat Ridge",
       "addressRegion": "CO",
       "addressCountry": "US"
     },
     "experienceYears": 25,
-    "experienceSummary": "25 years designing enterprise B2B products across healthcare, financial services, telecom, and technology (Comcast, CVS Health, Life Time Fitness, and others).",
+    "experienceSummary": "25 years of enterprise B2B product strategy and experience work across healthcare, financial services, telecom, and technology (Comcast, CVS Health / Aetna, Pitney Bowes, Life Time Fitness, and others).",
     "roles": [
-      "Product Experience Leader",
-      "Product Operating Model",
-      "AI-enabled Execution",
-      "Founder",
-      "Principal Investigator"
+      "Product Strategy",
+      "AI Validation",
+      "Fractional Product Strategist",
+      "Founder"
     ],
     "knowsAbout": [
-      "Product Experience Leadership",
+      "Product Strategy",
+      "AI Validation",
       "Enterprise B2B Product Design",
       "Product Operating Model",
-      "Design Operations",
-      "AI-Augmented Design",
       "Design Systems",
       "UX Strategy",
       "Cross-functional Leadership",
-      "Enterprise Design"
+      "AI-Augmented Product Development"
     ],
     "sameAs": [
       "https://www.linkedin.com/in/rwinzenburg/",
@@ -44,7 +42,7 @@
     "name": "Ryan Winzenburg",
     "type": "ProfessionalService",
     "url": "https://winzenburg.com",
-    "description": "Product experience leadership for enterprise B2B: product operating model, design systems, and AI-enabled execution."
+    "description": "AI validation and fractional product strategy for enterprise B2B. Design is an output of the strategy work, not the starting point."
   },
   "ventures": [
     {
@@ -52,30 +50,33 @@
       "url": "https://winzinvest.com",
       "@id": "https://winzenburg.com/#winzinvest",
       "role": "Founder",
-      "status": "Active",
+      "status": "Recent",
       "started": "2025",
-      "oneLiner": "Rules-based trade execution software for RIAs, wealth managers, family offices, and self-directed traders.",
-      "category": "Fintech / B2B SaaS"
+      "oneLiner": "Rules-based trade execution software for RIAs, wealth managers, family offices, and self-directed traders. AI assisted product development and GTM; trading and investment decisions stay rules-based with no AI in that path.",
+      "category": "Fintech / B2B SaaS",
+      "caseStudyUrl": "/case-study/winzinvest"
     },
     {
-      "name": "Casimir Systems",
-      "url": "https://casimirsystems.com",
-      "@id": "https://winzenburg.com/#casimir-systems",
-      "role": "Founder & Principal Investigator",
-      "status": "Active",
+      "name": "Kinlet",
+      "url": "https://kinlet.care",
+      "@id": "https://winzenburg.com/#kinlet",
+      "role": "Founder",
+      "status": "Recent",
       "started": "2026",
-      "oneLiner": "Defense technology company building AI-powered decision-support software for U.S. Department of Defense and Space Force / SpaceWERX missions.",
-      "category": "Defense / AI decision-support"
+      "oneLiner": "AI-native matching platform for caregivers. Product strategy, UX, and full-stack MVP.",
+      "category": "Health / AI-native SaaS",
+      "caseStudyUrl": "/case-study/kinlet"
     },
     {
       "name": "Foundpath",
       "url": "https://foundpath.app",
       "@id": "https://winzenburg.com/#foundpath",
       "role": "Founder",
-      "status": "Active",
+      "status": "Recent",
       "started": "2026",
       "oneLiner": "A guided written interview, done at any point in a coaching engagement, that gives the coach and client a written brief on what would make the client's career, or their retirement, meaningful.",
-      "category": "Coaching Tech / B2B SaaS"
+      "category": "Coaching Tech / B2B SaaS",
+      "caseStudyUrl": "/case-study/undercurrent"
     }
   ],
   "flagshipArticles": [
@@ -117,14 +118,19 @@
       "note": "Enterprise and product case studies."
     },
     {
-      "title": "AI Delivery Loop Sprint",
+      "title": "AI Validation",
       "url": "https://winzenburg.com/consulting",
-      "note": "Fixed-fee sprint for enterprise B2B product leaders about to fund an unproven product bet. Two to four weeks, from $8,000. Go, no-go, or pivot call plus a written scope engineering can start."
+      "note": "Fixed-fee engagement, 3 to 4 weeks, starting at $16,000. Tests whether an AI workflow or feature holds up with real users before engineering spends a quarter building it. Ends in a v1 hi-fi prototype; feasibility and production engineering stay with the client's engineers."
+    },
+    {
+      "title": "Fractional Product Strategist",
+      "url": "https://winzenburg.com/consulting",
+      "note": "From $13,000 per month, billed monthly in advance, 30 days' notice. No three-month minimum."
     },
     {
       "title": "Consulting",
       "url": "https://winzenburg.com/consulting",
-      "note": "Primary commercial route. AI Delivery Loop Sprint from $8,000, then an embedded product-experience retainer. /services is an alias."
+      "note": "Primary commercial route. AI Validation, then Fractional Product Strategist. Validate, Build, Scale. /services is an alias."
     },
     {
       "title": "UX maturity assessment",
@@ -134,7 +140,7 @@
     {
       "title": "Methodology",
       "url": "https://winzenburg.com/methodology",
-      "note": "Five-phase AI-native design methodology."
+      "note": "Validate, Build, Scale method. Each stage maps to an offer."
     },
     {
       "title": "Articles",
@@ -154,7 +160,7 @@
     {
       "title": "Contact",
       "url": "https://winzenburg.com/contact",
-      "note": "Inbound contact."
+      "note": "Inbound contact form. Primary booking is Calendly."
     }
   ],
   "machineFiles": [
