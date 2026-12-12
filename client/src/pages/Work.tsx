@@ -508,7 +508,7 @@ export default function Work() {
             Enterprise B2B systems across telecom, healthcare, fintech, and
             enterprise software, plus recent products I founded. Each case study
             pairs the product decisions I led with the operating changes that
-            made them hold. Design shows up as an output of that work.
+            made them hold.
           </>
         }
         actions={
