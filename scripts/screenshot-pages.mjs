@@ -19,7 +19,7 @@ const pages = [
   { name: 'services', url: '/services' },
   { name: 'consulting', url: '/consulting' },
   { name: 'assessment', url: '/assessment' },
-  { name: 'methodology', url: '/methodology' },
+  { name: 'how-it-works', url: '/how-it-works' },
   { name: 'contact', url: '/contact' },
   { name: 'articles', url: '/articles' }
 ];

@@ -923,7 +923,7 @@ export default function Resources() {
           </div>
           <div className="flex flex-col gap-3 sm:flex-row lg:col-span-5 lg:justify-end">
             <Button variant="outline" asChild>
-              <Link href="/methodology">See the methodology</Link>
+              <Link href="/how-it-works">See how it works</Link>
             </Button>
             <Button variant="outline" asChild>
               <Link href="/articles">Read the writing</Link>

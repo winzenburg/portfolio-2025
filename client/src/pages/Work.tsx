@@ -193,36 +193,36 @@ const foundedProjects: Project[] = [
     analyticsKey: "kinlet",
   },
   {
-    slug: "/case-study/undercurrent",
+    slug: "/case-study/foundpath",
     kicker: "RECENT ENGAGEMENT · AI-NATIVE PRODUCT · 2026",
     title: "Foundpath",
     image: "/images/06_home_dashboard.webp",
     imageAlt: "Foundpath career discovery product",
-    role: "Solo founder, product strategy, UX design, full-stack development, and AI orchestration. Designed and built a voice-first AI coaching platform that synthesizes 6 career clarity frameworks into a 45-60 minute guided interview, with automated report generation.",
-    metricsLabel: "WHAT I BUILT",
+    role: "Solo founder, product strategy, UX design, full-stack development, and AI orchestration. Designed and built a guided interview of about 45 minutes that ends in an AI-written report, then ran a free beta to choose coaches as the lead buyer.",
+    metricsLabel: "WHAT CHANGED",
     metrics: [
-      { value: "45-60 min", label: "Voice-first AI interview" },
-      { value: "6", label: "Proven frameworks woven together" },
-      { value: "19", label: "Guided questions" },
-      { value: "Live", label: "Production deployed" },
+      { value: "~45 min", label: "Guided interview" },
+      { value: "Beta", label: "Free, no marketing" },
+      { value: "Coaches", label: "Lead buyer direction" },
+      { value: "Live", label: "foundpath.app" },
     ],
     highlightsLabel: "KEY CAPABILITIES",
     highlights: [
       {
-        title: "Voice AI Coaching",
-        detail: "Claude-powered interview with real-time Coach Reflection",
+        title: "Guided Interview",
+        detail: "Typed or talked through, ending in an AI-written report",
       },
       {
-        title: "Multi-Modal Input",
-        detail: "Voice-first with graceful text fallback",
+        title: "Buyer Validation",
+        detail: "Free beta evidence before choosing who it was for",
       },
       {
-        title: "Automated Synthesis",
-        detail: "Full report generated from 19-question session",
+        title: "Coach Brief",
+        detail: "Private client link; coach gets a written brief",
       },
       {
-        title: "Progress Persistence",
-        detail: "Save and resume across sessions",
+        title: "Live Product",
+        detail: "Site now leads with coaches, individual path secondary",
       },
     ],
     liveUrl: "https://foundpath.app",
@@ -524,7 +524,7 @@ export default function Work() {
               </a>
             </Button>
             <Button size="lg" variant="outline" asChild>
-              <Link href="/methodology">How I work</Link>
+              <Link href="/how-it-works">How it works</Link>
             </Button>
           </>
         }

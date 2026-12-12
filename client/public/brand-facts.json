@@ -76,7 +76,7 @@
       "started": "2026",
       "oneLiner": "A guided written interview, done at any point in a coaching engagement, that gives the coach and client a written brief on what would make the client's career, or their retirement, meaningful.",
       "category": "Coaching Tech / B2B SaaS",
-      "caseStudyUrl": "/case-study/undercurrent"
+      "caseStudyUrl": "/case-study/foundpath"
     }
   ],
   "flagshipArticles": [
@@ -138,9 +138,9 @@
       "note": "Twenty-question product risk and UX maturity self-diagnostic. No email gate."
     },
     {
-      "title": "Methodology",
-      "url": "https://winzenburg.com/methodology",
-      "note": "Validate, Build, Scale method. Each stage maps to an offer."
+      "title": "How it works",
+      "url": "https://winzenburg.com/how-it-works",
+      "note": "Validate, Build, Scale method. Each stage maps to an offer. /methodology redirects here."
     },
     {
       "title": "Articles",

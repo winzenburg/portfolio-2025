@@ -18,7 +18,7 @@ interface FooterColumn {
 
 /**
  * Footer IA:
- *   Work column  — case studies, consulting, assessment, methodology (demoted from primary nav)
+ *   Work column  — case studies, consulting, assessment, how it works (demoted from primary nav)
  *   Writing      — articles, resources, weekly pulse / subscribe
  *   Connect      — about, contact, gallery (demoted from primary nav)
  */
@@ -29,7 +29,7 @@ const COLUMNS: FooterColumn[] = [
       { label: "Case studies", href: "/work" },
       { label: "Consulting", href: "/consulting" },
       { label: "UX assessment", href: "/assessment" },
-      { label: "Methodology", href: "/methodology" },
+      { label: "How it works", href: "/how-it-works" },
     ],
   },
   {
