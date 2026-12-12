@@ -641,9 +641,6 @@ export default function Services() {
             </Link>
           }
         />
-        <p className="mb-8 text-sm leading-relaxed text-band-muted">
-          There are no client testimonials here yet. Each case study shows the scope I worked in and the decisions I made.
-        </p>
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {SELECTED_WORK.map((item, index) => (
             <Reveal key={item.name} delay={index * 60} className="h-full">

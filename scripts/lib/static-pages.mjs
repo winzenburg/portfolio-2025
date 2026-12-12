@@ -137,11 +137,12 @@ export const STATIC_PAGES = [
     path: "/case-study/cultivate",
     title: "Cultivate: Startup Operating System | Ryan Winzenburg",
     description:
-      "A portfolio-first SaaS workspace that turns ideas into validated products, powered by agents, quality gates, and a business operating system.",
+      "Historical case study page retained for existing links. Not featured in current consulting proof.",
     ogImage: "/project-cultivate-bos.webp",
     ogType: "article",
-    changefreq: "monthly",
-    priority: "0.8",
+    changefreq: "yearly",
+    priority: "0.3",
+    noIndex: true,
   },
   {
     path: "/case-study/kinlet",

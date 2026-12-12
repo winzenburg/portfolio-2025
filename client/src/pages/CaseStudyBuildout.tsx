@@ -38,6 +38,7 @@ export default function CaseStudyBuildout() {
         path={CASE_STUDY_PATH}
         ogImage={CASE_STUDY_OG_IMAGE}
         ogType="article"
+        noIndex
         jsonLd={caseStudyJsonLd}
       />
       {/* Back Link */}

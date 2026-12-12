@@ -37,6 +37,7 @@ const CaseStudyCultivate: React.FC = () => {
         path={CASE_STUDY_PATH}
         ogImage={CASE_STUDY_OG_IMAGE}
         ogType="article"
+        noIndex
         jsonLd={caseStudyJsonLd}
       />
       {/* Back Link */}
