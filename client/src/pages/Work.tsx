@@ -56,15 +56,53 @@ interface EarlierProject {
   analyticsKey: string;
 }
 
-/** Client work leads: enterprise readers see the teams I worked inside first. */
+/**
+ * Client decisions lead. CVS/Aetna first, then Scale work (Comcast / Kinetic UI),
+ * then clearly labeled founder products. Pitney Bowes stays a plain credential card.
+ */
 const clientProjects: Project[] = [
   {
+    slug: "/case-study/cvs-aetna",
+    kicker: "FORTUNE 10 HEALTHCARE · 2018-2020",
+    title: "CVS Health / Aetna",
+    image: "/project-cvs-aetna-hero.webp",
+    imageAlt: "A patient receiving care, the setting for the CVS Health and Aetna work",
+    role: "Led UX across a 20+ person design org during the Aetna merger. Task completion moved from below 50% to over 90% in selected restructured workflows. Worked inside HIPAA requirements and got stakeholders to agree on shared design standards.",
+    metricsLabel: "SELECTED OUTCOMES",
+    metrics: [
+      { value: "Below 50% → 90%+", label: "In selected restructured workflows" },
+      { value: "20+", label: "People in the design org" },
+      { value: "Merger", label: "CVS Health / Aetna digital domains" },
+    ],
+    highlightsLabel: "WHAT CHANGED",
+    highlights: [
+      {
+        title: "Scoped workflow gains",
+        detail:
+          "Task completion moved from below 50% to over 90% in selected restructured workflows",
+      },
+      {
+        title: "Central pattern decisions",
+        detail: "Made once instead of re-argued by every team",
+      },
+      {
+        title: "Regulated delivery",
+        detail: "HIPAA constraints held through the merger",
+      },
+      {
+        title: "Shared standards",
+        detail: "Stakeholder agreement across digital product domains",
+      },
+    ],
+    analyticsKey: "cvs-aetna",
+  },
+  {
     slug: "/case-study/comcast-design-system",
-    kicker: "FORTUNE 50 TELECOM · 2024",
+    kicker: "SCALE · FORTUNE 50 TELECOM · 2024",
     title: "Comcast Business Design System",
     image: "/project-comcast-design-system.webp",
     imageAlt: "Comcast Business Storybook Enterprise User Management table",
-    role: "Used AI tools to help build out the design system, designed Voice components, and was part of the review team for other products. Also rapidly prototyped the AI virtual assistant for Comcast Business. Contributed inside the existing organization; did not own the design system.",
+    role: "Used AI tools to help build out the design system, designed Voice components, and was part of the review team for other products. Also rapidly prototyped the AI virtual assistant for Comcast Business. Contributed inside the existing organization; did not own the design system. Kinetic UI is separate Scale work.",
     metricsLabel: "SCOPE",
     metrics: [
       { value: "Voice", label: "Components designed for Voice products" },
@@ -88,11 +126,11 @@ const clientProjects: Project[] = [
   },
   {
     slug: "/case-study/saas-design-system",
-    kicker: "SERIES C SAAS · 2024",
+    kicker: "SCALE · SERIES C SAAS · 2024",
     title: "Kinetic UI Design System",
     image: "/saas-ds-welcome.webp",
     imageAlt: "Kinetic UI Design System",
-    role: "Led the design system from strategy through execution. Built AI-augmented workflows so a 2-person team could deliver 48 components, tokens, and Storybook docs. Trained the internal team on the new process.",
+    role: "Led the design system from strategy through execution. Built AI-augmented workflows so a 2-person team could deliver 48 components, tokens, and Storybook docs. Trained the internal team on the new process. Separate from Comcast design system work.",
     metricsLabel: "LEADERSHIP IMPACT",
     metrics: [
       { value: "2 people", label: "Team that built the system" },
@@ -122,16 +160,16 @@ const clientProjects: Project[] = [
   },
 ];
 
-/** Products I founded, after the client work. */
+/** Products I founded. Clearly labeled so they are never read as client results. */
 const foundedProjects: Project[] = [
   {
     slug: "/case-study/winzinvest",
-    kicker: "RECENT ENGAGEMENT · FINTECH · 2024 – PRESENT",
+    kicker: "FOUNDER WORK · FINTECH · 2024 – PRESENT",
     title: "Winzinvest: Execution Controls for RIAs",
     image: "/images/winzinvest-hero-2026.webp",
     imageAlt: "Winzinvest execution platform for RIAs",
 
-    role: "Founder and product lead. AI-assisted product development and GTM for a rules-based trade execution platform for RIAs and family offices. Trading and investment decisions stay rules-based; there is no AI in that path.",
+    role: "Founder and product lead. AI-assisted product development and GTM for a rules-based trade execution platform for RIAs and family offices. Trading and investment decisions stay rules-based; there is no AI in that path. Founder work, not an external client engagement.",
     metrics: [
       { value: "17", label: "Risk Gates / Order" },
       { value: "Live", label: "Rules-based execution product" },
@@ -160,12 +198,12 @@ const foundedProjects: Project[] = [
   },
   {
     slug: "/case-study/kinlet",
-    kicker: "RECENT ENGAGEMENT · AI-NATIVE SAAS · 2026",
+    kicker: "FOUNDER WORK · AI-NATIVE SAAS · 2026",
     title: "Kinlet: AI-Native SaaS MVP",
     image: "/images/kinlet-hero-2026.webp",
     imageAlt: "Kinlet - AI-Native SaaS MVP",
 
-    role: "Solo founder, product strategy, UX design, full-stack development, AI integration, and go-to-market. Built a SaaS MVP with matching, messaging, and admin tools.",
+    role: "Solo founder, product strategy, UX design, full-stack development, AI integration, and go-to-market. Built a SaaS MVP with matching, messaging, and admin tools. Founder work, not an external client engagement.",
     metricsLabel: "WHAT I DEMONSTRATED",
     metrics: [
       { value: "Solo", label: "Full-stack + AI integration" },
@@ -196,12 +234,12 @@ const foundedProjects: Project[] = [
   },
   {
     slug: "/case-study/foundpath",
-    kicker: "RECENT ENGAGEMENT · AI-NATIVE PRODUCT · 2026",
+    kicker: "FOUNDER WORK · AI-NATIVE PRODUCT · 2026",
     title: "Foundpath",
     image: "/images/foundpath-hero-2026.webp",
     imageAlt: "Foundpath career discovery product",
 
-    role: "Solo founder, product strategy, UX design, full-stack development, and AI orchestration. Designed and built a guided interview of about 45 minutes that ends in an AI-written report, then ran a free beta to choose coaches as the lead buyer.",
+    role: "Solo founder, product strategy, UX design, full-stack development, and AI orchestration. Designed and built a guided interview of about 45 minutes that ends in an AI-written report, then ran a free beta to choose coaches as the lead buyer. Founder work, not an external client engagement.",
     metricsLabel: "WHAT CHANGED",
     metrics: [
       { value: "~45 min", label: "Guided interview" },
@@ -237,23 +275,7 @@ const projects: Project[] = [...clientProjects, ...foundedProjects];
 
 const earlierProjects: EarlierProject[] = [
   {
-    slug: "/case-study/cvs-aetna",
-    kicker: "FORTUNE 10 HEALTHCARE · 2018-2020",
-    title: "CVS Health / Aetna",
-    image: "/project-cvs-aetna-hero.webp",
-    imageAlt: "A patient receiving care, the setting for the CVS Health and Aetna work",
-    summary:
-      "Led UX across a 20+ person design org on healthcare apps serving 39M+ users during the Aetna merger. Task completion moved from 50% to 90% in the areas we restructured. Worked inside HIPAA requirements and got stakeholders across the company to agree on shared design standards.",
-    pointsLabel: "LEADERSHIP EXPERIENCE",
-    points: [
-      "Led initiatives across 20+ person design org",
-      "39M+ users during the Aetna merger",
-      "Task completion 50% → 90% in restructured areas",
-    ],
-    analyticsKey: "cvs-aetna",
-  },
-  {
-    kicker: "ENTERPRISE SOFTWARE",
+    kicker: "ENTERPRISE SOFTWARE · CREDENTIAL",
     title: "Pitney Bowes",
     image: "/images/work-hero.webp",
     imageAlt: "Workshop tools and product surfaces, standing in for enterprise portfolio work",
@@ -468,7 +490,10 @@ function EarlierProjectCard({ project }: { project: EarlierProject }) {
 
   if (!project.slug) {
     return (
-      <article className="studio-lift overflow-hidden rounded-sm border border-ink/15 bg-studio-card text-ink md:row-span-4 md:grid md:grid-rows-subgrid">
+      <article
+        id={project.analyticsKey === "pitney-bowes" ? "pitney-bowes" : undefined}
+        className="studio-lift scroll-mt-24 overflow-hidden rounded-sm border border-ink/15 bg-studio-card text-ink md:row-span-4 md:grid md:grid-rows-subgrid"
+      >
         {body}
       </article>
     );
@@ -534,13 +559,13 @@ export default function Work() {
         meta={<FactRow facts={heroFacts} />}
       />
 
-      {/* Client work */}
+      {/* Client decisions: CVS first, then Scale (Comcast / Kinetic) */}
       <Section tone="navy" labelledBy="featured-heading">
         <SectionHeading
           id="featured-heading"
-          eyebrow="Client work"
-          title="Product strategy, at organization scale"
-          lede="Enterprise and Series C teams I worked inside, with the decisions I made in each."
+          eyebrow="Client decisions"
+          title="Outcomes before methods"
+          lede="CVS/Aetna first, then Scale work at Comcast and Kinetic UI. Each case pairs the decision with what changed."
         />
         <div className="space-y-10 md:space-y-12">
           {clientProjects.map((project, index) => (
@@ -551,32 +576,13 @@ export default function Work() {
         </div>
       </Section>
 
-      {/* Earlier career */}
-      <Section tone="slate" labelledBy="earlier-heading">
-        <SectionHeading
-          id="earlier-heading"
-          eyebrow="Before that"
-          title="Earlier career leadership"
-          lede="Product and experience leadership at a Fortune 10 healthcare company and across a large enterprise software portfolio"
-        />
-        {/* Subgrid keeps the summary, point list and footer rules on the same
-            baselines across both cards. */}
-        <Reveal>
-          <div className="grid gap-8 md:grid-cols-2 md:grid-rows-[auto_auto_1fr_auto] md:gap-y-0">
-            {earlierProjects.map((project) => (
-              <EarlierProjectCard key={project.analyticsKey} project={project} />
-            ))}
-          </div>
-        </Reveal>
-      </Section>
-
-      {/* Recent engagements */}
+      {/* Founder work: clearly labeled, never external client results */}
       <Section tone="navy" labelledBy="founded-heading">
         <SectionHeading
           id="founded-heading"
-          eyebrow="Recent engagements"
+          eyebrow="Founder work"
           title="Products I designed, built, and shipped"
-          lede="Previous and recent founder work. Consulting buyers get my attention; these are product efforts I already built."
+          lede="My own products. These show documented tradeoffs from founder work, not external client results."
         />
         <div className="space-y-10 md:space-y-12">
           {foundedProjects.map((project, index) => (
@@ -585,6 +591,23 @@ export default function Work() {
             </Reveal>
           ))}
         </div>
+      </Section>
+
+      {/* Credential card: Pitney Bowes (plain text, unlinked) */}
+      <Section tone="slate" labelledBy="earlier-heading">
+        <SectionHeading
+          id="earlier-heading"
+          eyebrow="Credential"
+          title="Enterprise software experience"
+          lede="Named engagement without a separate case study page."
+        />
+        <Reveal>
+          <div className="grid gap-8 md:max-w-xl">
+            {earlierProjects.map((project) => (
+              <EarlierProjectCard key={project.analyticsKey} project={project} />
+            ))}
+          </div>
+        </Reveal>
       </Section>
 
       {/* CTA */}

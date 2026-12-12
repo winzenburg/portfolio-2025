@@ -4,179 +4,111 @@ import { Link } from "wouter";
 import { ArrowRight } from "lucide-react";
 import PageSeo from "@/components/PageSeo";
 import PageHero from "@/components/PageHero";
-import FactRow, { type Fact } from "@/components/FactRow";
 import Reveal from "@/components/Reveal";
+import SampleDecisionBrief from "@/components/SampleDecisionBrief";
 import SiteLayout from "@/components/SiteLayout";
-import { Eyebrow, Section, SectionHeading, SectionTitle } from "@/components/Section";
+import {
+  Eyebrow,
+  Section,
+  SectionHeading,
+  SectionTitle,
+} from "@/components/Section";
 import { CALENDLY_URL, trackCalendlyClick } from "@/lib/calendly";
 import { contactHref } from "@/lib/contact-intent";
-import { studioCard, tileBackground } from "@/lib/studio";
 import { cn } from "@/lib/utils";
 
 const formHref = contactHref({ intent: "consulting" });
 
-const heroFacts: Fact[] = [
-  {
-    label: "Experience",
-    value: "25 years",
-    note: "Enterprise B2B product strategy",
-  },
-  {
-    label: "Scope",
-    value: "Fortune 50",
-    note: "Healthcare, fintech, telecom",
-  },
-  {
-    label: "You leave with",
-    value: "A go, no-go, or pivot call",
-    note: "Plus a v1 hi-fi prototype",
-  },
-  {
-    label: "You work with",
-    value: "Me, directly",
-    note: "No account manager or junior bench",
-  },
-];
+const CREDENTIALS = [
+  "Enterprise experience",
+  "Comcast",
+  "CVS Health / Aetna",
+  "Pitney Bowes",
+] as const;
 
-/** Canonical capability order. Lead with product strategy and AI Product Validation. */
-const capabilities = [
+const DECISIONS = [
   {
-    index: "01",
-    name: "Product Strategy",
-    summary:
-      "What to build, for whom, and why now, when the system is complicated and the stakeholders disagree.",
-    points: [
-      {
-        title: "B2B product bets",
-        detail: "Enterprise product decisions across stakeholder layers",
-      },
-      {
-        title: "Cross-functional alignment",
-        detail: "Product, design, and engineering working from the same model",
-      },
-      {
-        title: "Research and evidence",
-        detail: "Decisions grounded in real enterprise user behavior",
-      },
-    ],
+    name: "CVS Health / Aetna",
+    label: "Enterprise · Healthcare",
+    body: "Task completion moved from below 50% to over 90% in selected restructured workflows during the Aetna merger. Pattern decisions were made once, centrally, instead of being re-argued by every team.",
+    href: "/case-study/cvs-aetna",
   },
   {
-    index: "02",
-    name: "AI Product Validation",
-    summary:
-      "Testing whether an AI workflow or feature holds up with real users before engineering spends a quarter building it.",
-    points: [
-      {
-        title: "Feasibility stays with your engineers",
-        detail: "Validation ends in a v1 hi-fi prototype, not production code",
-      },
-      {
-        title: "Go, no-go, or pivot",
-        detail: "A clear call with the evidence behind it",
-      },
-      {
-        title: "Written scope",
-        detail: "Assumptions and cuts named so the build can start cleanly",
-      },
-    ],
+    name: "Foundpath",
+    label: "Founder work · Coaching tech",
+    body: "Built a guided interview product, then used a free beta to choose coaches as the lead buyer instead of individuals. The documented tradeoff: shorter time to a paying segment, narrower first release.",
+    href: "/case-study/foundpath",
   },
   {
-    index: "03",
-    name: "AI-enabled Execution",
-    summary:
-      "Using AI where the work is already well defined, without making delivery fragile.",
-    points: [
-      {
-        title: "Workflow architecture",
-        detail: "AI that fits the way your teams already work",
-      },
-      {
-        title: "Orchestrated tooling",
-        detail: "AI tools set up to fit how your team already ships",
-      },
-      {
-        title: "Speed without fragility",
-        detail: "AI adoption that holds up at enterprise delivery pace",
-      },
-    ],
+    name: "Kinlet",
+    label: "Founder work · AI-native SaaS",
+    body: "Shipped a matching and messaging MVP solo, then cut scope that looked impressive in demos but did not survive real caregiver workflows. Founder work; not an external client engagement.",
+    href: "/case-study/kinlet",
   },
-];
+] as const;
 
-const engagementPaths = [
+const SITUATIONS = [
   {
-    index: "01",
-    label: "Validate",
-    name: "AI Product Validation",
-    body: "For the AI workflow or feature you are about to fund. I test whether it holds up with real users, cut what does not, and leave you with a v1 hi-fi prototype. Feasibility and production engineering stay with your engineers.",
-    meta: "3 to 4 weeks · starting at $16K · fixed fee",
+    title: "We need to choose between competing priorities.",
+    href: "/consulting#product-investment-review",
   },
   {
-    index: "02",
-    label: "Build and Scale",
-    name: "Fractional Product Strategist",
-    body: "For when you need senior product strategy every week. Roadmap calls, research planning, experience direction, and stakeholder alignment inside the cadence your team already runs. Most fractional work starts after Validate, once we both know the fit is right.",
-    meta: "From $13K/month · billed monthly in advance · 30 days' notice",
+    title: "We need to test an AI workflow.",
+    href: "/consulting#ai-product-validation",
   },
-];
+  {
+    title: "We need senior product guidance every week.",
+    href: "/consulting#fractional-product-strategist",
+  },
+] as const;
 
-const principles = [
+const METHOD_STAGES = [
   {
-    title: "Strategy before the screens",
-    body: "Most product experience problems are strategy and operating-model problems. Fix how decisions get made and the design output follows.",
+    name: "Validate",
+    body: "I test the assumption that matters most with customers before you fund a build. You leave with a recommendation on what to build, change, or stop.",
   },
   {
-    title: "Systems, not heroics",
-    body: "Enterprise B2B doesn't scale on individual craft. It scales on decision frameworks, shared foundations, and team rituals that hold up under delivery pressure.",
+    name: "Build",
+    body: "I help define the first release so the team ships the smallest version that answers the bet. Your engineers own production implementation.",
   },
   {
-    title: "AI as execution depth",
-    body: "AI changes what a small, well-structured team can ship. I use it to move faster on the work that's already well defined, not to skip the thinking.",
+    name: "Scale",
+    body: "I help teams deliver consistently once the direction holds. Design systems sit here as a capability: shared patterns so the next bet starts from what already works.",
   },
-];
+] as const;
 
-const humanLayer = [
+const SELECTED_WRITING = [
   {
-    title: "Product strategy",
-    body: "What to build, for whom, and why now. AI generates alternatives; the judgment call stays human.",
+    title: "Map the Work Before You Automate It",
+    excerpt:
+      "AI projects stall when teams automate a process nobody has mapped. Find the real workflow, sort every step, and design the moments where a person decides.",
+    href: "/articles/map-the-work-before-you-automate-it",
+    image: "/images/articles/map-the-work-before-you-automate-it-hero.webp",
   },
   {
-    title: "Stakeholder trust",
-    body: "Enterprise B2B runs on relationships with engineering, product, legal, and buyers. That's earned in person, not automated.",
+    title: "The Agent Layer Is Becoming the Business Layer",
+    excerpt:
+      "The companies that win with AI will say exactly what each agent is for, what it can touch, and when a person takes the wheel.",
+    href: "/articles/the-agent-layer-is-becoming-the-business-layer",
+    image: "/images/articles/the-agent-layer-is-becoming-the-business-layer-hero.webp",
   },
   {
-    title: "Quality standards",
-    body: "Knowing when something is good enough and when it isn't. The bar is set by the people doing the work, not the tools.",
+    title: "Asking Better Strategic Questions About AI in Product Design",
+    excerpt:
+      "A lot of noise, most of it fear-driven, and most of the questions being asked are the wrong ones. Start with investment decisions and evidence.",
+    href: "/articles/strategic-questions-ai-product-design",
+    image: "/images/articles/strategic-questions-ai-hero.webp",
   },
-  {
-    title: "User context",
-    body: "Enterprise users have constraints, workflows, and politics that AI can't read. That context comes from direct research.",
-  },
-];
-
-/**
- * Environments this work has happened in. Named companies and sector labels only.
- * No outcome metrics here on purpose. The case studies carry those in context.
- */
-const environments = [
-  { name: "Comcast", detail: "Telecom · Fortune 50", href: "/case-study/comcast-design-system" },
-  { name: "CVS Health / Aetna", detail: "Healthcare · Fortune 10 · 39M+ users", href: "/case-study/cvs-aetna" },
-  {
-    name: "Pitney Bowes",
-    detail: "Enterprise software · 300+ products · ~50% less development time",
-  },
-  { name: "Kinlet", detail: "Recent · AI-native SaaS", href: "/case-study/kinlet" },
-  { name: "Foundpath", detail: "Recent · Coaching tech", href: "/case-study/foundpath" },
-  { name: "Winzinvest", detail: "Recent · Fintech / RIAs", href: "/case-study/winzinvest" },
-];
+] as const;
 
 export default function Home() {
   return (
     <SiteLayout currentPage="home">
       <PageSeo
-        title="AI Product Validation and Fractional Product Strategy for Enterprise B2B | Ryan Winzenburg"
-        description="Find out if a product bet holds up with real users before your team commits a quarter of engineering time. AI Product Validation and Fractional Product Strategy for enterprise B2B."
+        title="B2B Product Strategy | Decide What to Build Next | Ryan Winzenburg"
+        description="I help product leaders decide where to invest, test ideas with customers, and choose what to cut. AI Product Validation, Product Investment Review, and Fractional Product Strategy."
         path="/"
-        ogImage="/images/about-hero.webp"
+        ogImage="/images/home-hero-routes-temp.webp"
         ogType="website"
       />
 
@@ -184,240 +116,116 @@ export default function Home() {
         <link
           rel="preload"
           as="image"
-          href="/images/home-hero-climb.webp"
-          imageSrcSet="/images/home-hero-climb-1456w.webp 1456w, /images/home-hero-climb.webp 2912w"
-          imageSizes="(min-width: 1024px) max(48vw, calc(100vw - 42rem)), 100vw"
+          href="/images/home-hero-routes-temp.webp"
           fetchPriority="high"
         />
       </Helmet>
+
       <PageHero
         className="studio-home-hero"
         variant="bleed"
         priority
         titleId="home-hero-title"
-        eyebrow="Consulting for enterprise B2B product leaders"
+        eyebrow="B2B Product Strategy"
         media={{
-          src: "/images/home-hero-climb.webp",
-          focus: "45% 50%",
-          alt: "Illustration of a roped climber testing the first section of a tall wall of blocks while the team holds the rope below, with ladders and supplies waiting for the full climb.",
+          src: "/images/home-hero-routes-temp.webp",
+          focus: "50% 45%",
+          alt: "",
         }}
         title={
           <>
-            Find out if the product bet <em className="studio-mark">holds</em>{" "}
-            before you fund the build.
+            Decide what to build <em className="studio-mark">next.</em>
           </>
         }
-        lede="Before your team commits a quarter of engineering time, you should know the idea will hold up with real users. I help product leaders test the bet early, so the build starts on evidence instead of hope."
+        lede="I help product leaders decide where to invest, test ideas with customers, and choose what to cut."
         actions={
           <>
-            <Button size="lg" asChild>
+            <Button
+              size="lg"
+              className="border-band bg-band text-navy hover:bg-white hover:text-navy"
+              asChild
+            >
               <a
                 href={CALENDLY_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => trackCalendlyClick("Talk through your product bet")}
+                onClick={() => trackCalendlyClick("Book a strategy call")}
               >
-                Talk through your product bet
+                Book a strategy call
               </a>
             </Button>
-            <Button size="lg" variant="outline" asChild>
-              <Link href="/consulting">See AI Product Validation and Fractional</Link>
-            </Button>
+            <Link
+              href="/work"
+              className="inline-flex items-center text-sm font-medium text-band underline decoration-band/50 underline-offset-4 transition-colors hover:text-white hover:decoration-white"
+            >
+              See my work
+            </Link>
           </>
         }
-        footnote="25 years of enterprise B2B product work at Comcast, CVS Health / Aetna, and Pitney Bowes."
-        meta={<FactRow facts={heroFacts} />}
       />
 
-      {/* Problem: before the build */}
-      <Section labelledBy="problem-heading">
-        <div className="max-w-2xl">
-          <Eyebrow className="mb-4">Before you fund the next build</Eyebrow>
-          <SectionTitle id="problem-heading" className="mt-4">
-            You already have a bet. You need to know if the direction holds.
-          </SectionTitle>
-          <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-            The expensive product mistakes I see are delivery quarters spent
-            on a direction nobody tested. If you are
-            about to commit budget, the useful work is evidence, explicit cuts,
-            and a v1 hi-fi prototype your engineers can take forward. AI Product Validation is built for that.
-          </p>
-          <Link
-            href="/consulting"
-            className="group mt-8 inline-flex items-center gap-2 text-sm font-medium text-primary transition-colors hover:text-primary/80"
-          >
-            How Validate, Build, and Scale work
-            <ArrowRight
-              className="h-4 w-4 transition-transform motion-safe:group-hover:translate-x-1"
-              aria-hidden="true"
-            />
-          </Link>
-        </div>
-      </Section>
-
-      {/* Entry → expansion */}
-      <Section tone="navy" labelledBy="paths-heading">
-        <SectionHeading
-          id="paths-heading"
-          eyebrow="Two ways to work together"
-          title="Start with one decision. Keep me on if it helps."
-          lede="Most teams start by validating the bet in front of them. Some keep me on afterward for ongoing product strategy through Build and Scale."
-        />
-        <div className="grid gap-6 md:grid-cols-2">
-            {engagementPaths.map((path, index) => (
-              <Reveal key={path.name} delay={index * 80} className="h-full">
-              <div
-                className="studio-lift h-full rounded-sm bg-studio-card p-8 text-ink md:p-10"
-              >
-                <p className="font-display text-sm tracking-[0.18em] text-verm-text">
-                  0{index + 1}
-                </p>
-                <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink-muted">
-                  {path.label}
-                </p>
-                <h3 className="mb-3 mt-2 text-2xl font-medium leading-snug text-ink">
-                  {path.name}
-                </h3>
-                <p className="mb-6 leading-relaxed text-ink-muted">{path.body}</p>
-                <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
-                  {path.meta}
-                </p>
-              </div>
-              </Reveal>
+      {/* Credential strip */}
+      <div className="border-b border-ink/10 bg-paper">
+        <div className="container py-4">
+          <ul className="flex flex-wrap items-center gap-x-0 gap-y-2 text-sm text-ink-muted">
+            {CREDENTIALS.map((item, index) => (
+              <li key={item} className="flex items-center">
+                {index > 0 ? (
+                  <span aria-hidden="true" className="mx-3 h-3 w-px bg-ink/20" />
+                ) : null}
+                <span className={index === 0 ? "font-medium text-ink" : undefined}>
+                  {item}
+                </span>
+              </li>
             ))}
-          </div>
-        <div className="mt-8">
-          <Link
-            href="/consulting"
-            className="group inline-flex items-center gap-2 text-sm text-band underline decoration-band/40 underline-offset-4 hover:text-white"
-          >
-            Full consulting page
-            <ArrowRight
-              className="h-4 w-4 transition-transform motion-safe:group-hover:translate-x-1"
-              aria-hidden="true"
-            />
-          </Link>
+          </ul>
         </div>
-      </Section>
+      </div>
 
-      {/* Capabilities */}
-      <Section labelledBy="capabilities-heading">
-        <SectionHeading
-          id="capabilities-heading"
-          eyebrow="What I bring"
-          title="Three capabilities, rarely one at a time"
-          lede="Enterprise B2B product work runs on strategy, validation, and execution."
-          trailing={
+      {/* Featured AI Product Validation */}
+      <Section tone="muted" labelledBy="home-validation-heading">
+        <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
+          <div>
+            <Eyebrow className="mb-4">AI Product Validation</Eyebrow>
+            <SectionTitle id="home-validation-heading">
+              Which AI projects are worth funding?
+            </SectionTitle>
+            <p className="mt-6 text-lg leading-relaxed text-ink-muted">
+              Before you commit a team to the build, I&apos;ll prototype one
+              workflow and test it with customers. In four weeks, you&apos;ll have
+              a recommendation on what to build, change, or stop.
+            </p>
+            <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
+              4 weeks · From $16,000 · Fixed fee
+            </p>
             <Link
-              href="/consulting"
-              className="group inline-flex items-center gap-2 text-sm font-medium text-primary transition-colors hover:text-primary/80"
+              href="/consulting#ai-product-validation"
+              className="group mt-8 inline-flex items-center gap-2 text-sm font-medium text-primary transition-colors hover:text-primary/80"
             >
-              How this turns into an engagement
+              Explore AI Product Validation
               <ArrowRight
                 className="h-4 w-4 transition-transform motion-safe:group-hover:translate-x-1"
                 aria-hidden="true"
               />
             </Link>
-          }
-        />
-        <Reveal>
-          <div className="grid gap-4 md:grid-cols-3 md:grid-rows-[auto_auto_1fr_auto]">
-            {capabilities.map((capability, index) => (
-              <div
-                key={capability.name}
-                className={cn(
-                  "studio-lift rounded-sm border border-ink/15 p-8 text-ink md:row-span-4 md:grid md:grid-rows-subgrid md:p-10",
-                  tileBackground(index),
-                )}
-              >
-                <div className="mb-6 flex items-baseline gap-3">
-                  <span className="font-display text-sm tracking-[0.18em] text-verm-text">
-                    {capability.index}
-                  </span>
-                </div>
-                <h3 className="mb-3 text-xl font-medium leading-snug text-ink">
-                  {capability.name}
-                </h3>
-                <p className="mb-6 leading-relaxed text-muted-foreground">
-                  {capability.summary}
-                </p>
-                <ul className="space-y-4 border-t border-border/60 pt-6">
-                  {capability.points.map((point) => (
-                    <li key={point.title}>
-                      <p className="text-sm font-medium text-foreground">
-                        {point.title}
-                      </p>
-                      <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
-                        {point.detail}
-                      </p>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
           </div>
-        </Reveal>
-      </Section>
-
-      {/* How I think */}
-      <Section tone="navy" labelledBy="thinking-heading">
-        <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
-          <div className="lg:col-span-5">
-            <Eyebrow className="mb-4">How I think about it</Eyebrow>
-            <SectionTitle id="thinking-heading">
-              The assumptions under the work
-            </SectionTitle>
-            <ol className="mt-10 space-y-4">
-              {principles.map((principle, index) => (
-                <li key={principle.title} className={cn(studioCard, "flex gap-5 p-6 md:p-7")}>
-                  <span
-                    aria-hidden="true"
-                    className="mt-1 font-display text-sm tracking-[0.18em] text-verm-text"
-                  >
-                    0{index + 1}
-                  </span>
-                  <div>
-                    <h3 className="mb-2 font-semibold text-ink">
-                      {principle.title}
-                    </h3>
-                    <p className="leading-relaxed text-ink-muted">
-                      {principle.body}
-                    </p>
-                  </div>
-                </li>
-              ))}
-            </ol>
-          </div>
-
-          <div className="lg:col-span-6 lg:col-start-7">
-            <h3 className="mb-6 text-[11px] font-semibold uppercase tracking-[0.16em] text-band">
-              What I don&apos;t automate
-            </h3>
-            <dl className={cn(studioCard, "divide-y divide-ink/15")}>
-              {humanLayer.map((item) => (
-                <div key={item.title} className="p-6 md:p-7">
-                  <dt className="mb-2 font-semibold text-ink">{item.title}</dt>
-                  <dd className="leading-relaxed text-ink-muted">{item.body}</dd>
-                </div>
-              ))}
-            </dl>
-          </div>
+          <SampleDecisionBrief variant="compact" />
         </div>
       </Section>
 
-      {/* Environments */}
-      <Section tone="slate" labelledBy="environments-heading">
+      {/* Selected decisions and outcomes */}
+      <Section labelledBy="decisions-heading">
         <SectionHeading
-          id="environments-heading"
-          eyebrow="Where this work has happened"
-          title="Selected environments"
-          lede="Fortune 50 product organizations, plus recent product engagements I founded. The case studies have the specifics."
+          id="decisions-heading"
+          eyebrow="Selected decisions and outcomes"
+          title="Outcomes before methods"
+          lede="Enterprise results first, then founder work clearly labeled as my own products."
           trailing={
             <Link
               href="/work"
               className="group inline-flex items-center gap-2 text-sm font-medium text-primary transition-colors hover:text-primary/80"
             >
-              See the case studies
+              See all work
               <ArrowRight
                 className="h-4 w-4 transition-transform motion-safe:group-hover:translate-x-1"
                 aria-hidden="true"
@@ -425,69 +233,199 @@ export default function Home() {
             </Link>
           }
         />
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {environments.map((environment, index) => {
-            const content = (
-              <>
-                <span className="block text-lg font-semibold text-foreground">
-                  {environment.name}
-                </span>
-                <span className="mt-1.5 block text-sm text-muted-foreground">
-                  {environment.detail}
-                </span>
-              </>
-            );
-            return (
-              <li
-                key={environment.name}
-                className={cn(
-                  "rounded-sm border border-ink/15",
-                  tileBackground(index),
-                )}
+        <div className="grid gap-4 md:grid-cols-3">
+          {DECISIONS.map((item, index) => (
+            <Reveal key={item.name} delay={index * 60} className="h-full">
+              <Link
+                href={item.href}
+                className="studio-lift flex h-full flex-col rounded-sm border border-ink/15 bg-studio-card p-7 text-ink transition-colors hover:border-ink/30 md:p-8"
               >
-                {environment.href ? (
-                  <Link
-                    href={environment.href}
-                    className="group flex h-full items-center justify-between gap-4 p-6 text-ink md:p-7"
-                  >
-                    <span>{content}</span>
-                    <ArrowRight
-                      className="h-4 w-4 shrink-0 text-muted-foreground transition-all group-hover:text-primary motion-safe:group-hover:translate-x-1"
-                      aria-hidden="true"
-                    />
-                  </Link>
-                ) : (
-                  <div className="h-full p-6 text-ink md:p-7">{content}</div>
-                )}
-              </li>
-            );
-          })}
+                <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-verm-text">
+                  {item.label}
+                </p>
+                <h3 className="mt-3 text-xl font-medium leading-snug">{item.name}</h3>
+                <p className="mt-4 flex-1 leading-relaxed text-ink-muted">
+                  {item.body}
+                </p>
+                <span className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-primary">
+                  Read the case
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </span>
+              </Link>
+            </Reveal>
+          ))}
+        </div>
+      </Section>
+
+      {/* When to bring me in */}
+      <Section tone="navy" labelledBy="situations-heading">
+        <SectionHeading
+          id="situations-heading"
+          eyebrow="When to bring me in"
+          title="Three situations I hear most often"
+          lede="Each one maps to a specific offer on the consulting page."
+        />
+        <ul className="grid gap-4 md:grid-cols-3">
+          {SITUATIONS.map((situation) => (
+            <li key={situation.title}>
+              <Link
+                href={situation.href}
+                className="studio-lift flex h-full flex-col justify-between rounded-sm bg-studio-card p-7 text-ink md:p-8"
+              >
+                <p className="text-lg font-medium leading-snug">{situation.title}</p>
+                <span className="mt-8 inline-flex items-center gap-2 text-sm font-medium text-primary">
+                  See the offer
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </span>
+              </Link>
+            </li>
+          ))}
         </ul>
       </Section>
 
-      {/* CTA */}
+      {/* Validate, Build, Scale */}
+      <Section labelledBy="method-heading">
+        <SectionHeading
+          id="method-heading"
+          eyebrow="How the work moves"
+          title="Validate, Build, Scale"
+          lede="I test assumptions, define the first release, and help teams deliver consistently. Design systems sit under Scale as a capability, not a separate package."
+        />
+        <ol className="grid gap-4 md:grid-cols-3">
+          {METHOD_STAGES.map((stage, index) => (
+            <li
+              key={stage.name}
+              className="rounded-sm border border-ink/15 bg-studio-card p-7 text-ink md:p-8"
+            >
+              <p className="font-display text-sm tracking-[0.18em] text-verm-text">
+                {String(index + 1).padStart(2, "0")}
+              </p>
+              <h3 className="mt-3 text-xl font-medium leading-snug">{stage.name}</h3>
+              <p className="mt-4 leading-relaxed text-ink-muted">{stage.body}</p>
+            </li>
+          ))}
+        </ol>
+      </Section>
+
+      {/* Founder and advisor */}
+      <Section tone="slate" labelledBy="founder-heading">
+        <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,260px)_minmax(0,1fr)] lg:gap-14">
+          <img
+            src="/images/ryan-winzenburg-headshot.webp"
+            alt="Portrait of Ryan Winzenburg"
+            width={368}
+            height={460}
+            className="mx-auto w-full max-w-[260px] rounded-sm object-cover"
+            loading="lazy"
+            decoding="async"
+          />
+          <div>
+            <Eyebrow className="mb-4">Founder and advisor</Eyebrow>
+            <SectionTitle id="founder-heading">
+              Inside the enterprise, and on the line for the bet.
+            </SectionTitle>
+            <p className="mt-6 text-lg leading-relaxed text-ink-muted">
+              I&apos;ve worked inside large enterprises and built products of my
+              own. I know what it takes to align a team around a decision and
+              what it feels like to fund that decision yourself.
+            </p>
+            <Link
+              href="/about"
+              className="group mt-8 inline-flex items-center gap-2 text-sm font-medium text-primary transition-colors hover:text-primary/80"
+            >
+              More about me
+              <ArrowRight
+                className="h-4 w-4 transition-transform motion-safe:group-hover:translate-x-1"
+                aria-hidden="true"
+              />
+            </Link>
+          </div>
+        </div>
+      </Section>
+
+      {/* Selected writing */}
+      <Section labelledBy="writing-heading">
+        <SectionHeading
+          id="writing-heading"
+          eyebrow="Selected writing"
+          title="Investment decisions, evidence, and tradeoffs"
+          trailing={
+            <Link
+              href="/articles"
+              className="group inline-flex items-center gap-2 text-sm font-medium text-primary transition-colors hover:text-primary/80"
+            >
+              All writing
+              <ArrowRight
+                className="h-4 w-4 transition-transform motion-safe:group-hover:translate-x-1"
+                aria-hidden="true"
+              />
+            </Link>
+          }
+        />
+        <ul className="grid gap-6 md:grid-cols-3">
+          {SELECTED_WRITING.map((article) => (
+            <li key={article.href}>
+              <Link
+                href={article.href}
+                className="group flex h-full flex-col overflow-hidden rounded-sm border border-ink/15 bg-studio-card transition-colors hover:border-ink/30"
+              >
+                <div className="aspect-[16/10] overflow-hidden bg-paper">
+                  <img
+                    src={article.image}
+                    alt=""
+                    className="h-full w-full object-cover transition-transform duration-300 motion-safe:group-hover:scale-[1.02]"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div className="flex flex-1 flex-col p-6">
+                  <h3 className="text-lg font-medium leading-snug text-ink group-hover:text-primary">
+                    {article.title}
+                  </h3>
+                  <p className="mt-3 flex-1 text-sm leading-relaxed text-ink-muted">
+                    {article.excerpt}
+                  </p>
+                </div>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </Section>
+
+      {/* Final invitation */}
       <Section tone="navy" labelledBy="home-cta-heading">
         <div className="mx-auto max-w-3xl text-center">
           <SectionTitle id="home-cta-heading">
-            Before you commit budget to a direction nobody has tested
+            What decision is holding up your roadmap?
           </SectionTitle>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-band-muted">
-            Tell me what you're about to fund and which part of it is still a guess. Thirty minutes, no deck. I'll tell you what I would test first, and whether I'm the right person to help.
+            Bring the options you&apos;re weighing. We&apos;ll identify the
+            biggest unknown and what to test first.
           </p>
-          <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
-            <Button size="lg" asChild>
+          <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6">
+            <Button
+              size="lg"
+              className="border-band bg-band text-navy hover:bg-white hover:text-navy"
+              asChild
+            >
               <a
                 href={CALENDLY_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={() => trackCalendlyClick("Talk through your product bet")}
+                onClick={() => trackCalendlyClick("Book a strategy call")}
               >
-                Talk through your product bet
+                Book a strategy call
               </a>
             </Button>
-            <Button size="lg" variant="outline" asChild>
-              <Link href={formHref}>Prefer the contact form</Link>
-            </Button>
+            <Link
+              href={formHref}
+              className={cn(
+                "text-sm font-medium text-band underline decoration-band/40 underline-offset-4",
+                "transition-colors hover:text-white hover:decoration-white",
+              )}
+            >
+              Or write via contact
+            </Link>
           </div>
         </div>
       </Section>

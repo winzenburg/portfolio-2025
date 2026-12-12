@@ -36,8 +36,8 @@ const HERO_FACTS: Fact[] = [
   { label: "Experience", value: "25 years", note: "Fortune 50 product work" },
   {
     label: "Validate",
-    value: "3–4 weeks",
-    note: "Starting at $16K",
+    value: "4 weeks",
+    note: "From $16,000",
   },
   {
     label: "Build & Scale",
@@ -51,11 +51,11 @@ const STAGES: Stage[] = [
     slug: "validate",
     name: "Validate",
     offer: "AI Product Validation",
-    offerHref: "/consulting#offer-ai-validation",
+    offerHref: "/consulting#ai-product-validation",
     offerCta: "See AI Product Validation on consulting",
     question: "Does this AI workflow or feature hold up with real users?",
     body: "I test the bet with research and synthesis, then leave you with a go, no-go, or pivot call and a v1 hi-fi prototype. Feasibility and production engineering stay with your team.",
-    meta: "3 to 4 weeks · starting at $16K · fixed fee",
+    meta: "4 weeks · From $16,000 · Fixed fee",
     deliverable:
       "A go / no-go / pivot call, a v1 hi-fi prototype, and a written scope with stated assumptions.",
   },

@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "wouter";
 import { Menu, X } from "lucide-react";
 import ArticleChrome from "@/components/ArticleChrome";
+import { Button } from "@/components/ui/button";
+import { CALENDLY_URL, trackCalendlyClick } from "@/lib/calendly";
 import { cn } from "@/lib/utils";
 
 interface ResponsiveNavProps {
@@ -14,14 +16,13 @@ interface NavItem {
   href: string;
   /** `currentPage` values that should light this item up. */
   matches: string[];
-  /** Render with primary accent color when idle (Contact CTA treatment). */
-  accent?: boolean;
 }
 
 /**
- * Approved IA (locked):
- *   Work · Consulting · Writing · About · Contact
+ * Approved IA:
+ *   Work · Consulting · Writing · About · Book a call (CTA)
  *
+ * Contact stays in the footer and beside final page CTAs.
  * Demoted to footer: How it works, Gallery, Resources, Brand Hub.
  * Writing maps to /articles; Consulting maps to /consulting (Services page).
  */
@@ -34,12 +35,6 @@ const NAV_ITEMS: NavItem[] = [
   },
   { label: "Writing", href: "/articles", matches: ["articles", "resources"] },
   { label: "About", href: "/about", matches: ["about"] },
-  {
-    label: "Contact",
-    href: "/contact",
-    matches: ["contact"],
-    accent: true,
-  },
 ];
 
 export default function ResponsiveNav({ currentPage }: ResponsiveNavProps) {
@@ -119,12 +114,12 @@ export default function ResponsiveNav({ currentPage }: ResponsiveNavProps) {
       className={cn(
         "sticky top-0 z-50 border-b transition-colors duration-200",
         isScrolled
-          ? "border-border bg-background/95 backdrop-blur-sm"
-          : "border-border/60 bg-background",
+          ? "border-border bg-paper/95 backdrop-blur-sm"
+          : "border-border/60 bg-paper",
       )}
     >
-      <div className="container py-4 md:py-5">
-        <nav className="flex items-center justify-between" aria-label="Primary">
+      <div className="container py-3 md:py-3.5">
+        <nav className="flex items-center justify-between gap-3" aria-label="Primary">
           {/* Wordmark */}
           <Link
             href="/"
@@ -134,7 +129,7 @@ export default function ResponsiveNav({ currentPage }: ResponsiveNavProps) {
           >
             <span
               aria-hidden="true"
-              className="flex h-9 w-9 items-center justify-center border border-line font-display text-xs tracking-[0.12em] text-ink"
+              className="flex h-8 w-8 items-center justify-center border border-line font-display text-[11px] tracking-[0.12em] text-ink"
             >
               RW
             </span>
@@ -143,39 +138,51 @@ export default function ResponsiveNav({ currentPage }: ResponsiveNavProps) {
             </span>
           </Link>
 
-          {/* Desktop nav */}
-          <div ref={desktopNavRef} className="relative hidden items-center gap-0.5 md:flex">
-            {NAV_ITEMS.map((item) => {
-              const active = isActive(item);
-              return (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  aria-current={active ? "page" : undefined}
-                  className={cn(
-                    "relative rounded-sm px-3 py-2 text-sm font-medium transition-colors duration-200",
-                    "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1",
-                    active
-                      ? "text-ink"
-                      : "text-ink-muted hover:text-ink",
-                  )}
-                >
-                  {item.label}
-                </Link>
-              );
-            })}
-            <span
-              aria-hidden="true"
-              className="nav-indicator pointer-events-none absolute bottom-1 left-0 h-px bg-verm-text"
-              style={
-                indicator
-                  ? {
-                      width: indicator.width,
-                      transform: `translateX(${indicator.x}px)`,
-                    }
-                  : { width: 0, opacity: 0 }
-              }
-            />
+          {/* Desktop nav + Book a call */}
+          <div className="hidden items-center gap-1 md:flex">
+            <div ref={desktopNavRef} className="relative flex items-center gap-0.5">
+              {NAV_ITEMS.map((item) => {
+                const active = isActive(item);
+                return (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    aria-current={active ? "page" : undefined}
+                    className={cn(
+                      "relative rounded-sm px-3 py-2 text-sm font-medium transition-colors duration-200",
+                      "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1",
+                      active
+                        ? "text-ink"
+                        : "text-ink-muted hover:text-ink",
+                    )}
+                  >
+                    {item.label}
+                  </Link>
+                );
+              })}
+              <span
+                aria-hidden="true"
+                className="nav-indicator pointer-events-none absolute bottom-1 left-0 h-px bg-verm-text"
+                style={
+                  indicator
+                    ? {
+                        width: indicator.width,
+                        transform: `translateX(${indicator.x}px)`,
+                      }
+                    : { width: 0, opacity: 0 }
+                }
+              />
+            </div>
+            <Button size="sm" className="ml-3" asChild>
+              <a
+                href={CALENDLY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackCalendlyClick("Book a call")}
+              >
+                Book a call
+              </a>
+            </Button>
           </div>
 
           {/* Mobile toggle */}
@@ -232,6 +239,18 @@ export default function ResponsiveNav({ currentPage }: ResponsiveNavProps) {
                   </li>
                 );
               })}
+              <li className="pt-2">
+                <Button className="w-full" asChild>
+                  <a
+                    href={CALENDLY_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => trackCalendlyClick("Book a call")}
+                  >
+                    Book a call
+                  </a>
+                </Button>
+              </li>
             </ul>
           </div>
         ) : null}

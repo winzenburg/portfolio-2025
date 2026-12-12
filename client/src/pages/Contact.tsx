@@ -207,21 +207,9 @@ export default function Contact() {
         title={copy.title}
         lede={copy.description}
         actions={
-          <>
-            <Button size="lg" asChild>
-              <a
-                href={CALENDLY_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => trackCalendlyClick("Talk through your product bet")}
-              >
-                Talk through your product bet
-              </a>
-            </Button>
-            <Button size="lg" variant="outline" asChild>
-              <a href="#contact-form">Write to me</a>
-            </Button>
-          </>
+          <Button size="lg" variant="outline" asChild>
+            <a href="#contact-form">Write to me</a>
+          </Button>
         }
         meta={<FactRow layout="contact" facts={heroFactsFor(intent)} />}
       />
@@ -243,9 +231,9 @@ export default function Contact() {
                   href={CALENDLY_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  onClick={() => trackCalendlyClick("Talk through your product bet")}
+                  onClick={() => trackCalendlyClick("Book a strategy call")}
                 >
-                  Talk through your product bet
+                  Book a strategy call
                 </a>
               </Button>
             </div>

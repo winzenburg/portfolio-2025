@@ -92,7 +92,12 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "How long do engagements take?",
         answer:
-          "AI Product Validation runs three to four weeks. Fractional Product Strategist is billed monthly in advance with 30 days' notice to end. There is no three-month minimum. Validate, Build, and Scale describe the path, not a single bundled timeline.",
+          "AI Product Validation runs four weeks. Product Investment Review runs five business days. Fractional Product Strategist is billed monthly in advance with 30 days' notice to end. Validate, Build, and Scale describe the path, not a single bundled timeline.",
+      },
+      {
+        question: "Is there a three-month minimum?",
+        answer:
+          "No. Fractional work is billed monthly in advance. You can end the engagement with 30 days' notice.",
       },
       {
         question: "What happens if our side slips?",
@@ -203,7 +208,7 @@ export function sprintServiceJsonLd(): Record<string, unknown> {
     url: "https://winzenburg.com/consulting",
     provider: { "@id": "https://winzenburg.com/#organization" },
     description:
-      "Fixed-fee engagement for enterprise B2B product leaders about to fund an unproven AI workflow or feature. Typically 3 to 4 weeks, starting at $16,000. Ends in a v1 hi-fi prototype, a go, no-go, or pivot recommendation, and a written scope. Feasibility and production engineering stay with the client's engineers.",
+      "Fixed-fee engagement for enterprise B2B product leaders about to fund an unproven AI workflow or feature. 4 weeks, From $16,000. Ends in a tested prototype, a go, no-go, or pivot recommendation, and a written scope. Feasibility and production engineering stay with the client's engineers.",
     offers: {
       "@type": "Offer",
       name: "AI Product Validation",

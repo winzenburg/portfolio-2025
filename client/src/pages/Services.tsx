@@ -5,6 +5,7 @@ import PageSeo from "@/components/PageSeo";
 import PageHero from "@/components/PageHero";
 import FactRow, { type Fact } from "@/components/FactRow";
 import Reveal from "@/components/Reveal";
+import SampleDecisionBrief from "@/components/SampleDecisionBrief";
 import SiteLayout from "@/components/SiteLayout";
 import {
   Eyebrow,
@@ -83,7 +84,7 @@ const HERO_FACTS: Fact[] = [
   {
     label: "You leave with",
     value: "A go, no-go, or pivot call",
-    note: "Plus a v1 hi-fi prototype, in 3 to 4 weeks",
+    note: "A tested prototype in four weeks",
   },
   {
     label: "Fee",
@@ -96,31 +97,46 @@ const HERO_FACTS: Fact[] = [
 type OfferPath = {
   label: string;
   name: string;
+  question: string;
   body: string;
   includes: string;
   meta: string;
+  anchor: string;
 };
 
 /**
- * Public offers: AI Product Validation entry, Fractional Product Strategist expansion.
- * Pricing restates the Investment block (starting at $16K / from $13K/month).
+ * Three public offers only. No fourth offer, no monthly $8K tier, no validation
+ * tier comparisons. Pricing restates the Investment block.
  */
 const OFFER_PATHS: OfferPath[] = [
   {
     label: "Validate",
     name: "AI Product Validation",
-    body: "For the AI workflow or feature you are about to fund. I test whether it holds up with real users, name what to cut, and leave you with a v1 hi-fi prototype. Feasibility and production engineering stay with your engineers. AI speeds up synthesis and prototyping where the work is well defined. I make the calls and review everything you receive.",
+    question: "Should we fund this workflow?",
+    body: "For the AI workflow or feature you are about to fund. I prototype one workflow, test it with users, and recommend what to build, change, or stop.",
     includes:
-      "Stakeholder and customer research as needed, AI-assisted synthesis, a go / no-go / pivot call, a v1 hi-fi prototype, and a written scope with stated assumptions.",
-    meta: "3 to 4 weeks · starting at $16K · fixed fee",
+      "Tested prototype, decision brief, and first-release scope. Feasibility and production engineering stay with your engineers.",
+    meta: "4 weeks · From $16,000 · Fixed fee",
+    anchor: "ai-product-validation",
+  },
+  {
+    label: "Decide",
+    name: "Product Investment Review",
+    question: "Which priority deserves investment?",
+    body: "A one-time engagement to rank competing priorities and fold in AI opportunity identification where it belongs in the roadmap.",
+    includes: "Ranked priorities and a 90-day plan you can defend.",
+    meta: "$7,500 fixed · 5 business days",
+    anchor: "product-investment-review",
   },
   {
     label: "Build and Scale",
     name: "Fractional Product Strategist",
-    body: "For when the need is ongoing. Senior product strategy inside your cadence: roadmap input, research planning, experience direction, and stakeholder alignment. Validate first lets both of us check the fit before a monthly commitment.",
+    question: "Who can help us make ongoing roadmap decisions?",
+    body: "Senior product strategy every week: roadmap calls, research planning, experience direction, and stakeholder alignment. Design systems sit under Scale when you need shared patterns.",
     includes:
-      "Named weekly cadence, decision rights clarity, and continuity across the product org. Billed monthly in advance with 30 days' notice. No three-month minimum.",
-    meta: "From $13K/month · billed monthly in advance · 30 days' notice",
+      "Roadmap, decision log, and executive review. Billed monthly in advance with 30 days' notice. No three-month minimum.",
+    meta: "From $13,000 per month",
+    anchor: "fractional-product-strategist",
   },
 ];
 
@@ -218,21 +234,21 @@ const PATH_STAGES: PathStage[] = [
     when: "You are about to fund an AI workflow or feature and need evidence first.",
     scope:
       "AI Product Validation: research, synthesis, go / no-go / pivot, v1 hi-fi prototype, written scope.",
-    duration: "3–4 weeks · starting at $16K",
+    duration: "4 weeks · From $16,000",
   },
   {
     name: "Build",
     when: "The direction held, and you want senior product strategy while your engineers ship.",
     scope:
       "Fractional Product Strategist through the release. Production code stays with your team.",
-    duration: "Monthly · from $13K",
+    duration: "Monthly · From $13,000",
   },
   {
     name: "Scale",
     when: "The product is live and the next bets need a shared foundation so teams stop rebuilding the same screens.",
     scope:
       "Fractional Product Strategist, plus a design system when you need one: roadmap input, operating-model clarity, research planning, and shared patterns your engineers own.",
-    duration: "Monthly, from $13K · design system work scoped per engagement",
+    duration: "Monthly, From $13,000 · design system work scoped per engagement",
   },
 ];
 
@@ -258,10 +274,10 @@ const CAPABILITIES: Capability[] = [
 const SELECTED_WORK: WorkSample[] = [
   {
     name: "CVS / Aetna",
-    meta: "Healthcare · 39M+ users · Enterprise product experience",
+    meta: "Healthcare · Enterprise product experience",
     body: "Enterprise UX and design system work across CVS and Aetna digital product domains during the Aetna merger, spanning multiple product teams and regulated healthcare workflows.",
     result:
-      "Task completion moved from 50% to 90% in the areas we restructured. Pattern decisions were made once, centrally, instead of being re-argued by every team.",
+      "Task completion moved from below 50% to over 90% in selected restructured workflows. Pattern decisions were made once, centrally, instead of being re-argued by every team.",
     href: "/case-study/cvs-aetna",
   },
   {
@@ -378,7 +394,7 @@ export default function Services() {
         }
         lede={
           <>
-            The expensive product mistakes I get called into usually start before anyone funds the build. Someone commits engineering quarters to a direction nobody tested, and the bill arrives at launch. I help you test that direction first, in three to four weeks, so the build starts from evidence.
+            The expensive product mistakes I get called into usually start before anyone funds the build. Someone commits engineering quarters to a direction nobody tested, and the bill arrives at launch. I help you test that direction first, in four weeks, so the build starts from evidence.
           </>
         }
         actions={
@@ -449,16 +465,76 @@ export default function Services() {
         </Reveal>
       </Section>
 
-      {/* Dual-Track offer: sprint entry → retainer expansion */}
+      {/* Featured AI Product Validation */}
+      <Section
+        id="ai-product-validation"
+        tone="muted"
+        labelledBy="featured-validation-heading"
+        className="scroll-mt-24"
+      >
+        {/* Alias for existing #offer-ai-validation links */}
+        <div id="offer-ai-validation" className="sr-only" aria-hidden="true" />
+        <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-12">
+          <div>
+            <div className="mb-8 overflow-hidden rounded-sm border border-ink/15">
+              <img
+                src="/images/home-hero-climb.webp"
+                alt="Illustration of a roped climber testing the first section of a tall wall while the team holds the rope below."
+                className="aspect-[16/9] w-full object-cover object-[45%_50%]"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <Eyebrow className="mb-4">AI Product Validation</Eyebrow>
+            <SectionTitle id="featured-validation-heading">
+              Test the workflow before you fund it.
+            </SectionTitle>
+            <p className="mt-6 text-lg leading-relaxed text-ink-muted">
+              In four weeks, I&apos;ll prototype one AI workflow, test it with
+              users, and recommend what to build, change, or stop.
+            </p>
+            <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
+              4 weeks · From $16,000 · Fixed fee
+            </p>
+            <div className="mt-8">
+              <Button size="lg" asChild>
+                <a
+                  href={CALENDLY_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackCalendlyClick("Discuss your project")}
+                >
+                  Discuss your project
+                </a>
+              </Button>
+            </div>
+            <ul className="mt-6 space-y-2 text-sm leading-relaxed text-ink-muted">
+              <li>
+                Confirm access to representative users before committing to
+                timing.
+              </li>
+              <li>
+                Your engineering team owns production feasibility and
+                implementation.
+              </li>
+            </ul>
+          </div>
+          <SampleDecisionBrief variant="full" className="lg:sticky lg:top-28" />
+        </div>
+      </Section>
+
+      {/* Three offers */}
       <Section id="offer" labelledBy="offer-heading">
         <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
             <Eyebrow className="mb-4">How engagements usually start</Eyebrow>
             <SectionTitle id="offer-heading">
-              Start with one decision. Keep me on if it helps.
+              Three offers. One decision at a time.
             </SectionTitle>
             <p className="mt-6 text-lg leading-relaxed text-ink-muted">
-              Start with the smallest engagement that answers the decision in front of you. Adding scope later is easy. Unwinding a large engagement that began before the question was clear is expensive.
+              Start with the smallest engagement that answers the decision in
+              front of you. Adding scope later is easy. Unwinding a large
+              engagement that began before the question was clear is expensive.
             </p>
           </div>
           <div className="grid gap-6 lg:col-span-7">
@@ -466,12 +542,19 @@ export default function Services() {
               <div
                 key={offer.name}
                 id={
-                  offer.name === "AI Product Validation"
-                    ? "offer-ai-validation"
-                    : "offer-fractional"
+                  offer.anchor === "ai-product-validation"
+                    ? undefined
+                    : offer.anchor
                 }
                 className="scroll-mt-24 rounded-sm border border-ink/15 bg-studio-card p-8 text-ink md:p-10"
               >
+                {offer.anchor === "fractional-product-strategist" ? (
+                  <div
+                    id="offer-fractional"
+                    className="sr-only"
+                    aria-hidden="true"
+                  />
+                ) : null}
                 <p className="font-display text-sm tracking-[0.18em] text-verm-text">
                   0{index + 1}
                 </p>
@@ -481,6 +564,9 @@ export default function Services() {
                 <h3 className="mt-2 text-3xl font-medium leading-snug text-ink">
                   {offer.name}
                 </h3>
+                <p className="mt-3 text-base font-medium text-ink">
+                  {offer.question}
+                </p>
                 <p className="mt-4 leading-relaxed text-ink-muted">{offer.body}</p>
                 <p className="mt-4 text-sm leading-relaxed text-ink-muted">
                   {offer.includes}
@@ -838,16 +924,15 @@ export default function Services() {
             <h3 className="text-xl font-semibold text-foreground">Investment</h3>
             <div className="mt-5 space-y-4 leading-relaxed text-muted-foreground">
               <p>
-                AI Product Validation starts at $16,000 for three to four weeks, fixed
-                fee. Fractional Product Strategist starts at $13,000 per month,
+                AI Product Validation · From $16,000 · 4 weeks · Fixed fee.
+                Product Investment Review · $7,500 fixed · 5 business days.
+                Fractional Product Strategist starts at $13,000 per month,
                 billed monthly in advance, with 30 days&apos; notice. No
                 three-month minimum.
               </p>
               <p>
                 Workshops, standalone usability studies, and audits are
-                available when you have one specific question. If that work
-                leads to a larger engagement within 60 days, the entry fee is
-                credited.
+                available when you have one specific question.
               </p>
             </div>
             <p className="mt-5 border-t border-border/60 pt-4 text-sm leading-relaxed text-muted-foreground">

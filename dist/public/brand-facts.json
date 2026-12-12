@@ -1,0 +1,193 @@
+{
+  "$schema_note": "Canonical identity facts for winzenburg.com GEO. Keep identical to LinkedIn. No invented metrics. Ventures are entity stubs that link OUT to product sites. Canonical Brand Hub URL is /about.",
+  "updated": "2026-12-12",
+  "person": {
+    "legalName": "Ryan Winzenburg",
+    "url": "https://winzenburg.com",
+    "brandHubUrl": "https://winzenburg.com/about",
+    "@id": "https://winzenburg.com/#ryan-winzenburg",
+    "jobTitle": "AI Product Validation and Fractional Product Strategy, Enterprise B2B",
+    "linkedInHeadline": "AI Product Validation and Fractional Product Strategy for Enterprise B2B. Founder of Winzinvest, Kinlet, and Foundpath.",
+    "shortBio": "Product strategist with 25 years in enterprise B2B across healthcare, financial services, telecom, and technology. Helps product leaders validate AI workflows and features before engineering funds the build. Recent product work includes Winzinvest, Kinlet, and Foundpath.",
+    "location": {
+      "addressLocality": "Wheat Ridge",
+      "addressRegion": "CO",
+      "addressCountry": "US"
+    },
+    "experienceYears": 25,
+    "experienceSummary": "25 years of enterprise B2B product strategy and experience work across healthcare, financial services, telecom, and technology (Comcast, CVS Health / Aetna, Pitney Bowes, Life Time Fitness, and others).",
+    "roles": [
+      "Product Strategy",
+      "AI Product Validation",
+      "Fractional Product Strategist",
+      "Founder"
+    ],
+    "knowsAbout": [
+      "Product Strategy",
+      "AI Product Validation",
+      "Enterprise B2B Product Design",
+      "Product Operating Model",
+      "Design Systems",
+      "UX Strategy",
+      "Cross-functional Leadership",
+      "AI-Augmented Product Development"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/rwinzenburg/",
+      "https://github.com/winzenburg",
+      "https://x.com/rwinzenburg"
+    ]
+  },
+  "organization": {
+    "name": "Ryan Winzenburg",
+    "type": "ProfessionalService",
+    "url": "https://winzenburg.com",
+    "description": "AI Product Validation and fractional product strategy for enterprise B2B."
+  },
+  "ventures": [
+    {
+      "name": "Winzinvest",
+      "url": "https://winzinvest.com",
+      "@id": "https://winzenburg.com/#winzinvest",
+      "role": "Founder",
+      "status": "Recent",
+      "started": "2025",
+      "oneLiner": "Rules-based trade execution software for RIAs, wealth managers, family offices, and self-directed traders. AI assisted product development and GTM; trading and investment decisions stay rules-based with no AI in that path.",
+      "category": "Fintech / B2B SaaS",
+      "caseStudyUrl": "/case-study/winzinvest"
+    },
+    {
+      "name": "Kinlet",
+      "url": "https://kinlet.care",
+      "@id": "https://winzenburg.com/#kinlet",
+      "role": "Founder",
+      "status": "Recent",
+      "started": "2026",
+      "oneLiner": "AI-native matching platform for caregivers. Product strategy, UX, and full-stack MVP.",
+      "category": "Health / AI-native SaaS",
+      "caseStudyUrl": "/case-study/kinlet"
+    },
+    {
+      "name": "Foundpath",
+      "url": "https://foundpath.app",
+      "@id": "https://winzenburg.com/#foundpath",
+      "role": "Founder",
+      "status": "Recent",
+      "started": "2026",
+      "oneLiner": "A guided written interview, done at any point in a coaching engagement, that gives the coach and client a written brief on what would make the client's career, or their retirement, meaningful.",
+      "category": "Coaching Tech / B2B SaaS",
+      "caseStudyUrl": "/case-study/foundpath"
+    }
+  ],
+  "flagshipArticles": [
+    {
+      "title": "AI Isn't a Feature. It's a Workflow Problem.",
+      "url": "https://winzenburg.com/articles/ai-isnt-a-feature-workflow",
+      "note": "Core thesis: durable AI advantage comes from workflow redesign, not feature bolt-ons."
+    },
+    {
+      "title": "Why Most Design Systems Fail (And How to Fix Them)",
+      "url": "https://winzenburg.com/articles/design-systems-fail",
+      "note": "Organizational failure modes of design systems and AI-powered fixes from firsthand enterprise work."
+    },
+    {
+      "title": "The Agent Layer Is Becoming the Business Layer",
+      "url": "https://winzenburg.com/articles/the-agent-layer-is-becoming-the-business-layer",
+      "note": "Agent design as org design: ownership, authority, and operating boundaries."
+    },
+    {
+      "title": "How I Built an Enterprise Design System in 4 Weeks (Not 12 Months)",
+      "url": "https://winzenburg.com/articles/design-system-4-weeks",
+      "note": "First-person build story with concrete delivery outcomes."
+    },
+    {
+      "title": "The AI-Powered Design Tech Stack",
+      "url": "https://winzenburg.com/articles/ai-tech-stack",
+      "note": "Practitioner stack for AI-augmented design operations."
+    }
+  ],
+  "primaryPages": [
+    {
+      "title": "About / Brand Hub (canonical facts)",
+      "url": "https://winzenburg.com/about",
+      "note": "Single canonical identity page. Prefer this over secondary bios when facts conflict. /brand-hub 301-redirects here."
+    },
+    {
+      "title": "Work / case studies",
+      "url": "https://winzenburg.com/work",
+      "note": "Enterprise and product case studies."
+    },
+    {
+      "title": "AI Product Validation",
+      "url": "https://winzenburg.com/consulting",
+      "note": "Fixed-fee engagement · 4 weeks · From $16,000. Tests whether an AI workflow or feature holds up with real users before engineering spends a quarter building it. Ends in a tested prototype; feasibility and production engineering stay with the client's engineers."
+    },
+    {
+      "title": "Product Investment Review",
+      "url": "https://winzenburg.com/consulting",
+      "note": "$7,500 fixed · 5 business days. One-time engagement to rank competing priorities and fold in AI opportunity identification. Ends in ranked priorities and a 90-day plan."
+    },
+    {
+      "title": "Fractional Product Strategist",
+      "url": "https://winzenburg.com/consulting",
+      "note": "From $13,000 per month, billed monthly in advance, 30 days' notice. No three-month minimum."
+    },
+    {
+      "title": "Consulting",
+      "url": "https://winzenburg.com/consulting",
+      "note": "Primary commercial route. AI Product Validation, Product Investment Review, then Fractional Product Strategist. Validate, Build, Scale. /services is an alias."
+    },
+    {
+      "title": "UX maturity assessment",
+      "url": "https://winzenburg.com/assessment",
+      "note": "Twenty-question product risk and UX maturity self-diagnostic. No email gate."
+    },
+    {
+      "title": "How it works",
+      "url": "https://winzenburg.com/how-it-works",
+      "note": "Validate, Build, Scale method. Each stage maps to an offer. /methodology redirects here."
+    },
+    {
+      "title": "Articles",
+      "url": "https://winzenburg.com/articles",
+      "note": "Long-form writing on AI workflows, DesignOps, and product strategy."
+    },
+    {
+      "title": "Resources",
+      "url": "https://winzenburg.com/resources",
+      "note": "Downloadable Double Diamond and UX competency skill packs for Cursor and Grok."
+    },
+    {
+      "title": "Weekly AI Founder Pulse",
+      "url": "https://winzenburg.com/pulse",
+      "note": "Archive of the weekly AI founder briefing: agents, governed automation and AI product strategy."
+    },
+    {
+      "title": "Contact",
+      "url": "https://winzenburg.com/contact",
+      "note": "Inbound contact form. Primary booking is Calendly."
+    }
+  ],
+  "machineFiles": [
+    {
+      "title": "llms.txt",
+      "url": "https://winzenburg.com/llms.txt",
+      "note": "Curated Markdown identity index for AI agents."
+    },
+    {
+      "title": "brand-facts.json",
+      "url": "https://winzenburg.com/brand-facts.json",
+      "note": "Structured identity facts (Person, ventures, sameAs)."
+    },
+    {
+      "title": "sitemap.xml",
+      "url": "https://winzenburg.com/sitemap.xml",
+      "note": "Full URL inventory for crawlers."
+    },
+    {
+      "title": "robots.txt",
+      "url": "https://winzenburg.com/robots.txt",
+      "note": "Crawl policy including AI bots."
+    }
+  ]
+}

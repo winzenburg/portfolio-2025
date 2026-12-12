@@ -207,7 +207,7 @@ const careerTimeline = [
     years: "2018 to 2020",
     title: "User Experience Principal / Manager, CVS Health / Aetna",
     detail:
-      "Led a team of 24 through the CVS-Aetna merger; raised core digital workflow task completion from 50% to 90% across 39M+ users.",
+      "Led a team of 24 through the CVS-Aetna merger; raised core digital workflow task completion from below 50% to over 90% in selected restructured workflows.",
   },
   {
     years: "2015 to 2016",
