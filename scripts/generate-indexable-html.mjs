@@ -18,6 +18,7 @@ import {
   extractHelmetSeo,
   parseArticleDateToIso,
   rootDir,
+  siteCanonicalUrl,
 } from "./lib/articles-metadata.mjs";
 import {
   STATIC_PAGES,
@@ -172,7 +173,7 @@ function writeShellForPath(routePath, html) {
  * @param {string | undefined} componentPath
  */
 function resolveArticleSeo(article, componentPath) {
-  const fallbackCanonical = `${SITE_ORIGIN}/articles/${article.slug}`;
+  const fallbackCanonical = siteCanonicalUrl(`/articles/${article.slug}`);
   const fallbackImage = article.heroImage
     ? `${SITE_ORIGIN}${article.heroImage}`
     : `${SITE_ORIGIN}/images/articles/${article.slug}-hero.webp`;
@@ -198,9 +199,9 @@ function resolveArticleSeo(article, componentPath) {
   const description = helmet.description ?? article.excerpt;
   const ogTitle = helmet.ogTitle ?? article.title;
   const ogDescription = helmet.ogDescription ?? article.excerpt;
-  const ogUrl = helmet.ogUrl ?? fallbackCanonical;
+  const canonical = siteCanonicalUrl(helmet.canonical ?? fallbackCanonical);
+  const ogUrl = siteCanonicalUrl(helmet.ogUrl ?? canonical);
   const ogImage = helmet.ogImage ?? fallbackImage;
-  const canonical = helmet.canonical ?? fallbackCanonical;
   const ogType = helmet.ogType ?? "article";
 
   const breadcrumb = {
@@ -217,7 +218,7 @@ function resolveArticleSeo(article, componentPath) {
         "@type": "ListItem",
         position: 2,
         name: "Articles",
-        item: `${SITE_ORIGIN}/articles`,
+        item: siteCanonicalUrl("/articles"),
       },
       {
         "@type": "ListItem",
@@ -313,7 +314,7 @@ function brandHubJsonLdFromFacts() {
       "@context": "https://schema.org",
       "@type": "WebPage",
       "@id": `${SITE_ORIGIN}/about#webpage`,
-      url: `${SITE_ORIGIN}/about`,
+      url: siteCanonicalUrl("/about"),
       name: "About Ryan Winzenburg",
       description:
         "Ryan Winzenburg has spent 25 years on enterprise B2B product strategy, including Comcast, CVS Health / Aetna, and Pitney Bowes. He helps product leaders validate a bet before the build.",
@@ -385,7 +386,7 @@ function brandHubJsonLdFromFacts() {
         "@type": "ListItem",
         position: 2,
         name: "About",
-        item: `${SITE_ORIGIN}/about`,
+        item: siteCanonicalUrl("/about"),
       },
     ],
   });
@@ -412,7 +413,7 @@ function resolveStaticPageSeo(page) {
       "@type": "Service",
       name: "AI Product Validation",
       serviceType: "AI product validation consulting",
-      url: `${SITE_ORIGIN}/consulting`,
+      url: siteCanonicalUrl("/consulting"),
       provider: { "@id": `${SITE_ORIGIN}/#organization` },
       description:
         "Fixed-fee engagement for enterprise B2B product leaders about to fund an unproven AI workflow or feature. Typically 3 to 4 weeks, starting at $16,000. Ends in a v1 hi-fi prototype, a go, no-go, or pivot recommendation, and a written scope. Feasibility and production engineering stay with the client's engineers.",
@@ -442,7 +443,7 @@ function resolveStaticPageSeo(page) {
           "@type": "ListItem",
           position: 2,
           name: "Work",
-          item: `${SITE_ORIGIN}/work`,
+          item: siteCanonicalUrl("/work"),
         },
         {
           "@type": "ListItem",
@@ -515,10 +516,10 @@ function generateIndexableHtml() {
   const notFoundHtml = applySeoToHtml(shellHtml, {
     title: "Page Not Found | Ryan Winzenburg",
     description: "The page you requested could not be found.",
-    canonical: `${SITE_ORIGIN}/404`,
+    canonical: siteCanonicalUrl("/404"),
     ogTitle: "Page Not Found | Ryan Winzenburg",
     ogDescription: "The page you requested could not be found.",
-    ogUrl: `${SITE_ORIGIN}/404`,
+    ogUrl: siteCanonicalUrl("/404"),
     ogImage: `${SITE_ORIGIN}/images/about-hero.webp`,
     ogType: "website",
     robots: "noindex, nofollow",
@@ -536,15 +537,15 @@ function generateIndexableHtml() {
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Moved to About / Brand Hub | Ryan Winzenburg</title>
-    <link rel="canonical" href="${SITE_ORIGIN}/about" />
+    <link rel="canonical" href="${siteCanonicalUrl("/about")}" />
     <meta name="robots" content="noindex, follow" />
-    <meta http-equiv="refresh" content="0; url=${SITE_ORIGIN}/about" />
-    <script>location.replace("/about");</script>
+    <meta http-equiv="refresh" content="0; url=${siteCanonicalUrl("/about")}" />
+    <script>location.replace("/about/");</script>
   </head>
   <body>
     <p>
       This page has moved to
-      <a href="/about">About / Brand Hub</a>.
+      <a href="/about/">About / Brand Hub</a>.
     </p>
   </body>
 </html>
@@ -558,15 +559,15 @@ function generateIndexableHtml() {
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Moved to How it works | Ryan Winzenburg</title>
-    <link rel="canonical" href="${SITE_ORIGIN}/how-it-works" />
+    <link rel="canonical" href="${siteCanonicalUrl("/how-it-works")}" />
     <meta name="robots" content="noindex, follow" />
-    <meta http-equiv="refresh" content="0; url=${SITE_ORIGIN}/how-it-works" />
-    <script>location.replace("/how-it-works");</script>
+    <meta http-equiv="refresh" content="0; url=${siteCanonicalUrl("/how-it-works")}" />
+    <script>location.replace("/how-it-works/");</script>
   </head>
   <body>
     <p>
       This page has moved to
-      <a href="/how-it-works">How it works</a>.
+      <a href="/how-it-works/">How it works</a>.
     </p>
   </body>
 </html>
@@ -580,15 +581,15 @@ function generateIndexableHtml() {
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Moved to Foundpath | Ryan Winzenburg</title>
-    <link rel="canonical" href="${SITE_ORIGIN}/case-study/foundpath" />
+    <link rel="canonical" href="${siteCanonicalUrl("/case-study/foundpath")}" />
     <meta name="robots" content="noindex, follow" />
-    <meta http-equiv="refresh" content="0; url=${SITE_ORIGIN}/case-study/foundpath" />
-    <script>location.replace("/case-study/foundpath");</script>
+    <meta http-equiv="refresh" content="0; url=${siteCanonicalUrl("/case-study/foundpath")}" />
+    <script>location.replace("/case-study/foundpath/");</script>
   </head>
   <body>
     <p>
       This page has moved to
-      <a href="/case-study/foundpath">Foundpath</a>.
+      <a href="/case-study/foundpath/">Foundpath</a>.
     </p>
   </body>
 </html>

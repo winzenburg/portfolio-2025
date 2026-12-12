@@ -416,7 +416,7 @@ function escapeForAttr(str) {
 
 function buildHelmetBlock(article) {
   const { slug, title, description, heroImage, date } = article;
-  const url = `https://winzenburg.com/articles/${slug}`;
+  const url = `https://winzenburg.com/articles/${slug}/`;
   const imageUrl = `https://winzenburg.com${heroImage}`;
   const safeTitle = escapeForAttr(title);
   const safeDesc = escapeForAttr(description);

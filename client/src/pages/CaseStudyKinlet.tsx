@@ -804,14 +804,6 @@ const CaseStudyKinlet: React.FC = () => {
               >
                 View Live Platform →
               </a>
-              <a
-                href="https://github.com/winzenburg/SaaS-Starter/tree/main/apps/caregiver"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-purple-700 hover:text-purple-300 transition-colors font-semibold text-lg"
-              >
-                View on GitHub →
-              </a>
             </div>
           </div>
         </section>

@@ -18,7 +18,8 @@ function absoluteUrl(path: string): string {
     return `${SITE_ORIGIN}/`;
   }
   const normalized = path.startsWith("/") ? path : `/${path}`;
-  return `${SITE_ORIGIN}${normalized.replace(/\/$/, "")}`;
+  const withoutTrailing = normalized.replace(/\/$/, "");
+  return `${SITE_ORIGIN}${withoutTrailing}/`;
 }
 
 function absoluteImage(src: string | undefined): string {
@@ -33,7 +34,7 @@ function absoluteImage(src: string | undefined): string {
 
 /**
  * Canonical page SEO tags for indexable routes (and noindex for private ones).
- * Keep paths without trailing slashes except home (`/`).
+ * Non-root routes use a trailing slash; home stays `https://winzenburg.com/`.
  */
 export default function PageSeo({
   title,

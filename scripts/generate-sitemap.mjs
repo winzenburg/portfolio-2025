@@ -83,7 +83,7 @@ function generateSitemap() {
     const mtime = fileMtimeIso(componentPath ?? "");
     const lastmod = resolveLastmod(published, mtime);
     return urlEntry({
-      loc: `https://winzenburg.com/articles/${article.slug}`,
+      loc: `https://winzenburg.com/articles/${article.slug}/`,
       changefreq: "monthly",
       priority: "0.8",
       lastmod,

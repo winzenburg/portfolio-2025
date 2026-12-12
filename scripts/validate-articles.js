@@ -293,7 +293,11 @@ function validateSitemapCoverage(articles) {
   const sitemap = fs.readFileSync(sitemapPath, 'utf-8');
   const missing = articles
     .map((article) => article.slug)
-    .filter((slug) => !sitemap.includes(`/articles/${slug}<`));
+    .filter(
+      (slug) =>
+        !sitemap.includes(`/articles/${slug}/<`) &&
+        !sitemap.includes(`/articles/${slug}<`),
+    );
 
   if (missing.length > 0) {
     issues.push(

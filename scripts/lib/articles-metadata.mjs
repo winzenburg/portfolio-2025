@@ -13,6 +13,38 @@ export const rootDir = path.resolve(__dirname, "../..");
 export const SITE_ORIGIN = "https://winzenburg.com";
 
 /**
+ * Absolute site URL with trailing slash on non-root paths.
+ * Root stays `https://winzenburg.com/`.
+ * @param {string} pathOrUrl
+ */
+export function siteCanonicalUrl(pathOrUrl) {
+  if (
+    !pathOrUrl ||
+    pathOrUrl === "/" ||
+    pathOrUrl === SITE_ORIGIN ||
+    pathOrUrl === `${SITE_ORIGIN}/`
+  ) {
+    return `${SITE_ORIGIN}/`;
+  }
+
+  let pathname;
+  if (pathOrUrl.startsWith("http://") || pathOrUrl.startsWith("https://")) {
+    try {
+      pathname = new URL(pathOrUrl).pathname || "/";
+    } catch {
+      pathname = "/";
+    }
+  } else {
+    pathname = pathOrUrl.startsWith("/") ? pathOrUrl : `/${pathOrUrl}`;
+  }
+
+  if (pathname === "/") {
+    return `${SITE_ORIGIN}/`;
+  }
+  return `${SITE_ORIGIN}${pathname.replace(/\/$/, "")}/`;
+}
+
+/**
  * @typedef {{ id: string; title: string; excerpt: string; date: string; readTime: string; slug: string; category: string; heroImage?: string }} ArticleMeta
  */
 

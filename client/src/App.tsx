@@ -1,4 +1,11 @@
-import { Suspense, lazy, type ComponentType } from "react";
+import {
+  Component,
+  Suspense,
+  lazy,
+  useEffect,
+  type ComponentType,
+  type ReactNode,
+} from "react";
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
@@ -25,6 +32,11 @@ import ScrollToTop from "./components/ScrollToTop";
 import SiteFooter from "./components/SiteFooter";
 import { usePageTracking } from "./hooks/usePageTracking";
 import { useArticleEngagement } from "./hooks/useArticleEngagement";
+import {
+  clearChunkReloadGuard,
+  isChunkLoadError,
+  tryReloadOnceForChunkError,
+} from "./lib/chunkLoadRecovery";
 
 const CaseStudySaas = lazy(() => import("./pages/CaseStudySaas"));
 const CaseStudyComcast = lazy(() => import("./pages/CaseStudyComcast"));
@@ -178,16 +190,81 @@ function RouteFallback() {
   );
 }
 
-function LazyRoute({ component: Component }: { component: ComponentType }) {
+type ChunkBoundaryState = { failed: boolean; reloading: boolean };
+
+class LazyChunkErrorBoundary extends Component<
+  { children: ReactNode },
+  ChunkBoundaryState
+> {
+  state: ChunkBoundaryState = { failed: false, reloading: false };
+
+  static getDerivedStateFromError(error: Error): ChunkBoundaryState {
+    if (isChunkLoadError(error)) {
+      return { failed: true, reloading: true };
+    }
+    throw error;
+  }
+
+  componentDidCatch(error: Error) {
+    if (!isChunkLoadError(error)) {
+      return;
+    }
+    if (tryReloadOnceForChunkError()) {
+      return;
+    }
+    this.setState({ failed: true, reloading: false });
+  }
+
+  render() {
+    if (this.state.failed && this.state.reloading) {
+      return <RouteFallback />;
+    }
+    if (this.state.failed) {
+      return (
+        <div className="min-h-screen bg-background flex items-center justify-center px-6">
+          <div className="text-center max-w-md">
+            <p className="text-foreground font-semibold mb-2">
+              This page needs a refresh
+            </p>
+            <p className="text-muted-foreground text-sm mb-4">
+              A newer version of the site is available. Reload to continue.
+            </p>
+            <button
+              type="button"
+              onClick={() => window.location.reload()}
+              className="px-4 py-2 rounded-lg bg-primary text-primary-foreground hover:opacity-90"
+            >
+              Reload
+            </button>
+          </div>
+        </div>
+      );
+    }
+    return this.props.children;
+  }
+}
+
+function LazyRouteSuccess({ children }: { children: ReactNode }) {
+  useEffect(() => {
+    clearChunkReloadGuard();
+  }, []);
+  return children;
+}
+
+function LazyRoute({ component: RouteComponent }: { component: ComponentType }) {
   return (
-    <Suspense fallback={<RouteFallback />}>
-      <Component />
-    </Suspense>
+    <LazyChunkErrorBoundary>
+      <Suspense fallback={<RouteFallback />}>
+        <LazyRouteSuccess>
+          <RouteComponent />
+        </LazyRouteSuccess>
+      </Suspense>
+    </LazyChunkErrorBoundary>
   );
 }
 
 function Router() {
-  // Omit base="/" — wouter joins base+href and turns "/articles" into "//articles".
+  // Omit base="/" - wouter joins base+href and turns "/articles" into "//articles".
   return (
     <WouterRouter>
       <PageTracker />
