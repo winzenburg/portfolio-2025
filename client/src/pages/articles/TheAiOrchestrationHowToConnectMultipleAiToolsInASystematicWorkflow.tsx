@@ -346,14 +346,8 @@ export default function AiOrchestrationWorkflow() {
         </p>
         <div className="space-y-4 sm:space-y-0 sm:space-x-4 sm:flex sm:justify-center">
           <Link 
-            href="/ai-orchestration-framework"
-            className="inline-block bg-blue-600 text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
-          >
-            Open the framework
-          </Link>
-          <Link 
             href="/contact?intent=consulting"
-            className="inline-block border border-gray-600 text-muted-foreground px-8 py-3 rounded-lg font-semibold hover:border-gray-500 transition-colors"
+            className="inline-block bg-blue-600 text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
           >
             Talk through your product bet
           </Link>

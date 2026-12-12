@@ -415,10 +415,10 @@ export default function TheDocumentationSystemMakingKnowledgeRepeatableAndAudita
           I've created templates for each document type in our system, plus a starter kit for building your own knowledge hub. No more starting from scratch.
         </p>
         <a 
-          href="/resources/documentation-system-templates" 
+          href="/resources" 
           className="inline-block bg-blue-600 text-primary-foreground px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
         >
-          Open the documentation templates
+          Browse resources
         </a>
       </div>
           </div>

@@ -716,7 +716,7 @@ export default function DevQualityAssistant() {
               <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
                   Open the template
               </Link>
-              <Link href="/newsletter" className="inline-block border border-border hover:border-border text-muted-foreground hover:text-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+              <Link href="/subscribe" className="inline-block border border-border hover:border-border text-muted-foreground hover:text-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
                   Subscribe for updates
               </Link>
             </div>

@@ -64,8 +64,8 @@
   status = 301
   force = true
 
-# Canonical host: no trailing slash (except home). Static shells cover real routes.
-# Unknown paths return a real 404 instead of soft-404 SPA 200s.
+# Canonical URLs use trailing slashes on non-root routes (home stays /).
+# Static shells cover real routes. Unknown paths return a real 404 instead of soft-404 SPA 200s.
 [[redirects]]
   from = "/*"
   to = "/404.html"

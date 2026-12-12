@@ -1,7 +1,7 @@
 /**
  * SEO metadata for non-article routes.
  * Used by sitemap generation and static HTML shell generation.
- * Keep paths without trailing slashes (home is "/").
+ * Path keys omit trailing slashes (home is "/"); absolute URLs add them.
  */
 
 import { SITE_ORIGIN } from "./articles-metadata.mjs";
@@ -366,7 +366,8 @@ export function staticPageAbsoluteUrl(page) {
   if (page.path === "/") {
     return `${SITE_ORIGIN}/`;
   }
-  return `${SITE_ORIGIN}${page.path}`;
+  const path = page.path.endsWith("/") ? page.path : `${page.path}/`;
+  return `${SITE_ORIGIN}${path}`;
 }
 
 /**

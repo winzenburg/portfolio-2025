@@ -3,8 +3,23 @@ import App from "./App";
 import "./index.css";
 import { initPostHog } from "./lib/posthog";
 import { trackCTAClick, trackNavClick, trackExternalLink } from "./lib/analytics";
+import {
+  clearChunkReloadGuard,
+  tryReloadOnceForChunkError,
+} from "./lib/chunkLoadRecovery";
 
 initPostHog();
+
+// Stale tabs after a deploy: Vite fires this when a preloaded chunk 404s.
+window.addEventListener("vite:preloadError", (event) => {
+  event.preventDefault();
+  tryReloadOnceForChunkError();
+});
+
+// After a healthy boot, allow a future deploy to recover again.
+window.setTimeout(() => {
+  clearChunkReloadGuard();
+}, 10_000);
 
 const CTA_PHRASES = [
   "Schedule a Call",

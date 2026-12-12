@@ -595,8 +595,8 @@ export default function TheHubArticle() {
               <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-6 py-3 rounded-lg transition-colors text-center">
                   Open the Hub building guide
               </Link>
-              <Link href="/portfolio" className="inline-block border border-cyan-500 text-primary hover:bg-primary/10 font-semibold px-6 py-3 rounded-lg transition-colors text-center">
-                  See My Portfolio Dashboard
+              <Link href="/work" className="inline-block border border-cyan-500 text-primary hover:bg-primary/10 font-semibold px-6 py-3 rounded-lg transition-colors text-center">
+                  See My Work
               </Link>
             </div>
           </div>

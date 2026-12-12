@@ -258,10 +258,6 @@ export default function Pulse20261019() {
                     title="Matt Wolfe: Google Just Caught Up (Oct 13)"
                   />
                   <VideoLink
-                    href="https://www.youtube.com/watch?v=JoHuwrccrHQ"
-                    title="Latent Space: Supabase (Oct 16)"
-                  />
-                  <VideoLink
                     href="https://www.youtube.com/watch?v=ZOH8Q401vt0"
                     title="High Taste Testers: The State of AI Products (Oct 17)"
                   />
@@ -273,8 +269,7 @@ export default function Pulse20261019() {
                 sits in proprietary context, evaluations you can rely on,
                 actions built into the product, and one valuable job done very
                 well. Matt Wolfe covered Google catching up with Gemini-4 Argon;
-                Latent Space spent two episodes on Supabase and on which AI
-                products hold up.
+                High Taste Testers looked at which AI products hold up.
               </p>
             </div>
 
