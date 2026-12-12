@@ -5,7 +5,7 @@ import PageSeo from "@/components/PageSeo";
 const BASE = import.meta.env.BASE_URL;
 
 const CASE_STUDY_PATH = "/case-study/undercurrent";
-const CASE_STUDY_TITLE = "Undercurrent: Career Discovery OS | Ryan Winzenburg";
+const CASE_STUDY_TITLE = "Foundpath | Ryan Winzenburg";
 const CASE_STUDY_DESCRIPTION =
   "An AI-powered voice interview platform that helps professionals navigate career transitions through proven frameworks and automated synthesis.";
 const CASE_STUDY_OG_IMAGE = "/images/01_welcome.webp";
@@ -20,7 +20,7 @@ const caseStudyJsonLd: Record<string, unknown>[] = [
       {
         "@type": "ListItem",
         position: 3,
-        name: "Undercurrent",
+        name: "Foundpath",
         item: "https://winzenburg.com/case-study/undercurrent",
       },
     ],
@@ -28,7 +28,7 @@ const caseStudyJsonLd: Record<string, unknown>[] = [
   {
     "@context": "https://schema.org",
     "@type": "CreativeWork",
-    headline: "Undercurrent: Career Discovery OS",
+    headline: "Foundpath",
     description: CASE_STUDY_DESCRIPTION,
     url: "https://winzenburg.com/case-study/undercurrent",
     image: "https://winzenburg.com/images/01_welcome.webp",
@@ -78,7 +78,7 @@ const CaseStudyUndercurrent: React.FC = () => {
         <div className="absolute inset-0">
           <img
             src={`${BASE}images/01_welcome.webp`}
-            alt="Undercurrent welcome screen"
+            alt="Foundpath welcome screen"
             className="h-full w-full object-cover object-center opacity-25"
           />
         </div>
@@ -89,10 +89,10 @@ const CaseStudyUndercurrent: React.FC = () => {
           </div>
 
           <h1 className="font-serif text-6xl md:text-7xl font-bold mb-4 tracking-tight">
-            Undercurrent
+            Foundpath
           </h1>
           <p className="text-muted-foreground text-xl mb-3 tracking-widest uppercase text-sm font-medium">
-            Career Discovery OS
+            Career discovery for coaching
           </p>
           <div className="w-12 h-px bg-amber-600 mx-auto mb-8" />
           <p className="text-xl text-muted-foreground mb-12 max-w-2xl mx-auto leading-relaxed">
@@ -116,7 +116,7 @@ const CaseStudyUndercurrent: React.FC = () => {
           </div>
 
           <a
-            href="https://undercurrent-brown.vercel.app/"
+            href="https://foundpath.app"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 bg-amber-600 hover:bg-amber-500 text-black font-semibold rounded-lg transition-colors"
@@ -157,7 +157,7 @@ const CaseStudyUndercurrent: React.FC = () => {
 
           <div className="grid md:grid-cols-2 gap-4 mb-8">
             <div className="rounded-lg overflow-hidden border border-amber-700/40">
-              <img loading="lazy" src={`${BASE}images/01_welcome.webp`} alt="Undercurrent welcome screen" className="w-full" />
+              <img loading="lazy" src={`${BASE}images/01_welcome.webp`} alt="Foundpath welcome screen" className="w-full" />
               <div className="bg-muted px-4 py-2 text-sm text-muted-foreground italic">Welcome: brand and positioning before any commitment</div>
             </div>
             <div className="rounded-lg overflow-hidden border border-amber-700/40">
@@ -186,7 +186,7 @@ const CaseStudyUndercurrent: React.FC = () => {
           <h2 className="font-serif text-4xl font-bold mb-6">The Solution</h2>
 
           <div className="bg-gradient-to-r from-amber-500/10 to-orange-500/10 border border-amber-600/30 rounded-lg p-6 mb-8">
-            <h3 className="text-xl font-bold mb-3 text-amber-700">What Undercurrent is</h3>
+            <h3 className="text-xl font-bold mb-3 text-amber-700">What Foundpath is</h3>
             <p className="text-muted-foreground leading-relaxed">
               A guided conversation with a voice AI coach that helps you surface what you already know about yourself but haven't had the right questions to articulate. It weaves together six proven career clarity frameworks into a single, coherent 45-60 minute interview experience.
             </p>
@@ -352,7 +352,7 @@ const CaseStudyUndercurrent: React.FC = () => {
             <div className="bg-muted border border-amber-700/30 rounded-lg p-6">
               <h4 className="font-bold text-foreground mb-2">AI as an empathetic interface</h4>
               <p className="text-muted-foreground text-sm leading-relaxed">
-                Undercurrent demonstrates how to use LLMs to create experiences that feel warm, perceptive, and genuinely helpful in sensitive, high-stakes contexts like career transitions, well beyond raw speed.
+                Foundpath demonstrates how to use LLMs to create experiences that feel warm, perceptive, and genuinely helpful in sensitive, high-stakes contexts like career transitions, well beyond raw speed.
               </p>
             </div>
             <div className="bg-muted border border-amber-700/30 rounded-lg p-6">
@@ -375,7 +375,7 @@ const CaseStudyUndercurrent: React.FC = () => {
           <div>
             <p className="text-muted-foreground text-sm mb-1">Ready to explore it?</p>
             <a
-              href="https://undercurrent-brown.vercel.app/"
+              href="https://foundpath.app"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 text-amber-700 hover:text-amber-700 transition-colors font-semibold text-lg"

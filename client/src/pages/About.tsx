@@ -12,8 +12,12 @@ import {
   PERSON_ID,
   brandFacts,
 } from "@/lib/brandFacts";
+import { CALENDLY_URL, trackCalendlyClick } from "@/lib/calendly";
+import { contactHref } from "@/lib/contact-intent";
 import { tileBackground } from "@/lib/studio";
 import { cn } from "@/lib/utils";
+
+const formHref = contactHref({ intent: "consulting" });
 
 /**
  * Canonical Brand Hub lives at /about.
@@ -43,7 +47,7 @@ const aboutBrandHubJsonLd = [
     url: "https://winzenburg.com/about",
     name: "About Ryan Winzenburg",
     description:
-      "Ryan Winzenburg has spent 25 years on enterprise B2B product experience, including Comcast, CVS Health / Aetna, and BuildOut. He helps product leaders test a bet before the build.",
+      "Ryan Winzenburg has spent 25 years on enterprise B2B product strategy, including Comcast, CVS Health / Aetna, and Pitney Bowes. He helps product leaders validate a bet before the build.",
     dateModified: brandFacts.updated,
     about: { "@id": PERSON_ID },
     mainEntity: { "@id": PERSON_ID },
@@ -113,41 +117,40 @@ const heroFacts = [
     value: `${person.location.addressLocality}, ${person.location.addressRegion}`,
   },
   { label: "Experience", value: `${person.experienceYears} years` },
-  { label: "Ventures", value: `${ventures.length} active, founder` },
+  { label: "Recent work", value: `${ventures.length} product engagements`, note: "Founder" },
 ];
 
 /**
- * Canonical capability order. Descriptions condense the same three capabilities
- * described on the home page — no new claims.
+ * Canonical capability order. Lead with product strategy and AI validation.
  */
 const capabilities = [
   {
     index: "01",
-    name: "Product Experience Leadership",
+    name: "Product Strategy",
     summary:
-      "Deciding what the experience should be when the system is complicated and the stakeholders disagree.",
+      "What to build, for whom, and why now, when the system is complicated and the stakeholders disagree.",
     points: [
-      "B2B systems strategy across stakeholder layers",
-      "Design, engineering, and product on one model",
+      "B2B product bets across stakeholder layers",
+      "Product, design, and engineering on one model",
       "Decisions grounded in real enterprise user behavior",
     ],
   },
   {
     index: "02",
-    name: "Product Operating Model",
+    name: "AI Validation",
     summary:
-      "The structure underneath the output. Most experience problems turn out to be operating model problems.",
+      "Testing whether an AI workflow or feature holds up with real users before engineering spends a quarter building it.",
     points: [
-      "Token-based design system architecture",
-      "Design operations, tooling, and rituals",
-      "Role clarity and decision rights",
+      "Go, no-go, or pivot with evidence",
+      "V1 hi-fi prototype; production stays with your engineers",
+      "Written scope with stated assumptions",
     ],
   },
   {
     index: "03",
     name: "AI-enabled Execution",
     summary:
-      "Using AI where the work is already well defined, without making delivery fragile.",
+      "Using AI where the work is already well defined, without making delivery fragile. Design is an output of the strategy work.",
     points: [
       "Workflow architecture that fits team rhythms",
       "MCP integrations and agent coordination",
@@ -188,8 +191,8 @@ export default function About() {
   return (
     <SiteLayout currentPage="about">
       <PageSeo
-        title="About Ryan Winzenburg | Enterprise B2B Product Experience Consultant"
-        description="Ryan Winzenburg has spent 25 years on enterprise B2B product experience, including Comcast, CVS Health / Aetna, and BuildOut. He helps product leaders test a bet before the build."
+        title="About Ryan Winzenburg | AI Validation and Fractional Product Strategy"
+        description="Ryan Winzenburg has spent 25 years on enterprise B2B product strategy, including Comcast, CVS Health / Aetna, and Pitney Bowes. He helps product leaders validate a bet before the build."
         path="/about"
         ogImage="/images/about-hero.webp"
         ogType="profile"
@@ -208,8 +211,8 @@ export default function About() {
         }}
         title={
           <>
-            Twenty-five years designing enterprise B2B systems, and the
-            operating models behind them.
+            Twenty-five years of enterprise B2B product strategy, with design as
+            an output of the work.
           </>
         }
         lede={
@@ -224,7 +227,14 @@ export default function About() {
         actions={
           <>
             <Button size="lg" asChild>
-              <Link href="/contact?intent=consulting">Talk through your product bet</Link>
+              <a
+                href={CALENDLY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackCalendlyClick("Talk through your product bet")}
+              >
+                Talk through your product bet
+              </a>
             </Button>
             <Button size="lg" variant="outline" asChild>
               <Link href="/articles">Read the writing</Link>
@@ -240,7 +250,7 @@ export default function About() {
           id="capabilities-heading"
           eyebrow="Capabilities"
           title="Three capabilities, rarely one at a time"
-          lede="Enterprise B2B product experience runs on all three. Most engagements start in one and end up somewhere else."
+          lede="Enterprise B2B product work runs on strategy, validation, and execution. Most engagements start in one and end up somewhere else."
         />
         {/* Subgrid keeps the index rule, title, summary and supporting list on
             the same baselines across all three cards. */}
@@ -301,22 +311,23 @@ export default function About() {
               get made so the direction survives contact with delivery.
             </p>
             <p>
-              Alongside that, I build and run my own products. Founding
-              ventures keeps me honest about what it actually costs to ship
-              something, which is a different kind of knowledge than reviewing
-              someone else&apos;s roadmap.
+              Alongside that, I have founded products of my own. Recent
+              engagements include Winzinvest, Kinlet, and Foundpath. That work
+              keeps me honest about what it actually costs to ship something,
+              which is a different kind of knowledge than reviewing someone
+              else&apos;s roadmap.
             </p>
           </div>
         </div>
       </Section>
 
-      {/* Ventures */}
+      {/* Recent engagements */}
       <Section tone="navy" labelledBy="ventures-heading">
         <SectionHeading
           id="ventures-heading"
-          eyebrow="Ventures"
-          title="Active ventures"
-          lede="Each one is a separate product with its own site. This page records the founder relationship, not product marketing."
+          eyebrow="Recent engagements"
+          title="Products I founded"
+          lede="Previous and recent product work, not a claim that I am unavailable for consulting. Each one is a separate product with its own site."
         />
         <div className="grid gap-6 md:grid-cols-3">
           {ventures.map((venture, index) => (
@@ -524,10 +535,17 @@ export default function About() {
           </p>
           <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
             <Button size="lg" asChild>
-              <Link href="/contact?intent=consulting">Talk through your product bet</Link>
+              <a
+                href={CALENDLY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackCalendlyClick("Talk through your product bet")}
+              >
+                Talk through your product bet
+              </a>
             </Button>
             <Button size="lg" variant="outline" asChild>
-              <Link href="/work">See the case studies</Link>
+              <Link href={formHref}>Or use the contact form</Link>
             </Button>
           </div>
         </div>

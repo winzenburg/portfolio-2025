@@ -6,6 +6,7 @@ import PageSeo from "@/components/PageSeo";
 import PageHero from "@/components/PageHero";
 import FactRow, { type Fact } from "@/components/FactRow";
 import SiteLayout from "@/components/SiteLayout";
+import { CALENDLY_URL, trackCalendlyClick } from "@/lib/calendly";
 import { contactHref } from "@/lib/contact-intent";
 import { trackAssessmentComplete, trackAssessmentStart } from "@/lib/analytics";
 import {
@@ -390,12 +391,22 @@ export default function Assessment() {
                   asChild
                   className="h-12 bg-background px-8 text-base text-blue-700 hover:bg-blue-50"
                 >
-                  <Link href={consultingHref}>
+                  <a
+                    href={CALENDLY_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => trackCalendlyClick("Talk through your product bet")}
+                  >
                     Talk through your product bet
                     <ArrowRight aria-hidden="true" />
-                  </Link>
+                  </a>
                 </Button>
                 <p className="text-blue-50 mt-6 text-sm">
+                  Prefer the form?{" "}
+                  <Link href={consultingHref} className="underline hover:text-foreground">
+                    Send a note
+                  </Link>
+                  {" · "}
                   Prefer email?{" "}
                   <a href="mailto:ryan@winzenburg.com" className="underline hover:text-foreground">
                     ryan@winzenburg.com

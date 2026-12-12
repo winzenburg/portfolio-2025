@@ -24,9 +24,9 @@ import { SITE_ORIGIN } from "./articles-metadata.mjs";
 export const STATIC_PAGES = [
   {
     path: "/",
-    title: "Ryan Winzenburg | Product Experience Consulting for Enterprise B2B",
+    title: "AI Validation and Fractional Product Strategy for Enterprise B2B | Ryan Winzenburg",
     description:
-      "Find out if a product bet holds up with real users before your team commits a quarter of engineering time. For enterprise B2B product leaders.",
+      "Find out if a product bet holds up with real users before your team commits a quarter of engineering time. AI Validation and Fractional Product Strategy for enterprise B2B.",
     ogImage: "/images/about-hero.webp",
     ogType: "website",
     changefreq: "weekly",
@@ -35,18 +35,18 @@ export const STATIC_PAGES = [
   },
   {
     path: "/work",
-    title: "Case Studies | Product Experience Leadership, Enterprise B2B, Ryan Winzenburg",
+    title: "Case Studies | AI Validation and Product Strategy, Enterprise B2B | Ryan Winzenburg",
     description:
-      "Case studies in enterprise B2B product experience: experience direction, design systems, product operating model, and AI-enabled execution across Fortune 50 and venture-backed environments.",
+      "Case studies in enterprise B2B product strategy: AI validation, design systems, and product operating model across Fortune 50 and recent founder engagements.",
     ogImage: "/images/work-hero.webp",
     changefreq: "monthly",
     priority: "0.9",
   },
   {
     path: "/about",
-    title: "About Ryan Winzenburg | Enterprise B2B Product Experience Consultant",
+    title: "About Ryan Winzenburg | AI Validation and Fractional Product Strategy",
     description:
-      "Ryan Winzenburg has spent 25 years on enterprise B2B product experience, including Comcast, CVS Health / Aetna, and BuildOut. He helps product leaders test a bet before the build.",
+      "Ryan Winzenburg has spent 25 years on enterprise B2B product strategy, including Comcast, CVS Health / Aetna, and Pitney Bowes. He helps product leaders validate a bet before the build.",
     ogImage: "/images/about-hero.webp",
     ogType: "profile",
     changefreq: "monthly",
@@ -54,27 +54,27 @@ export const STATIC_PAGES = [
   },
   {
     path: "/methodology",
-    title: "Methodology | From Evidence to a Buildable Scope | Ryan Winzenburg",
+    title: "Methodology | Validate, Build, Scale | Ryan Winzenburg",
     description:
-      "How I run enterprise product work in five phases, from research to handoff. People make the strategic calls. AI speeds up the drafting, and I review all of it.",
+      "How AI Validation and Fractional Product Strategy run as one method: Validate, Build, Scale. People make the strategic calls. Production engineering stays with your team.",
     ogImage: "/images/methodology-hero.webp",
     changefreq: "monthly",
     priority: "0.8",
   },
   {
     path: "/consulting",
-    title: "Consulting | Test the Product Bet Before You Fund the Build | Ryan Winzenburg",
+    title: "AI Validation and Fractional Product Strategy | Consulting | Ryan Winzenburg",
     description:
-      "For enterprise B2B product leaders about to fund a product bet. Test it with real users first, then leave with a go, no-go, or pivot call and a scope your team can build.",
+      "For enterprise B2B product leaders about to fund an AI product bet. Validate it with real users first, then leave with a go, no-go, or pivot call and a v1 hi-fi prototype.",
     ogImage: "/images/services-hero.webp",
     changefreq: "monthly",
     priority: "0.9",
   },
   {
     path: "/services",
-    title: "Consulting | Test the Product Bet Before You Fund the Build | Ryan Winzenburg",
+    title: "AI Validation and Fractional Product Strategy | Consulting | Ryan Winzenburg",
     description:
-      "For enterprise B2B product leaders about to fund a product bet. Test it with real users first, then leave with a go, no-go, or pivot call and a scope your team can build.",
+      "For enterprise B2B product leaders about to fund an AI product bet. Validate it with real users first, then leave with a go, no-go, or pivot call and a v1 hi-fi prototype.",
     ogImage: "/images/services-hero.webp",
     changefreq: "monthly",
     priority: "0.6",
@@ -175,13 +175,14 @@ export const STATIC_PAGES = [
   },
   {
     path: "/case-study/buildout",
-    title: "Buildout Case Study | Ryan Winzenburg",
+    title: "Commercial real estate product design case study | Ryan Winzenburg",
     description:
-      "UX and product design for Buildout commercial real estate workflows, including prospecting and map-driven experiences.",
+      "Historical case study page retained for existing links. Not featured in current consulting proof.",
     ogImage: "/project-buildout-hero.webp",
     ogType: "article",
-    changefreq: "monthly",
-    priority: "0.7",
+    changefreq: "yearly",
+    priority: "0.3",
+    noIndex: true,
   },
   {
     path: "/case-study/cvs-aetna",
@@ -195,7 +196,7 @@ export const STATIC_PAGES = [
   },
   {
     path: "/case-study/undercurrent",
-    title: "Undercurrent: Career Discovery OS | Ryan Winzenburg",
+    title: "Foundpath | Ryan Winzenburg",
     description:
       "An AI-powered voice interview platform that helps professionals navigate career transitions through proven frameworks and automated synthesis.",
     ogImage: "/images/01_welcome.webp",

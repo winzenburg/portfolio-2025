@@ -98,7 +98,7 @@ const CaseStudyWinzinvest: React.FC = () => {
           </p>
           <div className="w-12 h-px bg-primary mx-auto mb-8" />
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed mb-12">
-            Every order across every client account must clear the same rules-based framework before it reaches Interactive Brokers.
+            Every order across every client account must clear the same rules-based framework before it reaches Interactive Brokers. AI assisted product development and GTM. Trading and investment decisions stay rules-based; there is no AI in that path.
           </p>
 
           {/* Key Metrics */}
