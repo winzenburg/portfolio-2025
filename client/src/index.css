@@ -633,6 +633,9 @@ article > .container > div:has(> img:only-child) > img {
  * Case-study heroes: full-bleed cover art, then the headline on a solid
  * navy band. The band is the scrim, so the type never sits on the picture.
  * Metric tiles keep their own paper fill.
+ *
+ * `.studio-case-hero--framed` keeps the same navy copy band, but the art
+ * sits object-contain on a brand matte (16:10) with padding and a quiet edge.
  */
 .studio-case-hero {
   display: block !important;
@@ -665,6 +668,36 @@ article > .container > div:has(> img:only-child) > img {
 .studio-case-hero > img {
   opacity: 1 !important;
   object-fit: cover;
+}
+.studio-case-hero.studio-case-hero--framed > img,
+.studio-case-hero.studio-case-hero--framed > .absolute {
+  box-sizing: border-box;
+  height: min(62vh, 680px);
+  padding: 1.5rem 1.75rem;
+  object-fit: contain;
+  background: var(--case-hero-matte, var(--color-paper));
+}
+.studio-case-hero.studio-case-hero--framed > .absolute img,
+.studio-case-hero.studio-case-hero--framed > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: contain;
+  object-position: center;
+  background: transparent;
+  border-radius: 2px;
+  border: 1px solid color-mix(in srgb, var(--color-ink) 12%, transparent);
+  box-shadow:
+    0 1px 2px color-mix(in srgb, var(--color-ink) 6%, transparent),
+    0 10px 28px color-mix(in srgb, var(--color-ink) 10%, transparent);
+}
+@media (max-width: 767px) {
+  .studio-case-hero.studio-case-hero--framed > img,
+  .studio-case-hero.studio-case-hero--framed > .absolute {
+    height: min(46vh, 420px);
+    padding: 0.75rem 0.875rem;
+  }
 }
 .studio-case-hero [class*="bg-gradient-to-b"] {
   display: none !important;

@@ -10,7 +10,7 @@ const CASE_STUDY_PATH = "/case-study/winzinvest";
 const CASE_STUDY_TITLE = "Winzinvest: Execution Controls for RIAs | Ryan Winzenburg";
 const CASE_STUDY_DESCRIPTION =
   "Systematic execution for RIAs and family offices. Every order across every client account must clear the same rules-based framework before it reaches Interactive Brokers.";
-const CASE_STUDY_OG_IMAGE = "/images/winzinvest_01_homepage_hero.webp";
+const CASE_STUDY_OG_IMAGE = "/images/winzinvest-hero-2026.webp";
 
 const caseStudyJsonLd: Record<string, unknown>[] = [
   {
@@ -33,7 +33,7 @@ const caseStudyJsonLd: Record<string, unknown>[] = [
     headline: "Winzinvest: Execution Controls for RIAs",
     description: CASE_STUDY_DESCRIPTION,
     url: "https://winzenburg.com/case-study/winzinvest",
-    image: "https://winzenburg.com/images/winzinvest_01_homepage_hero.webp",
+    image: "https://winzenburg.com/images/winzinvest-hero-2026.webp",
   },
 ];
 
@@ -66,7 +66,7 @@ const CaseStudyWinzinvest: React.FC = () => {
 
       {/* Back Link */}
       <div className="fixed top-6 left-6 z-50">
-        <Link href="/work" className="flex items-center gap-2 px-4 py-2 bg-muted/80 backdrop-blur-sm border border-border/50 rounded-full text-muted-foreground hover:text-primary hover:border-primary/50 transition-all duration-200">
+        <Link href="/work" className="flex items-center gap-2 rounded-full border border-ink/15 bg-paper px-4 py-2 text-ink shadow-sm transition-colors duration-200 hover:border-ink/35 hover:bg-studio-card">
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
             </svg>
@@ -75,13 +75,16 @@ const CaseStudyWinzinvest: React.FC = () => {
       </div>
 
       {/* Hero */}
-      <section className="studio-case-hero relative min-h-[65vh] flex items-center justify-center overflow-hidden">
+      <section
+        className="studio-case-hero studio-case-hero--framed relative min-h-[65vh] flex items-center justify-center overflow-hidden"
+        style={{ "--case-hero-matte": "#fbf6ea" } as React.CSSProperties}
+      >
         <div className="absolute inset-0">
           <HeroImage
-            src="/images/winzinvest_01_homepage_hero.webp"
+            src="/images/winzinvest-hero-2026.webp"
             alt="Winzinvest homepage"
             sizes="100vw"
-            className="h-full w-full object-cover object-top opacity-20"
+            className="h-full w-full object-contain"
           />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-background/20 via-background/60 to-background" />
@@ -129,9 +132,9 @@ const CaseStudyWinzinvest: React.FC = () => {
 
         {/* Hero screenshot */}
         <Screenshot
-          src={IMG('01_homepage_hero.webp')}
-          alt="Winzinvest marketing homepage"
-          caption="The marketing site leads with the core value proposition: systematic execution that shows its work"
+          src={`${BASE}images/winzinvest-hero-2026.webp`}
+          alt="Winzinvest live marketing homepage"
+          caption="The live Winzinvest homepage: execution controls for RIAs and family offices, with a direct path into the product"
         />
 
         {/* The Challenge */}

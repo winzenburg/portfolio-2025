@@ -128,8 +128,9 @@ const foundedProjects: Project[] = [
     slug: "/case-study/winzinvest",
     kicker: "RECENT ENGAGEMENT · FINTECH · 2024 – PRESENT",
     title: "Winzinvest: Execution Controls for RIAs",
-    image: "/images/winzinvest_01_homepage_hero.webp",
+    image: "/images/winzinvest-hero-2026.webp",
     imageAlt: "Winzinvest execution platform for RIAs",
+
     role: "Founder and product lead. AI-assisted product development and GTM for a rules-based trade execution platform for RIAs and family offices. Trading and investment decisions stay rules-based; there is no AI in that path.",
     metrics: [
       { value: "17", label: "Risk Gates / Order" },
@@ -161,8 +162,9 @@ const foundedProjects: Project[] = [
     slug: "/case-study/kinlet",
     kicker: "RECENT ENGAGEMENT · AI-NATIVE SAAS · 2026",
     title: "Kinlet: AI-Native SaaS MVP",
-    image: "/images/kinlet-landing.webp",
+    image: "/images/kinlet-hero-2026.webp",
     imageAlt: "Kinlet - AI-Native SaaS MVP",
+
     role: "Solo founder, product strategy, UX design, full-stack development, AI integration, and go-to-market. Built a SaaS MVP with matching, messaging, and admin tools.",
     metricsLabel: "WHAT I DEMONSTRATED",
     metrics: [
@@ -196,8 +198,9 @@ const foundedProjects: Project[] = [
     slug: "/case-study/foundpath",
     kicker: "RECENT ENGAGEMENT · AI-NATIVE PRODUCT · 2026",
     title: "Foundpath",
-    image: "/images/06_home_dashboard.webp",
+    image: "/images/foundpath-hero-2026.webp",
     imageAlt: "Foundpath career discovery product",
+
     role: "Solo founder, product strategy, UX design, full-stack development, and AI orchestration. Designed and built a guided interview of about 45 minutes that ends in an AI-written report, then ran a free beta to choose coaches as the lead buyer.",
     metricsLabel: "WHAT CHANGED",
     metrics: [
