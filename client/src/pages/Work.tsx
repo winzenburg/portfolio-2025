@@ -486,8 +486,8 @@ export default function Work() {
   return (
     <SiteLayout currentPage="work">
       <PageSeo
-        title="Case Studies | AI Validation and Product Strategy, Enterprise B2B | Ryan Winzenburg"
-        description="Case studies in enterprise B2B product strategy: AI validation, design systems, and product operating model across Fortune 50 and recent founder engagements."
+        title="Case Studies | AI Product Validation and Product Strategy, Enterprise B2B | Ryan Winzenburg"
+        description="Case studies in enterprise B2B product strategy: AI Product Validation, design systems, and product operating model across Fortune 50 and recent founder engagements."
         path="/work"
         ogImage="/images/work-hero.webp"
       />

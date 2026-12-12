@@ -24,9 +24,9 @@ import { SITE_ORIGIN } from "./articles-metadata.mjs";
 export const STATIC_PAGES = [
   {
     path: "/",
-    title: "AI Validation and Fractional Product Strategy for Enterprise B2B | Ryan Winzenburg",
+    title: "AI Product Validation and Fractional Product Strategy for Enterprise B2B | Ryan Winzenburg",
     description:
-      "Find out if a product bet holds up with real users before your team commits a quarter of engineering time. AI Validation and Fractional Product Strategy for enterprise B2B.",
+      "Find out if a product bet holds up with real users before your team commits a quarter of engineering time. AI Product Validation and Fractional Product Strategy for enterprise B2B.",
     ogImage: "/images/about-hero.webp",
     ogType: "website",
     changefreq: "weekly",
@@ -35,16 +35,16 @@ export const STATIC_PAGES = [
   },
   {
     path: "/work",
-    title: "Case Studies | AI Validation and Product Strategy, Enterprise B2B | Ryan Winzenburg",
+    title: "Case Studies | AI Product Validation and Product Strategy, Enterprise B2B | Ryan Winzenburg",
     description:
-      "Case studies in enterprise B2B product strategy: AI validation, design systems, and product operating model across Fortune 50 and recent founder engagements.",
+      "Case studies in enterprise B2B product strategy: AI Product Validation, design systems, and product operating model across Fortune 50 and recent founder engagements.",
     ogImage: "/images/work-hero.webp",
     changefreq: "monthly",
     priority: "0.9",
   },
   {
     path: "/about",
-    title: "About Ryan Winzenburg | AI Validation and Fractional Product Strategy",
+    title: "About Ryan Winzenburg | AI Product Validation and Fractional Product Strategy",
     description:
       "Ryan Winzenburg has spent 25 years on enterprise B2B product strategy, including Comcast, CVS Health / Aetna, and Pitney Bowes. He helps product leaders validate a bet before the build.",
     ogImage: "/images/about-hero.webp",
@@ -56,14 +56,14 @@ export const STATIC_PAGES = [
     path: "/how-it-works",
     title: "How it works | Validate, Build, Scale | Ryan Winzenburg",
     description:
-      "How AI Validation and Fractional Product Strategy run as one method: Validate, Build, Scale. People make the strategic calls. Production engineering stays with your team.",
+      "How AI Product Validation and Fractional Product Strategy run as one method: Validate, Build, Scale. People make the strategic calls. Production engineering stays with your team.",
     ogImage: "/images/methodology-hero.webp",
     changefreq: "monthly",
     priority: "0.8",
   },
   {
     path: "/consulting",
-    title: "AI Validation and Fractional Product Strategy | Consulting | Ryan Winzenburg",
+    title: "AI Product Validation and Fractional Product Strategy | Consulting | Ryan Winzenburg",
     description:
       "For enterprise B2B product leaders about to fund an AI product bet. Validate it with real users first, then leave with a go, no-go, or pivot call and a v1 hi-fi prototype.",
     ogImage: "/images/services-hero.webp",
@@ -72,7 +72,7 @@ export const STATIC_PAGES = [
   },
   {
     path: "/services",
-    title: "AI Validation and Fractional Product Strategy | Consulting | Ryan Winzenburg",
+    title: "AI Product Validation and Fractional Product Strategy | Consulting | Ryan Winzenburg",
     description:
       "For enterprise B2B product leaders about to fund an AI product bet. Validate it with real users first, then leave with a go, no-go, or pivot call and a v1 hi-fi prototype.",
     ogImage: "/images/services-hero.webp",

@@ -102,13 +102,13 @@ type OfferPath = {
 };
 
 /**
- * Public offers: AI Validation entry, Fractional Product Strategist expansion.
+ * Public offers: AI Product Validation entry, Fractional Product Strategist expansion.
  * Pricing restates the Investment block (starting at $16K / from $13K/month).
  */
 const OFFER_PATHS: OfferPath[] = [
   {
     label: "Validate",
-    name: "AI Validation",
+    name: "AI Product Validation",
     body: "For the AI workflow or feature you are about to fund. I test whether it holds up with real users, name what to cut, and leave you with a v1 hi-fi prototype. Feasibility and production engineering stay with your engineers. AI speeds up synthesis and prototyping where the work is well defined. I make the calls and review everything you receive.",
     includes:
       "Stakeholder and customer research as needed, AI-assisted synthesis, a go / no-go / pivot call, a v1 hi-fi prototype, and a written scope with stated assumptions.",
@@ -185,7 +185,7 @@ const RISKS: Risk[] = [
 const METHOD_STAGES: MethodStage[] = [
   {
     name: "Validate",
-    offer: "AI Validation",
+    offer: "AI Product Validation",
     question: "Does this AI workflow or feature hold up with real users?",
     body: "Research, synthesis, and a v1 hi-fi prototype sized to the decision. Feasibility and production engineering stay with your engineers.",
     deliverable:
@@ -217,7 +217,7 @@ const PATH_STAGES: PathStage[] = [
     name: "Validate",
     when: "You are about to fund an AI workflow or feature and need evidence first.",
     scope:
-      "AI Validation: research, synthesis, go / no-go / pivot, v1 hi-fi prototype, written scope.",
+      "AI Product Validation: research, synthesis, go / no-go / pivot, v1 hi-fi prototype, written scope.",
     duration: "3–4 weeks · starting at $16K",
   },
   {
@@ -246,7 +246,7 @@ const CAPABILITIES: Capability[] = [
     body: "Twenty-five years deciding what to build when the system is complicated and the stakeholders disagree. Most of it inside Fortune 50 product organizations, where being wrong is expensive and slow to undo. Design is an output of that work.",
   },
   {
-    name: "AI validation",
+    name: "AI Product Validation",
     body: "Testing whether an AI workflow or feature holds up with real users before engineering spends a quarter building it. The engagement ends in a v1 hi-fi prototype; feasibility and production stay with your engineers.",
   },
   {
@@ -355,7 +355,7 @@ export default function Services() {
   return (
     <SiteLayout currentPage="consulting">
       <PageSeo
-        title="AI Validation and Fractional Product Strategy | Consulting | Ryan Winzenburg"
+        title="AI Product Validation and Fractional Product Strategy | Consulting | Ryan Winzenburg"
         description="For enterprise B2B product leaders about to fund an AI product bet. Validate it with real users first, then leave with a go, no-go, or pivot call and a v1 hi-fi prototype."
         path="/consulting"
         ogImage="/images/services-hero.webp"
@@ -395,7 +395,7 @@ export default function Services() {
               </a>
             </Button>
             <Button size="lg" variant="outline" asChild>
-              <a href="#offer">See AI Validation and Fractional</a>
+              <a href="#offer">See AI Product Validation and Fractional</a>
             </Button>
           </>
         }
@@ -467,7 +467,7 @@ export default function Services() {
               <div
                 key={offer.name}
                 id={
-                  offer.name === "AI Validation"
+                  offer.name === "AI Product Validation"
                     ? "offer-ai-validation"
                     : "offer-fractional"
                 }
@@ -493,9 +493,6 @@ export default function Services() {
             ))}
           </div>
         </div>
-        <p className="mt-10 max-w-3xl text-sm leading-relaxed text-ink-muted">
-          AI handles the mechanical parts, which is how three to four weeks covers this much ground. If a full-time hire would serve you better, I will say so on the call.
-        </p>
       </Section>
 
       {/* Risks */}
@@ -571,7 +568,7 @@ export default function Services() {
 
         <div className="mt-12 rounded-xl border border-primary/30 bg-primary/10 p-7 md:p-8">
           <p className="max-w-3xl leading-relaxed text-foreground">
-            AI Validation ends with a v1 hi-fi prototype and a scope your engineers can start. Staying through Build and Scale is Fractional Product Strategist work, not part of the Validate fee. A validated direction nobody can build is still a failure mode, which is why the written scope names assumptions and cuts explicitly. I do not write production React or Angular in a validation engagement.
+            AI Product Validation ends with a v1 hi-fi prototype and a scope your engineers can start. Staying through Build and Scale is Fractional Product Strategist work, not part of the Validate fee. A validated direction nobody can build is still a failure mode, which is why the written scope names assumptions and cuts explicitly. I do not write production React or Angular in a validation engagement.
           </p>
           <Link
             href="/how-it-works"
@@ -751,7 +748,7 @@ export default function Services() {
             <h3 className="text-xl font-semibold text-foreground">Investment</h3>
             <div className="mt-5 space-y-4 leading-relaxed text-muted-foreground">
               <p>
-                AI Validation starts at $16,000 for three to four weeks, fixed
+                AI Product Validation starts at $16,000 for three to four weeks, fixed
                 fee. Fractional Product Strategist starts at $13,000 per month,
                 billed monthly in advance, with 30 days&apos; notice. No
                 three-month minimum.
@@ -928,7 +925,7 @@ export default function Services() {
                 ryan@winzenburg.com
               </a>
               <span className="mt-1 block">
-                AI Validation can usually begin within two weeks.
+                AI Product Validation can usually begin within two weeks.
               </span>
             </p>
           </div>

@@ -38,7 +38,7 @@ const heroFacts: Fact[] = [
   },
 ];
 
-/** Canonical capability order. Lead with product strategy and AI validation. */
+/** Canonical capability order. Lead with product strategy and AI Product Validation. */
 const capabilities = [
   {
     index: "01",
@@ -62,7 +62,7 @@ const capabilities = [
   },
   {
     index: "02",
-    name: "AI Validation",
+    name: "AI Product Validation",
     summary:
       "Testing whether an AI workflow or feature holds up with real users before engineering spends a quarter building it.",
     points: [
@@ -106,7 +106,7 @@ const engagementPaths = [
   {
     index: "01",
     label: "Validate",
-    name: "AI Validation",
+    name: "AI Product Validation",
     body: "For the AI workflow or feature you are about to fund. I test whether it holds up with real users, cut what does not, and leave you with a v1 hi-fi prototype. Feasibility and production engineering stay with your engineers.",
     meta: "3 to 4 weeks · starting at $16K · fixed fee",
   },
@@ -173,8 +173,8 @@ export default function Home() {
   return (
     <SiteLayout currentPage="home">
       <PageSeo
-        title="AI Validation and Fractional Product Strategy for Enterprise B2B | Ryan Winzenburg"
-        description="Find out if a product bet holds up with real users before your team commits a quarter of engineering time. AI Validation and Fractional Product Strategy for enterprise B2B."
+        title="AI Product Validation and Fractional Product Strategy for Enterprise B2B | Ryan Winzenburg"
+        description="Find out if a product bet holds up with real users before your team commits a quarter of engineering time. AI Product Validation and Fractional Product Strategy for enterprise B2B."
         path="/"
         ogImage="/images/about-hero.webp"
         ogType="website"
@@ -221,7 +221,7 @@ export default function Home() {
               </a>
             </Button>
             <Button size="lg" variant="outline" asChild>
-              <Link href="/consulting">See AI Validation and Fractional</Link>
+              <Link href="/consulting">See AI Product Validation and Fractional</Link>
             </Button>
           </>
         }
@@ -240,7 +240,7 @@ export default function Home() {
             The expensive product mistakes I see are delivery quarters spent
             on a direction nobody tested. If you are
             about to commit budget, the useful work is evidence, explicit cuts,
-            and a v1 hi-fi prototype your engineers can take forward. AI Validation is built for that.
+            and a v1 hi-fi prototype your engineers can take forward. AI Product Validation is built for that.
           </p>
           <Link
             href="/consulting"
@@ -306,7 +306,7 @@ export default function Home() {
           id="capabilities-heading"
           eyebrow="What I bring"
           title="Three capabilities, rarely one at a time"
-          lede="Enterprise B2B product work runs on strategy, validation, and execution. Design shows up as an output of that work, not as the starting point."
+          lede="Enterprise B2B product work runs on strategy, validation, and execution."
           trailing={
             <Link
               href="/consulting"

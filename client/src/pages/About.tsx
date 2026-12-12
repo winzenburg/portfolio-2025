@@ -121,7 +121,7 @@ const heroFacts = [
 ];
 
 /**
- * Canonical capability order. Lead with product strategy and AI validation.
+ * Canonical capability order. Lead with product strategy and AI Product Validation.
  */
 const capabilities = [
   {
@@ -137,7 +137,7 @@ const capabilities = [
   },
   {
     index: "02",
-    name: "AI Validation",
+    name: "AI Product Validation",
     summary:
       "Testing whether an AI workflow or feature holds up with real users before engineering spends a quarter building it.",
     points: [
@@ -195,7 +195,7 @@ const careerTimeline = [
     years: "2025 to present",
     title: "Principal, Independent Consulting",
     detail:
-      "AI Validation and Fractional Product Strategy for B2B product teams (recent product work: Foundpath, Kinlet, Winzinvest).",
+      "AI Product Validation and Fractional Product Strategy for B2B product teams (recent product work: Foundpath, Kinlet, Winzinvest).",
   },
   {
     years: "2023 to 2026",
@@ -230,7 +230,7 @@ export default function About() {
   return (
     <SiteLayout currentPage="about">
       <PageSeo
-        title="About Ryan Winzenburg | AI Validation and Fractional Product Strategy"
+        title="About Ryan Winzenburg | AI Product Validation and Fractional Product Strategy"
         description="Ryan Winzenburg has spent 25 years on enterprise B2B product strategy, including Comcast, CVS Health / Aetna, and Pitney Bowes. He helps product leaders validate a bet before the build."
         path="/about"
         ogImage="/images/about-hero.webp"

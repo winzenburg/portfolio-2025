@@ -410,7 +410,7 @@ function resolveStaticPageSeo(page) {
     jsonLdBlocks.push({
       "@context": "https://schema.org",
       "@type": "Service",
-      name: "AI Validation",
+      name: "AI Product Validation",
       serviceType: "AI product validation consulting",
       url: `${SITE_ORIGIN}/consulting`,
       provider: { "@id": `${SITE_ORIGIN}/#organization` },
@@ -418,7 +418,7 @@ function resolveStaticPageSeo(page) {
         "Fixed-fee engagement for enterprise B2B product leaders about to fund an unproven AI workflow or feature. Typically 3 to 4 weeks, starting at $16,000. Ends in a v1 hi-fi prototype, a go, no-go, or pivot recommendation, and a written scope. Feasibility and production engineering stay with the client's engineers.",
       offers: {
         "@type": "Offer",
-        name: "AI Validation",
+        name: "AI Product Validation",
         priceSpecification: {
           "@type": "PriceSpecification",
           minPrice: 16000,
