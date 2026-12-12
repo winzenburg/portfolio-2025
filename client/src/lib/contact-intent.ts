@@ -101,7 +101,7 @@ export function contactPathCopy(intent: ContactIntent | null): ContactPathCopy {
       submitLabel: "Send role notes",
       expectItems: [
         "I reply within a day",
-        "If it's a fit, a 30-45 minute conversation",
+        "If it's a fit, a 30-minute conversation",
         "I'll ask about org design as much as the job description",
         "No pitch deck. An honest yes or no on fit.",
       ],

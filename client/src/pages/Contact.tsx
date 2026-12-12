@@ -10,6 +10,7 @@ import FactRow, { type Fact } from "@/components/FactRow";
 import SiteLayout from "@/components/SiteLayout";
 import { Section } from "@/components/Section";
 import { trackContactSubmit, trackExternalLink } from "@/lib/analytics";
+import { CALENDLY_URL, trackCalendlyClick } from "@/lib/calendly";
 import {
   parseContactSearch,
   contactHref,
@@ -100,7 +101,7 @@ function heroFactsFor(intent: ContactIntent | null): Fact[] {
   const firstConversation: Fact =
     intent === "consulting"
       ? { label: "First conversation", value: "30 minutes, no deck" }
-      : { label: "First conversation", value: "30 to 45 minutes" };
+      : { label: "First conversation", value: "30 minutes" };
 
   return [
     { label: "Reply time", value: "Within a day" },
@@ -206,9 +207,21 @@ export default function Contact() {
         title={copy.title}
         lede={copy.description}
         actions={
-          <Button size="lg" asChild>
-            <a href="#contact-form">Write to me</a>
-          </Button>
+          <>
+            <Button size="lg" asChild>
+              <a
+                href={CALENDLY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackCalendlyClick("Talk through your product bet")}
+              >
+                Talk through your product bet
+              </a>
+            </Button>
+            <Button size="lg" variant="outline" asChild>
+              <a href="#contact-form">Write to me</a>
+            </Button>
+          </>
         }
         meta={<FactRow layout="contact" facts={heroFactsFor(intent)} />}
       />
@@ -217,6 +230,25 @@ export default function Contact() {
       <Section id="contact-form" tone="slate" labelledBy="contact-form-heading">
         <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-7">
+            <div className="mb-6 rounded-sm border border-ink/15 bg-studio-card p-6 text-ink md:p-7">
+              <p className="text-sm font-medium uppercase tracking-[0.14em] text-muted-foreground">
+                Prefer a call
+              </p>
+              <p className="mt-2 leading-relaxed text-ink-muted">
+                Book a 30-minute conversation. No deck. Bring the product bet you
+                are about to fund.
+              </p>
+              <Button size="lg" className="mt-5" asChild>
+                <a
+                  href={CALENDLY_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => trackCalendlyClick("Talk through your product bet")}
+                >
+                  Talk through your product bet
+                </a>
+              </Button>
+            </div>
             <div className="rounded-sm border border-ink/15 bg-studio-card p-7 text-ink md:p-10">
               <h2
                 id="contact-form-heading"
