@@ -493,9 +493,6 @@ export default function Services() {
             ))}
           </div>
         </div>
-        <p className="mt-10 max-w-3xl text-sm leading-relaxed text-ink-muted">
-          AI handles the mechanical parts, which is how three to four weeks covers this much ground. If a full-time hire would serve you better, I will say so on the call.
-        </p>
       </Section>
 
       {/* Risks */}
