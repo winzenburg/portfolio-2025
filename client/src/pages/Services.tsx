@@ -5,6 +5,7 @@ import PageSeo from "@/components/PageSeo";
 import PageHero from "@/components/PageHero";
 import FactRow, { type Fact } from "@/components/FactRow";
 import Reveal from "@/components/Reveal";
+import OverviewVideoBand from "@/components/OverviewVideoBand";
 import SampleDecisionBrief from "@/components/SampleDecisionBrief";
 import SiteLayout from "@/components/SiteLayout";
 import {
@@ -522,6 +523,8 @@ export default function Services() {
           <SampleDecisionBrief variant="full" className="lg:sticky lg:top-28" />
         </div>
       </Section>
+
+      <OverviewVideoBand labelledBy="consulting-overview-heading" />
 
       {/* Three offers */}
       <Section id="offer" labelledBy="offer-heading">

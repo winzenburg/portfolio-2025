@@ -4,6 +4,7 @@ import { Link } from "wouter";
 import { ArrowRight } from "lucide-react";
 import PageSeo from "@/components/PageSeo";
 import PageHero from "@/components/PageHero";
+import OverviewVideoBand from "@/components/OverviewVideoBand";
 import Reveal from "@/components/Reveal";
 import SampleDecisionBrief from "@/components/SampleDecisionBrief";
 import SiteLayout from "@/components/SiteLayout";
@@ -83,21 +84,28 @@ const SELECTED_WRITING = [
     excerpt:
       "AI projects stall when teams automate a process nobody has mapped. Find the real workflow, sort every step, and design the moments where a person decides.",
     href: "/articles/map-the-work-before-you-automate-it",
-    image: "/images/articles/map-the-work-before-you-automate-it-hero.webp",
+    image: "/images/articles/map-the-work-before-you-automate-it-hero-1456w.webp",
+    imageSrcSet:
+      "/images/articles/map-the-work-before-you-automate-it-hero-1456w.webp 1456w, /images/articles/map-the-work-before-you-automate-it-hero.webp 2880w",
   },
   {
     title: "The Agent Layer Is Becoming the Business Layer",
     excerpt:
       "The companies that win with AI will say exactly what each agent is for, what it can touch, and when a person takes the wheel.",
     href: "/articles/the-agent-layer-is-becoming-the-business-layer",
-    image: "/images/articles/the-agent-layer-is-becoming-the-business-layer-hero.webp",
+    image:
+      "/images/articles/the-agent-layer-is-becoming-the-business-layer-hero-1456w.webp",
+    imageSrcSet:
+      "/images/articles/the-agent-layer-is-becoming-the-business-layer-hero-1456w.webp 1456w, /images/articles/the-agent-layer-is-becoming-the-business-layer-hero.webp 2880w",
   },
   {
     title: "Asking Better Strategic Questions About AI in Product Design",
     excerpt:
       "A lot of noise, most of it fear-driven, and most of the questions being asked are the wrong ones. Start with investment decisions and evidence.",
     href: "/articles/strategic-questions-ai-product-design",
-    image: "/images/articles/strategic-questions-ai-hero.webp",
+    image: "/images/articles/strategic-questions-ai-hero-1456w.webp",
+    imageSrcSet:
+      "/images/articles/strategic-questions-ai-hero-1456w.webp 1456w, /images/articles/strategic-questions-ai-hero.webp 2880w",
   },
 ] as const;
 
@@ -116,7 +124,9 @@ export default function Home() {
         <link
           rel="preload"
           as="image"
-          href="/images/home-hero-routes-temp.webp"
+          href="/images/home-hero-routes-temp-1456w.webp"
+          imageSrcSet="/images/home-hero-routes-temp-1456w.webp 1456w, /images/home-hero-routes-temp.webp 2880w"
+          imageSizes="(min-width: 1024px) max(48vw, calc(100vw - 42rem)), 100vw"
           fetchPriority="high"
         />
       </Helmet>
@@ -283,6 +293,11 @@ export default function Home() {
         </ul>
       </Section>
 
+      <OverviewVideoBand
+        variant="compact"
+        labelledBy="home-overview-heading"
+      />
+
       {/* Validate, Build, Scale */}
       <Section labelledBy="method-heading">
         <SectionHeading
@@ -372,6 +387,8 @@ export default function Home() {
                 <div className="aspect-[16/10] overflow-hidden bg-paper">
                   <img
                     src={article.image}
+                    srcSet={article.imageSrcSet}
+                    sizes="(min-width: 768px) 33vw, 100vw"
                     alt=""
                     className="h-full w-full object-cover transition-transform duration-300 motion-safe:group-hover:scale-[1.02]"
                     loading="lazy"

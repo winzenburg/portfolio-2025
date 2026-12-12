@@ -55,14 +55,13 @@ export default function Privacy() {
               <p>
                 Other events the code sends: cta_click, nav_click,
                 article_card_click, case_study_click, external_link_click,
-                articles_category_filter, rate_sheet_download,
-                playbook_request_click. A contact submit records whether a
-                playbook was requested, the intent, and the rate sheet. It
-                does not send the message, name, email, or company. Newsletter
-                signup records that a signup happened, not the address. The
-                assessment records a start, and on completion the total, the
-                level, and the weakest dimension. Individual answers are not
-                sent.
+                articles_category_filter, playbook_request_click. A contact
+                submit records whether a playbook was requested and the intent.
+                It does not send the message, name, email, or company.
+                Newsletter signup records that a signup happened, not the
+                address. The assessment records a start, and on completion the
+                total, the level, and the weakest dimension. Individual answers
+                are not sent.
               </p>
               <p>
                 Person profiles are set to identified_only. This site does not
