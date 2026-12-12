@@ -160,7 +160,10 @@ const humanLayer = [
 const environments = [
   { name: "Comcast", detail: "Telecom · Fortune 50", href: "/case-study/comcast-design-system" },
   { name: "CVS Health / Aetna", detail: "Healthcare · Fortune 10 · 39M+ users", href: "/case-study/cvs-aetna" },
-  { name: "Pitney Bowes", detail: "Enterprise software · 300+ products" },
+  {
+    name: "Pitney Bowes",
+    detail: "Enterprise software · 300+ products · ~50% less development time",
+  },
   { name: "Kinlet", detail: "Recent · AI-native SaaS", href: "/case-study/kinlet" },
   { name: "Foundpath", detail: "Recent · Coaching tech", href: "/case-study/foundpath" },
   { name: "Winzinvest", detail: "Recent · Fintech / RIAs", href: "/case-study/winzinvest" },

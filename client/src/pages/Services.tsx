@@ -62,7 +62,8 @@ type WorkSample = {
   meta: string;
   body: string;
   result: string;
-  href: string;
+  /** Case study route when one exists. Omit for named enterprise proof without a page. */
+  href?: string;
 };
 
 type Industry = {
@@ -277,7 +278,6 @@ const SELECTED_WORK: WorkSample[] = [
     body: "Product experience work across a large enterprise software portfolio where shared decisions had to hold across many product lines.",
     result:
       "Development time cut by about 50% where shared foundations and clearer product decisions replaced repeated local reinvention.",
-    href: "/work#earlier-heading",
   },
   {
     name: "Kinlet",
@@ -642,12 +642,9 @@ export default function Services() {
           }
         />
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {SELECTED_WORK.map((item, index) => (
-            <Reveal key={item.name} delay={index * 60} className="h-full">
-              <Link
-                href={item.href}
-                className="group flex h-full flex-col rounded-sm border border-ink/10 bg-studio-card p-7 text-ink md:p-8"
-              >
+          {SELECTED_WORK.map((item, index) => {
+            const cardBody = (
+              <>
                 <p className="text-[13px] font-bold uppercase tracking-[0.14em] text-verm-text">
                   {item.meta}
                 </p>
@@ -658,16 +655,39 @@ export default function Services() {
                 <p className="mt-4 flex-1 text-sm leading-relaxed text-ink-muted">
                   {item.result}
                 </p>
-                <span className="mt-6 inline-flex items-center gap-2 border-t-2 border-ink/15 pt-5 text-sm font-bold text-cobalt">
-                  Read the case study
-                  <ArrowRight
-                    className="h-4 w-4 motion-safe:transition-transform motion-safe:group-hover:translate-x-1"
-                    aria-hidden="true"
-                  />
-                </span>
-              </Link>
-            </Reveal>
-          ))}
+                {item.href ? (
+                  <span className="mt-6 inline-flex items-center gap-2 border-t-2 border-ink/15 pt-5 text-sm font-bold text-cobalt">
+                    Read the case study
+                    <ArrowRight
+                      className="h-4 w-4 motion-safe:transition-transform motion-safe:group-hover:translate-x-1"
+                      aria-hidden="true"
+                    />
+                  </span>
+                ) : (
+                  <span className="mt-6 border-t-2 border-ink/15 pt-5 text-sm text-ink-muted">
+                    Enterprise proof · no separate case study page
+                  </span>
+                )}
+              </>
+            );
+
+            return (
+              <Reveal key={item.name} delay={index * 60} className="h-full">
+                {item.href ? (
+                  <Link
+                    href={item.href}
+                    className="group flex h-full flex-col rounded-sm border border-ink/10 bg-studio-card p-7 text-ink md:p-8"
+                  >
+                    {cardBody}
+                  </Link>
+                ) : (
+                  <article className="flex h-full flex-col rounded-sm border border-ink/10 bg-studio-card p-7 text-ink md:p-8">
+                    {cardBody}
+                  </article>
+                )}
+              </Reveal>
+            );
+          })}
         </div>
       </Section>
 
