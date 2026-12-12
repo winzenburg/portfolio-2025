@@ -301,7 +301,7 @@ const SELECTED_WORK: WorkSample[] = [
     body: "AI-powered discovery that turns unstructured conversation into a usable written synthesis for coaches and clients.",
     result:
       "Hands-on work with AI-native product patterns. Coaches start from a written brief instead of a blank intake.",
-    href: "/case-study/undercurrent",
+    href: "/case-study/foundpath",
   },
 ];
 
@@ -466,7 +466,12 @@ export default function Services() {
             {OFFER_PATHS.map((offer, index) => (
               <div
                 key={offer.name}
-                className="rounded-sm border border-ink/15 bg-studio-card p-8 text-ink md:p-10"
+                id={
+                  offer.name === "AI Validation"
+                    ? "offer-ai-validation"
+                    : "offer-fractional"
+                }
+                className="scroll-mt-24 rounded-sm border border-ink/15 bg-studio-card p-8 text-ink md:p-10"
               >
                 <p className="font-display text-sm tracking-[0.18em] text-verm-text">
                   0{index + 1}
@@ -569,10 +574,10 @@ export default function Services() {
             AI Validation ends with a v1 hi-fi prototype and a scope your engineers can start. Staying through Build and Scale is Fractional Product Strategist work, not part of the Validate fee. A validated direction nobody can build is still a failure mode, which is why the written scope names assumptions and cuts explicitly. I do not write production React or Angular in a validation engagement.
           </p>
           <Link
-            href="/methodology"
+            href="/how-it-works"
             className="group mt-5 inline-flex items-center gap-2 text-sm font-medium text-primary transition-colors hover:text-primary/80"
           >
-            Full methodology
+            How it works
             <ArrowRight
               className="h-4 w-4 motion-safe:transition-transform motion-safe:group-hover:translate-x-1"
               aria-hidden="true"

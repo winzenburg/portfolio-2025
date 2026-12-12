@@ -26,7 +26,7 @@ const DEFAULT_ROUTES = [
   "articles",
   "work",
   "consulting",
-  "methodology",
+  "how-it-works",
   "contact",
   "subscribe",
   "unsubscribe",

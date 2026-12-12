@@ -38,6 +38,32 @@
   status = 301
   force = true
 
+# Canonical How it works — collapse legacy /methodology URLs
+[[redirects]]
+  from = "/methodology"
+  to = "/how-it-works"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/methodology/"
+  to = "/how-it-works"
+  status = 301
+  force = true
+
+# Canonical Foundpath case study — collapse legacy /case-study/undercurrent URLs
+[[redirects]]
+  from = "/case-study/undercurrent"
+  to = "/case-study/foundpath"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/case-study/undercurrent/"
+  to = "/case-study/foundpath"
+  status = 301
+  force = true
+
 # Canonical host: no trailing slash (except home). Static shells cover real routes.
 # Unknown paths return a real 404 instead of soft-404 SPA 200s.
 [[redirects]]

@@ -8,6 +8,7 @@ import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
 import Work from "./pages/Work";
+import HowItWorks from "./pages/HowItWorks";
 import Methodology from "./pages/Methodology";
 import About from "./pages/About";
 import BrandHub from "./pages/BrandHub";
@@ -30,6 +31,7 @@ const CaseStudyComcast = lazy(() => import("./pages/CaseStudyComcast"));
 const CaseStudyBuildout = lazy(() => import("./pages/CaseStudyBuildout"));
 const CaseStudyCvs = lazy(() => import("./pages/CaseStudyCvs"));
 const CaseStudyKinlet = lazy(() => import("./pages/CaseStudyKinlet"));
+const CaseStudyFoundpath = lazy(() => import("./pages/CaseStudyFoundpath"));
 const CaseStudyUndercurrent = lazy(() => import("./pages/CaseStudyUndercurrent"));
 const CaseStudyWinzinvest = lazy(() => import("./pages/CaseStudyWinzinvest"));
 const CaseStudyCultivate = lazy(() => import("./pages/CaseStudyCultivate"));
@@ -193,6 +195,7 @@ function Router() {
       <Switch>
         <Route path="/" component={Home} />
         <Route path="/work" component={Work} />
+        <Route path="/how-it-works" component={HowItWorks} />
         <Route path="/methodology" component={Methodology} />
         <Route path="/about" component={About} />
         <Route path="/brand-hub" component={BrandHub} />
@@ -433,6 +436,9 @@ function Router() {
         </Route>
         <Route path="/case-study/kinlet">
           {() => <LazyRoute component={CaseStudyKinlet} />}
+        </Route>
+        <Route path="/case-study/foundpath">
+          {() => <LazyRoute component={CaseStudyFoundpath} />}
         </Route>
         <Route path="/case-study/undercurrent">
           {() => <LazyRoute component={CaseStudyUndercurrent} />}

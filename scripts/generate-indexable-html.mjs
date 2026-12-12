@@ -551,6 +551,50 @@ function generateIndexableHtml() {
 `;
   writeShellForPath("/brand-hub", brandHubRedirectHtml);
 
+  // Legacy Methodology URL → canonical /how-it-works
+  const methodologyRedirectHtml = `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moved to How it works | Ryan Winzenburg</title>
+    <link rel="canonical" href="${SITE_ORIGIN}/how-it-works" />
+    <meta name="robots" content="noindex, follow" />
+    <meta http-equiv="refresh" content="0; url=${SITE_ORIGIN}/how-it-works" />
+    <script>location.replace("/how-it-works");</script>
+  </head>
+  <body>
+    <p>
+      This page has moved to
+      <a href="/how-it-works">How it works</a>.
+    </p>
+  </body>
+</html>
+`;
+  writeShellForPath("/methodology", methodologyRedirectHtml);
+
+  // Legacy Undercurrent case study URL → canonical /case-study/foundpath
+  const undercurrentRedirectHtml = `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Moved to Foundpath | Ryan Winzenburg</title>
+    <link rel="canonical" href="${SITE_ORIGIN}/case-study/foundpath" />
+    <meta name="robots" content="noindex, follow" />
+    <meta http-equiv="refresh" content="0; url=${SITE_ORIGIN}/case-study/foundpath" />
+    <script>location.replace("/case-study/foundpath");</script>
+  </head>
+  <body>
+    <p>
+      This page has moved to
+      <a href="/case-study/foundpath">Foundpath</a>.
+    </p>
+  </body>
+</html>
+`;
+  writeShellForPath("/case-study/undercurrent", undercurrentRedirectHtml);
+
   let articleWritten = 0;
   let missingHelmet = 0;
 

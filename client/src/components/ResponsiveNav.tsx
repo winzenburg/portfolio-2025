@@ -22,7 +22,7 @@ interface NavItem {
  * Approved IA (locked):
  *   Work · Consulting · Writing · About · Contact
  *
- * Demoted to footer: Methodology, Gallery, Resources, Brand Hub.
+ * Demoted to footer: How it works, Gallery, Resources, Brand Hub.
  * Writing maps to /articles; Consulting maps to /consulting (Services page).
  */
 const NAV_ITEMS: NavItem[] = [

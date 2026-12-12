@@ -19,7 +19,7 @@
     <priority>0.95</priority>
   </url>
   <url>
-    <loc>https://winzenburg.com/methodology</loc>
+    <loc>https://winzenburg.com/how-it-works</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -89,7 +89,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://winzenburg.com/case-study/undercurrent</loc>
+    <loc>https://winzenburg.com/case-study/foundpath</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

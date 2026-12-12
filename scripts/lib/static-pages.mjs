@@ -53,8 +53,8 @@ export const STATIC_PAGES = [
     priority: "0.95",
   },
   {
-    path: "/methodology",
-    title: "Methodology | Validate, Build, Scale | Ryan Winzenburg",
+    path: "/how-it-works",
+    title: "How it works | Validate, Build, Scale | Ryan Winzenburg",
     description:
       "How AI Validation and Fractional Product Strategy run as one method: Validate, Build, Scale. People make the strategic calls. Production engineering stays with your team.",
     ogImage: "/images/methodology-hero.webp",
@@ -195,11 +195,11 @@ export const STATIC_PAGES = [
     priority: "0.7",
   },
   {
-    path: "/case-study/undercurrent",
-    title: "Foundpath | Ryan Winzenburg",
+    path: "/case-study/foundpath",
+    title: "Foundpath: Validating an AI-Assisted Interview | Ryan Winzenburg",
     description:
-      "An AI-powered voice interview platform that helps professionals navigate career transitions through proven frameworks and automated synthesis.",
-    ogImage: "/images/01_welcome.webp",
+      "Foundpath is a guided interview of about 45 minutes that ends in an AI-written report. Once the first version worked, I ran a free beta and chose coaches as the lead buyer from that evidence.",
+    ogImage: "/images/08_interview_ui.webp",
     ogType: "article",
     changefreq: "monthly",
     priority: "0.8",

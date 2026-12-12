@@ -162,7 +162,7 @@ const environments = [
   { name: "CVS Health / Aetna", detail: "Healthcare · Fortune 10 · 39M+ users", href: "/case-study/cvs-aetna" },
   { name: "Pitney Bowes", detail: "Enterprise software · 300+ products" },
   { name: "Kinlet", detail: "Recent · AI-native SaaS", href: "/case-study/kinlet" },
-  { name: "Foundpath", detail: "Recent · Coaching tech", href: "/case-study/undercurrent" },
+  { name: "Foundpath", detail: "Recent · Coaching tech", href: "/case-study/foundpath" },
   { name: "Winzinvest", detail: "Recent · Fintech / RIAs", href: "/case-study/winzinvest" },
 ];
 
