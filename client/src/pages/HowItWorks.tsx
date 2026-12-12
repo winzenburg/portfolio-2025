@@ -49,7 +49,7 @@ const STAGES: Stage[] = [
   {
     slug: "validate",
     name: "Validate",
-    offer: "AI Validation",
+    offer: "AI Product Validation",
     offerHref: "/consulting#offer-ai-validation",
     question: "Does this AI workflow or feature hold up with real users?",
     body: "I test the bet with research and synthesis, then leave you with a go, no-go, or pivot call and a v1 hi-fi prototype. Feasibility and production engineering stay with your team.",
@@ -86,7 +86,7 @@ export default function HowItWorks() {
     <SiteLayout currentPage="how-it-works">
       <PageSeo
         title="How it works | Validate, Build, Scale | Ryan Winzenburg"
-        description="How AI Validation and Fractional Product Strategy run as one method: Validate, Build, Scale. People make the strategic calls. Production engineering stays with your team."
+        description="How AI Product Validation and Fractional Product Strategy run as one method: Validate, Build, Scale. People make the strategic calls. Production engineering stays with your team."
         path="/how-it-works"
         ogImage="/images/methodology-hero.webp"
       />
@@ -143,7 +143,7 @@ export default function HowItWorks() {
             </p>
           </div>
           <p className="text-sm leading-relaxed text-muted-foreground lg:col-span-5 lg:text-right">
-            AI Validation ends with a v1 hi-fi prototype. Staying through Build
+            AI Product Validation ends with a v1 hi-fi prototype. Staying through Build
             and Scale is Fractional Product Strategist work, not part of the
             Validate fee.
           </p>

@@ -45,12 +45,12 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "How do we start?",
         answer:
-          "Book a 30-minute call on Calendly, or use the contact form if that is easier. Bring the problem, not a brief. Most teams start with AI Validation: a fixed engagement that tests whether an AI workflow or feature holds up with real users before engineering funds a quarter of build. If the need is ongoing senior product strategy, we talk about Fractional Product Strategist instead. If there is a fit, you get a scoped proposal with a fixed price and dates within three business days.",
+          "Book a 30-minute call on Calendly, or use the contact form if that is easier. Bring the problem, not a brief. Most teams start with AI Product Validation: a fixed engagement that tests whether an AI workflow or feature holds up with real users before engineering funds a quarter of build. If the need is ongoing senior product strategy, we talk about Fractional Product Strategist instead. If there is a fit, you get a scoped proposal with a fixed price and dates within three business days.",
       },
       {
-        question: "What is not included in AI Validation?",
+        question: "What is not included in AI Product Validation?",
         answer:
-          "Feasibility and production engineering stay with your engineers. AI Validation ends in a v1 hi-fi prototype, a go / no-go / pivot call, and a written scope. Building production React or Angular, standing up a design system, and ongoing embedded leadership are outside that fee. Fractional Product Strategist covers ongoing judgment after Validate if you want it.",
+          "Feasibility and production engineering stay with your engineers. AI Product Validation ends in a v1 hi-fi prototype, a go / no-go / pivot call, and a written scope. Building production React or Angular, standing up a design system, and ongoing embedded leadership are outside that fee. Fractional Product Strategist covers ongoing judgment after Validate if you want it.",
       },
       {
         question: "Do you work alone?",
@@ -87,12 +87,12 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "How quickly can you start?",
         answer:
-          "AI Validation can usually begin within two weeks. Fractional Product Strategist starts on the first billed month after the proposal is signed. If timing is tight, say so on the first call rather than at proposal.",
+          "AI Product Validation can usually begin within two weeks. Fractional Product Strategist starts on the first billed month after the proposal is signed. If timing is tight, say so on the first call rather than at proposal.",
       },
       {
         question: "How long do engagements take?",
         answer:
-          "AI Validation runs three to four weeks. Fractional Product Strategist is billed monthly in advance with 30 days' notice to end. There is no three-month minimum. Validate, Build, and Scale describe the path, not a single bundled timeline.",
+          "AI Product Validation runs three to four weeks. Fractional Product Strategist is billed monthly in advance with 30 days' notice to end. There is no three-month minimum. Validate, Build, and Scale describe the path, not a single bundled timeline.",
       },
       {
         question: "What happens if our side slips?",
@@ -147,7 +147,7 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "How does pricing work?",
         answer:
-          "Fixed fee for AI Validation, monthly for Fractional Product Strategist, hourly only for approved changes in scope. The number in the proposal is the number on the invoice, and it does not vary with how long the work takes me. AI Validation starts at $16,000. Fractional Product Strategist starts at $13,000 per month.",
+          "Fixed fee for AI Product Validation, monthly for Fractional Product Strategist, hourly only for approved changes in scope. The number in the proposal is the number on the invoice, and it does not vary with how long the work takes me. AI Product Validation starts at $16,000. Fractional Product Strategist starts at $13,000 per month.",
       },
       {
         question: "Do you work hourly?",
@@ -162,7 +162,7 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "What are the payment terms?",
         answer:
-          "AI Validation: 50% on signature, 50% on delivery, Net 15. Fractional Product Strategist: billed monthly in advance, with 30 days' notice to end. Scope changes go through a written change order, priced and approved before any work begins. Participant incentives, recruiting, and research tooling are billed at cost with no markup, estimated in the proposal, and anything above $500 is pre-approved in writing.",
+          "AI Product Validation: 50% on signature, 50% on delivery, Net 15. Fractional Product Strategist: billed monthly in advance, with 30 days' notice to end. Scope changes go through a written change order, priced and approved before any work begins. Participant incentives, recruiting, and research tooling are billed at cost with no markup, estimated in the proposal, and anything above $500 is pre-approved in writing.",
       },
     ],
   },
@@ -189,16 +189,16 @@ export const WORKING_TOGETHER = [
   },
   {
     title: "Fixed fee, in writing",
-    body: "AI Validation: 50% on signature, 50% on delivery, Net 15. Fractional: monthly in advance, 30 days' notice. Scope changes get a written change order before any extra work starts.",
+    body: "AI Product Validation: 50% on signature, 50% on delivery, Net 15. Fractional: monthly in advance, 30 days' notice. Scope changes get a written change order before any extra work starts.",
   },
 ] as const;
 
-/** Service + Offer for AI Validation. Public floor is starting at $16,000. */
+/** Service + Offer for AI Product Validation. Public floor is starting at $16,000. */
 export function sprintServiceJsonLd(): Record<string, unknown> {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: "AI Validation",
+    name: "AI Product Validation",
     serviceType: "AI product validation consulting",
     url: "https://winzenburg.com/consulting",
     provider: { "@id": "https://winzenburg.com/#organization" },
@@ -206,7 +206,7 @@ export function sprintServiceJsonLd(): Record<string, unknown> {
       "Fixed-fee engagement for enterprise B2B product leaders about to fund an unproven AI workflow or feature. Typically 3 to 4 weeks, starting at $16,000. Ends in a v1 hi-fi prototype, a go, no-go, or pivot recommendation, and a written scope. Feasibility and production engineering stay with the client's engineers.",
     offers: {
       "@type": "Offer",
-      name: "AI Validation",
+      name: "AI Product Validation",
       priceSpecification: {
         "@type": "PriceSpecification",
         minPrice: 16000,

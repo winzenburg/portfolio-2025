@@ -267,7 +267,7 @@ export default function CaseStudyFoundpath() {
             Have an AI product bet to test?
           </h2>
           <p className="mb-6 leading-relaxed text-muted-foreground">
-            AI Validation tests whether an AI workflow or feature holds up with
+            AI Product Validation tests whether an AI workflow or feature holds up with
             real users before your engineers spend a quarter building it. It
             runs 3 to 4 weeks, starts at $16K, and ends with a go, no-go, or
             pivot call and a v1 hi-fi prototype.
@@ -286,7 +286,7 @@ export default function CaseStudyFoundpath() {
               href="/consulting#offer-ai-validation"
               className="inline-flex items-center justify-center gap-2 rounded-lg border border-border bg-muted px-6 py-3 font-semibold text-foreground transition-colors hover:bg-white/15"
             >
-              See AI Validation
+              See AI Product Validation
             </Link>
           </div>
         </section>
