@@ -306,7 +306,7 @@ export default function Home() {
           id="capabilities-heading"
           eyebrow="What I bring"
           title="Three capabilities, rarely one at a time"
-          lede="Enterprise B2B product work runs on strategy, validation, and execution. Design shows up as an output of that work, not as the starting point."
+          lede="Enterprise B2B product work runs on strategy, validation, and execution."
           trailing={
             <Link
               href="/consulting"
