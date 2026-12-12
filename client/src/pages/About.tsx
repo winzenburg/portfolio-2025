@@ -150,7 +150,7 @@ const capabilities = [
     index: "03",
     name: "AI-enabled Execution",
     summary:
-      "Using AI where the work is already well defined, without making delivery fragile. Design is an output of the strategy work.",
+      "Using AI where the work is already well defined, without making delivery fragile.",
     points: [
       "Workflow architecture that fits team rhythms",
       "MCP integrations and agent coordination",
@@ -248,12 +248,7 @@ export default function About() {
           focus: "46% 32%",
           alt: "People gather on and inside a large gear, some climbing stairs along its edge, with trees around them.",
         }}
-        title={
-          <>
-            Twenty-five years of enterprise B2B product strategy, with design as
-            an output of the work.
-          </>
-        }
+        title={<>Twenty-five years of enterprise B2B product strategy.</>}
         lede={
           <>
             Healthcare, financial services, telecom, and technology, mostly

@@ -84,7 +84,7 @@ const capabilities = [
     index: "03",
     name: "AI-enabled Execution",
     summary:
-      "Using AI where the work is already well defined, without making delivery fragile. Design is an output of the strategy work.",
+      "Using AI where the work is already well defined, without making delivery fragile.",
     points: [
       {
         title: "Workflow architecture",
@@ -114,7 +114,7 @@ const engagementPaths = [
     index: "02",
     label: "Build and Scale",
     name: "Fractional Product Strategist",
-    body: "For when you need senior product strategy every week. Roadmap calls, research planning, experience direction as an output of strategy, and stakeholder alignment inside the cadence your team already runs. Most fractional work starts after Validate, once we both know the fit is right.",
+    body: "For when you need senior product strategy every week. Roadmap calls, research planning, experience direction, and stakeholder alignment inside the cadence your team already runs. Most fractional work starts after Validate, once we both know the fit is right.",
     meta: "From $13K/month · billed monthly in advance · 30 days' notice",
   },
 ];

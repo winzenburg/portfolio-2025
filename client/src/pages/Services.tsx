@@ -117,7 +117,7 @@ const OFFER_PATHS: OfferPath[] = [
   {
     label: "Build and Scale",
     name: "Fractional Product Strategist",
-    body: "For when the need is ongoing. Senior product strategy inside your cadence: roadmap input, research planning, experience direction as an output of strategy, and stakeholder alignment. Validate first lets both of us check the fit before a monthly commitment.",
+    body: "For when the need is ongoing. Senior product strategy inside your cadence: roadmap input, research planning, experience direction, and stakeholder alignment. Validate first lets both of us check the fit before a monthly commitment.",
     includes:
       "Named weekly cadence, decision rights clarity, and continuity across the product org. Billed monthly in advance with 30 days' notice. No three-month minimum.",
     meta: "From $13K/month · billed monthly in advance · 30 days' notice",
@@ -243,7 +243,7 @@ const PATH_STAGES: PathStage[] = [
 const CAPABILITIES: Capability[] = [
   {
     name: "Product strategy",
-    body: "Twenty-five years deciding what to build when the system is complicated and the stakeholders disagree. Most of it inside Fortune 50 product organizations, where being wrong is expensive and slow to undo. Design is an output of that work.",
+    body: "Twenty-five years deciding what to build when the system is complicated and the stakeholders disagree. Most of it inside Fortune 50 product organizations, where being wrong is expensive and slow to undo.",
   },
   {
     name: "AI Product Validation",

@@ -407,7 +407,7 @@ export const RECOMMENDATIONS: Record<DimensionId, EngagementRecommendation> = {
     includes: [
       "Roadmap input from a product and customer perspective",
       "Research planning and prioritization across the team",
-      "Design direction as an output of the strategy work",
+      "Design direction",
       "Coaching and growth planning for your product and design leads",
       "Hiring support: role definition, portfolio review, interview design",
       "Stakeholder alignment and executive representation for product decisions",
@@ -435,7 +435,7 @@ export const RECOMMENDATIONS: Record<DimensionId, EngagementRecommendation> = {
       "Pattern and system decisions made once, then reused",
       "Roadmap and research prioritization across product teams",
       "Governance that makes exceptions visible instead of silent",
-      "Design and experience direction as outputs of the strategy work",
+      "Design and experience direction",
       "An adoption plan for any shared foundations your teams need",
     ],
   },
