@@ -176,17 +176,6 @@ export const STATIC_PAGES = [
     priority: "0.7",
   },
   {
-    path: "/case-study/buildout",
-    title: "Commercial real estate product design case study | Ryan Winzenburg",
-    description:
-      "Historical case study page retained for existing links. Not featured in current consulting proof.",
-    ogImage: "/project-buildout-hero.webp",
-    ogType: "article",
-    changefreq: "yearly",
-    priority: "0.3",
-    noIndex: true,
-  },
-  {
     path: "/case-study/cvs-aetna",
     title: "CVS / Aetna Case Study | Ryan Winzenburg",
     description:
@@ -368,6 +357,10 @@ export const STATIC_PAGES = [
 export function staticPageAbsoluteUrl(page) {
   if (page.path === "/") {
     return `${SITE_ORIGIN}/`;
+  }
+  // /services is an alias; keep the consulting URL as the sole canonical.
+  if (page.path === "/services" || page.path === "/services/") {
+    return `${SITE_ORIGIN}/consulting/`;
   }
   const path = page.path.endsWith("/") ? page.path : `${page.path}/`;
   return `${SITE_ORIGIN}${path}`;

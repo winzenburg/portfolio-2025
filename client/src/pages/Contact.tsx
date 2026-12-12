@@ -188,9 +188,9 @@ export default function Contact() {
     }
   };
 
-  const seoTitle = "Contact | Talk Through Your Product Bet | Ryan Winzenburg";
+  const seoTitle = "Contact | What Product Decision Are You Weighing? | Ryan Winzenburg";
   const seoDescription =
-    "Write to Ryan Winzenburg about a product bet you are about to fund. Reply within a day. Fixed-fee proposal within three business days if there is a fit.";
+    "Write to Ryan Winzenburg about a product decision you are weighing. Reply within a day. Fixed-fee proposal within three business days if there is a fit.";
 
   return (
     <SiteLayout currentPage="contact">
@@ -207,21 +207,9 @@ export default function Contact() {
         title={copy.title}
         lede={copy.description}
         actions={
-          <>
-            <Button size="lg" asChild>
-              <a
-                href={CALENDLY_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => trackCalendlyClick("Talk through your product bet")}
-              >
-                Talk through your product bet
-              </a>
-            </Button>
-            <Button size="lg" variant="outline" asChild>
-              <a href="#contact-form">Write to me</a>
-            </Button>
-          </>
+          <Button size="lg" variant="outline" asChild>
+            <a href="#contact-form">Write to me</a>
+          </Button>
         }
         meta={<FactRow layout="contact" facts={heroFactsFor(intent)} />}
       />
@@ -235,17 +223,21 @@ export default function Contact() {
                 Prefer a call
               </p>
               <p className="mt-2 leading-relaxed text-ink-muted">
-                Book a 30-minute conversation. No deck. Bring the product bet you
-                are about to fund.
+                Book a 30-minute conversation. No deck. Bring the product
+                decision you are weighing.
               </p>
               <Button size="lg" className="mt-5" asChild>
                 <a
                   href={CALENDLY_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  onClick={() => trackCalendlyClick("Talk through your product bet")}
+                  onClick={() =>
+                    trackCalendlyClick("Book a strategy call", {
+                      placement: "contact-form",
+                    })
+                  }
                 >
-                  Talk through your product bet
+                  Book a strategy call
                 </a>
               </Button>
             </div>

@@ -73,13 +73,13 @@ export type ContactPathCopy = {
 export function contactPathCopy(intent: ContactIntent | null): ContactPathCopy {
   if (intent === "consulting") {
     return {
-      title: "A 30-minute call about the bet you're funding",
+      title: "What product decision are you weighing?",
       description:
-        "If you're about to put budget behind a product direction, write me what it is and which part is still a guess. I reply within a day. If there's a fit, you get a fixed-fee proposal within three business days.",
-      formHeading: "About the bet",
-      messageLabel: "What are you about to fund, and what is still unproven?",
+        "Write me the options on the table and what is still unproven. I reply within a day. If there is a fit, you get a fixed-fee proposal within three business days.",
+      formHeading: "About the decision",
+      messageLabel: "What decision are you weighing, and what is still unproven?",
       messagePlaceholder:
-        "The product direction, the budget you are about to commit, and the part that is still a guess.",
+        "The product direction, the investment you are about to commit, and the part that is still a guess.",
       submitLabel: "Send message",
       expectItems: [
         "I reply within a day",

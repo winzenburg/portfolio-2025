@@ -64,6 +64,44 @@
   status = 301
   force = true
 
+# Retired rate sheet PDFs → consulting
+[[redirects]]
+  from = "/winzenburg_rate_sheet.pdf"
+  to = "/consulting"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/Winzenburg_Rate_Sheet.pdf"
+  to = "/consulting"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/winzenburg-rate-sheet.pdf"
+  to = "/consulting"
+  status = 301
+  force = true
+
+# Retired BuildOut case study → work
+[[redirects]]
+  from = "/case-study/buildout"
+  to = "/work"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/case-study/buildout/"
+  to = "/work"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/case-study/buildout/*"
+  to = "/work"
+  status = 301
+  force = true
+
 # Canonical URLs use trailing slashes on non-root routes (home stays /).
 # Static shells cover real routes. Unknown paths return a real 404 instead of soft-404 SPA 200s.
 [[redirects]]
@@ -81,6 +119,11 @@
 
 [[headers]]
   for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/videos/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 

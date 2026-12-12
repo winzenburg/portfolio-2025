@@ -86,9 +86,15 @@ interface PageHeroProps {
   eyebrow?: string;
   /** Secondary label shown after the eyebrow, at lower emphasis. */
   eyebrowNote?: string;
+  /** Draw the short rule before the eyebrow. Defaults to true. */
+  showEyebrowRule?: boolean;
   title: ReactNode;
   titleId?: string;
+  /** Extra classes for the H1 (home editorial scale, for example). */
+  titleClassName?: string;
   lede?: ReactNode;
+  /** Extra classes for the lede paragraph. */
+  ledeClassName?: string;
   /** Fact row or pill row rendered under the hero grid. */
   meta?: ReactNode;
   actions?: ReactNode;
@@ -162,9 +168,12 @@ function FramedArt({
 export default function PageHero({
   eyebrow,
   eyebrowNote,
+  showEyebrowRule = true,
   title,
   titleId,
+  titleClassName,
   lede,
+  ledeClassName,
   meta,
   actions,
   footnote,
@@ -208,10 +217,12 @@ export default function PageHero({
         {/* Copy first in the DOM so mobile reads headline → lede → CTA → art.
             Grid placement keeps copy left and art right from lg up. */}
         <div className="relative z-10 bg-navy lg:col-start-1 lg:row-start-1 lg:min-h-[36rem] lg:w-full">
-          <div className="px-4 py-12 sm:px-8 lg:px-12 lg:py-20 xl:pl-16">
+          <div className="px-4 py-12 sm:px-8 lg:px-12 lg:py-16 xl:pl-16">
             {eyebrow ? (
               <div className="mb-5 flex flex-wrap items-center gap-3">
-                <span aria-hidden="true" className="h-px w-6 bg-band" />
+                {showEyebrowRule ? (
+                  <span aria-hidden="true" className="h-px w-6 bg-band" />
+                ) : null}
                 <span className="text-[13px] font-bold uppercase tracking-[0.14em] text-band">
                   {eyebrow}
                 </span>
@@ -225,13 +236,21 @@ export default function PageHero({
 
             <h1
               id={titleId}
-              className="text-pretty text-4xl font-medium leading-[1.05] tracking-[-0.03em] text-band sm:text-5xl lg:text-[3.5rem]"
+              className={cn(
+                "text-pretty text-4xl font-medium leading-[1.05] tracking-[-0.03em] text-band sm:text-5xl lg:text-[3.5rem]",
+                titleClassName,
+              )}
             >
               {title}
             </h1>
 
             {lede ? (
-              <p className="mt-6 max-w-xl text-lg leading-relaxed text-band-muted md:text-xl">
+              <p
+                className={cn(
+                  "mt-6 max-w-xl text-lg leading-relaxed text-band-muted md:text-xl",
+                  ledeClassName,
+                )}
+              >
                 {lede}
               </p>
             ) : null}
@@ -309,13 +328,15 @@ export default function PageHero({
                   isCentered ? "justify-center" : "",
                 )}
               >
-                <span
-                  aria-hidden="true"
-                  className={cn(
-                    "h-px w-6",
-                    onBand ? "bg-band" : "bg-verm-text",
-                  )}
-                />
+                {showEyebrowRule ? (
+                  <span
+                    aria-hidden="true"
+                    className={cn(
+                      "h-px w-6",
+                      onBand ? "bg-band" : "bg-verm-text",
+                    )}
+                  />
+                ) : null}
                 <span
                   className={cn(
                     "text-[13px] font-bold uppercase tracking-[0.14em]",
@@ -342,6 +363,7 @@ export default function PageHero({
               className={cn(
                 "text-pretty text-4xl font-medium leading-[1.05] tracking-[-0.03em] sm:text-5xl lg:text-[3.5rem]",
                 onBand ? "text-band" : "text-ink",
+                titleClassName,
               )}
             >
               {title}
@@ -353,6 +375,7 @@ export default function PageHero({
                   "mt-6 max-w-xl text-lg leading-relaxed md:text-xl",
                   onBand ? "text-band-muted" : "text-ink-muted",
                   isCentered ? "mx-auto" : "",
+                  ledeClassName,
                 )}
               >
                 {lede}
