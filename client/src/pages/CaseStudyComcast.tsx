@@ -2,14 +2,16 @@ import React from 'react';
 import { Link } from 'wouter';
 import HeroImage from "@/components/HeroImage";
 import PageSeo from "@/components/PageSeo";
+import { CALENDLY_URL, trackCalendlyClick } from "@/lib/calendly";
+
+const BASE = import.meta.env.BASE_URL;
+const IMG = (name: string) => `${BASE}images/${name}`;
 
 const CASE_STUDY_PATH = "/case-study/comcast-design-system";
 const CASE_STUDY_TITLE = "Comcast Design System Case Study | Ryan Winzenburg";
 const CASE_STUDY_DESCRIPTION =
-  "Enterprise design system work at Comcast: components, foundations, and governance for multi-product delivery.";
+  "Enterprise design system work at Comcast Business: 62 components in React, TypeScript, and Storybook, with AI-ready design tokens via npm.";
 const CASE_STUDY_OG_IMAGE = "/project-comcast-design-system-hero.webp";
-const ILLUSTRATIVE_CAPTION =
-  "Illustrative recreation; no Comcast screens, tokens or data shown.";
 
 const caseStudyJsonLd: Record<string, unknown>[] = [
   {
@@ -36,6 +38,21 @@ const caseStudyJsonLd: Record<string, unknown>[] = [
   },
 ];
 
+interface ScreenshotProps {
+  src: string;
+  alt: string;
+  caption: string;
+}
+
+function Screenshot({ src, alt, caption }: ScreenshotProps) {
+  return (
+    <div className="mb-10 overflow-hidden rounded-lg border border-green-500/30">
+      <img loading="lazy" src={src} alt={alt} className="w-full" />
+      <div className="bg-muted px-5 py-3 text-sm text-muted-foreground">{caption}</div>
+    </div>
+  );
+}
+
 const CaseStudyComcast: React.FC = () => {
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -58,40 +75,40 @@ const CaseStudyComcast: React.FC = () => {
       </div>
 
       {/* Hero Section */}
-      <section className="studio-case-hero relative h-[60vh] flex items-center justify-center overflow-hidden">
+      <section className="studio-case-hero relative min-h-[60vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <HeroImage
             src="/project-comcast-design-system.webp"
-            alt="Illustrative recreation of an enterprise design system cover; no Comcast screens, tokens or data shown."
+            alt="Comcast Business Storybook screen for Enterprise User Management, showing a searchable users table with roles and status filters"
             sizes="100vw"
-            className="h-full w-full object-cover opacity-40"
+            className="h-full w-full object-cover object-top opacity-35"
           />
-                  <div className="absolute inset-0 bg-gradient-to-b from-background/40 via-background/60 to-background" />
+          <div className="absolute inset-0 bg-gradient-to-b from-background/40 via-background/60 to-background" />
         </div>
-        <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
+        <div className="relative z-10 max-w-4xl mx-auto px-6 text-center pt-20">
           <div className="inline-block px-4 py-2 bg-green-500/20 border border-green-500/30 rounded-full mb-6">
             <span className="text-green-700 text-sm font-medium">Supporting Project · 2024</span>
           </div>
           <h1 className="font-['Playfair_Display'] text-5xl md:text-6xl font-bold mb-6">
             Comcast Business Design System
           </h1>
-          <p className="text-xl text-muted-foreground mb-8">
-            At Comcast Business I used AI tools to help build out the design system, designed Voice components, and was part of the review team for other products. I also rapidly prototyped the AI virtual assistant for Comcast Business.
+          <p className="text-xl text-muted-foreground mb-8 max-w-3xl mx-auto">
+            62 components in React, TypeScript, and Storybook. I designed some Voice components and reviewed the rest. Design tokens ship AI-ready via npm. I also rapidly prototyped the AI virtual assistant for Comcast Business.
           </p>
           
           {/* Key Metrics */}
           <div className="grid grid-cols-3 gap-6 max-w-3xl mx-auto">
             <div className="bg-muted backdrop-blur-sm border border-border rounded-lg p-6">
-              <div className="text-3xl font-bold text-green-700 mb-2">4 weeks</div>
-              <div className="text-sm text-foreground/70">vs. 12+ months</div>
-            </div>
-            <div className="bg-muted backdrop-blur-sm border border-border rounded-lg p-6">
               <div className="text-3xl font-bold text-green-700 mb-2">62</div>
-              <div className="text-sm text-foreground/70">Components</div>
+              <div className="text-sm text-foreground/70">Components in Storybook</div>
             </div>
             <div className="bg-muted backdrop-blur-sm border border-border rounded-lg p-6">
-              <div className="text-3xl font-bold text-green-700 mb-2">171K+</div>
-              <div className="text-sm text-foreground/70">Lines of Code</div>
+              <div className="text-3xl font-bold text-green-700 mb-2">Voice</div>
+              <div className="text-sm text-foreground/70">Components designed</div>
+            </div>
+            <div className="bg-muted backdrop-blur-sm border border-border rounded-lg p-6">
+              <div className="text-3xl font-bold text-green-700 mb-2">npm</div>
+              <div className="text-sm text-foreground/70">AI-ready tokens</div>
             </div>
           </div>
         </div>
@@ -99,6 +116,12 @@ const CaseStudyComcast: React.FC = () => {
 
       {/* Main Content */}
       <div className="max-w-4xl mx-auto px-6 py-16">
+
+        <Screenshot
+          src={IMG('comcast-user-management.webp')}
+          alt="Storybook Enterprise User Management table with search, role filters, and user status columns"
+          caption="Enterprise User Management pattern in Storybook: searchable table, role filters, and status."
+        />
         
         {/* The Challenge */}
         <section className="mb-16">
@@ -116,26 +139,20 @@ const CaseStudyComcast: React.FC = () => {
           </div>
         </section>
 
-        {/* How I built it in four weeks */}
+        {/* Contribution */}
         <section className="mb-16">
-          <h2 className="font-['Playfair_Display'] text-4xl font-bold mb-6">How I built it in four weeks</h2>
+          <h2 className="font-['Playfair_Display'] text-4xl font-bold mb-6">How I contributed</h2>
           <div className="prose prose-lg max-w-none mb-8">
             <p className="text-muted-foreground leading-relaxed">
-              At Comcast Business I used AI tools to help build out the design system. I designed some Voice components and was part of the review team for other products. I also rapidly prototyped the AI virtual assistant for Comcast Business. I did not own the design system; I contributed and reviewed inside the existing organization.
+              At Comcast Business I used AI tools to help build out the design system. The library landed at 62 components in React, TypeScript, and Storybook. I designed some Voice components and reviewed the rest. AI-ready design tokens ship via npm so product teams and tooling can consume the same source. I also rapidly prototyped the AI virtual assistant for Comcast Business. I contributed and reviewed inside the existing organization.
             </p>
           </div>
 
-          {/* Token architecture recreation */}
-          <div className="mb-8 rounded-lg overflow-hidden border border-green-500/30">
-            <img loading="lazy" 
-              src={`${import.meta.env.BASE_URL}comcast-ds-colors.webp`}
-              alt="Illustrative recreation of design-token architecture across primitive, semantic, and component tiers; no Comcast screens, tokens or data shown."
-              className="w-full"
-            />
-            <div className="bg-muted p-4 text-sm text-muted-foreground">
-              Token architecture across primitive, semantic, and component tiers. {ILLUSTRATIVE_CAPTION}
-            </div>
-          </div>
+          <Screenshot
+            src={IMG('comcast-color-system.webp')}
+            alt="Storybook Color System page showing Primary, Neutral, Success, Warning, Error, and Info token scales from 50 to 900 with hex values"
+            caption="Color System tokens in Storybook: Primary, Neutral, Success, Warning, Error, and Info scales (50-900)."
+          />
 
           <div className="space-y-6">
             {/* Week 1 */}
@@ -150,7 +167,7 @@ const CaseStudyComcast: React.FC = () => {
                     Established comprehensive token system including colors, typography, spacing, shadows, and borders. Collaborated with design team to understand brand guidelines and usage patterns. Built token infrastructure with Tailwind CSS configuration, ensuring 100% token compliance from the start.
                   </p>
                   <div className="text-sm text-muted-foreground">
-                    <strong>Key Decision:</strong> Use Tailwind CSS for designer-friendly class names and rapid prototyping
+                    <strong>Key Decision:</strong> Ship tokens via npm so AI tooling and product apps share one source
                   </div>
                 </div>
               </div>
@@ -174,17 +191,17 @@ const CaseStudyComcast: React.FC = () => {
               </div>
             </div>
 
-            {/* Contribution / governance recreation */}
-            <div className="mb-6 rounded-lg overflow-hidden border border-green-500/30">
-              <img loading="lazy" 
-                src={`${import.meta.env.BASE_URL}comcast-ds-icons.webp`}
-                alt="Illustrative recreation of a design-system contribution flow from propose to release; no Comcast screens, tokens or data shown."
-                className="w-full"
-              />
-              <div className="bg-muted p-4 text-sm text-muted-foreground">
-                Contribution model: propose, review, build, release. {ILLUSTRATIVE_CAPTION}
-              </div>
-            </div>
+            <Screenshot
+              src={IMG('comcast-executive-dashboard.webp')}
+              alt="Storybook Executive Dashboard with four analytics charts for performance, trends, distribution, and comparison metrics"
+              caption="Executive Dashboard composition in Storybook: four-chart analytics layout built from system components."
+            />
+
+            <Screenshot
+              src={IMG('comcast-user-registration-wizard.webp')}
+              alt="Storybook User Registration wizard with progress bar, four-step horizontal stepper, validation helper text, autosave indicator, and Back, Save and Exit, and Continue actions"
+              caption="User Registration wizard in Storybook: progress bar, 4-step stepper, validation helper text, autosave, and Back / Save & Exit / Continue."
+            />
 
             {/* Week 3 */}
             <div className="bg-muted border border-green-500/30 rounded-lg p-6">
@@ -213,7 +230,7 @@ const CaseStudyComcast: React.FC = () => {
                 <div className="flex-1">
                   <h3 className="text-xl font-bold mb-2 text-green-700">Week 4: Documentation & Deployment</h3>
                   <p className="text-muted-foreground mb-3">
-                    Created comprehensive documentation for all 62 components. Generated usage examples, accessibility guidelines, and best practices. Set up automated deployment pipeline and conducted training sessions with design team to ensure successful adoption.
+                    Created comprehensive documentation for all 62 components in Storybook. Generated usage examples, accessibility guidelines, and best practices. Set up automated deployment pipeline and conducted training sessions with design team to ensure successful adoption.
                   </p>
                   <div className="text-sm text-muted-foreground">
                     <strong>Outcome:</strong> Production-ready system deployed and actively used by design team
@@ -234,7 +251,7 @@ const CaseStudyComcast: React.FC = () => {
               <ul className="space-y-2 text-muted-foreground">
                 <li className="flex items-start gap-2">
                   <span className="text-green-700 mt-1">•</span>
-                  <span>62 total components built in code</span>
+                  <span>62 components in React, TypeScript, and Storybook</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-700 mt-1">•</span>
@@ -246,7 +263,7 @@ const CaseStudyComcast: React.FC = () => {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-700 mt-1">•</span>
-                  <span>171,000+ lines of code</span>
+                  <span>Voice components designed; remaining patterns reviewed</span>
                 </li>
               </ul>
             </div>
@@ -278,6 +295,10 @@ const CaseStudyComcast: React.FC = () => {
               <ul className="space-y-2 text-muted-foreground">
                 <li className="flex items-start gap-2">
                   <span className="text-green-700 mt-1">•</span>
+                  <span>AI-ready design tokens via npm</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
                   <span>100% token compliance</span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -287,10 +308,6 @@ const CaseStudyComcast: React.FC = () => {
                 <li className="flex items-start gap-2">
                   <span className="text-green-700 mt-1">•</span>
                   <span>Designer-friendly class names</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <span className="text-green-700 mt-1">•</span>
-                  <span>Comprehensive token documentation</span>
                 </li>
               </ul>
             </div>
@@ -322,7 +339,7 @@ const CaseStudyComcast: React.FC = () => {
           <div className="bg-gradient-to-r from-green-500/10 to-teal-500/10 border border-green-500/30 rounded-lg p-6">
             <h3 className="text-lg font-bold mb-4">Technology Stack</h3>
             <div className="flex flex-wrap gap-3">
-              {['React 18', 'TypeScript', 'Tailwind CSS', 'Vite', 'PostCSS'].map(tech => (
+              {['React 18', 'TypeScript', 'Storybook', 'Tailwind CSS', 'Vite', 'npm tokens'].map(tech => (
                 <span key={tech} className="px-4 py-2 bg-muted rounded-full text-sm text-muted-foreground">
                   {tech}
                 </span>
@@ -413,9 +430,15 @@ const CaseStudyComcast: React.FC = () => {
           <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">
             Before you commit a year of budget to it, I can help you decide what it has to prove first and what a first version should include.
           </p>
-          <Link href="/contact?intent=consulting" className="inline-block px-8 py-3 bg-green-500 hover:bg-green-400 text-foreground font-semibold rounded-lg transition-colors">
+          <a
+            href={CALENDLY_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => trackCalendlyClick("Talk through your product bet")}
+            className="inline-block px-8 py-3 bg-green-500 hover:bg-green-400 text-foreground font-semibold rounded-lg transition-colors"
+          >
               Talk through your product bet
-          </Link>
+          </a>
         </section>
       </div>
     </div>
