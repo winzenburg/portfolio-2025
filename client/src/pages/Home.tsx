@@ -23,8 +23,7 @@ const formHref = contactHref({ intent: "consulting" });
 const CREDENTIALS = [
   "Enterprise experience",
   "Comcast",
-  "CVS Health",
-  "Aetna",
+  "CVS Health / Aetna",
   "Pitney Bowes",
 ] as const;
 
@@ -282,10 +281,10 @@ export default function Home() {
         <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,260px)_minmax(0,1fr)] lg:gap-14">
           <img
             src="/images/ryan-winzenburg-headshot.webp"
-            alt="Portrait of Ryan Winzenburg"
-            width={368}
-            height={460}
-            className="mx-auto w-full max-w-[260px] rounded-sm object-cover"
+            alt="Ryan Winzenburg"
+            width={997}
+            height={1246}
+            className="mx-auto aspect-[4/5] w-full max-w-[260px] rounded-sm object-cover object-top"
             loading="lazy"
             decoding="async"
           />

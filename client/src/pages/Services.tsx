@@ -263,19 +263,19 @@ export default function Services() {
                     ? undefined
                     : offer.anchor
                 }
-                className="scroll-mt-24 rounded-sm border border-ink/15 bg-studio-card p-8 text-ink md:p-10"
+                className="relative scroll-mt-24 rounded-sm border border-ink/15 bg-studio-card p-8 text-ink md:p-10"
               >
                 {offer.anchor === "fractional-product-strategist" ? (
                   <>
                     <div
                       id="offer-fractional"
-                      className="sr-only"
+                      className="pointer-events-none absolute left-0 top-0 h-0 w-full scroll-mt-24"
                       aria-hidden="true"
                     />
                     {/* Preserve old /consulting#design-systems links */}
                     <div
                       id="design-systems"
-                      className="sr-only"
+                      className="pointer-events-none absolute left-0 top-0 h-0 w-full scroll-mt-24"
                       aria-hidden="true"
                     />
                   </>
@@ -299,7 +299,7 @@ export default function Services() {
                 <p className="mt-6 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
                   {offer.meta}
                 </p>
-                <div className="mt-6">
+                <div className="mt-6 flex flex-col items-start gap-3">
                   <Button size="lg" asChild>
                     <a
                       href={CALENDLY_URL}
@@ -315,6 +315,12 @@ export default function Services() {
                       {offer.cta}
                     </a>
                   </Button>
+                  <Link
+                    href={formHref}
+                    className="text-sm text-ink-muted underline decoration-ink/25 underline-offset-4 transition-colors hover:text-ink hover:decoration-ink/50"
+                  >
+                    Or send a note
+                  </Link>
                 </div>
               </div>
             ))}

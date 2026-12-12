@@ -223,8 +223,7 @@ const careerTimeline = [
 ];
 
 const HEADSHOT_SRC = "/images/ryan-winzenburg-headshot.webp";
-const HEADSHOT_ALT =
-  "Portrait of Ryan Winzenburg in a denim shirt, smiling, outdoors";
+const HEADSHOT_ALT = "Ryan Winzenburg";
 
 export default function About() {
   return (
@@ -337,8 +336,8 @@ export default function About() {
               <img
                 src={HEADSHOT_SRC}
                 alt={HEADSHOT_ALT}
-                width={368}
-                height={460}
+                width={997}
+                height={1246}
                 className="aspect-[4/5] w-full object-cover object-top"
                 loading="lazy"
                 decoding="async"
