@@ -339,11 +339,169 @@ const CaseStudyComcast: React.FC = () => {
           <div className="bg-gradient-to-r from-green-500/10 to-teal-500/10 border border-green-500/30 rounded-lg p-6">
             <h3 className="text-lg font-bold mb-4">Technology Stack</h3>
             <div className="flex flex-wrap gap-3">
-              {['React 18', 'TypeScript', 'Storybook', 'Tailwind CSS', 'Vite', 'npm tokens'].map(tech => (
+              {['React 18+', 'TypeScript 5+', 'Tailwind CSS 3.4+', 'Radix UI / ShadCN', 'Storybook', 'npm package'].map(tech => (
                 <span key={tech} className="px-4 py-2 bg-muted rounded-full text-sm text-muted-foreground">
                   {tech}
                 </span>
               ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Compatibility & Standards */}
+        <section className="mb-16">
+          <h2 className="font-['Playfair_Display'] text-4xl font-bold mb-6">Compatibility &amp; Standards</h2>
+          <p className="text-muted-foreground leading-relaxed mb-8 max-w-3xl">
+            The published package targets enterprise delivery constraints: typed React components, WCAG 2.1 AA, measured bundle size, and current evergreen browsers.
+          </p>
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="bg-muted border border-border rounded-lg p-6">
+              <h3 className="text-lg font-bold mb-3 text-green-700">Framework &amp; package</h3>
+              <p className="text-muted-foreground text-sm leading-relaxed mb-4">
+                React 18+, TypeScript 5+, Tailwind CSS 3.4+, built on Radix UI / ShadCN primitives.
+              </p>
+              <ul className="space-y-2 text-muted-foreground text-sm">
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
+                  <span>Published as an npm package</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
+                  <span>Dedicated exports: components, <code className="text-foreground/80">./tokens</code>, <code className="text-foreground/80">./icons</code>, <code className="text-foreground/80">./styles</code></span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
+                  <span>Consumable directly by developers and AI agents</span>
+                </li>
+              </ul>
+            </div>
+
+            <div className="bg-muted border border-border rounded-lg p-6">
+              <h3 className="text-lg font-bold mb-3 text-green-700">Accessibility</h3>
+              <ul className="space-y-2 text-muted-foreground text-sm">
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
+                  <span>WCAG 2.1 AA target</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
+                  <span>Automated axe-core testing</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
+                  <span>Full keyboard navigation</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
+                  <span>ARIA support across components</span>
+                </li>
+              </ul>
+            </div>
+
+            <div className="bg-muted border border-border rounded-lg p-6">
+              <h3 className="text-lg font-bold mb-3 text-green-700">Performance</h3>
+              <ul className="space-y-2 text-muted-foreground text-sm">
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
+                  <span>Tree-shakeable build</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
+                  <span>Bundle budgets: &lt;50KB initial load, ~384KB total analyzed</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
+                  <span>SSR-safe components</span>
+                </li>
+              </ul>
+            </div>
+
+            <div className="bg-muted border border-border rounded-lg p-6">
+              <h3 className="text-lg font-bold mb-3 text-green-700">Browser support</h3>
+              <p className="text-muted-foreground text-sm leading-relaxed">
+                Last 2 versions of Chrome, Firefox, Safari, and Edge.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* Developer Experience */}
+        <section className="mb-16">
+          <h2 className="font-['Playfair_Display'] text-4xl font-bold mb-6">Developer Experience</h2>
+          <p className="text-muted-foreground leading-relaxed mb-8 max-w-3xl">
+            Quality gates, Storybook docs, and Figma sync keep the library reviewable as contributions land. I used AI tools (including Claude Code checks) to help build out the system, designed some Voice components, and was part of the review team for the rest.
+          </p>
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="bg-muted border border-border rounded-lg p-6">
+              <h3 className="text-lg font-bold mb-3 text-green-700">Automated validation</h3>
+              <p className="text-muted-foreground text-sm leading-relaxed mb-4">
+                Scripts (including Claude Code checks) enforce system rules before merge.
+              </p>
+              <ul className="space-y-2 text-muted-foreground text-sm">
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
+                  <span>Token compliance (no hard-coded colors or spacing)</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
+                  <span>Border hierarchy (form inputs vs. structural elements)</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
+                  <span>Accessibility via axe-core</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
+                  <span>TypeScript types via <code className="text-foreground/80">tsc --noEmit</code></span>
+                </li>
+              </ul>
+            </div>
+
+            <div className="bg-muted border border-border rounded-lg p-6">
+              <h3 className="text-lg font-bold mb-3 text-green-700">Pre-commit gates &amp; testing</h3>
+              <ul className="space-y-2 text-muted-foreground text-sm">
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
+                  <span>ESLint plus custom design-system compliance lint</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
+                  <span>Unit and integration tests with Jest + React Testing Library</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
+                  <span>Playwright visual regression (&lt;=1% diff threshold)</span>
+                </li>
+              </ul>
+            </div>
+
+            <div className="bg-muted border border-border rounded-lg p-6">
+              <h3 className="text-lg font-bold mb-3 text-green-700">Documentation &amp; Storybook</h3>
+              <ul className="space-y-2 text-muted-foreground text-sm">
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
+                  <span>Interactive Storybook with source-code inspection</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
+                  <span>14-section MDX component docs</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
+                  <span>Anatomy, accessibility, variants, usage guidelines, tokens used</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="text-green-700 mt-1">•</span>
+                  <span>Copy-paste TypeScript examples</span>
+                </li>
+              </ul>
+            </div>
+
+            <div className="bg-muted border border-border rounded-lg p-6">
+              <h3 className="text-lg font-bold mb-3 text-green-700">Figma token sync</h3>
+              <p className="text-muted-foreground text-sm leading-relaxed">
+                Scripts extract and sync color, typography, shadow, and icon tokens from Figma into typed design tokens.
+              </p>
             </div>
           </div>
         </section>
