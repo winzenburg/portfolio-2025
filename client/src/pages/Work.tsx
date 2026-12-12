@@ -63,7 +63,7 @@ const clientProjects: Project[] = [
     kicker: "FORTUNE 50 TELECOM · 2024",
     title: "Comcast Business Design System",
     image: "/project-comcast-design-system.webp",
-    imageAlt: "Comcast Business Design System",
+    imageAlt: "Comcast Business Storybook Enterprise User Management table",
     role: "Used AI tools to help build out the design system, designed Voice components, and was part of the review team for other products. Also rapidly prototyped the AI virtual assistant for Comcast Business. Contributed inside the existing organization; did not own the design system.",
     metricsLabel: "SCOPE",
     metrics: [
