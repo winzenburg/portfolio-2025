@@ -216,6 +216,41 @@ export default function CaseStudyFoundpath() {
           </div>
         </section>
 
+        <div className="mb-16 grid gap-8 md:grid-cols-2">
+          <figure className="overflow-hidden rounded-lg border border-amber-700/40">
+            <img
+              loading="lazy"
+              src={`${BASE}images/foundpath_invite_form.webp`}
+              alt="Foundpath coach invite form on a demo coach account, with placeholder client email"
+              className="w-full"
+            />
+            <figcaption className="bg-muted px-5 py-3 text-sm italic text-muted-foreground">
+              Coach invite form: demo coach account with a placeholder email
+              only. Sending a private link uses one report credit.
+            </figcaption>
+          </figure>
+          <figure className="overflow-hidden rounded-lg border border-amber-700/40">
+            <img
+              loading="lazy"
+              src={`${BASE}images/foundpath_brief_sample.webp`}
+              alt="Foundpath career brief composite sample published on foundpath.app/sample-brief"
+              className="w-full"
+            />
+            <figcaption className="bg-muted px-5 py-3 text-sm italic text-muted-foreground">
+              Coach brief composite sample published on{" "}
+              <a
+                href="https://foundpath.app/sample-brief"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-amber-700 underline-offset-4 hover:underline"
+              >
+                foundpath.app/sample-brief
+              </a>
+              . Not a real client.
+            </figcaption>
+          </figure>
+        </div>
+
         <section className="mb-16">
           <h2 className="mb-6 font-serif text-4xl font-bold">Where it landed</h2>
           <div className="prose prose-lg max-w-none">
