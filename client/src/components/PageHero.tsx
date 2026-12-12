@@ -103,7 +103,7 @@ interface PageHeroProps {
    * `bleed` sets the headline on a solid navy panel. From the `lg` breakpoint
    * the art fills only the visible column to the right of that panel, still
    * flush with the panel and with the top, right, and bottom of the hero.
-   * Smaller screens stack the art above the copy.
+   * Smaller screens stack headline, lede, and CTA above the art.
    * Defaults to `framed` when media is set, otherwise `plain`.
    */
   variant?: PageHeroVariant;
@@ -205,27 +205,8 @@ export default function PageHero({
           className,
         )}
       >
-        <div className="relative h-[70vw] min-h-64 max-h-[28rem] w-full overflow-hidden lg:col-start-2 lg:row-start-1 lg:h-auto lg:max-h-none lg:min-h-0 lg:w-auto">
-          {media.kind === "video" && playVideo ? (
-            <video
-              src={media.src}
-              poster={image.src}
-              autoPlay
-              muted
-              loop
-              playsInline
-              preload="metadata"
-              aria-label={alt || undefined}
-              className="studio-hero-art"
-              style={image.style}
-            />
-          ) : (
-            <img
-              {...image}
-              className="studio-hero-art"
-            />
-          )}
-        </div>
+        {/* Copy first in the DOM so mobile reads headline → lede → CTA → art.
+            Grid placement keeps copy left and art right from lg up. */}
         <div className="relative z-10 bg-navy lg:col-start-1 lg:row-start-1 lg:min-h-[36rem] lg:w-full">
           <div className="px-4 py-12 sm:px-8 lg:px-12 lg:py-20 xl:pl-16">
             {eyebrow ? (
@@ -267,6 +248,27 @@ export default function PageHero({
               </div>
             ) : null}
           </div>
+        </div>
+        <div className="relative h-[70vw] min-h-64 max-h-[28rem] w-full overflow-hidden lg:col-start-2 lg:row-start-1 lg:h-auto lg:max-h-none lg:min-h-0 lg:w-auto">
+          {media.kind === "video" && playVideo ? (
+            <video
+              src={media.src}
+              poster={image.src}
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="metadata"
+              aria-label={alt || undefined}
+              className="studio-hero-art"
+              style={image.style}
+            />
+          ) : (
+            <img
+              {...image}
+              className="studio-hero-art"
+            />
+          )}
         </div>
       </section>
       {meta ? (

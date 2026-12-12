@@ -320,8 +320,13 @@ async function main() {
   const articles = extractArticlesMetadata();
   /** @type {{ routePath: string; kind: "article" | "index" }[]} */
   const routes = [
+    { routePath: "/", kind: "article" },
     { routePath: "/about", kind: "article" },
     { routePath: "/consulting", kind: "article" },
+    { routePath: "/how-it-works", kind: "article" },
+    { routePath: "/work", kind: "article" },
+    { routePath: "/case-study/foundpath", kind: "article" },
+    { routePath: "/case-study/comcast-design-system", kind: "article" },
     { routePath: "/contact", kind: "article" },
     { routePath: "/privacy", kind: "article" },
     { routePath: "/articles", kind: "index" },

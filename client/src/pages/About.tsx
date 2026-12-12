@@ -61,7 +61,7 @@ const aboutBrandHubJsonLd = [
     url: person.url,
     jobTitle: person.jobTitle,
     description: person.shortBio,
-    image: "https://winzenburg.com/images/about-hero.webp",
+    image: "https://winzenburg.com/images/ryan-winzenburg-headshot.webp",
     sameAs: person.sameAs,
     knowsAbout: person.knowsAbout,
     address: {
@@ -107,8 +107,8 @@ const aboutBrandHubJsonLd = [
 ];
 
 /**
- * Hero fact row. `legalName` stays out of the visible set — it is a structured-data
- * field, not something a reader needs — but remains in the Person JSON-LD above.
+ * Hero fact row. `legalName` stays out of the visible set. It is a structured-data
+ * field, not something a reader needs, but remains in the Person JSON-LD above.
  */
 const heroFacts = [
   { label: "Role", value: person.jobTitle },
@@ -186,6 +186,45 @@ const machineFiles = [
   { href: "/brand-facts.json", label: "/brand-facts.json", note: "Structured Person and venture facts", icon: FileJson },
   { href: "/sitemap.xml", label: "/sitemap.xml", note: "Full crawl inventory", icon: MapIcon },
 ];
+
+/**
+ * Verified titles and year ranges only. No invented dates, no Casimir / BuildOut / Camp Luxe.
+ */
+const careerTimeline = [
+  {
+    years: "2025 to present",
+    title: "Principal, Independent Consulting",
+    detail:
+      "AI Validation and Fractional Product Strategy for B2B product teams (recent product work: Foundpath, Kinlet, Winzinvest).",
+  },
+  {
+    years: "2023 to 2026",
+    title: "Senior UX Lead, Comcast Business",
+    detail:
+      "Enterprise B2B UX architecture, Comcast Business design system (62 components in React, TypeScript, and Storybook; designed Voice components and reviewed the rest), and rapid AI virtual assistant prototyping.",
+  },
+  {
+    years: "2018 to 2020",
+    title: "User Experience Principal / Manager, CVS Health / Aetna",
+    detail:
+      "Led a team of 24 through the CVS-Aetna merger; raised core digital workflow task completion from 50% to 90% across 39M+ users.",
+  },
+  {
+    years: "2015 to 2016",
+    title: "Director of User Experience Design, Life Time Fitness (Athlinks)",
+    detail: "Directed UX design and operating cadence for the Athlinks division.",
+  },
+  {
+    years: "2012 to 2015",
+    title: "Principal User Experience Strategist, Pitney Bowes Software",
+    detail:
+      "Led design system rollout across 300+ products, cutting development time by roughly 50%.",
+  },
+];
+
+const HEADSHOT_SRC = "/images/ryan-winzenburg-headshot.webp";
+const HEADSHOT_ALT =
+  "Portrait of Ryan Winzenburg in a denim shirt, smiling, outdoors";
 
 export default function About() {
   return (
@@ -299,6 +338,20 @@ export default function About() {
           <div className="lg:col-span-4">
             <Eyebrow className="mb-4">Background</Eyebrow>
             <SectionTitle id="background-heading">The short version</SectionTitle>
+            <figure className="mt-8 overflow-hidden rounded-sm border border-ink/15 bg-studio-card">
+              <img
+                src={HEADSHOT_SRC}
+                alt={HEADSHOT_ALT}
+                width={368}
+                height={460}
+                className="aspect-[4/5] w-full object-cover object-top"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption className="border-t border-ink/10 px-4 py-3 text-sm text-muted-foreground">
+                {person.legalName}
+              </figcaption>
+            </figure>
           </div>
           <div className="space-y-6 text-lg leading-relaxed text-muted-foreground lg:col-span-7 lg:col-start-6">
             <p className="text-xl text-foreground md:text-2xl md:leading-snug">
@@ -319,6 +372,36 @@ export default function About() {
             </p>
           </div>
         </div>
+      </Section>
+
+      {/* Career timeline */}
+      <Section tone="muted" labelledBy="career-heading">
+        <SectionHeading
+          id="career-heading"
+          eyebrow="Career"
+          title="Selected roles"
+          lede="Verified titles and year ranges. Gaps are intentional, not missing entries."
+        />
+        <ol className="border-t border-border/60">
+          {careerTimeline.map((role) => (
+            <li
+              key={`${role.years}-${role.title}`}
+              className="grid gap-2 border-b border-border/60 py-6 md:grid-cols-[11rem_minmax(0,1fr)] md:gap-8 md:py-7"
+            >
+              <p className="text-sm font-semibold uppercase tracking-[0.14em] text-verm-text">
+                {role.years}
+              </p>
+              <div>
+                <h3 className="text-lg font-semibold leading-snug text-foreground md:text-xl">
+                  {role.title}
+                </h3>
+                <p className="mt-2 leading-relaxed text-muted-foreground">
+                  {role.detail}
+                </p>
+              </div>
+            </li>
+          ))}
+        </ol>
       </Section>
 
       {/* Recent engagements */}
