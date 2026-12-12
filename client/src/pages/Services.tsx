@@ -201,11 +201,11 @@ const METHOD_STAGES: MethodStage[] = [
   },
   {
     name: "Scale",
-    offer: "Fractional Product Strategist",
+    offer: "Fractional Product Strategist, plus a design system when you need one",
     question: "How do the next bets stay coherent as the org grows?",
-    body: "Roadmap input, operating-model clarity, research planning, and shared foundations when pattern drift shows up.",
+    body: "After the first release, every new team starts rebuilding the same screens and re-arguing the same decisions. Scale is where that stops. I turn what you validated and built into a design system your teams share: the patterns, components and rules that let the next bet start from what already works. Your engineers own the code. I set the direction, decide what goes in first, and keep the system in service of the roadmap. Alongside it: roadmap input, operating-model clarity and research planning.",
     deliverable:
-      "Named weekly cadence and senior product strategy that holds after the first release.",
+      "A design system roadmap tied to your product bets, the first shared patterns in use, and senior product strategy that holds after the first release.",
   },
 ];
 
@@ -229,10 +229,10 @@ const PATH_STAGES: PathStage[] = [
   },
   {
     name: "Scale",
-    when: "The product is live and the next bets need coherent product strategy.",
+    when: "The product is live and the next bets need a shared foundation so teams stop rebuilding the same screens.",
     scope:
-      "Ongoing fractional product strategy, roadmap input, and operating-model clarity.",
-    duration: "Monthly · 30 days' notice",
+      "Fractional Product Strategist, plus a design system when you need one: roadmap input, operating-model clarity, research planning, and shared patterns your engineers own.",
+    duration: "Monthly, from $13K · design system work scoped per engagement",
   },
 ];
 
@@ -275,9 +275,8 @@ const SELECTED_WORK: WorkSample[] = [
   {
     name: "Pitney Bowes",
     meta: "Enterprise software · 300+ products",
-    body: "Product experience work across a large enterprise software portfolio where shared decisions had to hold across many product lines.",
-    result:
-      "Development time cut by about 50% where shared foundations and clearer product decisions replaced repeated local reinvention.",
+    body: "Design systems across more than 300 products, in a portfolio where one decision had to hold across every product line. Replacing each team's local reinvention with shared foundations cut development time by 50%.",
+    result: "300+ products · 50% less development time",
   },
   {
     name: "Kinlet",
@@ -538,7 +537,7 @@ export default function Services() {
               Validate, Build, Scale
             </SectionTitle>
             <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-              One method, two offers. Validate tests the bet. Build keeps strategy in the room while your engineers ship. Scale covers the next bets. Every stage ends in a decision, and the documents follow from it.
+              One method, two offers. Validate tests the bet. Build keeps strategy in the room while your engineers ship. Scale keeps the next bets coherent with a shared design system. Every stage ends in a decision, and the documents follow from it.
             </p>
           </div>
           <div className="lg:col-span-6 lg:col-start-7">
@@ -580,6 +579,97 @@ export default function Services() {
               aria-hidden="true"
             />
           </Link>
+        </div>
+      </Section>
+
+      {/* Scale · design systems */}
+      <Section id="design-systems" tone="navy" labelledBy="design-systems-heading">
+        <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-16">
+          <div className="lg:col-span-5">
+            <Eyebrow className="mb-4">Scale · design systems</Eyebrow>
+            <SectionTitle id="design-systems-heading">
+              Decide it once, so the next bet ships faster.
+            </SectionTitle>
+            <p className="mt-6 text-lg leading-relaxed text-band-muted">
+              When every team rebuilds the same screens, each new feature costs
+              more than the last. A design system fixes that by making the
+              decision once and letting every team build on it.
+            </p>
+            <div className="mt-8">
+              <Button size="lg" asChild>
+                <a
+                  href={CALENDLY_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() =>
+                    trackCalendlyClick("Talk through your design system")
+                  }
+                >
+                  Talk through your design system
+                </a>
+              </Button>
+            </div>
+          </div>
+
+          <div className="grid gap-6 lg:col-span-7">
+            <div className={cn(studioCard, "p-8 md:p-10")}>
+              <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-verm-text">
+                What it covers
+              </p>
+              <ul className="mt-5 space-y-4 text-ink">
+                {[
+                  "Where your teams diverge today, and what that costs in rework",
+                  "A roadmap tied to the bets on your plan, so the first components are the ones the next release needs",
+                  "Shared patterns, components and rules, built with your engineers, who own the code",
+                  "Who decides what goes in, and how teams contribute without waiting on one group",
+                ].map((item) => (
+                  <li key={item} className="flex items-start gap-3 leading-relaxed">
+                    <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-verm-text" />
+                    <span className="text-ink-muted">{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <dl className={cn(studioCard, "divide-y divide-ink/15")}>
+              <div className="grid gap-x-8 gap-y-2 p-7 md:grid-cols-[minmax(0,11rem)_1fr] md:p-8">
+                <dt className="text-[11px] font-semibold uppercase tracking-[0.16em] text-verm-text">
+                  Who it&apos;s for
+                </dt>
+                <dd className="leading-relaxed text-ink-muted">
+                  Product organizations with several teams or product lines on
+                  one platform, and teams coming out of Build that plan to ship
+                  more bets on the same foundation.
+                </dd>
+              </div>
+              <div className="grid gap-x-8 gap-y-2 p-7 md:grid-cols-[minmax(0,11rem)_1fr] md:p-8">
+                <dt className="text-[11px] font-semibold uppercase tracking-[0.16em] text-verm-text">
+                  Outcome
+                </dt>
+                <dd className="leading-relaxed text-ink-muted">
+                  Teams start from what already works, the same decision stops
+                  getting re-argued, and development time drops.
+                </dd>
+              </div>
+              <div className="grid gap-x-8 gap-y-2 p-7 md:grid-cols-[minmax(0,11rem)_1fr] md:p-8">
+                <dt className="text-[11px] font-semibold uppercase tracking-[0.16em] text-verm-text">
+                  Proof
+                </dt>
+                <dd className="leading-relaxed text-ink-muted">
+                  At Pitney Bowes, design systems across more than 300 products
+                  cut development time by 50%.
+                </dd>
+              </div>
+              <div className="grid gap-x-8 gap-y-2 p-7 md:grid-cols-[minmax(0,11rem)_1fr] md:p-8">
+                <dt className="text-[11px] font-semibold uppercase tracking-[0.16em] text-verm-text">
+                  Price
+                </dt>
+                <dd className="leading-relaxed text-ink-muted">
+                  Scoped per engagement, as part of Scale.
+                </dd>
+              </div>
+            </dl>
+          </div>
         </div>
       </Section>
 
