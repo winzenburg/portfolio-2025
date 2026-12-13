@@ -42,23 +42,9 @@ interface Project {
   analyticsKey: string;
 }
 
-/** Earlier work carries a shorter recipe: summary plus a few leadership points. */
-interface EarlierProject {
-  /** Case study route when one exists. Omit for named engagements without a page. */
-  slug?: string;
-  kicker: string;
-  title: string;
-  image: string;
-  imageAlt: string;
-  summary: string;
-  pointsLabel: string;
-  points: string[];
-  analyticsKey: string;
-}
-
 /**
  * Client decisions lead. CVS/Aetna first, then Scale work (Comcast / Kinetic UI),
- * then clearly labeled founder products. Pitney Bowes stays a plain credential card.
+ * then clearly labeled founder products.
  */
 const clientProjects: Project[] = [
   {
@@ -273,25 +259,7 @@ const foundedProjects: Project[] = [
 
 const projects: Project[] = [...clientProjects, ...foundedProjects];
 
-const earlierProjects: EarlierProject[] = [
-  {
-    kicker: "ENTERPRISE SOFTWARE · CREDENTIAL",
-    title: "Pitney Bowes",
-    image: "/images/work-hero.webp",
-    imageAlt: "Workshop tools and product surfaces, standing in for enterprise portfolio work",
-    summary:
-      "Product experience work across a large enterprise software portfolio of 300+ products, where shared decisions had to hold across many product lines.",
-    pointsLabel: "VERIFIED OUTCOMES",
-    points: [
-      "300+ products in the portfolio",
-      "About 50% less development time where shared foundations replaced repeated local reinvention",
-      "Enterprise portfolio, multi-product constraints",
-    ],
-    analyticsKey: "pitney-bowes",
-  },
-];
-
-const caseStudyCount = projects.length + earlierProjects.length;
+const caseStudyCount = projects.length;
 
 /**
  * Every fact here is already asserted by a card on this page: the counts come
@@ -301,7 +269,7 @@ const heroFacts: Fact[] = [
   {
     label: "Case studies",
     value: `${caseStudyCount}`,
-    note: `${projects.length} current, ${earlierProjects.length} earlier career`,
+    note: `${clientProjects.length} client, ${foundedProjects.length} founder`,
   },
   { label: "Span", value: "2018 – present" },
   {
@@ -426,90 +394,6 @@ function ProjectCard({ project }: { project: Project }) {
   );
 }
 
-/**
- * When a case study route exists, one `Link` wraps the whole card so the
- * accessible name is the card copy and there is a single tab stop per project.
- */
-function EarlierProjectCard({ project }: { project: EarlierProject }) {
-  const body = (
-    <>
-      <div className="aspect-video overflow-hidden border-b-[3px] border-ink bg-cream">
-        <HeroImage
-          src={project.image}
-          alt={project.imageAlt}
-          sizes="(min-width: 768px) 50vw, 100vw"
-          className="studio-zoom h-full w-full object-cover object-top"
-        />
-      </div>
-
-      <div className="px-7 pt-7">
-        <p className="text-xs font-medium uppercase tracking-[0.2em] text-muted-foreground">
-          {project.kicker}
-        </p>
-        <h3 className="mt-3 text-xl font-semibold leading-snug text-foreground transition-colors group-hover:text-primary md:text-2xl">
-          {project.title}
-        </h3>
-        <p className="mt-4 leading-relaxed text-muted-foreground">{project.summary}</p>
-      </div>
-
-      <div className="px-7 pb-7 pt-8">
-        <h4 className="text-xs uppercase tracking-[0.16em] text-muted-foreground">
-          {project.pointsLabel}
-        </h4>
-        <ul className="mt-4 space-y-2.5 border-t border-border/60 pt-4">
-          {project.points.map((point) => (
-            <li
-              key={point}
-              className="flex items-start gap-2.5 text-sm text-muted-foreground"
-            >
-              <span
-                aria-hidden="true"
-                className="mt-[0.45rem] h-1 w-1 shrink-0 rounded-full bg-primary"
-              />
-              <span>{point}</span>
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      {project.slug ? (
-        <div className="flex items-center gap-2 border-t border-border/60 px-7 py-5 text-sm font-semibold text-primary">
-          View case study
-          <ArrowRight
-            className="h-4 w-4 transition-transform motion-safe:group-hover:translate-x-1"
-            aria-hidden="true"
-          />
-        </div>
-      ) : (
-        <div className="border-t border-border/60 px-7 py-5 text-sm text-muted-foreground">
-          Named engagement · no separate case study page
-        </div>
-      )}
-    </>
-  );
-
-  if (!project.slug) {
-    return (
-      <article
-        id={project.analyticsKey === "pitney-bowes" ? "pitney-bowes" : undefined}
-        className="studio-lift scroll-mt-24 overflow-hidden rounded-sm border border-ink/15 bg-studio-card text-ink md:row-span-4 md:grid md:grid-rows-subgrid"
-      >
-        {body}
-      </article>
-    );
-  }
-
-  return (
-    <Link
-      href={project.slug}
-      onClick={() => trackCaseStudyClick(project.analyticsKey, project.title)}
-      className="studio-lift group overflow-hidden rounded-sm border border-ink/15 bg-studio-card text-ink md:row-span-4 md:grid md:grid-rows-subgrid"
-    >
-      {body}
-    </Link>
-  );
-}
-
 export default function Work() {
   return (
     <SiteLayout currentPage="work">
@@ -580,8 +464,13 @@ export default function Work() {
         </div>
       </Section>
 
-      {/* Founder work: clearly labeled, never external client results */}
-      <Section tone="navy" labelledBy="founded-heading">
+      {/* Founder work: clearly labeled, never external client results.
+          Hairline separates this navy band from the client navy band above. */}
+      <Section
+        tone="navy"
+        labelledBy="founded-heading"
+        className="border-t border-band/30"
+      >
         <SectionHeading
           id="founded-heading"
           eyebrow="Founder work"
@@ -595,23 +484,6 @@ export default function Work() {
             </Reveal>
           ))}
         </div>
-      </Section>
-
-      {/* Credential card: Pitney Bowes (plain text, unlinked) */}
-      <Section tone="slate" labelledBy="earlier-heading">
-        <SectionHeading
-          id="earlier-heading"
-          eyebrow="Credential"
-          title="Enterprise software experience"
-          lede="Named engagement without a separate case study page."
-        />
-        <Reveal>
-          <div className="grid gap-8 md:max-w-xl">
-            {earlierProjects.map((project) => (
-              <EarlierProjectCard key={project.analyticsKey} project={project} />
-            ))}
-          </div>
-        </Reveal>
       </Section>
 
       {/* CTA */}
