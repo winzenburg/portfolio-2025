@@ -63,18 +63,18 @@ export const STATIC_PAGES = [
   },
   {
     path: "/consulting",
-    title: "AI Product Validation and Fractional Product Strategy | Consulting | Ryan Winzenburg",
+    title: "Consulting and Services for Enterprise B2B Product Leaders | Ryan Winzenburg",
     description:
-      "For enterprise B2B product leaders about to fund an AI product bet. Validate it with real users first, then leave with a go, no-go, or pivot call and a v1 hi-fi prototype.",
+      "Three engagements that form one path: a Product Investment Review, AI Product Validation, and Fractional Product Strategist. Start with the decision in front of you.",
     ogImage: "/images/services-hero.webp",
     changefreq: "monthly",
     priority: "0.9",
   },
   {
     path: "/services",
-    title: "AI Product Validation and Fractional Product Strategy | Consulting | Ryan Winzenburg",
+    title: "Consulting and Services for Enterprise B2B Product Leaders | Ryan Winzenburg",
     description:
-      "For enterprise B2B product leaders about to fund an AI product bet. Validate it with real users first, then leave with a go, no-go, or pivot call and a v1 hi-fi prototype.",
+      "Three engagements that form one path: a Product Investment Review, AI Product Validation, and Fractional Product Strategist. Start with the decision in front of you.",
     ogImage: "/images/services-hero.webp",
     changefreq: "monthly",
     priority: "0.6",
