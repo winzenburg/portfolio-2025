@@ -118,14 +118,14 @@
       "note": "Enterprise and product case studies."
     },
     {
-      "title": "AI Product Validation",
-      "url": "https://winzenburg.com/consulting",
-      "note": "Fixed-fee engagement · 4 weeks · From $16,000. Tests whether an AI workflow or feature holds up with real users before engineering spends a quarter building it. Ends in a tested prototype; feasibility and production engineering stay with the client's engineers."
-    },
-    {
       "title": "Product Investment Review",
       "url": "https://winzenburg.com/consulting",
       "note": "$7,500 fixed · 5 business days. One-time engagement to rank competing priorities and fold in AI opportunity identification. Ends in ranked priorities and a 90-day plan."
+    },
+    {
+      "title": "AI Product Validation",
+      "url": "https://winzenburg.com/consulting",
+      "note": "Fixed-fee engagement · 4 weeks · From $16,000. Tests whether an AI workflow or feature holds up with real users before engineering spends a quarter building it. Ends in a tested prototype; feasibility and production engineering stay with the client's engineers."
     },
     {
       "title": "Fractional Product Strategist",
@@ -135,7 +135,7 @@
     {
       "title": "Consulting",
       "url": "https://winzenburg.com/consulting",
-      "note": "Primary commercial route. AI Product Validation, Product Investment Review, then Fractional Product Strategist. Validate, Build, Scale. /services is an alias."
+      "note": "Primary commercial route. Product Investment Review, AI Product Validation, then Fractional Product Strategist. Decide, Validate, Build and Scale. /services is an alias."
     },
     {
       "title": "UX maturity assessment",

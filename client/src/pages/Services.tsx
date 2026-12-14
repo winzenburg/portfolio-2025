@@ -27,9 +27,9 @@ const formHref = contactHref({ intent: "consulting" });
 type OfferPath = {
   label: string;
   name: string;
-  question: string;
-  body: string;
-  includes: string;
+  whoFor: string;
+  whatYouGet: string;
+  nextStep: string;
   meta: string;
   anchor: string;
   cta: string;
@@ -37,43 +37,89 @@ type OfferPath = {
 };
 
 /**
- * Three public offers only. No fourth offer, no monthly $8K tier.
+ * Three public offers as one path. Order: Decide, Validate, Build and Scale.
  */
 const OFFER_PATHS: OfferPath[] = [
   {
-    label: "Validate",
-    name: "AI Product Validation",
-    question: "Should we fund this workflow?",
-    body: "For the AI workflow or feature you are about to fund. I prototype one workflow, test it with users, and recommend what to build, change, or stop.",
-    includes:
-      "Tested prototype, decision brief, and first-release scope. Feasibility and production engineering stay with your engineers.",
-    meta: "4 weeks · From $16,000 · Fixed fee",
-    anchor: "ai-product-validation",
-    cta: "Discuss your AI initiative",
-    service: "ai-product-validation",
-  },
-  {
     label: "Decide",
     name: "Product Investment Review",
-    question: "Which priority deserves investment?",
-    body: "A one-time engagement to rank competing priorities and fold in AI opportunity identification where it belongs in the roadmap.",
-    includes: "Ranked priorities and a 90-day plan you can defend.",
-    meta: "$7,500 fixed · 5 business days",
+    whoFor:
+      "Product leaders weighing competing priorities who need to know which one deserves the investment.",
+    whatYouGet:
+      "Ranked priorities and a 90-day plan you can defend, with AI opportunity identification folded in where it belongs in the roadmap.",
+    nextStep:
+      "Review your roadmap. If one priority is an AI workflow or feature, AI Product Validation tests it next.",
+    meta: "$7,500 fixed. 5 business days.",
     anchor: "product-investment-review",
     cta: "Review your roadmap",
     service: "product-investment-review",
   },
   {
+    label: "Validate",
+    name: "AI Product Validation",
+    whoFor:
+      "Product leaders about to fund an AI workflow or feature who need to know if it holds up with real users.",
+    whatYouGet:
+      "A tested prototype, a decision brief, and a first-release scope, ending in a go, no-go, or pivot call. Feasibility and production engineering stay with your engineers.",
+    nextStep:
+      "Discuss your AI initiative. If you want senior product strategy to stay in the room while your engineers build, Fractional Product Strategist covers that.",
+    meta: "From $16,000. 4 weeks. Fixed fee.",
+    anchor: "ai-product-validation",
+    cta: "Discuss your AI initiative",
+    service: "ai-product-validation",
+  },
+  {
     label: "Build and Scale",
     name: "Fractional Product Strategist",
-    question: "Who can help us make ongoing roadmap decisions?",
-    body: "Senior product strategy every week: roadmap calls, research planning, experience direction, and stakeholder alignment. Design systems sit under Scale when you need shared patterns.",
-    includes:
-      "Roadmap, decision log, and executive review. Billed monthly in advance with 30 days' notice. No three-month minimum.",
-    meta: "From $13,000 per month",
+    whoFor:
+      "Product leaders who need senior product strategy every week: roadmap calls, research planning, experience direction, and stakeholder alignment.",
+    whatYouGet:
+      "A roadmap, a decision log, and an executive review. You work with me directly, with no account manager and no junior bench.",
+    nextStep: "Discuss fractional support.",
+    meta: "From $13,000 per month. Billed monthly in advance, 30 days' notice to end. No three-month minimum.",
     anchor: "fractional-product-strategist",
     cta: "Discuss fractional support",
     service: "fractional-product-strategist",
+  },
+];
+
+type FractionalScope = {
+  id?: string;
+  heading: string;
+  body: string;
+  whoFor: string;
+  whatYouGet: string;
+  proof?: string;
+  nextStep: string;
+  cta: string;
+  service: string;
+};
+
+const FRACTIONAL_SCOPES: FractionalScope[] = [
+  {
+    heading: "Replacing an expensive legacy internal tool",
+    body: "Some companies, including portfolio companies owned by private equity firms, rely on internal tools that are old, expensive to maintain, or hard to change. Within Fractional Product Strategist, I work out what the replacement has to do, which users it serves, and what can be cut. I set the product direction and the scope, and your engineers own the production code.",
+    whoFor:
+      "Product and operating leaders, including those at private equity portfolio companies, who are deciding if an internal tool should be replaced, rebuilt, or retired.",
+    whatYouGet:
+      "A clear case for replace, rebuild, or retire, a scoped first release, and the priorities for the teams that build it.",
+    nextStep: "Bring the tool and the decision to a strategy call.",
+    cta: "Book a strategy call",
+    service: "legacy-internal-tool",
+  },
+  {
+    id: "design-systems",
+    heading: "Design systems, when the next initiatives need shared patterns",
+    body: "After the first release, every new team starts rebuilding the same screens and re-arguing the same decisions. Scale is where that stops. I turn what you validated and built into a design system your teams share: the patterns, components, and rules that let the next initiative start from what already works. Your engineers own the code. I set the direction, decide what goes in first, and keep the system in use. Design systems are scoped per engagement, inside Fractional Product Strategist.",
+    whoFor:
+      "Product and design leaders whose teams keep rebuilding the same screens across products.",
+    whatYouGet:
+      "A shared set of patterns, components, and rules, with a plan for which go in first and how teams adopt them.",
+    proof:
+      "At Pitney Bowes, I led the design system rollout across 300+ products, cutting development time by roughly 50%.",
+    nextStep: "Talk through your design system.",
+    cta: "Talk through your design system",
+    service: "design-systems",
   },
 ];
 
@@ -124,8 +170,8 @@ export default function Services() {
   return (
     <SiteLayout currentPage="consulting">
       <PageSeo
-        title="AI Product Validation and Fractional Product Strategy | Consulting | Ryan Winzenburg"
-        description="Make your next product investment with confidence. AI Product Validation, Product Investment Review, and Fractional Product Strategist for enterprise B2B product leaders."
+        title="Consulting and Services for Enterprise B2B Product Leaders | Ryan Winzenburg"
+        description="Three engagements that form one path: a Product Investment Review, AI Product Validation, and Fractional Product Strategist. Start with the decision in front of you."
         path="/consulting"
         ogImage="/images/services-hero.webp"
         jsonLd={[consultingFaqJsonLd(), sprintServiceJsonLd()]}
@@ -146,8 +192,8 @@ export default function Services() {
         lede={
           <>
             I help product leaders decide where to invest, test ideas with
-            customers, and choose what to cut. Three engagements. Start with a
-            short call, or compare them below.
+            customers, and choose what to cut. Three engagements, one path.
+            Start with a short call, or compare them below.
           </>
         }
         actions={
@@ -240,18 +286,20 @@ export default function Services() {
         </div>
       </Section>
 
-      {/* 3. Three engagement cards */}
+      {/* 3. Three engagements, one path */}
       <Section id="offer" labelledBy="offer-heading">
         <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
-            <Eyebrow className="mb-4">How engagements usually start</Eyebrow>
             <SectionTitle id="offer-heading">
-              Choose the engagement that matches the decision in front of you.
+              Three engagements, one path
             </SectionTitle>
             <p className="mt-6 text-lg leading-relaxed text-ink-muted">
+              Most teams come in with one decision to make. Some keep going from
+              there. You can start at any step and stop after any step.
+            </p>
+            <p className="mt-4 text-base leading-relaxed text-ink-muted">
               Start with the smallest engagement that answers the question you
-              have now. Adding scope later is easy. Unwinding a large
-              engagement that began before the question was clear is expensive.
+              have now. Adding scope later is easy.
             </p>
           </div>
           <div className="grid gap-6 lg:col-span-7">
@@ -266,19 +314,11 @@ export default function Services() {
                 className="relative scroll-mt-24 rounded-sm border border-ink/15 bg-studio-card p-8 text-ink md:p-10"
               >
                 {offer.anchor === "fractional-product-strategist" ? (
-                  <>
-                    <div
-                      id="offer-fractional"
-                      className="pointer-events-none absolute left-0 top-0 h-0 w-full scroll-mt-24"
-                      aria-hidden="true"
-                    />
-                    {/* Preserve old /consulting#design-systems links */}
-                    <div
-                      id="design-systems"
-                      className="pointer-events-none absolute left-0 top-0 h-0 w-full scroll-mt-24"
-                      aria-hidden="true"
-                    />
-                  </>
+                  <div
+                    id="offer-fractional"
+                    className="pointer-events-none absolute left-0 top-0 h-0 w-full scroll-mt-24"
+                    aria-hidden="true"
+                  />
                 ) : null}
                 <p className="font-display text-sm tracking-[0.18em] text-verm-text">
                   0{index + 1}
@@ -289,16 +329,33 @@ export default function Services() {
                 <h3 className="mt-2 text-3xl font-medium leading-snug text-ink">
                   {offer.name}
                 </h3>
-                <p className="mt-3 text-base font-medium text-ink">
-                  {offer.question}
-                </p>
-                <p className="mt-4 leading-relaxed text-ink-muted">{offer.body}</p>
-                <p className="mt-4 text-sm leading-relaxed text-ink-muted">
-                  {offer.includes}
-                </p>
-                <p className="mt-6 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
+                <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
                   {offer.meta}
                 </p>
+                <dl className="mt-6 space-y-4">
+                  <div>
+                    <dt className="text-sm font-semibold text-ink">
+                      Who it is for
+                    </dt>
+                    <dd className="mt-1 leading-relaxed text-ink-muted">
+                      {offer.whoFor}
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="text-sm font-semibold text-ink">
+                      What you get
+                    </dt>
+                    <dd className="mt-1 leading-relaxed text-ink-muted">
+                      {offer.whatYouGet}
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="text-sm font-semibold text-ink">Next step</dt>
+                    <dd className="mt-1 leading-relaxed text-ink-muted">
+                      {offer.nextStep}
+                    </dd>
+                  </div>
+                </dl>
                 <div className="mt-6 flex flex-col items-start gap-3">
                   <Button size="lg" asChild>
                     <a
@@ -328,7 +385,81 @@ export default function Services() {
         </div>
       </Section>
 
-      {/* 4. Selected outcomes */}
+      {/* 4. Inside Fractional: two scopes */}
+      <Section tone="muted" labelledBy="fractional-scopes-heading">
+        <SectionTitle id="fractional-scopes-heading" className="mb-12 md:mb-16">
+          Inside Fractional: two scopes
+        </SectionTitle>
+        <div className="grid gap-6 lg:grid-cols-2">
+          {FRACTIONAL_SCOPES.map((scope) => (
+            <article
+              key={scope.heading}
+              id={scope.id}
+              className={
+                scope.id
+                  ? "scroll-mt-24 rounded-sm border border-ink/15 bg-studio-card p-8 text-ink md:p-10"
+                  : "rounded-sm border border-ink/15 bg-studio-card p-8 text-ink md:p-10"
+              }
+            >
+              <h3 className="text-2xl font-medium leading-snug text-ink">
+                {scope.heading}
+              </h3>
+              <p className="mt-4 leading-relaxed text-ink-muted">{scope.body}</p>
+              <dl className="mt-6 space-y-4">
+                <div>
+                  <dt className="text-sm font-semibold text-ink">
+                    Who it is for
+                  </dt>
+                  <dd className="mt-1 leading-relaxed text-ink-muted">
+                    {scope.whoFor}
+                  </dd>
+                </div>
+                <div>
+                  <dt className="text-sm font-semibold text-ink">
+                    What you get
+                  </dt>
+                  <dd className="mt-1 leading-relaxed text-ink-muted">
+                    {scope.whatYouGet}
+                  </dd>
+                </div>
+                {scope.proof ? (
+                  <div>
+                    <dt className="text-sm font-semibold text-ink">Proof</dt>
+                    <dd className="mt-1 leading-relaxed text-ink-muted">
+                      {scope.proof}
+                    </dd>
+                  </div>
+                ) : null}
+                <div>
+                  <dt className="text-sm font-semibold text-ink">Next step</dt>
+                  <dd className="mt-1 leading-relaxed text-ink-muted">
+                    {scope.nextStep}
+                  </dd>
+                </div>
+              </dl>
+              <div className="mt-6">
+                <Button size="lg" asChild>
+                  <a
+                    href={CALENDLY_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() =>
+                      trackCalendlyClick(scope.cta, {
+                        placement: "consulting-fractional-scope",
+                        service: scope.service,
+                      })
+                    }
+                  >
+                    {scope.cta}
+                  </a>
+                </Button>
+              </div>
+            </article>
+          ))}
+        </div>
+      </Section>
+
+      {/* 5. Selected outcomes */}
       <Section tone="navy" labelledBy="work-heading">
         <SectionHeading
           id="work-heading"
@@ -391,7 +522,32 @@ export default function Services() {
         </div>
       </Section>
 
-      {/* 5. What happens after the call */}
+      {/* 6. For small business owners */}
+      <Section labelledBy="small-business-heading">
+        <div className="max-w-3xl">
+          <SectionTitle id="small-business-heading">
+            For small business owners
+          </SectionTitle>
+          <p className="mt-6 text-lg leading-relaxed text-ink-muted">
+            I also help owner-led small businesses find the one workflow that is
+            costing them jobs and hours, and fix it. The Workflow Fix starts
+            with a diagnosis week, then I build the fix. If you want it kept
+            running, Monthly Ops is optional.
+          </p>
+          {/* Switch to /small-business when that page launches; link text becomes "See the small business page". */}
+          <p className="mt-8">
+            <a
+              href="mailto:hello@winzenburg.com?subject=Small%20business%20inquiry"
+              className="inline-flex items-center gap-2 text-base font-medium text-cobalt underline decoration-ink/25 underline-offset-4 transition-colors hover:text-ink hover:decoration-ink/50"
+            >
+              Email me about your business
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </a>
+          </p>
+        </div>
+      </Section>
+
+      {/* 7. What happens after the call */}
       <Section compact labelledBy="working-heading">
         <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-4">
@@ -416,7 +572,7 @@ export default function Services() {
         </div>
       </Section>
 
-      {/* 6. FAQ */}
+      {/* 8. FAQ */}
       <Section id="faq" tone="muted" labelledBy="faq-heading">
         <SectionHeading
           id="faq-heading"
@@ -471,7 +627,7 @@ export default function Services() {
         </div>
       </Section>
 
-      {/* 7. Final invitation */}
+      {/* 9. Final invitation */}
       <Section tone="navy" compact labelledBy="consulting-cta-heading">
         <div className="grid gap-8 lg:grid-cols-12 lg:items-center lg:gap-16">
           <div className="lg:col-span-7">

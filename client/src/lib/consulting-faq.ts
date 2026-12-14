@@ -45,7 +45,7 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "How do we start?",
         answer:
-          "Book a 30-minute call on Calendly, or use the contact form if that is easier. Bring the problem, not a brief. Most teams start with AI Product Validation: a fixed engagement that tests whether an AI workflow or feature holds up with real users before engineering funds a quarter of build. If the need is ongoing senior product strategy, we talk about Fractional Product Strategist instead. If there is a fit, you get a scoped proposal with a fixed price and dates within three business days.",
+          "Book a 30-minute call on Calendly, or use the contact form if that is easier. Bring the problem, not a brief. Most teams start with the Product Investment Review: a one-time engagement that ranks competing priorities and gives you a 90-day plan you can defend. If one of those priorities is an AI workflow or feature, AI Product Validation tests it with real users before engineering funds a quarter of build. If the need is ongoing senior product strategy, we talk about Fractional Product Strategist instead. If there is a fit, you get a scoped proposal with a fixed price and dates within three business days.",
       },
       {
         question: "What is not included in AI Product Validation?",
