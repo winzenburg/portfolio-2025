@@ -173,7 +173,7 @@ export default function Home() {
   return (
     <SiteLayout currentPage="home">
       <PageSeo
-        title="Fewer Features. More Revenue and Lower Costs. | AI Product Validation and Embedded Product and AI Lead | Ryan Winzenburg"
+        title="Fewer features, more revenue and lower costs | AI Product Validation and Embedded Product and AI Lead | Ryan Winzenburg"
         description="Fewer features. More revenue and lower costs. I work with enterprise B2B product leaders on the changes that win and keep customers or take waste out of how the business runs. Product Investment Review, AI Product Validation, and Embedded Product and AI Lead."
         path="/"
         ogImage="/images/home-hero-map.webp"
