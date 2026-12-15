@@ -43,8 +43,8 @@ interface Project {
 }
 
 /**
- * Client decisions lead. CVS/Aetna first, then Scale work (Comcast / Kinetic UI),
- * then clearly labeled founder products.
+ * Client decisions lead. CVS/Aetna first, then Pitney Bowes, then Run-stage design system work
+ * (Comcast / Kinetic UI), then clearly labeled founder products.
  */
 const clientProjects: Project[] = [
   {
@@ -81,6 +81,36 @@ const clientProjects: Project[] = [
       },
     ],
     analyticsKey: "cvs-aetna",
+  },
+  {
+    slug: "/case-study/pitney-bowes",
+    kicker: "ENTERPRISE · DESIGN SYSTEMS · 2012 TO 2015",
+    title: "Pitney Bowes Design System",
+    image: "/images/services-hero.webp",
+    imageAlt: "Illustration representing enterprise product and design system work",
+    role: "Led the design system rollout across 300+ products so teams stopped rebuilding the same screens.",
+    metricsLabel: "SELECTED OUTCOMES",
+    metrics: [
+      { value: "300+", label: "Products on the system" },
+      { value: "~50%", label: "Less development time" },
+      { value: "2012 to 2015", label: "Principal UX Strategist tenure" },
+    ],
+    highlightsLabel: "WHAT CHANGED",
+    highlights: [
+      {
+        title: "Shared system",
+        detail: "Led the design system rollout so teams stopped rebuilding the same screens.",
+      },
+      {
+        title: "Consistency at scale",
+        detail: "Each new initiative ships faster and stays consistent across products.",
+      },
+      {
+        title: "Role",
+        detail: "Principal User Experience Strategist, Pitney Bowes Software, 2012 to 2015.",
+      },
+    ],
+    analyticsKey: "pitney-bowes",
   },
   {
     slug: "/case-study/comcast-design-system",
@@ -150,7 +180,7 @@ const clientProjects: Project[] = [
 const foundedProjects: Project[] = [
   {
     slug: "/case-study/winzinvest",
-    kicker: "FOUNDER WORK · FINTECH · 2024 – PRESENT",
+    kicker: "FOUNDER WORK · FINTECH · 2024 to present",
     title: "Winzinvest: Execution Controls for RIAs",
     image: "/images/winzinvest-hero-2026.webp",
     imageAlt: "Winzinvest execution platform for RIAs",
@@ -185,11 +215,11 @@ const foundedProjects: Project[] = [
   {
     slug: "/case-study/kinlet",
     kicker: "FOUNDER WORK · AI-NATIVE SAAS · 2026",
-    title: "Kinlet: AI-Native SaaS MVP",
+    title: "Kinlet: removing demo features that failed caregiver use",
     image: "/images/kinlet-hero-2026.webp",
-    imageAlt: "Kinlet - AI-Native SaaS MVP",
+    imageAlt: "Kinlet peer support product for dementia caregivers",
 
-    role: "Solo founder, product strategy, UX design, full-stack development, AI integration, and go-to-market. Built a SaaS MVP with matching, messaging, and admin tools. Founder work, not an external client engagement.",
+    role: "Removed features that looked strong in demos and failed in real caregiver use. Solo founder work on product strategy, UX, and full-stack delivery. Not an external client engagement.",
     metricsLabel: "WHAT I DEMONSTRATED",
     metrics: [
       { value: "Solo", label: "Full-stack + AI integration" },
@@ -271,7 +301,7 @@ const heroFacts: Fact[] = [
     value: `${caseStudyCount}`,
     note: `${clientProjects.length} client, ${foundedProjects.length} founder`,
   },
-  { label: "Span", value: "2018 – present" },
+  { label: "Span", value: "2018 to present" },
   {
     label: "Sectors",
     value: "Telecom, healthcare, fintech",
@@ -307,20 +337,9 @@ function ProjectCard({ project }: { project: Project }) {
           </h3>
 
           <h4 className="mt-7 text-xs uppercase tracking-[0.16em] text-band-muted">
-            MY ROLE
+            Result
           </h4>
-          <p className="mt-3 leading-relaxed text-band-muted">{project.role}</p>
-        </div>
-
-        <div className="lg:col-span-5 lg:col-start-8 lg:row-start-2">
-          {project.metricsLabel ? (
-            <h4 className="mb-5 text-xs uppercase tracking-[0.16em] text-band-muted">
-              {project.metricsLabel}
-            </h4>
-          ) : null}
-          {/* Values sit on `mt-auto` so they share a baseline even when a
-              label wraps to two lines. */}
-          <dl className="grid gap-x-8 gap-y-6 sm:grid-cols-2">
+          <dl className="mt-3 grid gap-x-8 gap-y-6 sm:grid-cols-2">
             {project.metrics.map((metric) => (
               <div
                 key={metric.label}
@@ -335,13 +354,16 @@ function ProjectCard({ project }: { project: Project }) {
               </div>
             ))}
           </dl>
-        </div>
 
-        <div className="lg:col-span-7 lg:col-start-1 lg:row-start-2">
-          <h4 className="mb-5 text-xs uppercase tracking-[0.16em] text-band-muted">
-            {project.highlightsLabel}
+          <h4 className="mt-8 text-xs uppercase tracking-[0.16em] text-band-muted">
+            Decision
           </h4>
-          <dl className="grid gap-x-10 gap-y-5 sm:grid-cols-2">
+          <p className="mt-3 leading-relaxed text-band-muted">{project.role}</p>
+
+          <h4 className="mt-8 text-xs uppercase tracking-[0.16em] text-band-muted">
+            How
+          </h4>
+          <dl className="mt-3 grid gap-x-10 gap-y-5 sm:grid-cols-2">
             {project.highlights.map((highlight) => (
               <div
                 key={highlight.title}

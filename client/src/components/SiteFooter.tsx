@@ -28,7 +28,7 @@ const COLUMNS: FooterColumn[] = [
     links: [
       { label: "Case studies", href: "/work" },
       { label: "Consulting", href: "/consulting" },
-      { label: "UX assessment", href: "/assessment" },
+      { label: "AI and Product Risk Check", href: "/assessment" },
       { label: "How it works", href: "/how-it-works" },
     ],
   },

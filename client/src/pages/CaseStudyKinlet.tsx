@@ -4,9 +4,10 @@ import HeroImage from "@/components/HeroImage";
 import PageSeo from "@/components/PageSeo";
 
 const CASE_STUDY_PATH = "/case-study/kinlet";
-const CASE_STUDY_TITLE = "Kinlet: AI-Powered Matching Platform | Ryan Winzenburg";
+const CASE_STUDY_TITLE =
+  "Kinlet: Removing Demo Features That Failed Caregiver Use | Ryan Winzenburg";
 const CASE_STUDY_DESCRIPTION =
-  "Product design and design system work for Kinlet, an AI-powered matching platform spanning onboarding, matching, and analytics.";
+  "Founder work on Kinlet. Removed features that looked strong in demos and failed in real caregiver use.";
 const CASE_STUDY_OG_IMAGE = "/images/kinlet-hero-2026.webp";
 
 const caseStudyJsonLd: Record<string, unknown>[] = [
@@ -22,7 +23,7 @@ const caseStudyJsonLd: Record<string, unknown>[] = [
   {
     "@context": "https://schema.org",
     "@type": "CreativeWork",
-    headline: "Kinlet: AI-Powered Matching Platform",
+    headline: "Kinlet: Removing Demo Features That Failed Caregiver Use",
     description: CASE_STUDY_DESCRIPTION,
     url: "https://winzenburg.com/case-study/kinlet",
     image: "https://winzenburg.com/images/kinlet-hero-2026.webp",
@@ -75,11 +76,11 @@ const CaseStudyKinlet: React.FC = () => {
               className="h-16 w-16"
             />
             <h1 className="font-['Playfair_Display'] text-5xl md:text-6xl font-bold">
-              Kinlet: AI-Native SaaS MVP
+              Kinlet: removing demo features that failed caregiver use
             </h1>
           </div>
           <p className="text-xl text-muted-foreground mb-8">
-            AI-powered peer support platform with matching, messaging, and admin tools, built solo
+            Removed features that looked strong in demos and failed in real caregiver use. Founder work on a peer support platform for dementia caregivers.
           </p>
           
           {/* Key Metrics */}

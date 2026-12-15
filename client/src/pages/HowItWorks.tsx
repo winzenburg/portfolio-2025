@@ -32,15 +32,15 @@ type Stage = {
  * this page. The hero restates scope, not results.
  */
 const HERO_FACTS: Fact[] = [
-  { label: "Stages", value: "Three", note: "Validate, Build, Scale" },
+  { label: "Stages", value: "Three", note: "Decide, Prove, Run" },
   { label: "Experience", value: "25 years", note: "Fortune 50 product work" },
   {
-    label: "Validate",
+    label: "Prove",
     value: "4 weeks",
     note: "From $16,000",
   },
   {
-    label: "Build & Scale",
+    label: "Run",
     value: "Monthly",
     note: "From $13K · 30 days' notice",
   },
@@ -48,49 +48,67 @@ const HERO_FACTS: Fact[] = [
 
 const STAGES: Stage[] = [
   {
-    slug: "validate",
-    name: "Validate",
+    slug: "decide",
+    name: "Decide",
+    offer: "Product Investment Review",
+    offerHref: "/consulting#product-investment-review",
+    offerCta: "See Product Investment Review on consulting",
+    question: "Which changes are most likely to pay back next quarter?",
+    body: "I rank your competing priorities by the growth or savings each is meant to deliver, fold in AI opportunity identification, and leave you with a 90-day plan. Includes a run-cost check for what an AI feature would cost per user or per task at scale.",
+    meta: "5 business days · $7,500 fixed",
+    deliverable:
+      "Ranked priorities, a 90-day plan, and a run-cost check where AI is in play.",
+  },
+  {
+    slug: "prove",
+    name: "Prove",
     offer: "AI Product Validation",
     offerHref: "/consulting#ai-product-validation",
     offerCta: "See AI Product Validation on consulting",
     question: "Does this AI workflow or feature hold up with real users?",
-    body: "I test the bet with research and synthesis, then leave you with a go, no-go, or pivot call and a v1 hi-fi prototype. Feasibility and production engineering stay with your team.",
-    meta: "4 weeks · From $16,000 · Fixed fee",
+    body: "I test the bet with research and synthesis, then leave you with a go, no-go, or pivot call and a v1 hi-fi prototype. Includes a run-cost check for what the AI feature will cost per user or per task at scale. Feasibility and production engineering stay with your team.",
+    meta: "4 weeks · From $16,000, fixed fee set in your proposal",
     deliverable:
-      "A go / no-go / pivot call, a v1 hi-fi prototype, and a written scope with stated assumptions.",
+      "A go / no-go / pivot call, a v1 hi-fi prototype, a written scope with stated assumptions, and a run-cost check.",
   },
   {
-    slug: "build",
-    name: "Build",
-    offer: "Fractional Product Strategist",
-    offerHref: "/consulting#offer-fractional",
-    offerCta: "See Fractional Product Strategist on consulting",
-    question: "Can the validated direction survive contact with delivery?",
-    body: "Your engineers own the production build. I stay for product strategy, experience direction, and the mid-build calls that usually reopen the bet.",
+    slug: "run",
+    name: "Run",
+    offer: "Embedded Product and AI Lead",
+    offerHref: "/consulting#embedded-product-and-ai-lead",
+    offerCta: "See Embedded Product and AI Lead on consulting",
+    question: "Who owns whether the AI workflows and product bets pay back?",
+    body: "I own the AI workflows and product bets, the targets they tie to, a weekly review of what the agents got wrong and what changed, and a monthly business review. Design systems sit here when you need the next initiative to ship faster and stay consistent. Your engineers own production code.",
     meta: "From $13K/month · billed monthly in advance · 30 days' notice",
     deliverable:
-      "Ongoing product strategy through the release. Not production React or Angular from me.",
-  },
-  {
-    slug: "scale",
-    name: "Scale",
-    offer: "Fractional Product Strategist, plus a design system when you need one",
-    offerHref: "/consulting#fractional-product-strategist",
-    offerCta: "See Fractional Product Strategist",
-    question: "How do the next initiatives stay coherent as the org grows?",
-    body: "After the first release, every new team starts rebuilding the same screens and re-arguing the same decisions. Scale is where that stops. I turn what you validated and built into a design system your teams share: the patterns, components and rules that let the next initiative start from what already works. Your engineers own the code. I set the direction, decide what goes in first, and keep the system in service of the roadmap. Alongside it: roadmap input, operating-model clarity and research planning.",
-    meta: "Monthly, from $13K · design system work scoped per engagement",
-    deliverable:
-      "A design system roadmap tied to your product initiatives, the first shared patterns in use, and senior product strategy that holds after the first release.",
+      "Ongoing ownership of the workflows and bets, weekly agent review, monthly business review, and design system direction when scoped.",
   },
 ];
+
+const GOVERNANCE = [
+  {
+    question: "What do you access?",
+    answer:
+      "Only what the engagement needs: product access, research participants you approve, and the tools your team already uses. Access ends when the engagement ends.",
+  },
+  {
+    question: "Who approves agent actions?",
+    answer:
+      "A person approves before anything ships or sends. Agents draft and prepare. People decide what goes out.",
+  },
+  {
+    question: "What do you hand back when the engagement ends?",
+    answer:
+      "You keep the deliverables, decision log, prototypes, and working files. Access credentials are revoked. Methods and templates I walked in with stay mine, with a perpetual license for anything embedded in your deliverables.",
+  },
+] as const;
 
 export default function HowItWorks() {
   return (
     <SiteLayout currentPage="how-it-works">
       <PageSeo
-        title="How it works | Validate, Build, Scale | Ryan Winzenburg"
-        description="How AI Product Validation and Fractional Product Strategy run as one method: Validate, Build, Scale. People make the strategic calls. Production engineering stays with your team."
+        title="How it works | Decide, Prove, Run | Ryan Winzenburg"
+        description="How Product Investment Review, AI Product Validation, and Embedded Product and AI Lead run as one method: Decide, Prove, Run. People make the strategic calls. A person approves before anything ships or sends."
         path="/how-it-works"
         ogImage="/images/methodology-hero.webp"
       />
@@ -98,15 +116,15 @@ export default function HowItWorks() {
       <PageHero
         titleId="how-it-works-hero-title"
         eyebrow="How it works"
-        eyebrowNote="Validate · Build · Scale"
+        eyebrowNote="Decide · Prove · Run"
         media={{ src: "/images/methodology-hero.webp", position: "object-center" }}
-        title={<>One method. Two offers. Three stages.</>}
+        title={<>One method. Three offers. Three stages.</>}
         lede={
           <>
-            Validate tests the bet. Build keeps strategy in the room while your
-            engineers ship. Scale keeps the next bets coherent with a shared
-            design system. Every stage ends in a decision, and the documents
-            follow from it.
+            Decide ranks what to fund. Prove tests the bet with real users. Run
+            keeps the AI workflows and product bets pointed at your targets every
+            week. Every stage ends in a decision, and the documents follow from
+            it.
           </>
         }
         actions={
@@ -140,7 +158,7 @@ export default function HowItWorks() {
           <div className="lg:col-span-7">
             <Eyebrow className="mb-4">The path</Eyebrow>
             <SectionTitle id="stages-heading">
-              Validate, Build, Scale
+              Decide, Prove, Run
             </SectionTitle>
             <p className="mt-5 max-w-2xl leading-relaxed text-muted-foreground">
               Start with the smallest engagement that answers the decision in
@@ -148,9 +166,9 @@ export default function HowItWorks() {
             </p>
           </div>
           <p className="text-sm leading-relaxed text-muted-foreground lg:col-span-5 lg:text-right">
-            AI Product Validation ends with a v1 hi-fi prototype. Staying through Build
-            and Scale is Fractional Product Strategist work, not part of the
-            Validate fee.
+            Product Investment Review is Decide. AI Product Validation is Prove.
+            Staying through Run is Embedded Product and AI Lead work, not part
+            of the Review or Validation fee.
           </p>
         </div>
 
@@ -194,6 +212,27 @@ export default function HowItWorks() {
             </li>
           ))}
         </ol>
+      </Section>
+
+      <Section labelledBy="governance-heading" compact>
+        <div className="mb-10 max-w-2xl">
+          <Eyebrow className="mb-4">Governance and security</Eyebrow>
+          <SectionTitle id="governance-heading">
+            Access, approval, and handback
+          </SectionTitle>
+          <p className="mt-5 leading-relaxed text-muted-foreground">
+            People make the strategic calls. A person approves before anything
+            ships or sends. Production engineering stays with your team.
+          </p>
+        </div>
+        <dl className="divide-y divide-border/60 border-y border-border/60">
+          {GOVERNANCE.map((item) => (
+            <div key={item.question} className="grid gap-2 py-6 md:grid-cols-[minmax(0,18rem)_1fr] md:gap-10">
+              <dt className="font-semibold text-foreground">{item.question}</dt>
+              <dd className="leading-relaxed text-muted-foreground">{item.answer}</dd>
+            </div>
+          ))}
+        </dl>
       </Section>
 
       <Section tone="slate" compact labelledBy="how-it-works-cta-heading">

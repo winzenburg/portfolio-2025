@@ -29,22 +29,25 @@ const CREDENTIALS = [
 
 const START_WAYS = [
   {
+    result: "Know which three changes will pay back next quarter",
     name: "Product Investment Review",
-    meta: "$7,500 fixed · 5 business days",
-    body: "Point your next quarter of product spend at the changes with the strongest case for growth or savings.",
+    meta: "$7,500 fixed, 5 business days",
+    stage: "Decide (Review)",
     href: "/consulting#product-investment-review",
   },
   {
+    result: "Prove one change in four weeks before you fund the build",
     name: "AI Product Validation",
-    meta: "From $16,000 · 4 weeks",
-    body: "Find out whether an AI workflow helps your customers or your staff before you build it.",
+    meta: "From $16,000, 4 weeks",
+    stage: "Prove (Validation)",
     href: "/consulting#ai-product-validation",
   },
   {
-    name: "Fractional Product Strategist",
+    result: "Keep the AI workflows and product bets pointed at your targets every week",
+    name: "Embedded Product and AI Lead",
     meta: "From $13,000 per month",
-    body: "Keep senior product leadership on your growth and efficiency targets every week.",
-    href: "/consulting#fractional-product-strategist",
+    stage: "Run (Embedded Product and AI Lead)",
+    href: "/consulting#embedded-product-and-ai-lead",
   },
 ] as const;
 
@@ -71,7 +74,7 @@ const RESULTS: ResultCard[] = [
       "A design system rolled out across 300+ products cut development time by roughly 50%.",
     label: "Enterprise · Design systems",
     body: "Led the design system rollout so teams stopped rebuilding the same screens.",
-    href: "/consulting#design-systems",
+    href: "/case-study/pitney-bowes",
   },
   {
     company: "Foundpath",
@@ -104,7 +107,27 @@ const SITUATIONS = [
   {
     title:
       "We need senior product leadership working on our growth and cost targets every week.",
-    href: "/consulting#fractional-product-strategist",
+    href: "/consulting#embedded-product-and-ai-lead",
+  },
+  {
+    title:
+      "We have AI pilots running and nobody owns whether they pay back.",
+    href: "/consulting#embedded-product-and-ai-lead",
+  },
+] as const;
+
+const BUILD_WHAT_I_RECOMMEND = [
+  {
+    name: "Foundpath",
+    body: "Automated marketing and customer outreach with a person approving before anything goes out. The same AI workflow pattern I recommend to clients, run on a product I built.",
+    href: "/case-study/foundpath",
+    // TODO(Ryan): Add Foundpath results numbers once approved. Do not invent metrics.
+  },
+  {
+    name: "Winzinvest",
+    body: "Automated marketing and customer outreach with a person approving before anything goes out. Recent engagement. No AI in the trading path.",
+    href: "/case-study/winzinvest",
+    // TODO(Ryan): Add Winzinvest results numbers once approved. Do not invent metrics. No performance figures or returns.
   },
 ] as const;
 
@@ -143,8 +166,8 @@ export default function Home() {
   return (
     <SiteLayout currentPage="home">
       <PageSeo
-        title="Fixes That Grow Revenue or Cut Cost | AI Product Validation and Fractional Product Strategist | Ryan Winzenburg"
-        description="I work with enterprise B2B product leaders on the changes that win and keep customers or take waste out of how the business runs. AI Product Validation, Product Investment Review, and Fractional Product Strategist."
+        title="Fewer Features. More Revenue and Lower Cost | AI Product Validation and Embedded Product and AI Lead | Ryan Winzenburg"
+        description="Fewer features. More revenue and lower cost. I work with enterprise B2B product leaders on the changes that win and keep customers or take waste out of how the business runs. Product Investment Review, AI Product Validation, and Embedded Product and AI Lead."
         path="/"
         ogImage="/images/home-hero-map.webp"
         ogType="website"
@@ -166,7 +189,7 @@ export default function Home() {
         priority
         showEyebrowRule={false}
         titleId="home-hero-title"
-        eyebrow="B2B Product Strategy"
+        eyebrow="Product and AI strategy for enterprise B2B"
         titleClassName="font-display font-bold leading-[1.02] tracking-[-0.03em] text-[#F6F3EC] text-[clamp(2.6rem,4.6vw,4.5rem)] sm:text-[clamp(2.6rem,4.6vw,4.5rem)] lg:text-[clamp(2.6rem,4.6vw,4.5rem)]"
         ledeClassName="max-w-[22rem] text-base leading-snug text-[#F6F3EC]/90 md:max-w-md md:text-lg"
         media={{
@@ -176,12 +199,12 @@ export default function Home() {
         }}
         title={
           <>
-            Fixes that grow
+            Fewer features. More revenue
             <br />
-            revenue or cut <em className="italic">cost.</em>
+            and lower <em className="italic">cost.</em>
           </>
         }
-        lede="I work with enterprise B2B product leaders on the changes that win and keep customers or take waste out of how the business runs. One senior person, fixed fees, and a five-day review for $7,500 to find where to start."
+        lede="I work with enterprise B2B product leaders on the changes that win and keep customers or take waste out of how the business runs. One senior person. Fixed fees for projects, flat monthly for ongoing work."
         actions={
           <>
             <Button
@@ -194,20 +217,20 @@ export default function Home() {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() =>
-                  trackCalendlyClick("Book a strategy call", {
+                  trackCalendlyClick("Bring me your target", {
                     placement: "home-hero",
                   })
                 }
               >
-                Book a strategy call ↗
+                Bring me your target ↗
               </a>
             </Button>
-            <Link
-              href="/work"
+            <a
+              href="#results-heading"
               className="inline-flex items-center text-sm font-medium text-[#F6F3EC] underline decoration-[#F6F3EC]/50 underline-offset-4 transition-colors hover:text-white hover:decoration-white"
             >
-              See my work
-            </Link>
+              See results
+            </a>
           </>
         }
       />
@@ -215,6 +238,9 @@ export default function Home() {
       {/* 2. Enterprise credentials */}
       <div className="overflow-x-hidden border-b border-ink/10 bg-paper">
         <div className="container py-5">
+          <p className="mb-3 text-center text-[11px] font-semibold uppercase tracking-[0.16em] text-ink-muted">
+            Where I&apos;ve led product work
+          </p>
           <ul className="flex flex-wrap items-center justify-between gap-x-0 gap-y-3 font-display text-base font-bold leading-tight text-ink sm:text-lg md:justify-evenly md:text-xl">
             {CREDENTIALS.map((item, index) => (
               <li key={item} className="flex min-w-0 items-center">
@@ -238,6 +264,10 @@ export default function Home() {
           eyebrow="How to engage"
           title="Three ways to start"
         />
+        <p className="mb-8 max-w-3xl text-lg leading-relaxed text-ink-muted">
+          Most clients start with a Review, prove one change in four weeks, then
+          keep me on monthly to run it.
+        </p>
         <ul className="grid gap-4 md:grid-cols-3">
           {START_WAYS.map((offer) => (
             <li key={offer.name}>
@@ -246,14 +276,17 @@ export default function Home() {
                 className="studio-lift flex h-full flex-col justify-between rounded-sm border border-ink/15 bg-studio-card p-7 text-ink transition-colors hover:border-ink/30 md:p-8"
               >
                 <div>
-                  <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
-                    {offer.meta}
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink-muted">
+                    {offer.stage}
                   </p>
                   <h3 className="mt-3 text-xl font-medium leading-snug">
-                    {offer.name}
+                    {offer.result}
                   </h3>
-                  <p className="mt-4 leading-relaxed text-ink-muted">
-                    {offer.body}
+                  <p className="mt-4 text-base font-medium text-ink">
+                    {offer.name}
+                  </p>
+                  <p className="mt-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
+                    {offer.meta}
                   </p>
                 </div>
                 <span className="mt-8 inline-flex items-center gap-2 text-sm font-medium text-primary">
@@ -270,7 +303,7 @@ export default function Home() {
       <Section tone="muted" labelledBy="home-validation-heading">
         <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
           <div>
-            <Eyebrow className="mb-4">AI Product Validation</Eyebrow>
+            <Eyebrow className="mb-4">Prove (Validation)</Eyebrow>
             <SectionTitle id="home-validation-heading">
               Find out whether an AI workflow helps your customers or cuts your
               costs.
@@ -281,7 +314,7 @@ export default function Home() {
               scope sized to it, and a clear call: build it, change it, or stop.
             </p>
             <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
-              4 weeks · From $16,000 · Fixed fee
+              4 weeks · From $16,000 · Fixed fee set in your proposal
             </p>
             <Link
               href="/consulting#ai-product-validation"
@@ -335,9 +368,7 @@ export default function Home() {
                 </p>
                 {item.href ? (
                   <span className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-primary">
-                    {item.href.includes("#design-systems")
-                      ? "See design systems"
-                      : "Read the case"}
+                    Read the case
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </span>
                 ) : null}
@@ -364,7 +395,36 @@ export default function Home() {
         </div>
       </Section>
 
-      {/* 6. Enterprise experience, and a founder's view */}
+      {/* 6. I build what I recommend */}
+      <Section tone="muted" labelledBy="build-recommend-heading">
+        <SectionHeading
+          id="build-recommend-heading"
+          eyebrow="Recent engagements"
+          title="I build what I recommend"
+        />
+        <ul className="grid gap-4 md:grid-cols-2">
+          {BUILD_WHAT_I_RECOMMEND.map((item) => (
+            <li key={item.name}>
+              <Link
+                href={item.href}
+                className="studio-lift flex h-full flex-col justify-between rounded-sm border border-ink/15 bg-studio-card p-7 text-ink transition-colors hover:border-ink/30 md:p-8"
+              >
+                <div>
+                  <h3 className="text-xl font-medium leading-snug">{item.name}</h3>
+                  <p className="mt-4 leading-relaxed text-ink-muted">{item.body}</p>
+                  {/* TODO(Ryan): Results metrics for {item.name} go here once approved. */}
+                </div>
+                <span className="mt-8 inline-flex items-center gap-2 text-sm font-medium text-primary">
+                  Read the case
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </Section>
+
+      {/* 7. Enterprise experience, and a founder's view */}
       <Section tone="slate" labelledBy="founder-heading">
         <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,260px)_minmax(0,1fr)] lg:gap-14">
           <img
@@ -400,21 +460,21 @@ export default function Home() {
                 href="/how-it-works"
                 className="text-sm font-medium text-ink-muted underline decoration-ink/25 underline-offset-4 transition-colors hover:text-ink hover:decoration-ink/50"
               >
-                How Validate, Build, and Scale fit together
+                How Decide, Prove, and Run fit together
               </Link>
             </div>
           </div>
         </div>
       </Section>
 
-      {/* 7. Three situations */}
+      {/* 8. Situations */}
       <Section tone="navy" labelledBy="situations-heading">
         <SectionHeading
           id="situations-heading"
           eyebrow="When to bring me in"
-          title="Three situations I hear most often"
+          title="Four situations I hear most often"
         />
-        <ul className="grid gap-4 md:grid-cols-3">
+        <ul className="grid gap-4 sm:grid-cols-2">
           {SITUATIONS.map((situation) => (
             <li key={situation.title}>
               <Link
@@ -434,13 +494,13 @@ export default function Home() {
         </ul>
       </Section>
 
-      {/* 8. Overview video */}
+      {/* 9. Overview video */}
       <OverviewVideoBand
         variant="compact"
         labelledBy="home-overview-heading"
       />
 
-      {/* 9. Selected writing */}
+      {/* 10. Selected writing */}
       <Section labelledBy="writing-heading">
         <SectionHeading
           id="writing-heading"
@@ -491,7 +551,7 @@ export default function Home() {
         </ul>
       </Section>
 
-      {/* 10. Final booking invitation */}
+      {/* 11. Final booking invitation */}
       <Section tone="navy" labelledBy="home-cta-heading">
         <div className="mx-auto max-w-3xl text-center">
           <SectionTitle id="home-cta-heading">

@@ -491,7 +491,14 @@ export default function Contact() {
                       {submitting ? "Sending..." : copy.submitLabel}
                     </Button>
                     <p className="text-sm leading-relaxed text-muted-foreground">
-                      Hiring for a full-time role? Say so in the message.{" "}
+                      Prefer email?{" "}
+                      <a
+                        href={`mailto:${EMAIL_ADDRESS}`}
+                        className="text-primary underline underline-offset-4 transition-colors hover:text-primary/80"
+                      >
+                        {EMAIL_ADDRESS}
+                      </a>
+                      {" · "}
                       <Link
                         href="/privacy"
                         className="text-primary underline underline-offset-4 transition-colors hover:text-primary/80"

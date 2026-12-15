@@ -24,9 +24,9 @@ import { SITE_ORIGIN } from "./articles-metadata.mjs";
 export const STATIC_PAGES = [
   {
     path: "/",
-    title: "Fixes That Grow Revenue or Cut Cost | AI Product Validation and Fractional Product Strategist | Ryan Winzenburg",
+    title: "Fewer Features. More Revenue and Lower Cost | AI Product Validation and Embedded Product and AI Lead | Ryan Winzenburg",
     description:
-      "I work with enterprise B2B product leaders on the changes that win and keep customers or take waste out of how the business runs. AI Product Validation, Product Investment Review, and Fractional Product Strategist.",
+      "Fewer features. More revenue and lower cost. I work with enterprise B2B product leaders on the changes that win and keep customers or take waste out of how the business runs. Product Investment Review, AI Product Validation, and Embedded Product and AI Lead.",
     ogImage: "/images/about-hero.webp",
     ogType: "website",
     changefreq: "weekly",
@@ -44,9 +44,9 @@ export const STATIC_PAGES = [
   },
   {
     path: "/about",
-    title: "About Ryan Winzenburg | AI Product Validation and Fractional Product Strategy",
+    title: "About Ryan Winzenburg | Product and AI Partner",
     description:
-      "Ryan Winzenburg has spent 25 years on enterprise B2B product strategy, including Comcast, CVS Health / Aetna, and Pitney Bowes. He helps product leaders validate a bet before the build.",
+      "Ryan Winzenburg is a Product and AI Partner with 25 years of enterprise B2B product strategy, including Comcast, CVS Health / Aetna, and Pitney Bowes. He helps product leaders validate a bet before the build.",
     ogImage: "/images/about-hero.webp",
     ogType: "profile",
     changefreq: "monthly",
@@ -54,9 +54,9 @@ export const STATIC_PAGES = [
   },
   {
     path: "/how-it-works",
-    title: "How it works | Validate, Build, Scale | Ryan Winzenburg",
+    title: "How it works | Decide, Prove, Run | Ryan Winzenburg",
     description:
-      "How AI Product Validation and Fractional Product Strategy run as one method: Validate, Build, Scale. People make the strategic calls. Production engineering stays with your team.",
+      "How Product Investment Review, AI Product Validation, and Embedded Product and AI Lead run as one method: Decide, Prove, Run. People make the strategic calls. A person approves before anything ships or sends.",
     ogImage: "/images/methodology-hero.webp",
     changefreq: "monthly",
     priority: "0.8",
@@ -65,7 +65,7 @@ export const STATIC_PAGES = [
     path: "/consulting",
     title: "Consulting and Services for Enterprise B2B Product Leaders | Ryan Winzenburg",
     description:
-      "Three engagements, each aimed at one outcome: a Product Investment Review, AI Product Validation, and Fractional Product Strategist. Start with a short call, or compare them below.",
+      "Three engagements for enterprise B2B product leaders: Product Investment Review, AI Product Validation, and Embedded Product and AI Lead, a monthly engagement, like a fractional role.",
     ogImage: "/images/services-hero.webp",
     changefreq: "monthly",
     priority: "0.9",
@@ -74,14 +74,14 @@ export const STATIC_PAGES = [
     path: "/services",
     title: "Consulting and Services for Enterprise B2B Product Leaders | Ryan Winzenburg",
     description:
-      "Three engagements, each aimed at one outcome: a Product Investment Review, AI Product Validation, and Fractional Product Strategist. Start with a short call, or compare them below.",
+      "Three engagements for enterprise B2B product leaders: Product Investment Review, AI Product Validation, and Embedded Product and AI Lead, a monthly engagement, like a fractional role.",
     ogImage: "/images/services-hero.webp",
     changefreq: "monthly",
     priority: "0.6",
   },
   {
     path: "/assessment",
-    title: "Product Risk and UX Maturity Assessment | Ryan Winzenburg",
+    title: "AI and Product Risk Check | Ryan Winzenburg",
     description:
       "Twenty questions about how your team decides what to build. Get a maturity score, your three largest product risks, and a recommended starting engagement. About six minutes. No email required.",
     ogImage: "/images/services-hero.webp",
@@ -90,9 +90,9 @@ export const STATIC_PAGES = [
   },
   {
     path: "/articles",
-    title: "Articles on AI Design Workflows, DesignOps & Product Strategy | Ryan Winzenburg",
+    title: "Writing on making product and AI work pay back | Ryan Winzenburg",
     description:
-      "Articles on AI-augmented design workflows, design operations, design systems, UX leadership, and product strategy from 25 years of enterprise design leadership.",
+      "Writing on making product and AI work pay back. Articles on AI-augmented design workflows, design operations, design systems, UX leadership, and product strategy from 25 years of enterprise design leadership.",
     ogImage: "/images/articles-hero.webp",
     changefreq: "weekly",
     priority: "0.9",
@@ -110,7 +110,7 @@ export const STATIC_PAGES = [
     path: "/contact",
     title: "Contact | Talk Through Your Product Bet | Ryan Winzenburg",
     description:
-      "Write to Ryan Winzenburg about a product bet you are about to fund. Reply within a day. Fixed-fee proposal within three business days if there is a fit.",
+      "Write to Ryan Winzenburg about a revenue or cost target you are working toward. Reply within a day. Fixed-fee proposal within three business days if there is a fit.",
     ogImage: "/images/contact-hero.webp",
     changefreq: "monthly",
     priority: "0.7",
@@ -146,11 +146,21 @@ export const STATIC_PAGES = [
   },
   {
     path: "/case-study/kinlet",
-    title: "Kinlet: AI-Powered Matching Platform | Ryan Winzenburg",
+    title: "Kinlet: Removing Demo Features That Failed Caregiver Use | Ryan Winzenburg",
     description:
-      "Product design and design system work for Kinlet, an AI-powered matching platform spanning onboarding, matching, and analytics.",
+      "Founder work on Kinlet. Removed features that looked strong in demos and failed in real caregiver use.",
     ogImage: "/images/kinlet-hero-2026.webp",
 
+    ogType: "article",
+    changefreq: "monthly",
+    priority: "0.8",
+  },
+  {
+    path: "/case-study/pitney-bowes",
+    title: "Pitney Bowes Design System | Ryan Winzenburg",
+    description:
+      "Led the design system rollout across 300+ products at Pitney Bowes Software, cutting development time by roughly 50%.",
+    ogImage: "/images/services-hero.webp",
     ogType: "article",
     changefreq: "monthly",
     priority: "0.8",
