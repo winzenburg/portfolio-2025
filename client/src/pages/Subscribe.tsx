@@ -19,8 +19,8 @@ export default function Subscribe() {
   return (
     <SiteLayout currentPage="subscribe">
       <PageSeo
-        title="Subscribe to the Weekly AI Founder Pulse | Ryan Winzenburg"
-        description="A weekly brief for design and product leaders building with AI. Practical patterns, specific tools, real examples from active work."
+        title="Subscribe to Signal Over Noise | Ryan Winzenburg"
+        description="The week in AI and product strategy, for leaders who want outcomes."
         path="/subscribe"
         ogImage="/images/contact-hero.webp"
       />
@@ -29,10 +29,10 @@ export default function Subscribe() {
         titleId="subscribe-hero-title"
         align="center"
         eyebrow="Newsletter"
-        title="Weekly AI Founder Pulse"
+        title="Signal Over Noise"
         lede={
           <>
-            Once a week, one place where AI is changing how design and product teams work, with the detail from my own projects.
+            The week in AI and product strategy, for leaders who want outcomes.
           </>
         }
         meta={<FactRow facts={heroFacts} />}

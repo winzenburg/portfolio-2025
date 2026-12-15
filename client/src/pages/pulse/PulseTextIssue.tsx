@@ -49,7 +49,7 @@ export default function PulseTextIssue() {
   }
 
   const canonical = `https://winzenburg.com/pulse/${issue.slug}`;
-  const title = `Weekly AI Founder Pulse: ${issue.label}`;
+  const title = `Signal Over Noise: ${issue.label}`;
   const blocks = issue.body
     .split(/\n\s*\n/)
     .map((b) => b.trim())

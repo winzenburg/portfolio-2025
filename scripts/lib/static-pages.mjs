@@ -219,25 +219,25 @@ export const STATIC_PAGES = [
   },
   {
     path: "/subscribe",
-    title: "Subscribe to the Weekly AI Founder Pulse | Ryan Winzenburg",
+    title: "Subscribe to Signal Over Noise | Ryan Winzenburg",
     description:
-      "A weekly brief for design and product leaders building with AI. Practical patterns, specific tools, and real examples from active work in design systems, product strategy, and AI workflow architecture.",
+      "The week in AI and product strategy, for leaders who want outcomes.",
     ogImage: "/images/contact-hero.webp",
     changefreq: "monthly",
     priority: "0.6",
   },
   {
     path: "/pulse",
-    title: "Weekly AI Founder Pulse Archive | Ryan Winzenburg",
+    title: "Signal Over Noise Archive | Ryan Winzenburg",
     description:
-      "Past issues of the Weekly AI Founder Pulse: one decision-ready read each week on agents, governed automation and AI product strategy.",
+      "Past issues of Signal Over Noise: the week in AI and product strategy, for leaders who want outcomes.",
     ogImage: "/images/contact-hero.webp",
     changefreq: "weekly",
     priority: "0.6",
   },
   {
     path: "/pulse/2026-12-07",
-    title: "Weekly AI Founder Pulse: Week of December 7, 2026 | Ryan Winzenburg",
+    title: "Signal Over Noise: Week of December 7, 2026 | Ryan Winzenburg",
     description: "The agent layer is now the operating layer, and governance is the product.",
     ogImage: "/images/articles/the-agent-layer-is-becoming-the-business-layer-hero.webp",
     ogType: "article",
@@ -246,7 +246,7 @@ export const STATIC_PAGES = [
   },
   {
     path: "/pulse/2026-11-23",
-    title: "Weekly AI Founder Pulse: Week of November 23, 2026 | Ryan Winzenburg",
+    title: "Signal Over Noise: Week of November 23, 2026 | Ryan Winzenburg",
     description: "The harness is the business. The model is a vendor.",
     ogImage: "/images/articles/the-agent-layer-is-becoming-the-business-layer-hero.webp",
     ogType: "article",
@@ -255,7 +255,7 @@ export const STATIC_PAGES = [
   },
   {
     path: "/pulse/2026-11-16",
-    title: "Weekly AI Founder Pulse: Week of November 16, 2026 | Ryan Winzenburg",
+    title: "Signal Over Noise: Week of November 16, 2026 | Ryan Winzenburg",
     description: "The agent layer is becoming the business layer.",
     ogImage: "/images/articles/ai-orchestration-hero.webp",
     ogType: "article",
@@ -264,7 +264,7 @@ export const STATIC_PAGES = [
   },
   {
     path: "/pulse/2026-11-09",
-    title: "Weekly AI Founder Pulse: Week of November 9, 2026 | Ryan Winzenburg",
+    title: "Signal Over Noise: Week of November 9, 2026 | Ryan Winzenburg",
     description: "The advantage is no longer model access. It is the governed operating layer around the model.",
     ogImage: "/images/articles/business-operating-system-hero.webp",
     ogType: "article",
@@ -273,7 +273,7 @@ export const STATIC_PAGES = [
   },
   {
     path: "/pulse/2026-11-02",
-    title: "Weekly AI Founder Pulse: Week of November 2, 2026 | Ryan Winzenburg",
+    title: "Signal Over Noise: Week of November 2, 2026 | Ryan Winzenburg",
     description: "The emerging advantage is a governed operating loop: agents that take action, make their evidence visible, stay inside policy boundaries, and route irreversible steps to people.",
     ogImage: "/images/articles/ai-cost-control-hero.webp",
     ogType: "article",
@@ -282,7 +282,7 @@ export const STATIC_PAGES = [
   },
   {
     path: "/pulse/2026-10-26",
-    title: "Weekly AI Founder Pulse: Week of October 26, 2026 | Ryan Winzenburg",
+    title: "Signal Over Noise: Week of October 26, 2026 | Ryan Winzenburg",
     description: "The agent layer is becoming the business layer, but durable advantage is moving from what an agent can do to how rigorously its actions are bounded, evidenced, and tied to an economic loop.",
     ogImage: "/images/contact-hero.webp",
     ogType: "article",
@@ -291,7 +291,7 @@ export const STATIC_PAGES = [
   },
   {
     path: "/pulse/2026-10-19",
-    title: "Weekly AI Founder Pulse: Week of October 19, 2026 | Ryan Winzenburg",
+    title: "Signal Over Noise: Week of October 19, 2026 | Ryan Winzenburg",
     description: "Software that does the work, with a paper trail, is replacing software that suggests it.",
     ogImage: "/images/contact-hero.webp",
     ogType: "article",
@@ -300,7 +300,7 @@ export const STATIC_PAGES = [
   },
   {
     path: "/pulse/2026-10-12",
-    title: "Weekly AI Founder Pulse: Week of October 12, 2026 | Ryan Winzenburg",
+    title: "Signal Over Noise: Week of October 12, 2026 | Ryan Winzenburg",
     description: "The agent layer is now the business layer, and the differentiator is governance, not model access.",
     ogImage: "/images/contact-hero.webp",
     ogType: "article",
@@ -309,7 +309,7 @@ export const STATIC_PAGES = [
   },
   {
     path: "/pulse/2026-10-05",
-    title: "Weekly AI Founder Pulse: Week of October 5, 2026 | Ryan Winzenburg",
+    title: "Signal Over Noise: Week of October 5, 2026 | Ryan Winzenburg",
     description: "The agent layer got a control plane. Permissioning is now the product.",
     ogImage: "/images/contact-hero.webp",
     ogType: "article",
@@ -318,7 +318,7 @@ export const STATIC_PAGES = [
   },
   {
     path: "/pulse/2026-09-28",
-    title: "Weekly AI Founder Pulse: Week of September 28, 2026 | Ryan Winzenburg",
+    title: "Signal Over Noise: Week of September 28, 2026 | Ryan Winzenburg",
     description: "The agent layer is becoming the workflow surface.",
     ogImage: "/images/contact-hero.webp",
     ogType: "article",
@@ -327,7 +327,7 @@ export const STATIC_PAGES = [
   },
   {
     path: "/pulse/2026-09-21",
-    title: "Weekly AI Founder Pulse: Week of September 21, 2026 | Ryan Winzenburg",
+    title: "Signal Over Noise: Week of September 21, 2026 | Ryan Winzenburg",
     description: "The agent layer is becoming the business layer, but the durable advantage is controlled operating design.",
     ogImage: "/images/contact-hero.webp",
     ogType: "article",
@@ -336,7 +336,7 @@ export const STATIC_PAGES = [
   },
   {
     path: "/pulse/2026-09-14",
-    title: "Weekly AI Founder Pulse: Week of September 14, 2026 | Ryan Winzenburg",
+    title: "Signal Over Noise: Week of September 14, 2026 | Ryan Winzenburg",
     description: "The agent layer is becoming the operating layer.",
     ogImage: "/images/contact-hero.webp",
     ogType: "article",
@@ -345,7 +345,7 @@ export const STATIC_PAGES = [
   },
   {
     path: "/pulse/2026-08-28",
-    title: "Weekly AI Founder Pulse: Week of August 28, 2026 | Ryan Winzenburg",
+    title: "Signal Over Noise: Week of August 28, 2026 | Ryan Winzenburg",
     description: "Agentic work that acts across interfaces and produces monetizable outcomes.",
     ogImage: "/images/contact-hero.webp",
     ogType: "article",

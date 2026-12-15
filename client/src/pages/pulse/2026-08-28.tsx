@@ -28,14 +28,14 @@ export default function Pulse20260828() {
       <ResponsiveNav currentPage="subscribe" />
 
       <Helmet>
-        <title>Weekly AI Founder Pulse: Week of August 28, 2026 | Ryan Winzenburg</title>
+        <title>Signal Over Noise: Week of August 28, 2026 | Ryan Winzenburg</title>
         <meta
           name="description"
           content="The market is shifting from prompt-driven AI to agentic work that can act across interfaces, execute defined workflows, and produce monetizable outcomes. Five signals from the week of August 28, 2026."
         />
         <meta
           property="og:title"
-          content="Weekly AI Founder Pulse: Week of August 28, 2026"
+          content="Signal Over Noise: Week of August 28, 2026"
         />
         <meta
           property="og:description"
@@ -49,7 +49,7 @@ export default function Pulse20260828() {
           {JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Article",
-            headline: "Weekly AI Founder Pulse: Week of August 28, 2026",
+            headline: "Signal Over Noise: Week of August 28, 2026",
             description:
               "The market is shifting from prompt-driven AI to agentic work that can act across interfaces, execute defined workflows, and produce monetizable outcomes.",
             author: {
@@ -76,7 +76,7 @@ export default function Pulse20260828() {
           {/* Header */}
           <header className="mb-12 border-b border-border pb-10">
             <p className="text-sm font-medium tracking-widest text-primary uppercase mb-4">
-              Weekly AI Founder Pulse
+              Signal Over Noise
             </p>
             <h1 className="text-3xl md:text-4xl font-bold text-foreground leading-tight mb-5">
               Week of August 28, 2026

@@ -814,7 +814,7 @@ export default function Articles() {
               <Link href="/resources">Get the skill packs</Link>
             </Button>
             <Button size="lg" variant="outline" asChild>
-              <Link href="/subscribe">Weekly pulse</Link>
+              <Link href="/subscribe">Signal Over Noise</Link>
             </Button>
           </>
         }
@@ -911,7 +911,7 @@ export default function Articles() {
               <Link href="/contact?intent=consulting">Get in touch</Link>
             </Button>
             <Button size="lg" variant="outline" asChild>
-              <Link href="/subscribe">Subscribe to the weekly pulse</Link>
+              <Link href="/subscribe">Subscribe to Signal Over Noise</Link>
             </Button>
           </div>
         </div>

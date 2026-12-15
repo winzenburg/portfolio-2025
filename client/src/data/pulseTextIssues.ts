@@ -1,5 +1,5 @@
 /**
- * Weekly AI Founder Pulse issues archived from the plain-text version of each Resend broadcast.
+ * Signal Over Noise issues archived from the plain-text version of each Resend broadcast.
  * Subscriber-specific footer lines are removed.
  */
 
