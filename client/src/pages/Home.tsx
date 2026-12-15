@@ -449,7 +449,7 @@ export default function Home() {
             decoding="async"
           />
           <div>
-            <Eyebrow className="mb-4">Founder and advisor</Eyebrow>
+            <Eyebrow className="mb-4">Product and AI Partner</Eyebrow>
             <SectionTitle id="founder-heading">
               Enterprise experience, and a founder&apos;s view of the return.
             </SectionTitle>
