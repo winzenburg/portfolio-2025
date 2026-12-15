@@ -236,6 +236,16 @@ export const STATIC_PAGES = [
     priority: "0.6",
   },
   {
+    path: "/pulse/2026-12-14",
+    title: "Signal Over Noise: Week of December 14, 2026 | Ryan Winzenburg",
+    description:
+      "Autonomy is being repriced. The question is who holds the keys.",
+    ogImage: "/images/articles/the-agent-layer-is-becoming-the-business-layer-hero.webp",
+    ogType: "article",
+    changefreq: "yearly",
+    priority: "0.5",
+  },
+  {
     path: "/pulse/2026-12-07",
     title: "Signal Over Noise: Week of December 7, 2026 | Ryan Winzenburg",
     description: "The agent layer is now the operating layer, and governance is the product.",

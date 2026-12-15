@@ -5,6 +5,9 @@
  *   1. Create `client/src/pages/pulse/<slug>.tsx` with the issue body.
  *   2. Add an entry to `allPulseIssues` below (newest first).
  *   3. Add a lazy import + Route in App.tsx pointing to `/pulse/<slug>`.
+ *   4. Add the issue to `scripts/lib/static-pages.mjs`.
+ *   5. Add a Next issue link on the previous week's page.
+ *   6. Confirm the sitemap includes `/pulse/<slug>` after build.
  */
 
 export type PulseIssue = {
@@ -16,6 +19,14 @@ export type PulseIssue = {
 };
 
 export const allPulseIssues: PulseIssue[] = [
+  {
+    slug: "2026-12-14",
+    title: "Signal Over Noise: Week of December 14, 2026",
+    weekOf: "2026-12-14",
+    publishedAt: "2026-12-14",
+    centralSignal:
+      "Autonomy is being repriced. The question is who holds the keys.",
+  },
   {
     slug: "2026-12-07",
     title: "Signal Over Noise: Week of December 7, 2026",
