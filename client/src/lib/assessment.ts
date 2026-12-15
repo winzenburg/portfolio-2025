@@ -401,9 +401,9 @@ export const RECOMMENDATIONS: Record<DimensionId, EngagementRecommendation> = {
     ],
   },
   capability: {
-    name: "Fractional Product Strategist",
+    name: "Embedded Product and AI Lead",
     timing: "From $13,000 per month. Billed monthly in advance. 30 days' notice. No three-month minimum.",
-    why: "Your weakest dimension is capability and capacity. This is rarely fixed by a project, because the project ends and the gap returns. It is fixed by senior product strategy applied continuously, which is what Fractional Product Strategist is for.",
+    why: "Your weakest dimension is capability and capacity. This is rarely fixed by a project, because the project ends and the gap returns. It is fixed by senior product strategy applied continuously, which is what Embedded Product and AI Lead is for.",
     includes: [
       "Roadmap input from a product and customer perspective",
       "Research planning and prioritization across the team",
@@ -414,8 +414,8 @@ export const RECOMMENDATIONS: Record<DimensionId, EngagementRecommendation> = {
     ],
   },
   delivery: {
-    name: "AI Product Validation, then Fractional through Build",
-    timing: "Validate in 4 weeks (From $16,000), then monthly Fractional if you want continuity through the build.",
+    name: "AI Product Validation, then Embedded Product and AI Lead through delivery",
+    timing: "Prove in 4 weeks (From $16,000), then monthly Embedded Product and AI Lead if you want continuity through the build.",
     why: "Your weakest dimension is delivery. Intent is being lost between the decision and production. Start by validating the direction with a v1 hi-fi prototype, then keep senior product strategy in the room while your engineers own the build.",
     includes: [
       "Concept framing and end-to-end flows",
@@ -423,13 +423,13 @@ export const RECOMMENDATIONS: Record<DimensionId, EngagementRecommendation> = {
       "Usability testing with real users",
       "A go, no-go, or pivot recommendation",
       "Written scope with stated assumptions",
-      "Optional Fractional Product Strategist coverage while your team builds",
+      "Optional Embedded Product and AI Lead coverage while your team builds",
     ],
   },
   scale: {
-    name: "Fractional Product Strategist",
+    name: "Embedded Product and AI Lead",
     timing: "From $13,000 per month. Billed monthly in advance. 30 days' notice. No three-month minimum.",
-    why: "Your weakest dimension is consistency and scale. Teams are rebuilding the same things and diverging as they do it. That is usually a decision-rights and operating-model problem, not a component-library problem. Fractional Product Strategist is the Scale path: ongoing senior judgment so the product keeps one direction as it grows.",
+    why: "Your weakest dimension is consistency and scale. Teams are rebuilding the same things and diverging as they do it. That is usually a decision-rights and operating-model problem, not a component-library problem. Embedded Product and AI Lead is the Run path: ongoing senior judgment so the product keeps one direction as it grows.",
     includes: [
       "Operating-model clarity: who decides what, and when",
       "Pattern and system decisions made once, then reused",

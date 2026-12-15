@@ -71,42 +71,21 @@ export type ContactPathCopy = {
 };
 
 export function contactPathCopy(intent: ContactIntent | null): ContactPathCopy {
-  if (intent === "consulting") {
-    return {
-      title: "What product decision are you weighing?",
-      description:
-        "Write me the options on the table and what is still unproven. I reply within a day. If there is a fit, you get a fixed-fee proposal within three business days.",
-      formHeading: "About the decision",
-      messageLabel: "What decision are you weighing, and what is still unproven?",
-      messagePlaceholder:
-        "The product direction, the investment you are about to commit, and the part that is still a guess.",
-      submitLabel: "Send message",
-      expectItems: [
-        "I reply within a day",
-        "A 30-minute call. No deck.",
-        "If there is a fit, a fixed-fee proposal within three business days",
-      ],
-    };
-  }
-
-  if (intent === "role") {
-    return {
-      title: "Let's talk about a leadership role",
-      description:
-        "Some conversations are about a full-time seat, not a sprint. Head of Design Operations, VP or Director of Design, Principal Design Technologist. Tell me what you're hiring for and I'll tell you if I'm a fit.",
-      formHeading: "About the role",
-      messageLabel: "What's the role, and what does the team need to change?",
-      messagePlaceholder:
-        "Role title, team size, where design sits, what's actually broken, timeline if you have one.",
-      submitLabel: "Send role notes",
-      expectItems: [
-        "I reply within a day",
-        "If it's a fit, a 30-minute conversation",
-        "I'll ask about org design as much as the job description",
-        "No pitch deck. An honest yes or no on fit.",
-      ],
-    };
-  }
-
-  return contactPathCopy("consulting");
+  // Role-intent path retired: contact focuses on revenue or cost targets.
+  void intent;
+  return {
+    title: "What revenue or cost target are you working toward?",
+    description:
+      "Write me the target and what is still unproven. I reply within a day. If there is a fit, you get a proposal within three business days. Fixed fees for projects, flat monthly for ongoing work.",
+    formHeading: "About the target",
+    messageLabel: "What revenue or cost target are you working toward?",
+    messagePlaceholder:
+      "The growth or savings target, the product direction you are about to fund, and the part that is still a guess.",
+    submitLabel: "Send message",
+    expectItems: [
+      "I reply within a day",
+      "A 30-minute call. No deck.",
+      "If there is a fit, a proposal within three business days",
+    ],
+  };
 }

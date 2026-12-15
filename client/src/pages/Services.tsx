@@ -38,18 +38,18 @@ type OfferPath = {
 };
 
 /**
- * Three public offers as one path. Order: Decide, Validate, Build and Scale.
+ * Three public offers as one path. Order: Decide (Review), Prove (Validation), Run (Embedded Product and AI Lead).
  */
 const OFFER_PATHS: OfferPath[] = [
   {
-    label: "Decide",
+    label: "Decide (Review)",
     name: "Product Investment Review",
     outcome:
       "Growth and efficiency, business value. Your next quarter of product money goes to the changes with the strongest case for growth or savings.",
     whoFor:
       "Product leaders with more priorities than budget who need to know which ones are most likely to pay back.",
     whatYouWalkAwayWith:
-      "Your competing priorities ranked by the growth or cost saving each one is meant to deliver, with the evidence behind each ranking and what each would take to pursue. A 90-day plan for the top ones. AI opportunities identified where they belong.",
+      "Your competing priorities ranked by the growth or cost saving each one is meant to deliver, with the evidence behind each ranking and what each would take to pursue. A 90-day plan for the top ones. AI opportunities identified where they belong. A run-cost check: what an AI feature would cost per user or per task at scale.",
     nextStep:
       "Review your roadmap. If a top priority is an AI workflow or feature, AI Product Validation tests it next.",
     meta: "$7,500 fixed. 5 business days.",
@@ -58,39 +58,39 @@ const OFFER_PATHS: OfferPath[] = [
     service: "product-investment-review",
   },
   {
-    label: "Validate",
+    label: "Prove (Validation)",
     name: "AI Product Validation",
     outcome:
       "Growth, customer value, or efficiency, business value, depending on the workflow. You find out whether the AI workflow helps your customers finish the job or saves your staff time, and you keep the build budget if it does not.",
     whoFor:
       "Product leaders about to fund an AI workflow or feature who need proof it helps real users.",
     whatYouWalkAwayWith:
-      "A working prototype tested with your customers or staff. Evidence on whether it improves the job they are trying to do. A first-release scope sized to that evidence. A build, change, or stop call. Feasibility and production engineering stay with your engineers.",
+      "A working prototype tested with your customers or staff. Evidence on whether it improves the job they are trying to do. A first-release scope sized to that evidence. A build, change, or stop call. A run-cost check: what the AI feature will cost per user or per task at scale. Feasibility and production engineering stay with your engineers.",
     nextStep:
-      "Discuss your AI initiative. If you want senior product strategy to stay in the room while your engineers build, Fractional Product Strategist covers that.",
-    meta: "From $16,000. 4 weeks. Fixed fee.",
+      "Discuss your AI initiative. If you want senior product strategy to stay in the room while your engineers build, Embedded Product and AI Lead covers that.",
+    meta: "From $16,000, fixed fee set in your proposal. 4 weeks.",
     anchor: "ai-product-validation",
     cta: "Discuss your AI initiative",
     service: "ai-product-validation",
   },
   {
-    label: "Build and Scale",
-    name: "Fractional Product Strategist",
+    label: "Run (Embedded Product and AI Lead)",
+    name: "Embedded Product and AI Lead",
     outcome:
       "Growth and efficiency, business and customer value, kept in view every week. Product work stays pointed at the targets you set, and the same work stops being rebuilt.",
     whoFor:
       "Product leaders with a growth or cost target who need senior product strategy every week, not once.",
     whatYouWalkAwayWith:
-      "A roadmap tied to the growth and efficiency targets you set. A decision log, so the reasons survive turnover. An executive review of progress against those targets. You work with me directly, with no account manager and no junior bench.",
-    nextStep: "Discuss fractional support.",
+      "The AI workflows and product bets I own, the targets they tie to, a weekly review of what the agents got wrong and what changed, and a monthly business review. A decision log so the reasons survive turnover. You work with me directly, with no account manager and no junior bench.",
+    nextStep: "Discuss monthly support.",
     meta: "From $13,000 per month. Billed monthly in advance, 30 days' notice to end. No three-month minimum.",
-    anchor: "fractional-product-strategist",
-    cta: "Discuss fractional support",
-    service: "fractional-product-strategist",
+    anchor: "embedded-product-and-ai-lead",
+    cta: "Discuss monthly support",
+    service: "embedded-product-and-ai-lead",
   },
 ];
 
-type FractionalScope = {
+type RetainerScope = {
   id?: string;
   heading: string;
   body: string;
@@ -98,15 +98,16 @@ type FractionalScope = {
   whoFor: string;
   whatYouWalkAwayWith: string;
   proof?: string;
+  proofHref?: string;
   nextStep: string;
   cta: string;
   service: string;
 };
 
-const FRACTIONAL_SCOPES: FractionalScope[] = [
+const RETAINER_SCOPES: RetainerScope[] = [
   {
     heading: "Take the cost out of an aging internal tool.",
-    body: "Some companies, including portfolio companies owned by private equity firms, pay a lot to keep old internal tools running and changing. Within Fractional Product Strategist, I work out what the replacement has to do, which users it serves, and what can be cut. I set the product direction and the scope. Your engineers own the production code.",
+    body: "Some companies, including portfolio companies owned by private equity firms, pay a lot to keep old internal tools running and changing. Within Embedded Product and AI Lead, I work out what the replacement has to do, which users it serves, and what can be cut. I set the product direction and the scope. Your engineers own the production code.",
     outcome: "Efficiency, business value.",
     whoFor:
       "Product and operating leaders, including those at private equity portfolio companies, deciding whether an internal tool should be replaced, rebuilt, or retired.",
@@ -118,15 +119,16 @@ const FRACTIONAL_SCOPES: FractionalScope[] = [
   },
   {
     id: "design-systems",
-    heading: "Design systems: ship the next initiative faster.",
-    body: "After the first release, every new team starts rebuilding the same screens and re-arguing the same decisions. A shared design system stops that. I turn what you validated and built into the patterns, components, and rules your teams share, so the next initiative starts from what already works. Your engineers own the code. I set the direction, decide what goes in first, and keep the system in use. Design systems are scoped per engagement, inside Fractional Product Strategist.",
-    outcome: "Efficiency, business value.",
+    heading: "Each new initiative ships faster and stays consistent.",
+    body: "After the first release, every new team starts rebuilding the same screens and re-arguing the same decisions. Inside the Run stage, a shared design system stops that. I turn what you proved and shipped into the patterns, components, and rules your teams share, so the next initiative starts from what already works. Your engineers own the code. I set the direction, decide what goes in first, and keep the system in use. Design systems are scoped per engagement, inside Embedded Product and AI Lead.",
+    outcome: "Efficiency, business value. Each new initiative ships faster and stays consistent.",
     whoFor:
       "Product and design leaders whose teams keep rebuilding the same screens across products.",
     whatYouWalkAwayWith:
       "A shared set of patterns, components, and rules in use by your teams, and a plan for which go in first.",
     proof:
       "At Pitney Bowes, I led the design system rollout across 300+ products, cutting development time by roughly 50%.",
+    proofHref: "/case-study/pitney-bowes",
     nextStep: "Talk through your design system.",
     cta: "Talk through your design system",
     service: "design-systems",
@@ -156,7 +158,7 @@ const SELECTED_OUTCOMES: WorkSample[] = [
     body: "Design system work across product teams.",
     result:
       "A design system rolled out across 300+ products cut development time by roughly 50%.",
-    href: "#design-systems",
+    href: "/case-study/pitney-bowes",
   },
   {
     name: "Foundpath",
@@ -181,7 +183,7 @@ export default function Services() {
     <SiteLayout currentPage="consulting">
       <PageSeo
         title="Consulting and Services for Enterprise B2B Product Leaders | Ryan Winzenburg"
-        description="Three engagements, each aimed at one outcome: a Product Investment Review, AI Product Validation, and Fractional Product Strategist. Start with a short call, or compare them below."
+        description="Three engagements for enterprise B2B product leaders: Product Investment Review, AI Product Validation, and Embedded Product and AI Lead, a monthly engagement, like a fractional role."
         path="/consulting"
         ogImage="/images/services-hero.webp"
         jsonLd={[consultingFaqJsonLd(), sprintServiceJsonLd()]}
@@ -198,14 +200,15 @@ export default function Services() {
           focus: "40% 48%",
           alt: "A figure in a dark coat stands before a tower with an eye-shaped dish and a field of tall patterned plants.",
         }}
-        title={<>Fixes that grow revenue or cut cost.</>}
+        title={<>Fewer features. More revenue and lower cost.</>}
         lede={
           <>
             I work with enterprise B2B product leaders on the changes that win
             and keep customers or take waste out of how the business runs. One
-            senior person, fixed fees, and a five-day review for $7,500 to find
-            where to start. Three engagements, each aimed at one outcome. Start
-            with a short call, or compare them below.
+            senior person. Fixed fees for projects, flat monthly for ongoing
+            work. Winzenburg runs your product and AI roadmap on a monthly
+            retainer, like a fractional role. Three engagements, each aimed at
+            one outcome. Start with a short call, or compare them below.
           </>
         }
         actions={
@@ -267,7 +270,7 @@ export default function Services() {
               scope sized to it, and a clear call: build it, change it, or stop.
             </p>
             <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
-              4 weeks · From $16,000 · Fixed fee
+              4 weeks · From $16,000, fixed fee set in your proposal
             </p>
             <div className="mt-8">
               <Button size="lg" asChild>
@@ -328,12 +331,19 @@ export default function Services() {
                 }
                 className="relative scroll-mt-24 rounded-sm border border-ink/15 bg-studio-card p-8 text-ink md:p-10"
               >
-                {offer.anchor === "fractional-product-strategist" ? (
-                  <div
-                    id="offer-fractional"
-                    className="pointer-events-none absolute left-0 top-0 h-0 w-full scroll-mt-24"
-                    aria-hidden="true"
-                  />
+                {offer.anchor === "embedded-product-and-ai-lead" ? (
+                  <>
+                    <div
+                      id="offer-fractional"
+                      className="pointer-events-none absolute left-0 top-0 h-0 w-full scroll-mt-24"
+                      aria-hidden="true"
+                    />
+                    <div
+                      id="fractional-product-strategist"
+                      className="pointer-events-none absolute left-0 top-0 h-0 w-full scroll-mt-24"
+                      aria-hidden="true"
+                    />
+                  </>
                 ) : null}
                 <p className="font-display text-sm tracking-[0.18em] text-verm-text">
                   0{index + 1}
@@ -406,13 +416,13 @@ export default function Services() {
         </div>
       </Section>
 
-      {/* 4. Inside Fractional: two scopes */}
-      <Section tone="muted" labelledBy="fractional-scopes-heading">
-        <SectionTitle id="fractional-scopes-heading" className="mb-12 md:mb-16">
-          Inside Fractional: two scopes
+      {/* 4. Inside the monthly retainer: two scopes */}
+      <Section tone="muted" labelledBy="retainer-scopes-heading">
+        <SectionTitle id="retainer-scopes-heading" className="mb-12 md:mb-16">
+          Inside the monthly retainer: two scopes
         </SectionTitle>
         <div className="grid gap-6 lg:grid-cols-2">
-          {FRACTIONAL_SCOPES.map((scope) => (
+          {RETAINER_SCOPES.map((scope) => (
             <article
               key={scope.heading}
               id={scope.id}
@@ -453,7 +463,16 @@ export default function Services() {
                   <div>
                     <dt className="text-sm font-semibold text-ink">Proof</dt>
                     <dd className="mt-1 leading-relaxed text-ink-muted">
-                      {scope.proof}
+                      {scope.proofHref ? (
+                        <Link
+                          href={scope.proofHref}
+                          className="text-cobalt underline decoration-ink/25 underline-offset-4 transition-colors hover:text-ink hover:decoration-ink/50"
+                        >
+                          {scope.proof}
+                        </Link>
+                      ) : (
+                        scope.proof
+                      )}
                     </dd>
                   </div>
                 ) : null}
@@ -472,7 +491,7 @@ export default function Services() {
                     rel="noopener noreferrer"
                     onClick={() =>
                       trackCalendlyClick(scope.cta, {
-                        placement: "consulting-fractional-scope",
+                        placement: "consulting-retainer-scope",
                         service: scope.service,
                       })
                     }
@@ -519,9 +538,7 @@ export default function Services() {
                 </p>
                 {item.href ? (
                   <span className="mt-6 inline-flex items-center gap-2 border-t-2 border-ink/15 pt-5 text-sm font-bold text-cobalt">
-                    {item.href.startsWith("#")
-                      ? "See design systems"
-                      : "Read the case study"}
+                    Read the case study
                     <ArrowRight
                       className="h-4 w-4 motion-safe:transition-transform motion-safe:group-hover:translate-x-1"
                       aria-hidden="true"
@@ -534,21 +551,12 @@ export default function Services() {
             return (
               <Reveal key={item.name} delay={index * 60} className="h-full">
                 {item.href ? (
-                  item.href.startsWith("#") ? (
-                    <a
-                      href={item.href}
-                      className="group flex h-full flex-col rounded-sm border border-ink/10 bg-studio-card p-7 text-ink md:p-8"
-                    >
-                      {cardBody}
-                    </a>
-                  ) : (
-                    <Link
-                      href={item.href}
-                      className="group flex h-full flex-col rounded-sm border border-ink/10 bg-studio-card p-7 text-ink md:p-8"
-                    >
-                      {cardBody}
-                    </Link>
-                  )
+                  <Link
+                    href={item.href}
+                    className="group flex h-full flex-col rounded-sm border border-ink/10 bg-studio-card p-7 text-ink md:p-8"
+                  >
+                    {cardBody}
+                  </Link>
                 ) : (
                   <article className="flex h-full flex-col rounded-sm border border-ink/10 bg-studio-card p-7 text-ink md:p-8">
                     {cardBody}
@@ -676,7 +684,8 @@ export default function Services() {
               Thirty minutes, no deck. Tell me whether the target is growth or
               savings and what is in the way. I will tell you where I would look
               first and which engagement fits, if any. If there is a fit, you
-              get a fixed-fee proposal within three business days.
+              get a proposal within three business days. Fixed fees for
+              projects, flat monthly for ongoing work.
             </p>
           </div>
           <div className="lg:col-span-5">

@@ -46,6 +46,7 @@ const CaseStudyFoundpath = lazy(() => import("./pages/CaseStudyFoundpath"));
 const CaseStudyUndercurrent = lazy(() => import("./pages/CaseStudyUndercurrent"));
 const CaseStudyWinzinvest = lazy(() => import("./pages/CaseStudyWinzinvest"));
 const CaseStudyCultivate = lazy(() => import("./pages/CaseStudyCultivate"));
+const CaseStudyPitneyBowes = lazy(() => import("./pages/CaseStudyPitneyBowes"));
 
 const AIAugmentedWorkflow = lazy(() => import("./pages/articles/AIAugmentedWorkflow"));
 const AiPoweredMarketValidation = lazy(() => import("./pages/articles/AiPoweredMarketValidation"));
@@ -521,6 +522,9 @@ function Router() {
         </Route>
         <Route path="/case-study/cultivate">
           {() => <LazyRoute component={CaseStudyCultivate} />}
+        </Route>
+        <Route path="/case-study/pitney-bowes">
+          {() => <LazyRoute component={CaseStudyPitneyBowes} />}
         </Route>
         <Route path="/404" component={NotFound} />
         <Route component={NotFound} />

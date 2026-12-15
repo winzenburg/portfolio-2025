@@ -6,7 +6,7 @@ import { CALENDLY_URL, trackCalendlyClick } from "@/lib/calendly";
 const AUTHOR_NAME = brandFacts.person.legalName;
 const AUTHOR_TITLE = brandFacts.person.jobTitle;
 const AUTHOR_BLURB =
-  "Ryan Winzenburg runs a product experience consultancy for enterprise B2B teams. He helps product leaders test an AI workflow with real users before the build is funded, and writes about AI-enabled delivery and operating models from 25 years of product work.";
+  "Ryan Winzenburg is a Product and AI Partner for enterprise B2B teams. He helps product leaders test an AI workflow with real users before the build is funded, and writes about AI-enabled delivery and operating models from 25 years of product work.";
 
 /**
  * Visible E-E-A-T author block for every article.

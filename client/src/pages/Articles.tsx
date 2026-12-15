@@ -789,8 +789,8 @@ export default function Articles() {
   return (
     <SiteLayout currentPage="articles">
       <PageSeo
-        title="Articles on AI Design Workflows, DesignOps & Product Strategy | Ryan Winzenburg"
-        description="Articles on AI-augmented design workflows, design operations, design systems, UX leadership, and product strategy from 25 years of enterprise design leadership."
+        title="Writing on making product and AI work pay back | Ryan Winzenburg"
+        description="Writing on making product and AI work pay back. Articles on AI-augmented design workflows, design operations, design systems, UX leadership, and product strategy from 25 years of enterprise design leadership."
         path="/articles"
         ogImage="/images/articles-hero.webp"
       />
@@ -806,7 +806,7 @@ export default function Articles() {
           focus: "50% 12%",
           alt: "A person in a polka-dot coat balances on a plank resting on patterned blocks and spheres.",
         }}
-        title="Writing on product experience, operating models, and AI-enabled delivery"
+        title="Writing on making product and AI work pay back."
         lede="First-person pieces from enterprise product work and from the products I build myself. What I tried, what broke, and what I would do differently."
         actions={
           <>

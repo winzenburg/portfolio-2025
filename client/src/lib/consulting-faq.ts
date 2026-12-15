@@ -45,12 +45,12 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "How do we start?",
         answer:
-          "Book a 30-minute call on Calendly, or use the contact form if that is easier. Bring the growth or cost target you are working toward. You don't need a brief. Most teams start with the Product Investment Review, a five-day engagement that ranks your competing priorities by the growth or savings each is meant to deliver and gives you a 90-day plan. If one of those priorities is an AI workflow or feature, AI Product Validation tests it with real users before engineering funds a quarter of build. If the need is ongoing senior product strategy, we talk about Fractional Product Strategist instead. If there is a fit, you get a scoped proposal with a fixed price and dates within three business days.",
+          "Book a 30-minute call on Calendly, or use the contact form if that is easier. Bring the growth or cost target you are working toward. You don't need a brief. Most teams start with the Product Investment Review, a five-day engagement that ranks your competing priorities by the growth or savings each is meant to deliver and gives you a 90-day plan. If one of those priorities is an AI workflow or feature, AI Product Validation tests it with real users before engineering funds a quarter of build. If the need is ongoing senior product strategy, we talk about Embedded Product and AI Lead instead. If there is a fit, you get a scoped proposal with a fixed price and dates within three business days.",
       },
       {
         question: "What is not included in AI Product Validation?",
         answer:
-          "Feasibility and production engineering stay with your engineers. AI Product Validation ends in a v1 hi-fi prototype, a go / no-go / pivot call, and a written scope. Building production React or Angular, standing up a design system, and ongoing embedded leadership are outside that fee. Fractional Product Strategist covers ongoing judgment after Validate if you want it.",
+          "Feasibility and production engineering stay with your engineers. AI Product Validation ends in a v1 hi-fi prototype, a go / no-go / pivot call, and a written scope. Building production React or Angular, standing up a design system, and ongoing embedded leadership are outside that fee. Embedded Product and AI Lead covers ongoing judgment after Prove if you want it.",
       },
       {
         question: "Do you work alone?",
@@ -60,9 +60,9 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "What if we do not know which service we need?",
         answer:
-          "That is normal, and it is what the first call is for. If you would rather do something before talking to anyone, the product risk and UX maturity assessment takes about six minutes and tells you where your risk sits.",
+          "That is normal, and it is what the first call is for. If you would rather do something before talking to anyone, the AI and Product Risk Check takes about six minutes and tells you where your risk sits.",
         relatedHref: "/assessment",
-        relatedLabel: "Take the six-minute assessment",
+        relatedLabel: "Take the AI and Product Risk Check",
       },
       {
         question: "How involved does our team need to be?",
@@ -87,17 +87,17 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "How quickly can you start?",
         answer:
-          "AI Product Validation can usually begin within two weeks. Fractional Product Strategist starts on the first billed month after the proposal is signed. If timing is tight, say so on the first call rather than at proposal.",
+          "AI Product Validation can usually begin within two weeks. Embedded Product and AI Lead starts on the first billed month after the proposal is signed. If timing is tight, say so on the first call rather than at proposal.",
       },
       {
         question: "How long do engagements take?",
         answer:
-          "AI Product Validation runs four weeks. Product Investment Review runs five business days. Fractional Product Strategist is billed monthly in advance with 30 days' notice to end. Validate, Build, and Scale describe the path, not a single bundled timeline.",
+          "AI Product Validation runs four weeks. Product Investment Review runs five business days. Embedded Product and AI Lead is billed monthly in advance with 30 days' notice to end. Decide, Prove, and Run describe the path, not a single bundled timeline.",
       },
       {
         question: "Is there a three-month minimum?",
         answer:
-          "No. Fractional work is billed monthly in advance. You can end the engagement with 30 days' notice.",
+          "No. Embedded Product and AI Lead is billed monthly in advance. You can end the engagement with 30 days' notice.",
       },
       {
         question: "What happens if our side slips?",
@@ -152,7 +152,7 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "How does pricing work?",
         answer:
-          "Fixed fee for AI Product Validation, monthly for Fractional Product Strategist, hourly only for approved changes in scope. The number in the proposal is the number on the invoice, and it does not vary with how long the work takes me. AI Product Validation starts at $16,000. Fractional Product Strategist starts at $13,000 per month.",
+          "Fixed fees for projects, flat monthly for ongoing work. Hourly only for approved changes in scope. The number in the proposal is the number on the invoice, and it does not vary with how long the work takes me. AI Product Validation starts at $16,000. Embedded Product and AI Lead starts at $13,000 per month.",
       },
       {
         question: "Do you work hourly?",
@@ -167,7 +167,7 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "What are the payment terms?",
         answer:
-          "AI Product Validation: 50% on signature, 50% on delivery, Net 15. Fractional Product Strategist: billed monthly in advance, with 30 days' notice to end. Scope changes go through a written change order, priced and approved before any work begins. Participant incentives, recruiting, and research tooling are billed at cost with no markup, estimated in the proposal, and anything above $500 is pre-approved in writing.",
+          "AI Product Validation: 50% on signature, 50% on delivery, Net 15. Embedded Product and AI Lead: billed monthly in advance, with 30 days' notice to end. Scope changes go through a written change order, priced and approved before any work begins. Participant incentives, recruiting, and research tooling are billed at cost with no markup, estimated in the proposal, and anything above $500 is pre-approved in writing.",
       },
     ],
   },
@@ -194,7 +194,7 @@ export const WORKING_TOGETHER = [
   },
   {
     title: "Fixed fee, in writing",
-    body: "AI Product Validation: 50% on signature, 50% on delivery, Net 15. Fractional: monthly in advance, 30 days' notice. Scope changes get a written change order before any extra work starts.",
+    body: "AI Product Validation: 50% on signature, 50% on delivery, Net 15. Embedded Product and AI Lead: monthly in advance, 30 days' notice. Scope changes get a written change order before any extra work starts.",
   },
 ] as const;
 

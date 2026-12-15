@@ -114,7 +114,7 @@ export default function Assessment() {
   return (
     <SiteLayout currentPage="assessment">
       <PageSeo
-        title="Product Risk and UX Maturity Assessment | Ryan Winzenburg"
+        title="AI and Product Risk Check | Ryan Winzenburg"
         description="Twenty questions about how your team decides what to build. Get a maturity score, your three largest product risks, and a recommended starting engagement. About six minutes. No email required."
         path="/assessment"
         ogImage="/images/services-hero.webp"
@@ -123,7 +123,7 @@ export default function Assessment() {
       <PageHero
         titleId="assessment-hero-title"
         eyebrow="Product design consulting"
-        title="Product risk and UX maturity assessment"
+        title="AI and Product Risk Check"
         media={{ src: "/images/services-hero.webp", position: "object-center" }}
         lede={
           <>
@@ -417,7 +417,7 @@ export default function Assessment() {
           ) : null}
 
           <p className="text-sm text-muted-foreground leading-relaxed mt-12 pt-6 border-t border-border/60">
-            This assessment is a structured self-diagnostic, not an audit. It reflects what you reported about your own team, and it is deliberately blunt in order to be useful. A real diagnostic looks at your analytics, your support tickets, and your users, and frequently finds something different from what a team expects.
+            This Risk Check is a structured self-diagnostic, not an audit. It reflects what you reported about your own team, and it is deliberately blunt in order to be useful. A real diagnostic looks at your analytics, your support tickets, and your users, and frequently finds something different from what a team expects.
           </p>
         </div>
       </div>

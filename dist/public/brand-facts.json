@@ -1,14 +1,14 @@
 {
   "$schema_note": "Canonical identity facts for winzenburg.com GEO. Keep identical to LinkedIn. No invented metrics. Ventures are entity stubs that link OUT to product sites. Canonical Brand Hub URL is /about.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "person": {
     "legalName": "Ryan Winzenburg",
     "url": "https://winzenburg.com",
     "brandHubUrl": "https://winzenburg.com/about",
     "@id": "https://winzenburg.com/#ryan-winzenburg",
-    "jobTitle": "AI Product Validation and Fractional Product Strategy, Enterprise B2B",
-    "linkedInHeadline": "AI Product Validation and Fractional Product Strategy for Enterprise B2B. Founder of Winzinvest, Kinlet, and Foundpath.",
-    "shortBio": "Product strategist with 25 years in enterprise B2B across healthcare, financial services, telecom, and technology. Helps product leaders validate AI workflows and features before engineering funds the build. Recent product work includes Winzinvest, Kinlet, and Foundpath.",
+    "jobTitle": "Product and AI Partner",
+    "linkedInHeadline": "Product and AI Partner for Enterprise B2B. Founder of Winzinvest, Kinlet, and Foundpath.",
+    "shortBio": "Twenty-five years in enterprise B2B across healthcare, financial services, telecom, and technology. Helps product leaders validate AI workflows and features before engineering funds the build. Recent product work includes Winzinvest, Kinlet, and Foundpath.",
     "location": {
       "addressLocality": "Wheat Ridge",
       "addressRegion": "CO",
@@ -17,9 +17,9 @@
     "experienceYears": 25,
     "experienceSummary": "25 years of enterprise B2B product strategy and experience work across healthcare, financial services, telecom, and technology (Comcast, CVS Health / Aetna, Pitney Bowes, Life Time Fitness, and others).",
     "roles": [
+      "Product and AI Partner",
       "Product Strategy",
       "AI Product Validation",
-      "Fractional Product Strategist",
       "Founder"
     ],
     "knowsAbout": [
@@ -42,7 +42,7 @@
     "name": "Ryan Winzenburg",
     "type": "ProfessionalService",
     "url": "https://winzenburg.com",
-    "description": "AI Product Validation and fractional product strategy for enterprise B2B."
+    "description": "Product and AI strategy for enterprise B2B. Fixes that grow revenue or cut cost through Product Investment Review, AI Product Validation, and Embedded Product and AI Lead."
   },
   "ventures": [
     {
@@ -118,34 +118,34 @@
       "note": "Enterprise and product case studies."
     },
     {
-      "title": "AI Product Validation",
-      "url": "https://winzenburg.com/consulting",
-      "note": "Fixed-fee engagement · 4 weeks · From $16,000. Tests whether an AI workflow or feature holds up with real users before engineering spends a quarter building it. Ends in a tested prototype; feasibility and production engineering stay with the client's engineers."
-    },
-    {
       "title": "Product Investment Review",
       "url": "https://winzenburg.com/consulting",
-      "note": "$7,500 fixed · 5 business days. One-time engagement to rank competing priorities and fold in AI opportunity identification. Ends in ranked priorities and a 90-day plan."
+      "note": "$7,500 fixed \u00b7 5 business days. One-time engagement to rank competing priorities and fold in AI opportunity identification. Ends in ranked priorities and a 90-day plan."
     },
     {
-      "title": "Fractional Product Strategist",
+      "title": "AI Product Validation",
       "url": "https://winzenburg.com/consulting",
-      "note": "From $13,000 per month, billed monthly in advance, 30 days' notice. No three-month minimum."
+      "note": "From $16,000, fixed fee set in your proposal \u00b7 4 weeks. Tests whether an AI workflow or feature holds up with real users before engineering spends a quarter building it. Ends in a tested prototype; feasibility and production engineering stay with the client's engineers."
+    },
+    {
+      "title": "Embedded Product and AI Lead",
+      "url": "https://winzenburg.com/consulting",
+      "note": "From $13,000 per month, billed monthly in advance, 30 days' notice. No three-month minimum. Winzenburg runs your product and AI roadmap on a monthly retainer."
     },
     {
       "title": "Consulting",
       "url": "https://winzenburg.com/consulting",
-      "note": "Primary commercial route. AI Product Validation, Product Investment Review, then Fractional Product Strategist. Validate, Build, Scale. /services is an alias."
+      "note": "Primary commercial route. Product Investment Review, AI Product Validation, then Embedded Product and AI Lead. Decide, Prove, Run. /services is an alias."
     },
     {
-      "title": "UX maturity assessment",
+      "title": "AI and Product Risk Check",
       "url": "https://winzenburg.com/assessment",
-      "note": "Twenty-question product risk and UX maturity self-diagnostic. No email gate."
+      "note": "Twenty-question AI and Product Risk Check. No email gate."
     },
     {
       "title": "How it works",
       "url": "https://winzenburg.com/how-it-works",
-      "note": "Validate, Build, Scale method. Each stage maps to an offer. /methodology redirects here."
+      "note": "Decide, Prove, Run method. Each stage maps to an offer. /methodology redirects here."
     },
     {
       "title": "Articles",

@@ -193,9 +193,9 @@ const machineFiles = [
 const careerTimeline = [
   {
     years: "2025 to present",
-    title: "Principal, Independent Consulting",
+    title: "Product and AI Partner",
     detail:
-      "AI Product Validation and Fractional Product Strategy for B2B product teams (recent product work: Foundpath, Kinlet, Winzinvest).",
+      "Independent consulting for B2B product teams. AI Product Validation and Embedded Product and AI Lead (recent product work: Foundpath, Kinlet, Winzinvest).",
   },
   {
     years: "2023 to 2026",
@@ -229,7 +229,7 @@ export default function About() {
   return (
     <SiteLayout currentPage="about">
       <PageSeo
-        title="About Ryan Winzenburg | AI Product Validation and Fractional Product Strategy"
+        title="About Ryan Winzenburg | Product and AI Partner"
         description="Ryan Winzenburg has spent 25 years on enterprise B2B product strategy, including Comcast, CVS Health / Aetna, and Pitney Bowes. He helps product leaders validate a workflow before the build."
         path="/about"
         ogImage="/images/about-hero.webp"
