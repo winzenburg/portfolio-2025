@@ -583,7 +583,7 @@ export default function Services() {
           {/* Switch to /small-business when that page launches; link text becomes "See the small business page". */}
           <p className="mt-8">
             <a
-              href="mailto:hello@winzenburg.com?subject=Small%20business%20inquiry"
+              href="mailto:ryan@winzenburg.com?subject=Small%20business%20inquiry"
               className="inline-flex items-center gap-2 text-base font-medium text-cobalt underline decoration-ink/25 underline-offset-4 transition-colors hover:text-ink hover:decoration-ink/50"
             >
               Email me about your business

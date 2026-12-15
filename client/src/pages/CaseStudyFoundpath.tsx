@@ -82,7 +82,7 @@ export default function CaseStudyFoundpath() {
         <div className="relative z-10 mx-auto max-w-4xl px-6 pb-16 pt-24 text-center">
           <div className="mb-6 inline-block rounded-full border border-amber-500/30 bg-amber-500/15 px-4 py-2">
             <span className="text-sm font-medium tracking-wider text-amber-700">
-              Recent engagement · AI-native product · 2026
+              Founder work · AI-native product · 2026
             </span>
           </div>
 

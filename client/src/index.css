@@ -556,6 +556,17 @@ article > .container > div:has(> img:only-child) > img,
  * Homepage split hero: compact desktop height so the credential strip and the
  * top of AI Product Validation peek into a 1440x900 viewport.
  */
+/*
+ * Home hero headline only. Keep wrapped lines from touching without
+ * changing body copy or other headings. 1.1 sits at the top of the
+ * 1.05 to 1.1 band so italic descenders (cost.) do not clip.
+ * Applied in CSS because text-[clamp(...)] utilities strip leading-* via
+ * tailwind-merge when merged with PageHero's text-4xl / leading defaults.
+ */
+.studio-home-hero h1 {
+  line-height: 1.1;
+}
+
 @media (min-width: 1024px) {
   .studio-home-hero > .relative.z-10 {
     min-height: 31.25rem;

@@ -398,11 +398,11 @@ export default function About() {
         </ol>
       </Section>
 
-      {/* Recent engagements */}
+      {/* Products I founded */}
       <Section tone="navy" labelledBy="ventures-heading">
         <SectionHeading
           id="ventures-heading"
-          eyebrow="Recent engagements"
+          eyebrow="Products I built and run"
           title="Products I founded"
           lede="Previous and recent product work, not a claim that I am unavailable for consulting. Each one is a separate product with its own site."
         />

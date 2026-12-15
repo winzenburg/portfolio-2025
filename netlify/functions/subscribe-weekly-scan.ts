@@ -90,7 +90,7 @@ export const handler: NetlifyFunctionHandler = async (event) => {
     process.env.RESEND_WEEKLY_SCAN_TOPIC_ID ??
     "5228eb84-30e6-4af9-a6f1-808387c8e58c";
   const fromAddress =
-    process.env.RESEND_FROM ?? "Ryan Winzenburg <hello@winzenburg.com>";
+    process.env.RESEND_FROM ?? "Ryan Winzenburg <ryan@winzenburg.com>";
 
   if (!apiKey) {
     console.error("Missing RESEND_API_KEY environment variable");
