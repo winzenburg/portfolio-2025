@@ -21,55 +21,89 @@ import { cn } from "@/lib/utils";
 const formHref = contactHref({ intent: "consulting" });
 
 const CREDENTIALS = [
-  "Enterprise experience",
+  "Enterprise work",
   "Comcast",
   "CVS Health / Aetna",
   "Pitney Bowes",
 ] as const;
 
-const DECISIONS = [
+const START_WAYS = [
+  {
+    name: "Product Investment Review",
+    meta: "$7,500 fixed · 5 business days",
+    body: "Point your next quarter of product spend at the changes with the strongest case for growth or savings.",
+    href: "/consulting#product-investment-review",
+  },
+  {
+    name: "AI Product Validation",
+    meta: "From $16,000 · 4 weeks",
+    body: "Find out whether an AI workflow helps your customers or your staff before you build it.",
+    href: "/consulting#ai-product-validation",
+  },
+  {
+    name: "Fractional Product Strategist",
+    meta: "From $13,000 per month",
+    body: "Keep senior product leadership on your growth and efficiency targets every week.",
+    href: "/consulting#fractional-product-strategist",
+  },
+] as const;
+
+type ResultCard = {
+  company: string;
+  headline: string;
+  label: string;
+  body: string;
+  href?: string;
+};
+
+const RESULTS: ResultCard[] = [
   {
     company: "CVS Health / Aetna",
     headline:
-      "Task completion from below 50% to over 90% in selected restructured workflows",
+      "Task completion rose from below 50% to over 90% in selected restructured workflows.",
     label: "Enterprise · Healthcare",
-    body: "Pattern decisions were made once, centrally, instead of being re-argued by every team during the Aetna merger.",
+    body: "Enterprise UX across CVS and Aetna digital domains during the merger.",
     href: "/case-study/cvs-aetna",
   },
   {
+    company: "Pitney Bowes",
+    headline:
+      "A design system rolled out across 300+ products cut development time by roughly 50%.",
+    label: "Enterprise · Design systems",
+    body: "Led the design system rollout so teams stopped rebuilding the same screens.",
+    href: "/consulting#design-systems",
+  },
+  {
     company: "Foundpath",
-    headline: "Chose coaches as the lead buyer from free beta evidence",
+    headline: "A free beta picked the first buyer: coaches.",
     label: "Founder Work · Coaching tech",
-    body: "Built a guided interview product, then used a free beta to pick the first segment instead of guessing at individuals.",
+    body: "Founder work. The product now leads with coaches.",
     href: "/case-study/foundpath",
   },
   {
     company: "Kinlet",
-    headline: "Cut demo-friendly scope that failed real caregiver workflows",
+    headline:
+      "Removed features that looked strong in demos and failed in real caregiver use.",
     label: "Founder Work · AI-native SaaS",
-    body: "Shipped a matching and messaging MVP solo, then removed features that looked strong in demos but did not survive real use.",
+    body: "Founder work. Scope that failed real caregiver workflows came out.",
     href: "/case-study/kinlet",
   },
-  {
-    company: "Kinetic UI",
-    headline: "48 components from a two-person AI-augmented design system team",
-    label: "Scale · Series C SaaS",
-    body: "Led the system from strategy through Storybook docs, then trained the internal team on the workflow. Separate from Comcast work.",
-    href: "/case-study/saas-design-system",
-  },
-] as const;
+];
 
 const SITUATIONS = [
   {
-    title: "We need to choose between competing priorities.",
+    title:
+      "We have more priorities than budget, and need the ones most likely to pay back.",
     href: "/consulting#product-investment-review",
   },
   {
-    title: "We need to test an AI workflow.",
+    title:
+      "We want AI to cut cost or help customers, and need proof it works before we build.",
     href: "/consulting#ai-product-validation",
   },
   {
-    title: "We need senior product guidance every week.",
+    title:
+      "We need senior product leadership working on our growth and cost targets every week.",
     href: "/consulting#fractional-product-strategist",
   },
 ] as const;
@@ -109,8 +143,8 @@ export default function Home() {
   return (
     <SiteLayout currentPage="home">
       <PageSeo
-        title="B2B Product Strategy | Decide What to Build Next | Ryan Winzenburg"
-        description="I help product leaders decide where to invest, test ideas with customers, and choose what to cut. AI Product Validation, Product Investment Review, and Fractional Product Strategy."
+        title="Fixes That Grow Revenue or Cut Cost | AI Product Validation and Fractional Product Strategist | Ryan Winzenburg"
+        description="I work with enterprise B2B product leaders on the changes that win and keep customers or take waste out of how the business runs. AI Product Validation, Product Investment Review, and Fractional Product Strategist."
         path="/"
         ogImage="/images/home-hero-map.webp"
         ogType="website"
@@ -142,12 +176,12 @@ export default function Home() {
         }}
         title={
           <>
-            Decide what
+            Fixes that grow
             <br />
-            to build <em className="italic">next.</em>
+            revenue or cut <em className="italic">cost.</em>
           </>
         }
-        lede="I help product leaders decide where to invest, test ideas with customers, and choose what to cut."
+        lede="I work with enterprise B2B product leaders on the changes that win and keep customers or take waste out of how the business runs. One senior person, fixed fees, and a five-day review for $7,500 to find where to start."
         actions={
           <>
             <Button
@@ -197,18 +231,54 @@ export default function Home() {
         </div>
       </div>
 
-      {/* 3. AI Product Validation & Sample Decision Brief */}
+      {/* 3. Three ways to start */}
+      <Section labelledBy="start-ways-heading">
+        <SectionHeading
+          id="start-ways-heading"
+          eyebrow="How to engage"
+          title="Three ways to start"
+        />
+        <ul className="grid gap-4 md:grid-cols-3">
+          {START_WAYS.map((offer) => (
+            <li key={offer.name}>
+              <Link
+                href={offer.href}
+                className="studio-lift flex h-full flex-col justify-between rounded-sm border border-ink/15 bg-studio-card p-7 text-ink transition-colors hover:border-ink/30 md:p-8"
+              >
+                <div>
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
+                    {offer.meta}
+                  </p>
+                  <h3 className="mt-3 text-xl font-medium leading-snug">
+                    {offer.name}
+                  </h3>
+                  <p className="mt-4 leading-relaxed text-ink-muted">
+                    {offer.body}
+                  </p>
+                </div>
+                <span className="mt-8 inline-flex items-center gap-2 text-sm font-medium text-primary">
+                  See the offer
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </Section>
+
+      {/* 4. AI Product Validation & Sample Decision Brief */}
       <Section tone="muted" labelledBy="home-validation-heading">
         <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
           <div>
             <Eyebrow className="mb-4">AI Product Validation</Eyebrow>
             <SectionTitle id="home-validation-heading">
-              Which AI projects are worth funding?
+              Find out whether an AI workflow helps your customers or cuts your
+              costs.
             </SectionTitle>
             <p className="mt-6 text-lg leading-relaxed text-ink-muted">
-              Before you commit a team to the build, I&apos;ll prototype one
-              workflow and test it with customers. In four weeks, you&apos;ll have
-              a recommendation on what to build, change, or stop.
+              In four weeks I prototype one workflow and test it with your
+              customers or your staff. You get the evidence, a first-release
+              scope sized to it, and a clear call: build it, change it, or stop.
             </p>
             <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
               4 weeks · From $16,000 · Fixed fee
@@ -228,12 +298,12 @@ export default function Home() {
         </div>
       </Section>
 
-      {/* 4. Selected decisions and outcomes */}
-      <Section labelledBy="decisions-heading">
+      {/* 5. Results from past work */}
+      <Section labelledBy="results-heading">
         <SectionHeading
-          id="decisions-heading"
-          eyebrow="Selected decisions and outcomes"
-          title="Product decisions and their results"
+          id="results-heading"
+          eyebrow="Selected outcomes"
+          title="Results from past work"
           trailing={
             <Link
               href="/work"
@@ -248,12 +318,9 @@ export default function Home() {
           }
         />
         <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-          {DECISIONS.map((item, index) => (
-            <Reveal key={item.company} delay={index * 60} className="h-full">
-              <Link
-                href={item.href}
-                className="studio-lift flex h-full flex-col rounded-sm border border-ink/15 bg-studio-card p-7 text-ink transition-colors hover:border-ink/30 md:p-8"
-              >
+          {RESULTS.map((item, index) => {
+            const cardInner = (
+              <>
                 <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-verm-text">
                   {item.label}
                 </p>
@@ -266,17 +333,38 @@ export default function Home() {
                 <p className="mt-4 flex-1 leading-relaxed text-ink-muted">
                   {item.body}
                 </p>
-                <span className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-primary">
-                  Read the case
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </span>
-              </Link>
-            </Reveal>
-          ))}
+                {item.href ? (
+                  <span className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-primary">
+                    {item.href.includes("#design-systems")
+                      ? "See design systems"
+                      : "Read the case"}
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </span>
+                ) : null}
+              </>
+            );
+
+            return (
+              <Reveal key={item.company} delay={index * 60} className="h-full">
+                {item.href ? (
+                  <Link
+                    href={item.href}
+                    className="studio-lift flex h-full flex-col rounded-sm border border-ink/15 bg-studio-card p-7 text-ink transition-colors hover:border-ink/30 md:p-8"
+                  >
+                    {cardInner}
+                  </Link>
+                ) : (
+                  <article className="flex h-full flex-col rounded-sm border border-ink/15 bg-studio-card p-7 text-ink md:p-8">
+                    {cardInner}
+                  </article>
+                )}
+              </Reveal>
+            );
+          })}
         </div>
       </Section>
 
-      {/* 5. Enterprise experience. A founder's perspective. */}
+      {/* 6. Enterprise experience, and a founder's view */}
       <Section tone="slate" labelledBy="founder-heading">
         <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,260px)_minmax(0,1fr)] lg:gap-14">
           <img
@@ -291,12 +379,11 @@ export default function Home() {
           <div>
             <Eyebrow className="mb-4">Founder and advisor</Eyebrow>
             <SectionTitle id="founder-heading">
-              Enterprise experience. A founder&apos;s perspective.
+              Enterprise experience, and a founder&apos;s view of the return.
             </SectionTitle>
             <p className="mt-6 text-lg leading-relaxed text-ink-muted">
               I&apos;ve worked inside large enterprises and built products of my
-              own. I know what it takes to align a team around a decision and
-              what it feels like to fund that decision yourself.
+              own. Having funded a bet myself, I ask what each one has to return.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
               <Link
@@ -320,7 +407,7 @@ export default function Home() {
         </div>
       </Section>
 
-      {/* 6. Three situations */}
+      {/* 7. Three situations */}
       <Section tone="navy" labelledBy="situations-heading">
         <SectionHeading
           id="situations-heading"
@@ -347,18 +434,18 @@ export default function Home() {
         </ul>
       </Section>
 
-      {/* 7. Overview video */}
+      {/* 8. Overview video */}
       <OverviewVideoBand
         variant="compact"
         labelledBy="home-overview-heading"
       />
 
-      {/* 8. Selected writing */}
+      {/* 9. Selected writing */}
       <Section labelledBy="writing-heading">
         <SectionHeading
           id="writing-heading"
           eyebrow="Selected writing"
-          title="Investment decisions, evidence, and tradeoffs"
+          title="Where product work pays back"
           trailing={
             <Link
               href="/articles"
@@ -404,15 +491,15 @@ export default function Home() {
         </ul>
       </Section>
 
-      {/* 9. Final booking invitation */}
+      {/* 10. Final booking invitation */}
       <Section tone="navy" labelledBy="home-cta-heading">
         <div className="mx-auto max-w-3xl text-center">
           <SectionTitle id="home-cta-heading">
-            What decision is holding up your roadmap?
+            What does your product need to deliver this year?
           </SectionTitle>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-band-muted">
-            Bring the options you&apos;re weighing. We&apos;ll identify the
-            biggest unknown and what to test first.
+            Bring the growth or cost target you are working toward. We&apos;ll
+            look at what is in the way and where to start.
           </p>
           <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6">
             <Button

@@ -8,6 +8,11 @@ type SampleDecisionBriefProps = {
 
 const ROWS = [
   {
+    label: "Outcome aimed at",
+    detail:
+      "Efficiency, business value, meaning less agent time per ticket",
+  },
+  {
     label: "Build now",
     detail: "Draft replies for a support agent to review",
   },
@@ -72,7 +77,7 @@ export default function SampleDecisionBrief({
           {ROWS.map((row) => (
             <div
               key={row.label}
-              className="grid gap-1 border-t border-ink/10 pt-3 sm:grid-cols-[7.5rem_minmax(0,1fr)] sm:gap-3"
+              className="grid gap-1 border-t border-ink/10 pt-3 sm:grid-cols-[9.5rem_minmax(0,1fr)] sm:gap-3"
             >
               <dt className="text-[11px] font-semibold uppercase tracking-[0.14em] text-ink">
                 {row.label}

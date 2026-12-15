@@ -24,9 +24,9 @@ import { SITE_ORIGIN } from "./articles-metadata.mjs";
 export const STATIC_PAGES = [
   {
     path: "/",
-    title: "AI Product Validation and Fractional Product Strategy for Enterprise B2B | Ryan Winzenburg",
+    title: "Fixes That Grow Revenue or Cut Cost | AI Product Validation and Fractional Product Strategist | Ryan Winzenburg",
     description:
-      "Find out if a product bet holds up with real users before your team commits a quarter of engineering time. AI Product Validation and Fractional Product Strategy for enterprise B2B.",
+      "I work with enterprise B2B product leaders on the changes that win and keep customers or take waste out of how the business runs. AI Product Validation, Product Investment Review, and Fractional Product Strategist.",
     ogImage: "/images/about-hero.webp",
     ogType: "website",
     changefreq: "weekly",
@@ -65,7 +65,7 @@ export const STATIC_PAGES = [
     path: "/consulting",
     title: "Consulting and Services for Enterprise B2B Product Leaders | Ryan Winzenburg",
     description:
-      "Three engagements that form one path: a Product Investment Review, AI Product Validation, and Fractional Product Strategist. Start with the decision in front of you.",
+      "Three engagements, each aimed at one outcome: a Product Investment Review, AI Product Validation, and Fractional Product Strategist. Start with a short call, or compare them below.",
     ogImage: "/images/services-hero.webp",
     changefreq: "monthly",
     priority: "0.9",
@@ -74,7 +74,7 @@ export const STATIC_PAGES = [
     path: "/services",
     title: "Consulting and Services for Enterprise B2B Product Leaders | Ryan Winzenburg",
     description:
-      "Three engagements that form one path: a Product Investment Review, AI Product Validation, and Fractional Product Strategist. Start with the decision in front of you.",
+      "Three engagements, each aimed at one outcome: a Product Investment Review, AI Product Validation, and Fractional Product Strategist. Start with a short call, or compare them below.",
     ogImage: "/images/services-hero.webp",
     changefreq: "monthly",
     priority: "0.6",

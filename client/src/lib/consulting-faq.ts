@@ -45,7 +45,7 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "How do we start?",
         answer:
-          "Book a 30-minute call on Calendly, or use the contact form if that is easier. Bring the problem, not a brief. Most teams start with the Product Investment Review: a one-time engagement that ranks competing priorities and gives you a 90-day plan you can defend. If one of those priorities is an AI workflow or feature, AI Product Validation tests it with real users before engineering funds a quarter of build. If the need is ongoing senior product strategy, we talk about Fractional Product Strategist instead. If there is a fit, you get a scoped proposal with a fixed price and dates within three business days.",
+          "Book a 30-minute call on Calendly, or use the contact form if that is easier. Bring the growth or cost target you are working toward. You don't need a brief. Most teams start with the Product Investment Review, a five-day engagement that ranks your competing priorities by the growth or savings each is meant to deliver and gives you a 90-day plan. If one of those priorities is an AI workflow or feature, AI Product Validation tests it with real users before engineering funds a quarter of build. If the need is ongoing senior product strategy, we talk about Fractional Product Strategist instead. If there is a fit, you get a scoped proposal with a fixed price and dates within three business days.",
       },
       {
         question: "What is not included in AI Product Validation?",
@@ -72,7 +72,7 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "What if the research says we should not build it?",
         answer:
-          "You get that in writing, with the evidence. It is a legitimate outcome, and usually the cheapest one available.",
+          "That is a result too. You keep the budget you would have spent on the build, and you have the evidence for why. You get it in writing.",
       },
       {
         question: "Do you work on site?",
