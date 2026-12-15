@@ -200,7 +200,7 @@ export default function Services() {
           focus: "40% 48%",
           alt: "A figure in a dark coat stands before a tower with an eye-shaped dish and a field of tall patterned plants.",
         }}
-        title={<>Fewer features. More revenue and lower cost.</>}
+        title={<>Fewer features. More revenue and lower costs.</>}
         lede={
           <>
             I work with enterprise B2B product leaders on the changes that win

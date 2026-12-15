@@ -24,9 +24,9 @@ import { SITE_ORIGIN } from "./articles-metadata.mjs";
 export const STATIC_PAGES = [
   {
     path: "/",
-    title: "Fewer Features. More Revenue and Lower Cost | AI Product Validation and Embedded Product and AI Lead | Ryan Winzenburg",
+    title: "Fewer features, more revenue and lower costs | AI Product Validation and Embedded Product and AI Lead | Ryan Winzenburg",
     description:
-      "Fewer features. More revenue and lower cost. I work with enterprise B2B product leaders on the changes that win and keep customers or take waste out of how the business runs. Product Investment Review, AI Product Validation, and Embedded Product and AI Lead.",
+      "Fewer features. More revenue and lower costs. I work with enterprise B2B product leaders on the changes that win and keep customers or take waste out of how the business runs. Product Investment Review, AI Product Validation, and Embedded Product and AI Lead.",
     ogImage: "/images/about-hero.webp",
     ogType: "website",
     changefreq: "weekly",
