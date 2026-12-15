@@ -19,7 +19,7 @@ interface FooterColumn {
 /**
  * Footer IA:
  *   Work column  — case studies, consulting, assessment, how it works (demoted from primary nav)
- *   Writing      — articles, resources, weekly pulse / subscribe
+ *   Writing      — articles, resources, Signal Over Noise / subscribe
  *   Connect      — about, contact, gallery (demoted from primary nav)
  */
 const COLUMNS: FooterColumn[] = [
@@ -37,7 +37,7 @@ const COLUMNS: FooterColumn[] = [
     links: [
       { label: "Articles", href: "/articles" },
       { label: "Resources", href: "/resources" },
-      { label: "Weekly Pulse", href: "/subscribe" },
+      { label: "Signal Over Noise", href: "/subscribe" },
     ],
   },
   {

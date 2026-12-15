@@ -7,13 +7,13 @@ import { pulseTextIssues } from "@/data/pulseTextIssues";
 
 const CANONICAL = "https://winzenburg.com/pulse";
 const DESCRIPTION =
-  "Past issues of the Weekly AI Founder Pulse: one decision-ready read each week on agents, governed automation and AI product strategy, drawn from the channels Ryan Winzenburg scans.";
+  "Past issues of Signal Over Noise: the week in AI and product strategy, for leaders who want outcomes.";
 
 export default function PulseIndex() {
   const issues = [
     ...pulseTextIssues.map((i) => ({
       slug: i.slug,
-      title: `Weekly AI Founder Pulse: ${i.label}`,
+      title: `Signal Over Noise: ${i.label}`,
       centralSignal: i.centralSignal,
     })),
     ...allPulseIssues.map((i) => ({ slug: i.slug, title: i.title, centralSignal: i.centralSignal })),
@@ -23,14 +23,14 @@ export default function PulseIndex() {
     <div className="min-h-screen bg-background">
       <ResponsiveNav currentPage="subscribe" />
       <Helmet>
-        <title>Weekly AI Founder Pulse Archive | Ryan Winzenburg</title>
+        <title>Signal Over Noise Archive | Ryan Winzenburg</title>
         <meta name="description" content={DESCRIPTION} />
         <link rel="canonical" href={CANONICAL} />
         <meta property="og:url" content={CANONICAL} />
       </Helmet>
       <main className="pt-10 pb-20 md:pt-14">
         <div className="container mx-auto px-6 max-w-3xl">
-          <h1 className="text-3xl md:text-4xl font-bold mb-4">Weekly AI Founder Pulse</h1>
+          <h1 className="text-3xl md:text-4xl font-bold mb-4">Signal Over Noise</h1>
           <p className="text-lg text-muted-foreground mb-10">{DESCRIPTION}</p>
           <ul className="space-y-6">
             {issues.map((issue) => (

@@ -1,5 +1,5 @@
 /**
- * Registry of all published Weekly AI Founder Pulse issues.
+ * Registry of all published Signal Over Noise issues.
  *
  * To add next week's issue:
  *   1. Create `client/src/pages/pulse/<slug>.tsx` with the issue body.
@@ -18,28 +18,28 @@ export type PulseIssue = {
 export const allPulseIssues: PulseIssue[] = [
   {
     slug: "2026-12-07",
-    title: "Weekly AI Founder Pulse: Week of December 7, 2026",
+    title: "Signal Over Noise: Week of December 7, 2026",
     weekOf: "2026-12-07",
     publishedAt: "2026-12-07",
     centralSignal: "The agent layer is now the operating layer, and governance is the product.",
   },
   {
     slug: "2026-11-23",
-    title: "Weekly AI Founder Pulse: Week of November 23, 2026",
+    title: "Signal Over Noise: Week of November 23, 2026",
     weekOf: "2026-11-23",
     publishedAt: "2026-11-29",
     centralSignal: "The harness is the business. The model is a vendor.",
   },
   {
     slug: "2026-11-16",
-    title: "Weekly AI Founder Pulse: Week of November 16, 2026",
+    title: "Signal Over Noise: Week of November 16, 2026",
     weekOf: "2026-11-16",
     publishedAt: "2026-11-22",
     centralSignal: "The agent layer is becoming the business layer.",
   },
   {
     slug: "2026-11-09",
-    title: "Weekly AI Founder Pulse: Week of November 9, 2026",
+    title: "Signal Over Noise: Week of November 9, 2026",
     weekOf: "2026-11-09",
     publishedAt: "2026-11-15",
     centralSignal:
@@ -47,7 +47,7 @@ export const allPulseIssues: PulseIssue[] = [
   },
   {
     slug: "2026-11-02",
-    title: "Weekly AI Founder Pulse: Week of November 2, 2026",
+    title: "Signal Over Noise: Week of November 2, 2026",
     weekOf: "2026-11-02",
     publishedAt: "2026-11-08",
     centralSignal:
@@ -55,7 +55,7 @@ export const allPulseIssues: PulseIssue[] = [
   },
   {
     slug: "2026-10-26",
-    title: "Weekly AI Founder Pulse: Week of October 26, 2026",
+    title: "Signal Over Noise: Week of October 26, 2026",
     weekOf: "2026-10-26",
     publishedAt: "2026-11-01",
     centralSignal:
@@ -63,7 +63,7 @@ export const allPulseIssues: PulseIssue[] = [
   },
   {
     slug: "2026-10-19",
-    title: "Weekly AI Founder Pulse: Week of October 19, 2026",
+    title: "Signal Over Noise: Week of October 19, 2026",
     weekOf: "2026-10-19",
     publishedAt: "2026-10-20",
     centralSignal:
@@ -71,7 +71,7 @@ export const allPulseIssues: PulseIssue[] = [
   },
   {
     slug: "2026-10-12",
-    title: "Weekly AI Founder Pulse: Week of October 12, 2026",
+    title: "Signal Over Noise: Week of October 12, 2026",
     weekOf: "2026-10-12",
     publishedAt: "2026-10-18",
     centralSignal:
@@ -79,7 +79,7 @@ export const allPulseIssues: PulseIssue[] = [
   },
   {
     slug: "2026-10-05",
-    title: "Weekly AI Founder Pulse: Week of October 5, 2026",
+    title: "Signal Over Noise: Week of October 5, 2026",
     weekOf: "2026-10-05",
     publishedAt: "2026-10-11",
     centralSignal:
@@ -87,14 +87,14 @@ export const allPulseIssues: PulseIssue[] = [
   },
   {
     slug: "2026-09-28",
-    title: "Weekly AI Founder Pulse: Week of September 28, 2026",
+    title: "Signal Over Noise: Week of September 28, 2026",
     weekOf: "2026-09-28",
     publishedAt: "2026-10-04",
     centralSignal: "The agent layer is becoming the workflow surface.",
   },
   {
     slug: "2026-09-21",
-    title: "Weekly AI Founder Pulse: Week of September 21, 2026",
+    title: "Signal Over Noise: Week of September 21, 2026",
     weekOf: "2026-09-21",
     publishedAt: "2026-09-21",
     centralSignal:
@@ -102,14 +102,14 @@ export const allPulseIssues: PulseIssue[] = [
   },
   {
     slug: "2026-09-14",
-    title: "Weekly AI Founder Pulse: Week of September 14, 2026",
+    title: "Signal Over Noise: Week of September 14, 2026",
     weekOf: "2026-09-14",
     publishedAt: "2026-09-14",
     centralSignal: "The agent layer is becoming the operating layer.",
   },
   {
     slug: "2026-08-28",
-    title: "Weekly AI Founder Pulse: Week of August 28, 2026",
+    title: "Signal Over Noise: Week of August 28, 2026",
     weekOf: "2026-08-28",
     publishedAt: "2026-08-28",
     centralSignal:

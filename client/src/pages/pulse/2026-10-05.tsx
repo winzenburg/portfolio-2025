@@ -73,7 +73,7 @@ export default function Pulse20261005() {
 
       <Helmet>
         <title>
-          Weekly AI Founder Pulse: Week of October 5, 2026 | Ryan Winzenburg
+          Signal Over Noise: Week of October 5, 2026 | Ryan Winzenburg
         </title>
         <meta
           name="description"
@@ -81,7 +81,7 @@ export default function Pulse20261005() {
         />
         <meta
           property="og:title"
-          content="Weekly AI Founder Pulse: Week of October 5, 2026"
+          content="Signal Over Noise: Week of October 5, 2026"
         />
         <meta property="og:description" content={CENTRAL_SIGNAL} />
         <meta property="og:url" content={CANONICAL} />
@@ -92,7 +92,7 @@ export default function Pulse20261005() {
           {JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Article",
-            headline: "Weekly AI Founder Pulse: Week of October 5, 2026",
+            headline: "Signal Over Noise: Week of October 5, 2026",
             description: CENTRAL_SIGNAL,
             author: {
               "@type": "Person",
@@ -117,7 +117,7 @@ export default function Pulse20261005() {
 
           <header className="mb-12 border-b border-border pb-10">
             <p className="text-sm font-medium tracking-widest text-primary uppercase mb-4">
-              Weekly AI Founder Pulse
+              Signal Over Noise
             </p>
             <h1 className="text-3xl md:text-4xl font-bold text-foreground leading-tight mb-5">
               Week of October 5, 2026

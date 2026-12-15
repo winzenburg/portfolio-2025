@@ -25,7 +25,7 @@ function isSubscribeResponse(value: unknown): value is SubscribeResponse {
 /**
  * Same form and Netlify function as /subscribe.
  * Posts to /api/subscribe-weekly-scan, which adds the contact to the
- * Weekly AI Founder Pulse Resend segment.
+ * Signal Over Noise Resend segment.
  */
 export function WeeklyPulseSignupForm() {
   const [email, setEmail] = useState("");
@@ -179,11 +179,10 @@ export default function WeeklyPulseSignup() {
           Newsletter
         </p>
         <h2 id={headingId} className="mb-4 text-2xl font-bold text-ink md:text-3xl">
-          Weekly AI Founder Pulse
+          Signal Over Noise
         </h2>
         <p className="mx-auto max-w-xl text-lg leading-relaxed text-ink-muted">
-          Once a week, one place where AI is changing how design and product teams work, with
-          the detail from my own projects.
+          The week in AI and product strategy, for leaders who want outcomes.
         </p>
       </div>
       <div className="mx-auto max-w-xl text-left">
