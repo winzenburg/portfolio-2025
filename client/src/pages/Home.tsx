@@ -21,7 +21,6 @@ import { cn } from "@/lib/utils";
 const formHref = contactHref({ intent: "consulting" });
 
 const CREDENTIALS = [
-  "Enterprise work",
   "Comcast",
   "CVS Health / Aetna",
   "Pitney Bowes",
@@ -116,20 +115,28 @@ const SITUATIONS = [
   },
 ] as const;
 
-const BUILD_WHAT_I_RECOMMEND = [
+type FounderProductCard = {
+  name: string;
+  body: string;
+  href: string;
+  /** Shown only when Ryan approves a real figure. Never invent. */
+  result?: string;
+};
+
+const BUILD_WHAT_I_RECOMMEND: FounderProductCard[] = [
   {
     name: "Foundpath",
     body: "Automated marketing and customer outreach with a person approving before anything goes out. The same AI workflow pattern I recommend to clients, run on a product I built.",
     href: "/case-study/foundpath",
-    // TODO(Ryan): Add Foundpath results numbers once approved. Do not invent metrics.
+    // TODO(Ryan): Add Foundpath result number once approved. Do not invent metrics.
   },
   {
     name: "Winzinvest",
-    body: "Automated marketing and customer outreach with a person approving before anything goes out. Recent engagement. No AI in the trading path.",
+    body: "Rules-based trade execution for RIAs and family offices. A person approves marketing and outreach before anything goes out. No AI in the trading path.",
     href: "/case-study/winzinvest",
-    // TODO(Ryan): Add Winzinvest results numbers once approved. Do not invent metrics. No performance figures or returns.
+    // TODO(Ryan): Add Winzinvest result number once approved. Do not invent metrics. No performance figures or returns.
   },
-] as const;
+];
 
 const SELECTED_WRITING = [
   {
@@ -190,7 +197,7 @@ export default function Home() {
         showEyebrowRule={false}
         titleId="home-hero-title"
         eyebrow="Product and AI strategy for enterprise B2B"
-        titleClassName="font-display font-bold leading-[1.02] tracking-[-0.03em] text-[#F6F3EC] text-[clamp(2.6rem,4.6vw,4.5rem)] sm:text-[clamp(2.6rem,4.6vw,4.5rem)] lg:text-[clamp(2.6rem,4.6vw,4.5rem)]"
+        titleClassName="font-display font-bold tracking-[-0.03em] text-[#F6F3EC] text-[clamp(2.6rem,4.6vw,4.5rem)] sm:text-[clamp(2.6rem,4.6vw,4.5rem)] lg:text-[clamp(2.6rem,4.6vw,4.5rem)]"
         ledeClassName="max-w-[22rem] text-base leading-snug text-[#F6F3EC]/90 md:max-w-md md:text-lg"
         media={{
           src: "/images/home-hero-map.webp",
@@ -395,11 +402,11 @@ export default function Home() {
         </div>
       </Section>
 
-      {/* 6. I build what I recommend */}
+      {/* 6. Products I built and run */}
       <Section tone="muted" labelledBy="build-recommend-heading">
         <SectionHeading
           id="build-recommend-heading"
-          eyebrow="Recent engagements"
+          eyebrow="Products I built and run"
           title="I build what I recommend"
         />
         <ul className="grid gap-4 md:grid-cols-2">
@@ -412,7 +419,12 @@ export default function Home() {
                 <div>
                   <h3 className="text-xl font-medium leading-snug">{item.name}</h3>
                   <p className="mt-4 leading-relaxed text-ink-muted">{item.body}</p>
-                  {/* TODO(Ryan): Results metrics for {item.name} go here once approved. */}
+                  {/* TODO(Ryan): Result number for {item.name} renders below once approved. */}
+                  {item.result ? (
+                    <p className="mt-5 text-2xl font-semibold tracking-tight text-ink">
+                      {item.result}
+                    </p>
+                  ) : null}
                 </div>
                 <span className="mt-8 inline-flex items-center gap-2 text-sm font-medium text-primary">
                   Read the case

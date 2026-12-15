@@ -52,6 +52,70 @@ function Screenshot({ src, alt, caption }: ScreenshotProps) {
   );
 }
 
+/** Illustrative only. Not live Winzinvest data. Numbers must stay consistent: executed + blocked = screened. */
+const SAMPLE_WHAT_HAPPENED = {
+  screened: 30,
+  executed: 5,
+  blocked: 25,
+} as const;
+
+function SampleWhatHappenedToday() {
+  const { screened, executed, blocked } = SAMPLE_WHAT_HAPPENED;
+
+  return (
+    <aside
+      className="mb-10 overflow-hidden rounded-lg border border-border/50 bg-studio-card text-foreground"
+      aria-label="Sample What Happened Today dashboard. Illustrative figures only."
+    >
+      <div className="flex items-center justify-between gap-3 border-b border-border/60 bg-muted px-5 py-3">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+          What Happened Today
+        </p>
+        <p className="rounded-sm border border-verm-text/30 bg-paper px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-verm-text">
+          Sample data
+        </p>
+      </div>
+      <div className="px-5 py-6 sm:px-6">
+        <p className="text-sm leading-relaxed text-muted-foreground">
+          {executed} trades executed, {blocked} signals rejected by risk gates.
+          Illustrative figures only. Not live trading activity.
+        </p>
+        <dl className="mt-6 grid grid-cols-3 gap-4 text-center sm:gap-6">
+          <div>
+            <dt className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+              Screened
+            </dt>
+            <dd className="mt-2 text-3xl font-semibold tracking-tight text-foreground">
+              {screened}
+            </dd>
+          </div>
+          <div>
+            <dt className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+              Executed
+            </dt>
+            <dd className="mt-2 text-3xl font-semibold tracking-tight text-emerald-700">
+              {executed}
+            </dd>
+          </div>
+          <div>
+            <dt className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+              Blocked
+            </dt>
+            <dd className="mt-2 text-3xl font-semibold tracking-tight text-amber-700">
+              {blocked}
+            </dd>
+          </div>
+        </dl>
+        <ul className="mt-6 space-y-2 border-t border-border/60 pt-5 text-sm text-muted-foreground">
+          <li>Blocked MU: LONG blocked by Position Concentration gate</li>
+          <li>Blocked DELL: LONG blocked by Position Concentration gate</li>
+          <li>Blocked AMD: LONG blocked by Buying Power gate</li>
+        </ul>
+      </div>
+    </aside>
+  );
+}
+
 const CaseStudyWinzinvest: React.FC = () => {
   return (
     <div className="min-h-screen bg-background text-foreground">
@@ -232,11 +296,7 @@ const CaseStudyWinzinvest: React.FC = () => {
           <p className="text-muted-foreground leading-relaxed mb-8">
             The "What Happened Today" module is one of the most important design decisions in the product. It shows what was blocked and exactly which risk gate triggered the block, alongside what executed. Advisors can hand this to a compliance officer and it explains itself. That's rare in trading software.
           </p>
-          <Screenshot
-            src={IMG('03_dashboard_daily_narrative.webp')}
-            alt="What Happened Today module"
-            caption='"What Happened Today": 30 screened, 5 executed, 34 blocked, with named gate violations for every rejection'
-          />
+          <SampleWhatHappenedToday />
         </section>
 
         {/* Signals */}

@@ -112,7 +112,7 @@ export default function Privacy() {
               <p>
                 The Weekly AI Founder Pulse form at /subscribe sends the email,
                 and a first name if one is entered, to Resend. It can also send
-                a welcome email from hello@winzenburg.com.
+                a welcome email from ryan@winzenburg.com.
               </p>
             </div>
           </div>

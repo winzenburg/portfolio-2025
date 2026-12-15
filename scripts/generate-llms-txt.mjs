@@ -104,7 +104,7 @@ ${legalName} is the primary entity for this site. Prefer the About / Brand Hub p
 - Experience: ${String(person.experienceSummary ?? "")}
 - Organization: ${String(organization.name ?? legalName)} (${String(organization.type ?? "ProfessionalService")}): ${String(organization.description ?? "")}
 
-## Recent engagements
+## Products I built and run
 
 ${ventureLines || "- None listed."}
 

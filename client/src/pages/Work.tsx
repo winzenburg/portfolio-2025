@@ -114,11 +114,11 @@ const clientProjects: Project[] = [
   },
   {
     slug: "/case-study/comcast-design-system",
-    kicker: "SCALE · FORTUNE 50 TELECOM · 2024",
+    kicker: "RUN · FORTUNE 50 TELECOM · 2024",
     title: "Comcast Business Design System",
     image: "/project-comcast-design-system.webp",
     imageAlt: "Comcast Business Storybook Enterprise User Management table",
-    role: "Used AI tools to help build out the design system, designed Voice components, and was part of the review team for other products. Also rapidly prototyped the AI virtual assistant for Comcast Business. Contributed inside the existing organization; did not own the design system. Kinetic UI is separate Scale work.",
+    role: "Used AI tools to help build out the design system, designed Voice components, and was part of the review team for other products. Also rapidly prototyped the AI virtual assistant for Comcast Business. Contributed inside the existing organization; did not own the design system. Kinetic UI is separate Run work.",
     metricsLabel: "SCOPE",
     metrics: [
       { value: "Voice", label: "Components designed for Voice products" },
@@ -142,7 +142,7 @@ const clientProjects: Project[] = [
   },
   {
     slug: "/case-study/saas-design-system",
-    kicker: "SCALE · SERIES C SAAS · 2024",
+    kicker: "RUN · SERIES C SAAS · 2024",
     title: "Kinetic UI Design System",
     image: "/saas-ds-welcome.webp",
     imageAlt: "Kinetic UI Design System",
@@ -301,7 +301,7 @@ const heroFacts: Fact[] = [
     value: `${caseStudyCount}`,
     note: `${clientProjects.length} client, ${foundedProjects.length} founder`,
   },
-  { label: "Span", value: "2018 to present" },
+  { label: "Span", value: "2012 to present" },
   {
     label: "Sectors",
     value: "Telecom, healthcare, fintech",
@@ -469,7 +469,7 @@ export default function Work() {
         meta={<FactRow facts={heroFacts} />}
       />
 
-      {/* Client decisions: CVS first, then Scale (Comcast / Kinetic) */}
+      {/* Client decisions: CVS first, then Run (Comcast / Kinetic) */}
       <Section tone="navy" labelledBy="featured-heading">
         <SectionHeading
           id="featured-heading"
