@@ -27,8 +27,9 @@ const formHref = contactHref({ intent: "consulting" });
 type OfferPath = {
   label: string;
   name: string;
+  outcome: string;
   whoFor: string;
-  whatYouGet: string;
+  whatYouWalkAwayWith: string;
   nextStep: string;
   meta: string;
   anchor: string;
@@ -43,12 +44,14 @@ const OFFER_PATHS: OfferPath[] = [
   {
     label: "Decide",
     name: "Product Investment Review",
+    outcome:
+      "Growth and efficiency, business value. Your next quarter of product money goes to the changes with the strongest case for growth or savings.",
     whoFor:
-      "Product leaders weighing competing priorities who need to know which one deserves the investment.",
-    whatYouGet:
-      "Ranked priorities and a 90-day plan you can defend, with AI opportunity identification folded in where it belongs in the roadmap.",
+      "Product leaders with more priorities than budget who need to know which ones are most likely to pay back.",
+    whatYouWalkAwayWith:
+      "Your competing priorities ranked by the growth or cost saving each one is meant to deliver, with the evidence behind each ranking and what each would take to pursue. A 90-day plan for the top ones. AI opportunities identified where they belong.",
     nextStep:
-      "Review your roadmap. If one priority is an AI workflow or feature, AI Product Validation tests it next.",
+      "Review your roadmap. If a top priority is an AI workflow or feature, AI Product Validation tests it next.",
     meta: "$7,500 fixed. 5 business days.",
     anchor: "product-investment-review",
     cta: "Review your roadmap",
@@ -57,10 +60,12 @@ const OFFER_PATHS: OfferPath[] = [
   {
     label: "Validate",
     name: "AI Product Validation",
+    outcome:
+      "Growth, customer value, or efficiency, business value, depending on the workflow. You find out whether the AI workflow helps your customers finish the job or saves your staff time, and you keep the build budget if it does not.",
     whoFor:
-      "Product leaders about to fund an AI workflow or feature who need to know if it holds up with real users.",
-    whatYouGet:
-      "A tested prototype, a decision brief, and a first-release scope, ending in a go, no-go, or pivot call. Feasibility and production engineering stay with your engineers.",
+      "Product leaders about to fund an AI workflow or feature who need proof it helps real users.",
+    whatYouWalkAwayWith:
+      "A working prototype tested with your customers or staff. Evidence on whether it improves the job they are trying to do. A first-release scope sized to that evidence. A build, change, or stop call. Feasibility and production engineering stay with your engineers.",
     nextStep:
       "Discuss your AI initiative. If you want senior product strategy to stay in the room while your engineers build, Fractional Product Strategist covers that.",
     meta: "From $16,000. 4 weeks. Fixed fee.",
@@ -71,10 +76,12 @@ const OFFER_PATHS: OfferPath[] = [
   {
     label: "Build and Scale",
     name: "Fractional Product Strategist",
+    outcome:
+      "Growth and efficiency, business and customer value, kept in view every week. Product work stays pointed at the targets you set, and the same work stops being rebuilt.",
     whoFor:
-      "Product leaders who need senior product strategy every week: roadmap calls, research planning, experience direction, and stakeholder alignment.",
-    whatYouGet:
-      "A roadmap, a decision log, and an executive review. You work with me directly, with no account manager and no junior bench.",
+      "Product leaders with a growth or cost target who need senior product strategy every week, not once.",
+    whatYouWalkAwayWith:
+      "A roadmap tied to the growth and efficiency targets you set. A decision log, so the reasons survive turnover. An executive review of progress against those targets. You work with me directly, with no account manager and no junior bench.",
     nextStep: "Discuss fractional support.",
     meta: "From $13,000 per month. Billed monthly in advance, 30 days' notice to end. No three-month minimum.",
     anchor: "fractional-product-strategist",
@@ -87,8 +94,9 @@ type FractionalScope = {
   id?: string;
   heading: string;
   body: string;
+  outcome: string;
   whoFor: string;
-  whatYouGet: string;
+  whatYouWalkAwayWith: string;
   proof?: string;
   nextStep: string;
   cta: string;
@@ -97,24 +105,26 @@ type FractionalScope = {
 
 const FRACTIONAL_SCOPES: FractionalScope[] = [
   {
-    heading: "Replacing an expensive legacy internal tool",
-    body: "Some companies, including portfolio companies owned by private equity firms, rely on internal tools that are old, expensive to maintain, or hard to change. Within Fractional Product Strategist, I work out what the replacement has to do, which users it serves, and what can be cut. I set the product direction and the scope, and your engineers own the production code.",
+    heading: "Take the cost out of an aging internal tool.",
+    body: "Some companies, including portfolio companies owned by private equity firms, pay a lot to keep old internal tools running and changing. Within Fractional Product Strategist, I work out what the replacement has to do, which users it serves, and what can be cut. I set the product direction and the scope. Your engineers own the production code.",
+    outcome: "Efficiency, business value.",
     whoFor:
-      "Product and operating leaders, including those at private equity portfolio companies, who are deciding if an internal tool should be replaced, rebuilt, or retired.",
-    whatYouGet:
-      "A clear case for replace, rebuild, or retire, a scoped first release, and the priorities for the teams that build it.",
-    nextStep: "Bring the tool and the decision to a strategy call.",
+      "Product and operating leaders, including those at private equity portfolio companies, deciding whether an internal tool should be replaced, rebuilt, or retired.",
+    whatYouWalkAwayWith:
+      "A clear case for replace, rebuild, or retire, set against what the tool costs you to keep. A scoped first release and the priorities for the teams that build it.",
+    nextStep: "Bring the tool and the target to a strategy call.",
     cta: "Book a strategy call",
     service: "legacy-internal-tool",
   },
   {
     id: "design-systems",
-    heading: "Design systems, when the next initiatives need shared patterns",
-    body: "After the first release, every new team starts rebuilding the same screens and re-arguing the same decisions. Scale is where that stops. I turn what you validated and built into a design system your teams share: the patterns, components, and rules that let the next initiative start from what already works. Your engineers own the code. I set the direction, decide what goes in first, and keep the system in use. Design systems are scoped per engagement, inside Fractional Product Strategist.",
+    heading: "Design systems: ship the next initiative faster.",
+    body: "After the first release, every new team starts rebuilding the same screens and re-arguing the same decisions. A shared design system stops that. I turn what you validated and built into the patterns, components, and rules your teams share, so the next initiative starts from what already works. Your engineers own the code. I set the direction, decide what goes in first, and keep the system in use. Design systems are scoped per engagement, inside Fractional Product Strategist.",
+    outcome: "Efficiency, business value.",
     whoFor:
       "Product and design leaders whose teams keep rebuilding the same screens across products.",
-    whatYouGet:
-      "A shared set of patterns, components, and rules, with a plan for which go in first and how teams adopt them.",
+    whatYouWalkAwayWith:
+      "A shared set of patterns, components, and rules in use by your teams, and a plan for which go in first.",
     proof:
       "At Pitney Bowes, I led the design system rollout across 300+ products, cutting development time by roughly 50%.",
     nextStep: "Talk through your design system.",
@@ -137,23 +147,23 @@ const SELECTED_OUTCOMES: WorkSample[] = [
     meta: "Healthcare · Enterprise",
     body: "Enterprise UX across CVS and Aetna digital domains during the merger.",
     result:
-      "Task completion moved from below 50% to over 90% in selected restructured workflows.",
+      "Task completion rose from below 50% to over 90% in selected restructured workflows.",
     href: "/case-study/cvs-aetna",
   },
   {
-    name: "Comcast",
-    meta: "Telecom · Design system contribution",
-    body: "Designed Voice components, reviewed patterns, and rapidly prototyped an AI virtual assistant for Comcast Business.",
+    name: "Pitney Bowes",
+    meta: "Enterprise · Design systems",
+    body: "Design system work across product teams.",
     result:
-      "Contributed inside the existing organization. Did not own the design system. Kinetic UI is separate Scale work.",
-    href: "/case-study/comcast-design-system",
+      "A design system rolled out across 300+ products cut development time by roughly 50%.",
+    href: "#design-systems",
   },
   {
     name: "Foundpath",
     meta: "Founder Work · Coaching tech",
     body: "Guided interview product ending in an AI-written report.",
     result:
-      "Free beta evidence chose coaches as the lead buyer instead of individuals.",
+      "A free beta picked the first buyer: coaches. Founder work.",
     href: "/case-study/foundpath",
   },
 ];
@@ -171,7 +181,7 @@ export default function Services() {
     <SiteLayout currentPage="consulting">
       <PageSeo
         title="Consulting and Services for Enterprise B2B Product Leaders | Ryan Winzenburg"
-        description="Three engagements that form one path: a Product Investment Review, AI Product Validation, and Fractional Product Strategist. Start with the decision in front of you."
+        description="Three engagements, each aimed at one outcome: a Product Investment Review, AI Product Validation, and Fractional Product Strategist. Start with a short call, or compare them below."
         path="/consulting"
         ogImage="/images/services-hero.webp"
         jsonLd={[consultingFaqJsonLd(), sprintServiceJsonLd()]}
@@ -188,12 +198,14 @@ export default function Services() {
           focus: "40% 48%",
           alt: "A figure in a dark coat stands before a tower with an eye-shaped dish and a field of tall patterned plants.",
         }}
-        title={<>Make your next product investment with confidence.</>}
+        title={<>Fixes that grow revenue or cut cost.</>}
         lede={
           <>
-            I help product leaders decide where to invest, test ideas with
-            customers, and choose what to cut. Three engagements, one path.
-            Start with a short call, or compare them below.
+            I work with enterprise B2B product leaders on the changes that win
+            and keep customers or take waste out of how the business runs. One
+            senior person, fixed fees, and a five-day review for $7,500 to find
+            where to start. Three engagements, each aimed at one outcome. Start
+            with a short call, or compare them below.
           </>
         }
         actions={
@@ -246,11 +258,13 @@ export default function Services() {
             </div>
             <Eyebrow className="mb-4">AI Product Validation</Eyebrow>
             <SectionTitle id="featured-validation-heading">
-              Test the workflow before you fund it.
+              Find out whether an AI workflow helps your customers or cuts your
+              costs.
             </SectionTitle>
             <p className="mt-6 text-lg leading-relaxed text-ink-muted">
-              In four weeks, I&apos;ll prototype one AI workflow, test it with
-              users, and recommend what to build, change, or stop.
+              In four weeks I prototype one workflow and test it with your
+              customers or your staff. You get the evidence, a first-release
+              scope sized to it, and a clear call: build it, change it, or stop.
             </p>
             <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
               4 weeks · From $16,000 · Fixed fee
@@ -286,20 +300,21 @@ export default function Services() {
         </div>
       </Section>
 
-      {/* 3. Three engagements, one path */}
+      {/* 3. Three engagements, each aimed at an outcome */}
       <Section id="offer" labelledBy="offer-heading">
         <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
             <SectionTitle id="offer-heading">
-              Three engagements, one path
+              Three engagements, each aimed at an outcome.
             </SectionTitle>
             <p className="mt-6 text-lg leading-relaxed text-ink-muted">
-              Most teams come in with one decision to make. Some keep going from
-              there. You can start at any step and stop after any step.
+              Most teams come in chasing one thing, either growth or efficiency.
+              Some keep going from there. You can start at any step and stop
+              after any step.
             </p>
             <p className="mt-4 text-base leading-relaxed text-ink-muted">
-              Start with the smallest engagement that answers the question you
-              have now. Adding scope later is easy.
+              Start with the smallest engagement that shows you where to aim.
+              Adding scope later is easy.
             </p>
           </div>
           <div className="grid gap-6 lg:col-span-7">
@@ -334,6 +349,12 @@ export default function Services() {
                 </p>
                 <dl className="mt-6 space-y-4">
                   <div>
+                    <dt className="text-sm font-semibold text-ink">Outcome</dt>
+                    <dd className="mt-1 leading-relaxed text-ink-muted">
+                      {offer.outcome}
+                    </dd>
+                  </div>
+                  <div>
                     <dt className="text-sm font-semibold text-ink">
                       Who it is for
                     </dt>
@@ -343,10 +364,10 @@ export default function Services() {
                   </div>
                   <div>
                     <dt className="text-sm font-semibold text-ink">
-                      What you get
+                      What you walk away with
                     </dt>
                     <dd className="mt-1 leading-relaxed text-ink-muted">
-                      {offer.whatYouGet}
+                      {offer.whatYouWalkAwayWith}
                     </dd>
                   </div>
                   <div>
@@ -407,6 +428,12 @@ export default function Services() {
               <p className="mt-4 leading-relaxed text-ink-muted">{scope.body}</p>
               <dl className="mt-6 space-y-4">
                 <div>
+                  <dt className="text-sm font-semibold text-ink">Outcome</dt>
+                  <dd className="mt-1 leading-relaxed text-ink-muted">
+                    {scope.outcome}
+                  </dd>
+                </div>
+                <div>
                   <dt className="text-sm font-semibold text-ink">
                     Who it is for
                   </dt>
@@ -416,10 +443,10 @@ export default function Services() {
                 </div>
                 <div>
                   <dt className="text-sm font-semibold text-ink">
-                    What you get
+                    What you walk away with
                   </dt>
                   <dd className="mt-1 leading-relaxed text-ink-muted">
-                    {scope.whatYouGet}
+                    {scope.whatYouWalkAwayWith}
                   </dd>
                 </div>
                 {scope.proof ? (
@@ -459,12 +486,12 @@ export default function Services() {
         </div>
       </Section>
 
-      {/* 5. Selected outcomes */}
+      {/* 5. Outcomes from past work */}
       <Section tone="navy" labelledBy="work-heading">
         <SectionHeading
           id="work-heading"
           eyebrow="Selected outcomes"
-          title="Product decisions and their results"
+          title="Outcomes from past work"
           trailing={
             <Link
               href="/work"
@@ -492,7 +519,9 @@ export default function Services() {
                 </p>
                 {item.href ? (
                   <span className="mt-6 inline-flex items-center gap-2 border-t-2 border-ink/15 pt-5 text-sm font-bold text-cobalt">
-                    Read the case study
+                    {item.href.startsWith("#")
+                      ? "See design systems"
+                      : "Read the case study"}
                     <ArrowRight
                       className="h-4 w-4 motion-safe:transition-transform motion-safe:group-hover:translate-x-1"
                       aria-hidden="true"
@@ -505,12 +534,21 @@ export default function Services() {
             return (
               <Reveal key={item.name} delay={index * 60} className="h-full">
                 {item.href ? (
-                  <Link
-                    href={item.href}
-                    className="group flex h-full flex-col rounded-sm border border-ink/10 bg-studio-card p-7 text-ink md:p-8"
-                  >
-                    {cardBody}
-                  </Link>
+                  item.href.startsWith("#") ? (
+                    <a
+                      href={item.href}
+                      className="group flex h-full flex-col rounded-sm border border-ink/10 bg-studio-card p-7 text-ink md:p-8"
+                    >
+                      {cardBody}
+                    </a>
+                  ) : (
+                    <Link
+                      href={item.href}
+                      className="group flex h-full flex-col rounded-sm border border-ink/10 bg-studio-card p-7 text-ink md:p-8"
+                    >
+                      {cardBody}
+                    </Link>
+                  )
                 ) : (
                   <article className="flex h-full flex-col rounded-sm border border-ink/10 bg-studio-card p-7 text-ink md:p-8">
                     {cardBody}
@@ -529,10 +567,10 @@ export default function Services() {
             For small business owners
           </SectionTitle>
           <p className="mt-6 text-lg leading-relaxed text-ink-muted">
-            I also help owner-led small businesses find the one workflow that is
-            costing them jobs and hours, and fix it. The Workflow Fix starts
-            with a diagnosis week, then I build the fix. If you want it kept
-            running, Monthly Ops is optional.
+            I help owner-led small businesses get hours back and stop losing
+            jobs to one broken workflow. The Workflow Fix starts with a
+            diagnosis week, then I build the fix. If you want it kept running,
+            Monthly Ops is optional.
           </p>
           {/* Switch to /small-business when that page launches; link text becomes "See the small business page". */}
           <p className="mt-8">
@@ -632,13 +670,13 @@ export default function Services() {
         <div className="grid gap-8 lg:grid-cols-12 lg:items-center lg:gap-16">
           <div className="lg:col-span-7">
             <SectionTitle id="consulting-cta-heading">
-              Bring me the product decision you are about to fund
+              Bring me the outcome you need from your product this year.
             </SectionTitle>
             <p className="mt-5 max-w-2xl leading-relaxed text-band-muted">
-              Thirty minutes, no deck. Tell me what you are about to commit to
-              and which part is still unproven. I will tell you what I would
-              test first and what shape of work fits, if any. If there is a fit,
-              you get a fixed-fee proposal within three business days.
+              Thirty minutes, no deck. Tell me whether the target is growth or
+              savings and what is in the way. I will tell you where I would look
+              first and which engagement fits, if any. If there is a fit, you
+              get a fixed-fee proposal within three business days.
             </p>
           </div>
           <div className="lg:col-span-5">
