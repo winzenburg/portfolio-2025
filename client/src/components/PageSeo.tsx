@@ -5,6 +5,7 @@ export type PageSeoProps = {
   description: string;
   path: string;
   ogImage?: string;
+  ogImageAlt?: string;
   ogType?: "website" | "article" | "profile";
   noIndex?: boolean;
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
@@ -41,6 +42,7 @@ export default function PageSeo({
   description,
   path,
   ogImage,
+  ogImageAlt,
   ogType = "website",
   noIndex = false,
   jsonLd,
@@ -66,13 +68,13 @@ export default function PageSeo({
       <meta property="og:description" content={description} />
       <meta property="og:url" content={url} />
       <meta property="og:image" content={image} />
-      <meta property="og:image:alt" content={title} />
+      <meta property="og:image:alt" content={ogImageAlt ?? title} />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:site" content="@rwinzenburg" />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
       <meta name="twitter:image" content={image} />
-      <meta name="twitter:image:alt" content={title} />
+      <meta name="twitter:image:alt" content={ogImageAlt ?? title} />
       {jsonLdBlocks.map((block, index) => (
         <script key={index} type="application/ld+json">
           {JSON.stringify(block)}

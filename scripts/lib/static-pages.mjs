@@ -12,6 +12,7 @@ import { SITE_ORIGIN } from "./articles-metadata.mjs";
  *   title: string;
  *   description: string;
  *   ogImage: string;
+ *   ogImageAlt?: string;
  *   ogType?: string;
  *   changefreq?: string;
  *   priority?: string;
@@ -213,6 +214,7 @@ export const STATIC_PAGES = [
     description:
       "Camp Luxe helps property managers and hosts build a direct booking channel they own and pay less in platform fees. The owner's own homes at camp-luxe.com are the proof of concept.",
     ogImage: "/images/camp-luxe-for-hosts-hero-2026.webp",
+    ogImageAlt: "Camp Luxe for-hosts page: a direct booking business for property managers",
     ogType: "article",
     changefreq: "monthly",
     priority: "0.8",

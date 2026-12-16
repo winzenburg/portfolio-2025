@@ -39,6 +39,7 @@ const INDEX_HTML_PATH = path.join(DIST_DIR, "index.html");
  *   ogDescription: string;
  *   ogUrl: string;
  *   ogImage: string;
+ *   ogImageAlt?: string;
  *   ogType: string;
  *   robots: string;
  *   jsonLd: string | null;
@@ -61,6 +62,10 @@ function applySeoToHtml(html, seo) {
   next = replaceOrInsertMeta(next, "property", "og:description", seo.ogDescription);
   next = replaceOrInsertMeta(next, "property", "og:url", seo.ogUrl);
   next = replaceOrInsertMeta(next, "property", "og:image", seo.ogImage);
+  if (seo.ogImageAlt) {
+    next = replaceOrInsertMeta(next, "property", "og:image:alt", seo.ogImageAlt);
+    next = replaceOrInsertMeta(next, "name", "twitter:image:alt", seo.ogImageAlt);
+  }
   next = replaceOrInsertMeta(next, "name", "twitter:card", "summary_large_image");
   next = replaceOrInsertMeta(next, "name", "twitter:title", seo.ogTitle);
   next = replaceOrInsertMeta(next, "name", "twitter:description", seo.ogDescription);
@@ -485,6 +490,7 @@ function resolveStaticPageSeo(page) {
     ogDescription: page.description,
     ogUrl: canonical,
     ogImage,
+    ogImageAlt: page.ogImageAlt,
     ogType,
     robots: page.noIndex ? "noindex, nofollow" : "index, follow",
     jsonLd: jsonLdBlocks.length > 0 ? JSON.stringify(jsonLdBlocks) : null,

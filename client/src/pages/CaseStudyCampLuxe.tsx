@@ -12,6 +12,8 @@ const CASE_STUDY_TITLE =
 const CASE_STUDY_DESCRIPTION =
   "Camp Luxe helps property managers and hosts build a direct booking channel they own and pay less in platform fees. The owner's own homes at camp-luxe.com are the proof of concept.";
 const CASE_STUDY_OG_IMAGE = "/images/camp-luxe-for-hosts-hero-2026.webp";
+const CASE_STUDY_OG_IMAGE_ALT =
+  "Camp Luxe for-hosts page: a direct booking business for property managers";
 
 const CAMP_LUXE_URL = "https://camp-luxe.com/";
 const CAMP_LUXE_HOSTS_URL = "https://camp-luxe.com/for-hosts";
@@ -143,6 +145,7 @@ export default function CaseStudyCampLuxe() {
         description={CASE_STUDY_DESCRIPTION}
         path={CASE_STUDY_PATH}
         ogImage={CASE_STUDY_OG_IMAGE}
+        ogImageAlt={CASE_STUDY_OG_IMAGE_ALT}
         ogType="article"
         jsonLd={caseStudyJsonLd}
       />
