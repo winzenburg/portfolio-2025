@@ -292,7 +292,7 @@ const foundedProjects: Project[] = [
     image: "/images/camp-luxe-hero-2026.webp",
     imageAlt: "Camp Luxe homepage showing an aerial view of a midcentury vacation rental in the trees",
 
-    role: "I rebuilt the direct-booking business for my own two vacation rentals in a day, tested every assumption against live prices, and turned the result into a service for other hosts.",
+    role: "The owner rebuilt the direct-booking business for two vacation rentals in a day, tested every assumption against live prices, and turned the result into a service for other hosts.",
     metrics: [
       { value: "No booking results yet (live December 15, 2026)", label: "Status" },
       {

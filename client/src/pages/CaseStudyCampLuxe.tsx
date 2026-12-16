@@ -8,7 +8,7 @@ const CASE_STUDY_PATH = "/case-study/camp-luxe";
 const CASE_STUDY_TITLE =
   "Camp Luxe: Rebuilding Direct Booking for Two Vacation Rentals | Ryan Winzenburg";
 const CASE_STUDY_DESCRIPTION =
-  "I rebuilt the direct-booking business for my own two vacation rentals in a day, tested every assumption against live prices, and turned the result into a service for other hosts.";
+  "The owner rebuilt the direct-booking business for two vacation rentals in a day, tested every assumption against live prices, and turned the result into a service for other hosts.";
 const CASE_STUDY_OG_IMAGE = "/images/camp-luxe-hero-2026.webp";
 
 const CAMP_LUXE_URL = "https://camp-luxe.com/";
@@ -129,7 +129,7 @@ export default function CaseStudyCampLuxe() {
           </p>
           <div className="mx-auto mb-8 h-px w-12 bg-amber-600" />
           <p className="mx-auto mb-10 max-w-2xl text-xl leading-relaxed text-muted-foreground">
-            I rebuilt the direct-booking business for my own two vacation
+            The owner rebuilt the direct-booking business for two vacation
             rentals in a day, tested every assumption against live prices, and
             turned the result into a service for other hosts.
           </p>
@@ -160,29 +160,30 @@ export default function CaseStudyCampLuxe() {
       <div className="mx-auto max-w-4xl px-6 py-16">
         <CaseSection title="The problem">
           <p className={paragraphClass}>
-            I&apos;ve run short-term rentals through Camp Luxe for 9 years. Today
-            there are two homes: a midcentury house outside Chattanooga and an
-            A-frame near Lake Tuscaloosa in Alabama. Rates, calendars and
-            payments run through Hospitable, and PriceLabs sets nightly prices.
+            The owner has run short-term rentals through Camp Luxe for 9 years.
+            Today there are two homes: a midcentury house in Rossville, Georgia,
+            outside Chattanooga, and an A-frame near Lake Tuscaloosa in Alabama.
+            Rates, calendars and payments run through Hospitable, and PriceLabs
+            sets nightly prices.
           </p>
           <p className={paragraphClass}>
-            I started with a simple ask: drive more bookings. The first look
+            The starting ask was simple: drive more bookings. The first look
             showed the real problem was further up the funnel.
           </p>
           <ul className={`${listClass} list-disc`}>
             <li>
-              <strong className="text-foreground">No one could book on my own site.</strong>{" "}
+              <strong className="text-foreground">No one could book on the Camp Luxe site.</strong>{" "}
               Every Book and Check Rates button on camp-luxe.com pointed to an
               old booking engine that no longer loaded. The site still listed
-              three cities I no longer operate in and didn&apos;t show either
-              current home.
+              three cities Camp Luxe no longer operates in and didn&apos;t show
+              either current home.
             </li>
             <li>
               <strong className="text-foreground">One home was close to empty.</strong>{" "}
               The Lake Tuscaloosa A-frame was 10% booked for the next 30 days
               and 5% for the next 60. Its Airbnb listing carried a quality
               warning, and Alabama missing the football playoff took away the
-              home event I&apos;d usually count on.
+              home event the owner would usually count on.
             </li>
             <li>
               <strong className="text-foreground">Every booking paid a platform.</strong>{" "}
@@ -192,23 +193,24 @@ export default function CaseStudyCampLuxe() {
           </ul>
         </CaseSection>
 
-        <CaseSection title="My role and approach">
+        <CaseSection title="Role and approach">
           <p className={paragraphClass}>
-            I was the product owner and the customer at the same time. I set
-            direction and made every call on money, pricing and anything that
-            went out in my name. AI agents did the research, read the settings
-            in my booking and pricing tools, built the site and drafted the
-            outreach. Each step came back to me for a yes before it went live.
+            The owner was the product owner and the customer at the same time,
+            setting direction and making every call on money, pricing and
+            anything that went out in the business&apos;s name. AI agents did the
+            research, read the settings in the booking and pricing tools, built
+            the site and drafted the outreach. Each step went back to the owner
+            for a yes before it went live.
           </p>
           <p className={paragraphClass}>
-            The approach was the same one I use with clients:
+            The approach was the same one the owner uses with clients:
           </p>
           <ol className={`${listClass} list-decimal`}>
             <li>Fix what&apos;s broken before spending on growth.</li>
             <li>Check each assumption against live data before building on it.</li>
             <li>
-              Rank work by bookings gained per hour of my time, since I&apos;m a
-              one-person operation.
+              Rank work by bookings gained per hour of the owner&apos;s time,
+              for a one-person operation.
             </li>
             <li>Ship, measure, then decide what comes next.</li>
           </ol>
@@ -217,7 +219,7 @@ export default function CaseStudyCampLuxe() {
           </p>
         </CaseSection>
 
-        <CaseSection title="What I learned">
+        <CaseSection title="What was learned">
           <p className={paragraphClass}>
             <strong className="text-foreground">
               The site, not the marketing, was the bottleneck.
@@ -235,19 +237,19 @@ export default function CaseStudyCampLuxe() {
             monthly guest. Direct booking is the long game.
           </p>
           <p className={paragraphClass}>
-            <strong className="text-foreground">My pricing assumption was wrong.</strong>{" "}
-            My plan assumed booking direct was about 15% cheaper, because my
-            tools mark up Airbnb and not my own site. When I compared real
-            quotes for the same home and dates, a February weekend cost
+            <strong className="text-foreground">The pricing assumption was wrong.</strong>{" "}
+            The plan assumed booking direct was about 15% cheaper, because the
+            pricing tools mark up Airbnb and not the direct site. Comparing real
+            quotes for the same home and dates showed a February weekend cost
             $1,224.84 direct and $1,137 on Airbnb, both before tax. A guest
-            would have paid about $88 more to book with me. Fees and discounts
+            would have paid about $88 more to book direct. Fees and discounts
             were stacking in ways the settings screen didn&apos;t show. A
             &quot;book direct and save&quot; promise would have been false.
           </p>
           <p className={paragraphClass}>
             <strong className="text-foreground">Monthly guests need their own price.</strong>{" "}
-            My monthly discount was a flat 20 to 22% off the nightly rate, a
-            rule of thumb rather than a market rate. I set fixed monthly prices
+            The monthly discount was a flat 20 to 22% off the nightly rate, a
+            rule of thumb rather than a market rate. Fixed monthly prices came
             from local furnished-rental comparisons instead: $3,200 a month at
             the A-frame and $4,200 at the Chattanooga home, utilities included.
           </p>
@@ -266,7 +268,7 @@ export default function CaseStudyCampLuxe() {
             <strong className="text-foreground">
               Partner lists look bigger than they are.
             </strong>{" "}
-            I had 41 local partners on my list. 29 had no usable email, which
+            The list held 41 local partners. 29 had no usable email, which
             meant calls and forms. That changed the plan from &quot;send to
             everyone&quot; to a ranked list sent in daily waves.
           </p>
@@ -276,7 +278,7 @@ export default function CaseStudyCampLuxe() {
           <ul className={`${listClass} list-disc`}>
             <li>
               <strong className="text-foreground">Own the site, keep the booking engine.</strong>{" "}
-              I chose a custom site on Netlify with a Hospitable booking
+              The choice was a custom site on Netlify with a Hospitable booking
               calendar embedded on each home&apos;s page, over Hospitable&apos;s
               template site. The custom site handles local guides and search
               much better, and rates, calendars and payments still stay in one
@@ -284,11 +286,11 @@ export default function CaseStudyCampLuxe() {
             </li>
             <li>
               <strong className="text-foreground">Make booking direct honestly cheaper.</strong>{" "}
-              I moved to a plan where I pay the platform fee instead of passing
-              a service fee to the guest, and lowered the direct-site markup at
-              the Chattanooga home from 4% to 2%. The same February weekend now
-              quotes $1,126.20 direct before tax, about $10 under Airbnb. I
-              didn&apos;t make the same promise for the A-frame, where
+              Camp Luxe moved to a plan where it pays the platform fee instead
+              of passing a service fee to the guest, and the direct-site markup
+              at the Chattanooga home dropped from 4% to 2%. The same February
+              weekend now quotes $1,126.20 direct before tax, about $10 under
+              Airbnb. The same promise wasn&apos;t made for the A-frame, where
               Airbnb&apos;s discounts still win.
             </li>
             <li>
@@ -299,9 +301,10 @@ export default function CaseStudyCampLuxe() {
             </li>
             <li>
               <strong className="text-foreground">Fix the empty home where its guests actually are.</strong>{" "}
-              For the A-frame I lowered the price floor from $139 to $132, let 2
-              to 4 night gaps book, turned on two Airbnb discounts for January,
-              added a non-refundable option, and listed it for monthly stays.
+              For the A-frame, the price floor dropped from $139 to $132, 2 to 4
+              night gaps can now book, two Airbnb discounts are on for January,
+              a non-refundable option was added, and the home is listed for
+              monthly stays.
             </li>
             <li>
               <strong className="text-foreground">Only show what&apos;s true.</strong>{" "}
@@ -320,7 +323,7 @@ export default function CaseStudyCampLuxe() {
           </ul>
         </CaseSection>
 
-        <CaseSection title="What I designed and built">
+        <CaseSection title="What was designed and built">
           <p className={paragraphClass}>
             <strong className="text-foreground">For guests (camp-luxe.com):</strong>
           </p>
@@ -358,16 +361,16 @@ export default function CaseStudyCampLuxe() {
             </strong>
           </p>
           <p className={paragraphClass}>
-            Once my own setup worked, the pattern was clear. Small vacation
-            rental managers pay about 15.5% of each booking to Airbnb. When I
-            read 40 small and mid-size manager sites, most showed no reviews,
-            about a dozen made guests call or send an inquiry to book, few had
-            an email sign-up and almost none offered monthly stays. They have
-            the software. What they lack is someone to set it up well.
+            Once the owner&apos;s own setup worked, the pattern was clear. Small
+            vacation rental managers pay about 15.5% of each booking to Airbnb.
+            A read of 40 small and mid-size manager sites found most showed no
+            reviews, about a dozen made guests call or send an inquiry to book,
+            few had an email sign-up and almost none offered monthly stays. They
+            have the software. What they lack is someone to set it up well.
           </p>
           <p className={paragraphClass}>
-            So I packaged the same work as a small service for vacation rental
-            managers, Camp Luxe for hosts, and sent first emails to seven
+            So the same work was packaged as a small service for vacation rental
+            managers, Camp Luxe for hosts, and first emails went to seven
             regional property managers. The pitch makes no promise about booking
             numbers. It shows the work, and Camp Luxe is the live case study.
           </p>
@@ -381,21 +384,21 @@ export default function CaseStudyCampLuxe() {
         <CaseSection title="Results so far">
           <p className={paragraphClass}>
             It&apos;s early. Everything above went live on December 15, 2026, so
-            there are no booking or revenue results yet, and I won&apos;t claim
-            any until there&apos;s data.
+            there are no booking or revenue results yet, and none will be
+            claimed until there&apos;s data.
           </p>
           <p className={paragraphClass}>What&apos;s shipped:</p>
           <ul className={`${listClass} list-disc`}>
             <li>camp-luxe.com is live on HTTPS with working direct booking on both homes</li>
             <li>
               Booking direct at the Chattanooga home now costs less than Airbnb
-              for the dates I tested (checked December 15, 2026)
+              for the dates tested (checked December 15, 2026)
             </li>
             <li>Pricing, cancellation and deposit settings changed on both homes</li>
             <li>Monthly listings live at the new prices</li>
             <li>The for-hosts service is live, with first outreach sent</li>
           </ul>
-          <p className={paragraphClass}>What I&apos;m measuring from that baseline:</p>
+          <p className={paragraphClass}>What&apos;s being measured from that baseline:</p>
           <ol className={`${listClass} list-decimal`}>
             <li>Direct share of booked nights and revenue</li>
             <li>Site visits by source, and calendar visits that become bookings</li>
@@ -407,7 +410,7 @@ export default function CaseStudyCampLuxe() {
             <li>Platform fees avoided</li>
           </ol>
           <p className={paragraphClass}>
-            My 90-day targets: the A-frame above 40% booked for the next 30
+            The 90-day targets: the A-frame above 40% booked for the next 30
             days, its Airbnb warning gone, the first three direct bookings, one
             stay of 28 nights or more, and the first 50 email sign-ups.
           </p>
@@ -419,7 +422,7 @@ export default function CaseStudyCampLuxe() {
             <li>The site verified in Google Search Console</li>
             <li>
               Event pages for game weekends and the Chattanooga races and
-              tournaments that bring many of my guests
+              tournaments that bring many of Camp Luxe&apos;s guests
             </li>
             <li>
               Automatic review requests after each stay, and a note to past
@@ -433,24 +436,23 @@ export default function CaseStudyCampLuxe() {
           </ul>
         </CaseSection>
 
-        <CaseSection title="What this shows about how I work">
+        <CaseSection title="What this shows about the approach">
           <ul className={`${listClass} list-disc`}>
             <li>
-              I treat a business problem as a product problem: find where the
-              funnel breaks before adding traffic.
+              A business problem gets treated as a product problem: find where
+              the funnel breaks before adding traffic.
             </li>
             <li>
-              I test assumptions against live data. The pricing check reversed
-              my own plan.
+              Assumptions get tested against live data. The pricing check
+              reversed the original plan.
             </li>
             <li>
-              I design for trust: honest prices, real reviews, terms that
-              don&apos;t scare a first-time guest.
+              The design is built for trust: honest prices, real reviews, terms
+              that don&apos;t scare a first-time guest.
             </li>
             <li>
-              I use AI agents to compress weeks of research, setup and build
-              into days, and I keep the decisions with the person who owns the
-              outcome.
+              AI agents compress weeks of research, setup and build into days,
+              and the decisions stay with the person who owns the outcome.
             </li>
           </ul>
         </CaseSection>
@@ -461,8 +463,8 @@ export default function CaseStudyCampLuxe() {
           </h2>
           <p className="mb-6 leading-relaxed text-muted-foreground">
             If more traffic isn&apos;t fixing the numbers, the break may be
-            earlier in the funnel. Tell me what you&apos;re seeing, and
-            I&apos;ll say whether I can help.
+            earlier in the funnel. Tell Ryan what you&apos;re seeing, and
+            he&apos;ll say whether he can help.
           </p>
           <div className="flex flex-col gap-3 sm:flex-row">
             <a

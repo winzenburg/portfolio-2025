@@ -114,6 +114,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://winzenburg.com/pulse/2026-12-14/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://winzenburg.com/pulse/2026-12-07/</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>

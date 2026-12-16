@@ -211,7 +211,7 @@ export const STATIC_PAGES = [
     title:
       "Camp Luxe: Rebuilding Direct Booking for Two Vacation Rentals | Ryan Winzenburg",
     description:
-      "I rebuilt the direct-booking business for my own two vacation rentals in a day, tested every assumption against live prices, and turned the result into a service for other hosts.",
+      "The owner rebuilt the direct-booking business for two vacation rentals in a day, tested every assumption against live prices, and turned the result into a service for other hosts.",
     ogImage: "/images/camp-luxe-hero-2026.webp",
     ogType: "article",
     changefreq: "monthly",
