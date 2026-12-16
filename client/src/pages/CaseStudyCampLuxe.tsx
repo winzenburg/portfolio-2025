@@ -12,6 +12,8 @@ const CASE_STUDY_TITLE =
 const CASE_STUDY_DESCRIPTION =
   "Camp Luxe helps property managers and hosts build a direct booking channel they own and pay less in platform fees. The owner's own homes at camp-luxe.com are the proof of concept.";
 const CASE_STUDY_OG_IMAGE = "/images/camp-luxe-for-hosts-hero-2026.webp";
+const CASE_STUDY_OG_IMAGE_ALT =
+  "Camp Luxe for-hosts page: a direct booking business for property managers";
 
 const CAMP_LUXE_URL = "https://camp-luxe.com/";
 const CAMP_LUXE_HOSTS_URL = "https://camp-luxe.com/for-hosts";
@@ -143,6 +145,7 @@ export default function CaseStudyCampLuxe() {
         description={CASE_STUDY_DESCRIPTION}
         path={CASE_STUDY_PATH}
         ogImage={CASE_STUDY_OG_IMAGE}
+        ogImageAlt={CASE_STUDY_OG_IMAGE_ALT}
         ogType="article"
         jsonLd={caseStudyJsonLd}
       />
@@ -246,8 +249,7 @@ export default function CaseStudyCampLuxe() {
             What property managers get
           </h2>
           <p className={paragraphClass}>
-            This is what the service covers. It describes the work, not
-            results.
+            This is what the service covers.
           </p>
           <div className="grid items-start gap-6 md:grid-cols-2">
             <OfferList title="Setup" items={SETUP_ITEMS} />
@@ -271,10 +273,9 @@ export default function CaseStudyCampLuxe() {
             </li>
             <li>
               <strong className={leadClass}>Direct priced below Airbnb.</strong>{" "}
-              A live-quote check showed booking direct would have cost a guest
-              about $88 more for a February weekend at the Chattanooga home.
-              Fees and markup were changed, and the same weekend now quotes
-              about $10 under Airbnb, before tax.
+              A live-quote check found direct was priced above Airbnb at the
+              Chattanooga home. Fees and markup were changed, and booking
+              direct there now costs guests less than Airbnb.
             </li>
             <li>
               <strong className={leadClass}>Measurement.</strong> Analytics and
@@ -287,7 +288,7 @@ export default function CaseStudyCampLuxe() {
               file="camp-luxe-home-homes.webp"
               width={1320}
               height={1250}
-              alt="Camp Luxe homepage section showing the two homes with photos, ratings and links to each booking page"
+              alt="Camp Luxe homepage section showing the homes with photos, ratings and links to each booking page"
               caption="The camp-luxe.com homepage sends guests straight to a home and its booking page."
             />
             <div className="grid items-start gap-8 md:grid-cols-3">
@@ -362,8 +363,8 @@ export default function CaseStudyCampLuxe() {
             </li>
             <li>
               <strong className={leadClass}>Prove it on a real case.</strong>{" "}
-              The pricing plan assumed booking direct was about 15% cheaper.
-              Live quotes said otherwise, so pricing was fixed before any
+              The pricing plan assumed booking direct was cheaper. Live quotes
+              said otherwise, so pricing was fixed before any
               savings claim went on the site.
             </li>
             <li>
@@ -378,16 +379,6 @@ export default function CaseStudyCampLuxe() {
               business&apos;s name.
             </li>
           </ul>
-        </CaseSection>
-
-        <CaseSection title="Status">
-          <p className={paragraphClass}>
-            camp-luxe.com and Camp Luxe for hosts went live on December 15,
-            2026. There are no booking or client results yet, and none will be
-            claimed until there&apos;s data. A 90-day check-in is planned for
-            mid-March 2027, the first point where this case study can show
-            honest numbers.
-          </p>
         </CaseSection>
 
         <section className="rounded-xl border border-amber-600/40 bg-gradient-to-br from-amber-900/10 to-orange-900/10 p-8 md:p-10">
