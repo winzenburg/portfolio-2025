@@ -10,7 +10,7 @@ const CASE_STUDY_PATH = "/case-study/camp-luxe";
 const CASE_STUDY_TITLE =
   "Camp Luxe: A Direct Booking Business for Property Managers | Ryan Winzenburg";
 const CASE_STUDY_DESCRIPTION =
-  "Camp Luxe helps property managers and hosts build a direct booking channel they own and pay less in platform fees. The owner's own homes at camp-luxe.com are the proof of concept.";
+  "Camp Luxe helps property managers and hosts build a direct booking channel they own and pay less in platform fees. The owner's vacation rentals at camp-luxe.com are the proof of concept.";
 const CASE_STUDY_OG_IMAGE = "/images/camp-luxe-for-hosts-hero-2026.webp";
 const CASE_STUDY_OG_IMAGE_ALT =
   "Camp Luxe for-hosts page: a direct booking business for property managers";
@@ -196,8 +196,8 @@ export default function CaseStudyCampLuxe() {
           <div className="mx-auto mb-8 h-px w-12 bg-amber-600" />
           <p className="mx-auto mb-10 max-w-2xl text-xl leading-relaxed text-muted-foreground">
             Camp Luxe helps property managers and hosts build a direct booking
-            channel they own and pay less in platform fees. The owner&apos;s own
-            homes at camp-luxe.com are the proof of concept.
+            channel they own and pay less in platform fees. The owner&apos;s
+            vacation rentals at camp-luxe.com are the proof of concept.
           </p>
 
           <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
@@ -238,8 +238,7 @@ export default function CaseStudyCampLuxe() {
           <p className={paragraphClass}>
             Camp Luxe is a direct booking business for property managers and
             hosts. It builds the channel on the booking software a manager
-            already uses, so more of each stay stays with the manager. First
-            outreach went to seven regional property managers.{" "}
+            already uses, so more of each stay stays with the manager.{" "}
             <ExternalLink href={CAMP_LUXE_HOSTS_URL}>See Camp Luxe for hosts</ExternalLink>
           </p>
         </CaseSection>
@@ -259,23 +258,13 @@ export default function CaseStudyCampLuxe() {
 
         <CaseSection title="Proof of concept">
           <p className={paragraphClass}>
-            The offer was built and tested first on the owner&apos;s own
-            properties. The owner has run Camp Luxe for 9 years. The homes are
-            a midcentury house in Rossville, Georgia, outside Chattanooga, and
-            an A-frame near Lake Tuscaloosa in Alabama.
+            The offer was built and tested first on the owner&apos;s vacation
+            rentals, which Camp Luxe has run for 9 years.
           </p>
           <ul className={`${listClass} list-disc`}>
             <li>
               <strong className={leadClass}>Booking on every home page.</strong>{" "}
-              Before the rebuild, every Book and Check Rates button pointed to a
-              booking engine that no longer loaded. Each home page now has a
-              live booking calendar.
-            </li>
-            <li>
-              <strong className={leadClass}>Direct priced below Airbnb.</strong>{" "}
-              A live-quote check found direct was priced above Airbnb at the
-              Chattanooga home. Fees and markup were changed, and booking
-              direct there now costs guests less than Airbnb.
+              Every property page now takes bookings with a live calendar.
             </li>
             <li>
               <strong className={leadClass}>Measurement.</strong> Analytics and
@@ -360,12 +349,6 @@ export default function CaseStudyCampLuxe() {
               <strong className={leadClass}>Find the margin leak.</strong> Here
               it was a platform fee on every booking and a site that couldn&apos;t
               take one.
-            </li>
-            <li>
-              <strong className={leadClass}>Prove it on a real case.</strong>{" "}
-              The pricing plan assumed booking direct was cheaper. Live quotes
-              said otherwise, so pricing was fixed before any
-              savings claim went on the site.
             </li>
             <li>
               <strong className={leadClass}>Then productize it.</strong> Once
