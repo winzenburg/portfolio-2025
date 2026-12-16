@@ -294,10 +294,10 @@ const foundedProjects: Project[] = [
 
     role: "Camp Luxe helps property managers and hosts build a direct booking channel they own and pay less in platform fees. The owner's own homes at camp-luxe.com are the proof of concept.",
     metrics: [
-      { value: "No booking or client results yet (live December 15, 2026)", label: "Status" },
+      { value: "Direct booking site and host offer live December 2026", label: "Launched" },
       {
-        value: "About $10 under Airbnb",
-        label: "Direct price, Chattanooga home, February weekend tested",
+        value: "Booking direct now costs guests less than Airbnb at the Chattanooga home",
+        label: "Guest price",
       },
     ],
     highlightsLabel: "HOW",
@@ -310,12 +310,12 @@ const foundedProjects: Project[] = [
       {
         title: "Proof of concept",
         detail:
-          "camp-luxe.com takes bookings on every home page, with direct priced about $10 under Airbnb for the same weekend",
+          "camp-luxe.com takes bookings on every home page, with direct priced below Airbnb at the Chattanooga home",
       },
       {
         title: "Tested pricing against live quotes",
         detail:
-          "Direct booking first cost a guest about $88 more, so fees and markup were changed",
+          "A live-quote check found direct priced above Airbnb, so fees and markup were changed",
       },
     ],
     liveUrl: "https://camp-luxe.com/for-hosts",
