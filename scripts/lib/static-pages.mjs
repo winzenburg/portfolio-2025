@@ -212,7 +212,7 @@ export const STATIC_PAGES = [
     title:
       "Camp Luxe: A Direct Booking Business for Property Managers | Ryan Winzenburg",
     description:
-      "Camp Luxe helps property managers and hosts build a direct booking channel they own and pay less in platform fees. The owner's own homes at camp-luxe.com are the proof of concept.",
+      "Camp Luxe helps property managers and hosts build a direct booking channel they own and pay less in platform fees. The owner's vacation rentals at camp-luxe.com are the proof of concept.",
     ogImage: "/images/camp-luxe-for-hosts-hero-2026.webp",
     ogImageAlt: "Camp Luxe for-hosts page: a direct booking business for property managers",
     ogType: "article",

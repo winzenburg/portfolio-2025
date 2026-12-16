@@ -292,12 +292,12 @@ const foundedProjects: Project[] = [
     image: "/images/camp-luxe-for-hosts-hero-2026.webp",
     imageAlt: "Camp Luxe for hosts homepage hero with the headline More bookings that don't pay Airbnb 15%",
 
-    role: "Camp Luxe helps property managers and hosts build a direct booking channel they own and pay less in platform fees. The owner's own homes at camp-luxe.com are the proof of concept.",
+    role: "Camp Luxe helps property managers and hosts build a direct booking channel they own and pay less in platform fees. The owner's vacation rentals at camp-luxe.com are the proof of concept.",
     metrics: [
       { value: "Direct booking site and host offer live December 2026", label: "Launched" },
       {
-        value: "Booking direct now costs guests less than Airbnb at the Chattanooga home",
-        label: "Guest price",
+        value: "Live booking calendar on every property page",
+        label: "Booking",
       },
     ],
     highlightsLabel: "HOW",
@@ -310,12 +310,7 @@ const foundedProjects: Project[] = [
       {
         title: "Proof of concept",
         detail:
-          "camp-luxe.com takes bookings on every home page, with direct priced below Airbnb at the Chattanooga home",
-      },
-      {
-        title: "Tested pricing against live quotes",
-        detail:
-          "A live-quote check found direct priced above Airbnb, so fees and markup were changed",
+          "camp-luxe.com takes bookings on every property page with a live calendar",
       },
     ],
     liveUrl: "https://camp-luxe.com/for-hosts",
