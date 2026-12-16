@@ -94,6 +94,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://winzenburg.com/case-study/camp-luxe/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://winzenburg.com/case-study/winzinvest/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

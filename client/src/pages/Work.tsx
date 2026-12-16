@@ -285,6 +285,42 @@ const foundedProjects: Project[] = [
     liveUrl: "https://foundpath.app",
     analyticsKey: "foundpath",
   },
+  {
+    slug: "/case-study/camp-luxe",
+    kicker: "FOUNDER WORK · SHORT-TERM RENTALS · DECEMBER 2026",
+    title: "Camp Luxe: rebuilding direct booking for two vacation rentals",
+    image: "/images/camp-luxe-hero-2026.webp",
+    imageAlt: "Camp Luxe homepage showing an aerial view of a midcentury vacation rental in the trees",
+
+    role: "I rebuilt the direct-booking business for my own two vacation rentals in a day, tested every assumption against live prices, and turned the result into a service for other hosts.",
+    metrics: [
+      { value: "No booking results yet (live December 15, 2026)", label: "Status" },
+      {
+        value: "About $10 under Airbnb",
+        label: "Direct price, Chattanooga home, February weekend tested",
+      },
+    ],
+    highlightsLabel: "HOW",
+    highlights: [
+      {
+        title: "Fixed the booking path first",
+        detail:
+          "The old site's Book and Check Rates buttons pointed to a booking engine that no longer loaded",
+      },
+      {
+        title: "Checked live quotes",
+        detail:
+          "Found booking direct cost a guest about $88 more, then changed fees and markup so it cost about $10 less",
+      },
+      {
+        title: "Built a custom site",
+        detail:
+          "On the existing booking engine, with local guides, monthly stays, analytics and source tracking",
+      },
+    ],
+    liveUrl: "https://camp-luxe.com/",
+    analyticsKey: "camp-luxe",
+  },
 ];
 
 const projects: Project[] = [...clientProjects, ...foundedProjects];
