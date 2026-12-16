@@ -326,6 +326,7 @@ async function main() {
     { routePath: "/how-it-works", kind: "article" },
     { routePath: "/work", kind: "article" },
     { routePath: "/case-study/foundpath", kind: "article" },
+    { routePath: "/case-study/camp-luxe", kind: "article" },
     { routePath: "/case-study/comcast-design-system", kind: "article" },
     { routePath: "/case-study/cvs-aetna", kind: "article" },
     { routePath: "/case-study/kinlet", kind: "article" },

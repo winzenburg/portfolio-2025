@@ -207,6 +207,17 @@ export const STATIC_PAGES = [
     priority: "0.8",
   },
   {
+    path: "/case-study/camp-luxe",
+    title:
+      "Camp Luxe: Rebuilding Direct Booking for Two Vacation Rentals | Ryan Winzenburg",
+    description:
+      "I rebuilt the direct-booking business for my own two vacation rentals in a day, tested every assumption against live prices, and turned the result into a service for other hosts.",
+    ogImage: "/images/camp-luxe-hero-2026.webp",
+    ogType: "article",
+    changefreq: "monthly",
+    priority: "0.8",
+  },
+  {
     path: "/case-study/winzinvest",
     title: "Winzinvest: Execution Controls for RIAs | Ryan Winzenburg",
     description:

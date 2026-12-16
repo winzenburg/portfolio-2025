@@ -50,6 +50,12 @@ const HEROES: Record<string, HeroSpec> = {
     focus: "50% 50%",
     responsive: false,
   },
+  "/images/camp-luxe-hero-2026.webp": {
+    width: 2400,
+    height: 1500,
+    focus: "50% 50%",
+    responsive: false,
+  },
   "/images/winzinvest-hero-2026.webp": {
     width: 2400,
     height: 1500,
