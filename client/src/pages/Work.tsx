@@ -287,14 +287,14 @@ const foundedProjects: Project[] = [
   },
   {
     slug: "/case-study/camp-luxe",
-    kicker: "FOUNDER WORK · SHORT-TERM RENTALS · DECEMBER 2026",
-    title: "Camp Luxe: rebuilding direct booking for two vacation rentals",
-    image: "/images/camp-luxe-hero-2026.webp",
-    imageAlt: "Camp Luxe homepage showing an aerial view of a midcentury vacation rental in the trees",
+    kicker: "FOUNDER WORK · HOSPITALITY · DECEMBER 2026",
+    title: "Camp Luxe: a direct booking business for property managers",
+    image: "/images/camp-luxe-for-hosts-hero-2026.webp",
+    imageAlt: "Camp Luxe for hosts homepage hero with the headline More bookings that don't pay Airbnb 15%",
 
-    role: "I rebuilt the direct-booking business for my own two vacation rentals in a day, tested every assumption against live prices, and turned the result into a service for other hosts.",
+    role: "Camp Luxe helps property managers and hosts build a direct booking channel they own and pay less in platform fees. The owner's own homes at camp-luxe.com are the proof of concept.",
     metrics: [
-      { value: "No booking results yet (live December 15, 2026)", label: "Status" },
+      { value: "No booking or client results yet (live December 15, 2026)", label: "Status" },
       {
         value: "About $10 under Airbnb",
         label: "Direct price, Chattanooga home, February weekend tested",
@@ -303,22 +303,22 @@ const foundedProjects: Project[] = [
     highlightsLabel: "HOW",
     highlights: [
       {
-        title: "Fixed the booking path first",
+        title: "Direct booking for property managers",
         detail:
-          "The old site's Book and Check Rates buttons pointed to a booking engine that no longer loaded",
+          "Camp Luxe for hosts sets up a direct booking site and tracking on the software a manager already uses",
       },
       {
-        title: "Checked live quotes",
+        title: "Proof of concept",
         detail:
-          "Found booking direct cost a guest about $88 more, then changed fees and markup so it cost about $10 less",
+          "camp-luxe.com takes bookings on every home page, with direct priced about $10 under Airbnb for the same weekend",
       },
       {
-        title: "Built a custom site",
+        title: "Tested pricing against live quotes",
         detail:
-          "On the existing booking engine, with local guides, monthly stays, analytics and source tracking",
+          "Direct booking first cost a guest about $88 more, so fees and markup were changed",
       },
     ],
-    liveUrl: "https://camp-luxe.com/",
+    liveUrl: "https://camp-luxe.com/for-hosts",
     analyticsKey: "camp-luxe",
   },
 ];
