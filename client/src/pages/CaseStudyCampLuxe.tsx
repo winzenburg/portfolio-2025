@@ -4,12 +4,14 @@ import HeroImage from "@/components/HeroImage";
 import PageSeo from "@/components/PageSeo";
 import { CALENDLY_URL, trackCalendlyClick } from "@/lib/calendly";
 
+const BASE = import.meta.env.BASE_URL;
+
 const CASE_STUDY_PATH = "/case-study/camp-luxe";
 const CASE_STUDY_TITLE =
-  "Camp Luxe: Rebuilding Direct Booking for Two Vacation Rentals | Ryan Winzenburg";
+  "Camp Luxe: A Direct Booking Business for Property Managers | Ryan Winzenburg";
 const CASE_STUDY_DESCRIPTION =
-  "The owner rebuilt the direct-booking business for two vacation rentals in a day, tested every assumption against live prices, and turned the result into a service for other hosts.";
-const CASE_STUDY_OG_IMAGE = "/images/camp-luxe-hero-2026.webp";
+  "Camp Luxe helps property managers and hosts build a direct booking channel they own and pay less in platform fees. The owner's own homes at camp-luxe.com are the proof of concept.";
+const CASE_STUDY_OG_IMAGE = "/images/camp-luxe-for-hosts-hero-2026.webp";
 
 const CAMP_LUXE_URL = "https://camp-luxe.com/";
 const CAMP_LUXE_HOSTS_URL = "https://camp-luxe.com/for-hosts";
@@ -32,16 +34,37 @@ const caseStudyJsonLd: Record<string, unknown>[] = [
   {
     "@context": "https://schema.org",
     "@type": "CreativeWork",
-    headline: "Camp Luxe: Rebuilding Direct Booking for Two Vacation Rentals",
+    headline: "Camp Luxe: A Direct Booking Business for Property Managers",
     description: CASE_STUDY_DESCRIPTION,
     url: "https://winzenburg.com/case-study/camp-luxe",
-    image: "https://winzenburg.com/images/camp-luxe-hero-2026.webp",
+    image: "https://winzenburg.com/images/camp-luxe-for-hosts-hero-2026.webp",
   },
 ];
 
 const linkClass = "text-amber-700 underline-offset-4 hover:underline";
 const paragraphClass = "mb-4 leading-relaxed text-muted-foreground";
 const listClass = "mb-4 space-y-3 pl-6 leading-relaxed text-muted-foreground";
+const leadClass = "text-foreground";
+
+const SETUP_ITEMS: ReactNode[] = [
+  "A direct booking site on your current booking engine, with a live price and calendar on every property page",
+  "Property pages built for Google: photos, facts and structured data, fast on phones",
+  "Local guides and event pages (game days, festivals, tournaments) that bring in search traffic",
+  "Google Vacation Rentals set up through your software, where it supports it",
+  "Email sign-up, Google Analytics and source tags, so you can see which channel booked",
+  "A review of your pricing tool and channel settings: minimum stays, discounts, cancellation terms",
+  "A monthly-stay kit: rates from local comps, Furnished Finder listings and rate sheets",
+  "Guidebooks and printed cards for guests, kept within Airbnb\u2019s rules",
+  "Outreach to relocation agents, insurance housing, travel nurse and corporate housing companies, drafted for your OK",
+];
+
+const MONTHLY_ITEMS: ReactNode[] = [
+  "Replies to monthly-stay leads drafted within a day",
+  "A pricing check",
+  "One new guide or event page",
+  "One email to past guests",
+  "A one-page report: direct share, traffic by source, leads and bookings",
+];
 
 function ExternalLink({ href, children }: { href: string; children: ReactNode }) {
   return (
@@ -53,10 +76,51 @@ function ExternalLink({ href, children }: { href: string; children: ReactNode })
 
 function CaseSection({ title, children }: { title: string; children: ReactNode }) {
   return (
-    <section className="mb-16">
+    <section className="mb-14">
       <h2 className="mb-6 font-serif text-4xl font-bold">{title}</h2>
       <div className="prose prose-lg max-w-none">{children}</div>
     </section>
+  );
+}
+
+function OfferList({ title, items }: { title: string; items: ReactNode[] }) {
+  return (
+    <div className="rounded-lg border border-amber-700/40 bg-muted p-6">
+      <h3 className="mb-4 font-serif text-2xl font-bold">{title}</h3>
+      <ul className="list-disc space-y-3 pl-5 leading-relaxed text-muted-foreground">
+        {items.map((item, index) => (
+          <li key={index}>{item}</li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+interface ShotProps {
+  file: string;
+  width: number;
+  height: number;
+  alt: string;
+  caption: string;
+  className?: string;
+}
+
+function Shot({ file, width, height, alt, caption, className }: ShotProps) {
+  return (
+    <figure className={`overflow-hidden rounded-lg border border-amber-700/40 ${className ?? ""}`}>
+      <img
+        loading="lazy"
+        decoding="async"
+        src={`${BASE}images/${file}`}
+        width={width}
+        height={height}
+        alt={alt}
+        className="h-auto w-full"
+      />
+      <figcaption className="bg-muted px-5 py-3 text-sm italic text-muted-foreground">
+        {caption}
+      </figcaption>
+    </figure>
   );
 }
 
@@ -106,8 +170,8 @@ export default function CaseStudyCampLuxe() {
       >
         <div className="absolute inset-0">
           <HeroImage
-            src="/images/camp-luxe-hero-2026.webp"
-            alt="Camp Luxe homepage hero: an aerial view of a midcentury house in the trees, with the headline Stay in the trees, close to everything"
+            src="/images/camp-luxe-for-hosts-hero-2026.webp"
+            alt="Camp Luxe for hosts homepage hero with the headline More bookings that don't pay Airbnb 15%"
             sizes="100vw"
             className="h-full w-full object-contain"
           />
@@ -116,7 +180,7 @@ export default function CaseStudyCampLuxe() {
         <div className="relative z-10 mx-auto max-w-4xl px-6 pb-16 pt-24 text-center">
           <div className="mb-6 inline-block rounded-full border border-amber-500/30 bg-amber-500/15 px-4 py-2">
             <span className="text-sm font-medium tracking-wider text-amber-700">
-              FOUNDER WORK · SHORT-TERM RENTALS · DECEMBER 2026
+              FOUNDER WORK · HOSPITALITY · DECEMBER 2026
             </span>
           </div>
 
@@ -124,33 +188,32 @@ export default function CaseStudyCampLuxe() {
             Camp Luxe
           </h1>
           <p className="mx-auto mb-3 max-w-2xl text-sm font-medium uppercase tracking-widest text-muted-foreground">
-            Rebuilding direct booking for two vacation rentals, then turning it
-            into a service
+            A direct booking business for property managers
           </p>
           <div className="mx-auto mb-8 h-px w-12 bg-amber-600" />
           <p className="mx-auto mb-10 max-w-2xl text-xl leading-relaxed text-muted-foreground">
-            The owner rebuilt the direct-booking business for two vacation
-            rentals in a day, tested every assumption against live prices, and
-            turned the result into a service for other hosts.
+            Camp Luxe helps property managers and hosts build a direct booking
+            channel they own and pay less in platform fees. The owner&apos;s own
+            homes at camp-luxe.com are the proof of concept.
           </p>
 
           <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
             <a
-              href={CAMP_LUXE_URL}
+              href={CAMP_LUXE_HOSTS_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-lg bg-amber-600 px-6 py-3 font-semibold text-black transition-colors hover:bg-amber-500"
             >
-              View Camp Luxe
+              View Camp Luxe for hosts
               <ExternalIcon />
             </a>
             <a
-              href={CAMP_LUXE_HOSTS_URL}
+              href={CAMP_LUXE_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-lg border border-border bg-muted px-6 py-3 font-semibold text-foreground transition-colors hover:bg-white/15"
             >
-              View Camp Luxe for hosts
+              View the proof of concept
               <ExternalIcon />
             </a>
           </div>
@@ -158,303 +221,173 @@ export default function CaseStudyCampLuxe() {
       </section>
 
       <div className="mx-auto max-w-4xl px-6 py-16">
-        <CaseSection title="The problem">
+        <CaseSection title="The market problem">
           <p className={paragraphClass}>
-            The owner has run short-term rentals through Camp Luxe for 9 years.
-            Today there are two homes: a midcentury house in Rossville, Georgia,
-            outside Chattanooga, and an A-frame near Lake Tuscaloosa in Alabama.
-            Rates, calendars and payments run through Hospitable, and PriceLabs
-            sets nightly prices.
-          </p>
-          <p className={paragraphClass}>
-            The starting ask was simple: drive more bookings. The first look
-            showed the real problem was further up the funnel.
-          </p>
-          <ul className={`${listClass} list-disc`}>
-            <li>
-              <strong className="text-foreground">No one could book on the Camp Luxe site.</strong>{" "}
-              Every Book and Check Rates button on camp-luxe.com pointed to an
-              old booking engine that no longer loaded. The site still listed
-              three cities Camp Luxe no longer operates in and didn&apos;t show
-              either current home.
-            </li>
-            <li>
-              <strong className="text-foreground">One home was close to empty.</strong>{" "}
-              The Lake Tuscaloosa A-frame was 10% booked for the next 30 days
-              and 5% for the next 60. Its Airbnb listing carried a quality
-              warning, and Alabama missing the football playoff took away the
-              home event the owner would usually count on.
-            </li>
-            <li>
-              <strong className="text-foreground">Every booking paid a platform.</strong>{" "}
-              With no working site, every stay came through Airbnb or Vrbo and
-              paid their fees.
-            </li>
-          </ul>
-        </CaseSection>
-
-        <CaseSection title="Role and approach">
-          <p className={paragraphClass}>
-            The owner was the product owner and the customer at the same time,
-            setting direction and making every call on money, pricing and
-            anything that went out in the business&apos;s name. AI agents did the
-            research, read the settings in the booking and pricing tools, built
-            the site and drafted the outreach. Each step went back to the owner
-            for a yes before it went live.
-          </p>
-          <p className={paragraphClass}>
-            The approach was the same one the owner uses with clients:
-          </p>
-          <ol className={`${listClass} list-decimal`}>
-            <li>Fix what&apos;s broken before spending on growth.</li>
-            <li>Check each assumption against live data before building on it.</li>
-            <li>
-              Rank work by bookings gained per hour of the owner&apos;s time,
-              for a one-person operation.
-            </li>
-            <li>Ship, measure, then decide what comes next.</li>
-          </ol>
-          <p className={paragraphClass}>
-            Most of what follows happened on a single day, December 15, 2026.
+            Property managers and hosts pay a platform about 15.5% of each
+            booking. Most have no booking channel they own, so every stay pays
+            that fee. A read of 40 small and mid-size manager sites found most
+            showed no guest reviews, and about a dozen made guests call or send
+            an inquiry to book.
           </p>
         </CaseSection>
 
-        <CaseSection title="What was learned">
+        <CaseSection title="The business built">
           <p className={paragraphClass}>
-            <strong className="text-foreground">
-              The site, not the marketing, was the bottleneck.
-            </strong>{" "}
-            More traffic to a site where nobody can book is wasted spend. The
-            first job was a working booking path on every home page.
-          </p>
-          <p className={paragraphClass}>
-            <strong className="text-foreground">
-              Direct booking won&apos;t fix next month.
-            </strong>{" "}
-            A new site with no reviews, no Google presence and no email list
-            gets very few bookings in its first 60 days. The near-term revenue
-            for the empty home had to come from Airbnb ranking, price and a
-            monthly guest. Direct booking is the long game.
-          </p>
-          <p className={paragraphClass}>
-            <strong className="text-foreground">The pricing assumption was wrong.</strong>{" "}
-            The plan assumed booking direct was about 15% cheaper, because the
-            pricing tools mark up Airbnb and not the direct site. Comparing real
-            quotes for the same home and dates showed a February weekend cost
-            $1,224.84 direct and $1,137 on Airbnb, both before tax. A guest
-            would have paid about $88 more to book direct. Fees and discounts
-            were stacking in ways the settings screen didn&apos;t show. A
-            &quot;book direct and save&quot; promise would have been false.
-          </p>
-          <p className={paragraphClass}>
-            <strong className="text-foreground">Monthly guests need their own price.</strong>{" "}
-            The monthly discount was a flat 20 to 22% off the nightly rate, a
-            rule of thumb rather than a market rate. Fixed monthly prices came
-            from local furnished-rental comparisons instead: $3,200 a month at
-            the A-frame and $4,200 at the Chattanooga home, utilities included.
-          </p>
-          <p className={paragraphClass}>
-            <strong className="text-foreground">
-              Paying agents for referrals can get them in trouble.
-            </strong>{" "}
-            Real estate agents are a natural source of monthly guests (people
-            between homes). In Alabama and Georgia, agents generally can&apos;t
-            take payment from anyone but their own broker. So the incentive went
-            to the guest instead: a $150 credit on their first month. The agent
-            looks good to their client and nobody has to disclose anything.
-            (Read from the state codes; not legal advice.)
-          </p>
-          <p className={paragraphClass}>
-            <strong className="text-foreground">
-              Partner lists look bigger than they are.
-            </strong>{" "}
-            The list held 41 local partners. 29 had no usable email, which
-            meant calls and forms. That changed the plan from &quot;send to
-            everyone&quot; to a ranked list sent in daily waves.
+            Camp Luxe is a direct booking business for property managers and
+            hosts. It builds the channel on the booking software a manager
+            already uses, so more of each stay stays with the manager. First
+            outreach went to seven regional property managers.{" "}
+            <ExternalLink href={CAMP_LUXE_HOSTS_URL}>See Camp Luxe for hosts</ExternalLink>
           </p>
         </CaseSection>
 
-        <CaseSection title="Strategy decisions">
-          <ul className={`${listClass} list-disc`}>
-            <li>
-              <strong className="text-foreground">Own the site, keep the booking engine.</strong>{" "}
-              The choice was a custom site on Netlify with a Hospitable booking
-              calendar embedded on each home&apos;s page, over Hospitable&apos;s
-              template site. The custom site handles local guides and search
-              much better, and rates, calendars and payments still stay in one
-              place. Email stayed where it was; only the web records moved.
-            </li>
-            <li>
-              <strong className="text-foreground">Make booking direct honestly cheaper.</strong>{" "}
-              Camp Luxe moved to a plan where it pays the platform fee instead
-              of passing a service fee to the guest, and the direct-site markup
-              at the Chattanooga home dropped from 4% to 2%. The same February
-              weekend now quotes $1,126.20 direct before tax, about $10 under
-              Airbnb. The same promise wasn&apos;t made for the A-frame, where
-              Airbnb&apos;s discounts still win.
-            </li>
-            <li>
-              <strong className="text-foreground">Make the terms no stricter than Airbnb&apos;s.</strong>{" "}
-              Direct guests now get a full refund 30 or more days out, matching
-              what a nervous first-time guest expects. A $500 deposit on direct
-              stays covers the protection Airbnb would otherwise provide.
-            </li>
-            <li>
-              <strong className="text-foreground">Fix the empty home where its guests actually are.</strong>{" "}
-              For the A-frame, the price floor dropped from $139 to $132, 2 to 4
-              night gaps can now book, two Airbnb discounts are on for January,
-              a non-refundable option was added, and the home is listed for
-              monthly stays.
-            </li>
-            <li>
-              <strong className="text-foreground">Only show what&apos;s true.</strong>{" "}
-              The Chattanooga page shows its real Airbnb rating (4.76 from 105
-              guests). The A-frame&apos;s page shows no rating until it
-              recovers. No savings claim went on the site until live quotes
-              backed it.
-            </li>
-            <li>
-              <strong className="text-foreground">Partners in waves, not a blast.</strong>{" "}
-              A few relocation and temporary-housing contacts went out on day
-              one. The rest go out in daily waves the first week of January,
-              monthly-housing partners first, because that&apos;s what fills the
-              empty home in winter.
-            </li>
-          </ul>
-        </CaseSection>
+        <section className="mb-14" aria-labelledby="camp-luxe-offer-heading">
+          <h2 id="camp-luxe-offer-heading" className="mb-4 font-serif text-4xl font-bold">
+            What property managers get
+          </h2>
+          <p className={paragraphClass}>
+            This is what the service covers. It describes the work, not
+            results.
+          </p>
+          <div className="grid items-start gap-6 md:grid-cols-2">
+            <OfferList title="Setup" items={SETUP_ITEMS} />
+            <OfferList title="Every month" items={MONTHLY_ITEMS} />
+          </div>
+        </section>
 
-        <CaseSection title="What was designed and built">
+        <CaseSection title="Proof of concept">
           <p className={paragraphClass}>
-            <strong className="text-foreground">For guests (camp-luxe.com):</strong>
-          </p>
-          <ul className={`${listClass} list-disc`}>
-            <li>A new site with a page per home, each with a live price and booking calendar</li>
-            <li>Local guides for Chattanooga and Lake Tuscaloosa</li>
-            <li>A monthly-stays page with real monthly prices</li>
-            <li>
-              FAQ, contact form, email sign-up and analytics, so every visit and
-              inquiry can be traced to a source
-            </li>
-            <li>
-              Redirects from the old city pages, a new ridgeline logo, and a
-              design that works on a phone first
-            </li>
-            <li>
-              One-page monthly rate sheets for each home, for relocation agents,
-              corporate housing firms and the university
-            </li>
-          </ul>
-          <p className={paragraphClass}>
-            <strong className="text-foreground">For the business:</strong>
+            The offer was built and tested first on the owner&apos;s own
+            properties. The owner has run Camp Luxe for 9 years. The homes are
+            a midcentury house in Rossville, Georgia, outside Chattanooga, and
+            an A-frame near Lake Tuscaloosa in Alabama.
           </p>
           <ul className={`${listClass} list-disc`}>
             <li>
-              A settings review of the booking and pricing tools, with each
-              change made and its undo recorded
+              <strong className={leadClass}>Booking on every home page.</strong>{" "}
+              Before the rebuild, every Book and Check Rates button pointed to a
+              booking engine that no longer loaded. Each home page now has a
+              live booking calendar.
             </li>
-            <li>A ranked 2-week, 30-day and 90-day plan</li>
-            <li>A partner outreach kit with drafts, call notes and a send schedule</li>
+            <li>
+              <strong className={leadClass}>Direct priced below Airbnb.</strong>{" "}
+              A live-quote check showed booking direct would have cost a guest
+              about $88 more for a February weekend at the Chattanooga home.
+              Fees and markup were changed, and the same weekend now quotes
+              about $10 under Airbnb, before tax.
+            </li>
+            <li>
+              <strong className={leadClass}>Measurement.</strong> Analytics and
+              source tracking show where each visit and inquiry comes from.
+            </li>
           </ul>
-          <p className={paragraphClass}>
-            <strong className="text-foreground">
-              For other hosts (Camp Luxe for hosts):
-            </strong>
-          </p>
-          <p className={paragraphClass}>
-            Once the owner&apos;s own setup worked, the pattern was clear. Small
-            vacation rental managers pay about 15.5% of each booking to Airbnb.
-            A read of 40 small and mid-size manager sites found most showed no
-            reviews, about a dozen made guests call or send an inquiry to book,
-            few had an email sign-up and almost none offered monthly stays. They
-            have the software. What they lack is someone to set it up well.
-          </p>
-          <p className={paragraphClass}>
-            So the same work was packaged as a small service for vacation rental
-            managers, Camp Luxe for hosts, and first emails went to seven
-            regional property managers. The pitch makes no promise about booking
-            numbers. It shows the work, and Camp Luxe is the live case study.
-          </p>
-          <p className={paragraphClass}>
-            <ExternalLink href={CAMP_LUXE_HOSTS_URL}>
-              See Camp Luxe for hosts
-            </ExternalLink>
-          </p>
-        </CaseSection>
 
-        <CaseSection title="Results so far">
-          <p className={paragraphClass}>
-            It&apos;s early. Everything above went live on December 15, 2026, so
-            there are no booking or revenue results yet, and none will be
-            claimed until there&apos;s data.
-          </p>
-          <p className={paragraphClass}>What&apos;s shipped:</p>
-          <ul className={`${listClass} list-disc`}>
-            <li>camp-luxe.com is live on HTTPS with working direct booking on both homes</li>
-            <li>
-              Booking direct at the Chattanooga home now costs less than Airbnb
-              for the dates tested (checked December 15, 2026)
-            </li>
-            <li>Pricing, cancellation and deposit settings changed on both homes</li>
-            <li>Monthly listings live at the new prices</li>
-            <li>The for-hosts service is live, with first outreach sent</li>
-          </ul>
-          <p className={paragraphClass}>What&apos;s being measured from that baseline:</p>
-          <ol className={`${listClass} list-decimal`}>
-            <li>Direct share of booked nights and revenue</li>
-            <li>Site visits by source, and calendar visits that become bookings</li>
-            <li>Inquiries and email sign-ups</li>
-            <li>Google Vacation Rentals impressions, clicks and bookings</li>
-            <li>Bookings from partner links</li>
-            <li>Monthly-stay inquiries and signed stays</li>
-            <li>A-frame occupancy for the next 30 and 60 days (10% and 5% at the start)</li>
-            <li>Platform fees avoided</li>
-          </ol>
-          <p className={paragraphClass}>
-            The 90-day targets: the A-frame above 40% booked for the next 30
-            days, its Airbnb warning gone, the first three direct bookings, one
-            stay of 28 nights or more, and the first 50 email sign-ups.
-          </p>
-        </CaseSection>
-
-        <CaseSection title="What's next">
-          <ul className={`${listClass} list-disc`}>
-            <li>Partner waves the first week of January 2027</li>
-            <li>The site verified in Google Search Console</li>
-            <li>
-              Event pages for game weekends and the Chattanooga races and
-              tournaments that bring many of Camp Luxe&apos;s guests
-            </li>
-            <li>
-              Automatic review requests after each stay, and a note to past
-              guests who opted in
-            </li>
-            <li>Fixing the A-frame&apos;s Airbnb quality issues</li>
-            <li>
-              A 90-day snapshot in mid-March 2027, the first point where this
-              case study can show honest numbers
-            </li>
-          </ul>
+          <div className="not-prose mt-8 space-y-8">
+            <Shot
+              file="camp-luxe-home-homes.webp"
+              width={1320}
+              height={1250}
+              alt="Camp Luxe homepage section showing the two homes with photos, ratings and links to each booking page"
+              caption="The camp-luxe.com homepage sends guests straight to a home and its booking page."
+            />
+            <div className="grid items-start gap-8 md:grid-cols-3">
+              <Shot
+                file="camp-luxe-chattanooga-home.webp"
+                width={1440}
+                height={900}
+                alt="Camp Luxe page for the midcentury home in Rossville, Georgia, with a photo gallery and guest ratings"
+                caption="The Chattanooga-area home page, with photos and guest ratings."
+                className="md:col-span-2"
+              />
+              <Shot
+                file="camp-luxe-chattanooga-booking.webp"
+                width={410}
+                height={927}
+                alt="Booking calendar embedded on the midcentury home page, with a guest selector and a Reserve button"
+                caption="The embedded booking calendar for the same home."
+              />
+            </div>
+            <div className="grid items-start gap-8 md:grid-cols-3">
+              <Shot
+                file="camp-luxe-tuscaloosa-home.webp"
+                width={1440}
+                height={900}
+                alt="Camp Luxe page for the Lake Tuscaloosa A-frame with a photo gallery"
+                caption="The Lake Tuscaloosa A-frame page."
+                className="md:col-span-2"
+              />
+              <Shot
+                file="camp-luxe-tuscaloosa-booking.webp"
+                width={410}
+                height={848}
+                alt="Booking calendar embedded on the A-frame page, with a guest selector and a Reserve button"
+                caption="The embedded booking calendar for the A-frame."
+              />
+            </div>
+            <div className="grid items-start gap-8 sm:grid-cols-2">
+              <Shot
+                file="camp-luxe-home-guides.webp"
+                width={1320}
+                height={560}
+                alt="Camp Luxe local guide cards for Chattanooga, Lake Tuscaloosa and Alabama game days"
+                caption="Local guides for Chattanooga, Lake Tuscaloosa and Alabama game days."
+                className="sm:col-span-2"
+              />
+              <Shot
+                file="camp-luxe-mobile-home.webp"
+                width={720}
+                height={1558}
+                alt="Camp Luxe homepage on a phone with a Check dates and book direct button"
+                caption="The homepage on a phone."
+                className="mx-auto max-w-xs"
+              />
+              <Shot
+                file="camp-luxe-mobile-tuscaloosa.webp"
+                width={720}
+                height={1558}
+                alt="Camp Luxe A-frame page on a phone showing the photo gallery"
+                caption="The A-frame page on a phone."
+                className="mx-auto max-w-xs"
+              />
+            </div>
+          </div>
         </CaseSection>
 
         <CaseSection title="What this shows about the approach">
           <ul className={`${listClass} list-disc`}>
             <li>
-              A business problem gets treated as a product problem: find where
-              the funnel breaks before adding traffic.
+              <strong className={leadClass}>Find the margin leak.</strong> Here
+              it was a platform fee on every booking and a site that couldn&apos;t
+              take one.
             </li>
             <li>
-              Assumptions get tested against live data. The pricing check
-              reversed the original plan.
+              <strong className={leadClass}>Prove it on a real case.</strong>{" "}
+              The pricing plan assumed booking direct was about 15% cheaper.
+              Live quotes said otherwise, so pricing was fixed before any
+              savings claim went on the site.
             </li>
             <li>
-              The design is built for trust: honest prices, real reviews, terms
-              that don&apos;t scare a first-time guest.
+              <strong className={leadClass}>Then productize it.</strong> Once
+              the setup worked, the same work became Camp Luxe for hosts.
             </li>
             <li>
-              AI agents compress weeks of research, setup and build into days,
-              and the decisions stay with the person who owns the outcome.
+              <strong className={leadClass}>Ship fast and measure.</strong> Most
+              of the rebuild happened on a single day, December 15, 2026. AI
+              agents handled research, setup and build, and the owner kept every
+              decision on money, pricing and anything sent in the
+              business&apos;s name.
             </li>
           </ul>
+        </CaseSection>
+
+        <CaseSection title="Status">
+          <p className={paragraphClass}>
+            camp-luxe.com and Camp Luxe for hosts went live on December 15,
+            2026. There are no booking or client results yet, and none will be
+            claimed until there&apos;s data. A 90-day check-in is planned for
+            mid-March 2027, the first point where this case study can show
+            honest numbers.
+          </p>
         </CaseSection>
 
         <section className="rounded-xl border border-amber-600/40 bg-gradient-to-br from-amber-900/10 to-orange-900/10 p-8 md:p-10">
