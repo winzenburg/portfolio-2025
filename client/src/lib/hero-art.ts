@@ -97,6 +97,7 @@ const HEROES: Record<string, HeroSpec> = {
   "/images/articles/lindy-hero.webp": { width: 2880, height: 1615, focus: "50% 55%" },
   "/images/articles/maker-vs-manager-hero.webp": { width: 2880, height: 1615, focus: "55% 55%" },
   "/images/articles/map-the-work-before-you-automate-it-hero.webp": { width: 2880, height: 1620, focus: "45% 55%" },
+  "/images/articles/the-product-got-cheap-the-customer-didnt-hero.webp": { width: 2880, height: 1620, focus: "50% 50%" },
   "/images/articles/micro-interactions-hero.webp": { width: 2880, height: 1615, focus: "45% 60%" },
   "/images/articles/monetization-strategy-hero.webp": { width: 2880, height: 1615, focus: "55% 55%" },
   "/images/articles/mvp-strategy-hero.webp": { width: 2880, height: 1615, focus: "50% 65%" },
