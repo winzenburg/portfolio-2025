@@ -10,6 +10,9 @@ import CustomerCostMapDiagram from "@/components/CustomerCostMapDiagram";
 const HERO_ALT =
   "A founder in a cobalt coat stands beside a blue machine stacked high with cream boxes on a dark ridge, while a winding cream path leads past five red-flagged gates toward a buyer pausing on the opposite hill.";
 
+const ARTICLE_DESCRIPTION =
+  "Building got cheap. The customer didn't. Attention, trust and commitment still take time, and those costs are cheapest to lower before the real build.";
+
 export default function TheProductGotCheapTheCustomerDidnt() {
   return (
     <div className="min-h-screen bg-background">
@@ -17,15 +20,9 @@ export default function TheProductGotCheapTheCustomerDidnt() {
 
       <Helmet>
         <title>The Product Got Cheap. The Customer Didn't. | Ryan Winzenburg</title>
-        <meta
-          name="description"
-          content="That speed is good news. It also hides a problem, because the part of the business that decides whether anyone pays has not gotten any cheaper."
-        />
+        <meta name="description" content={ARTICLE_DESCRIPTION} />
         <meta property="og:title" content="The Product Got Cheap. The Customer Didn't." />
-        <meta
-          property="og:description"
-          content="That speed is good news. It also hides a problem, because the part of the business that decides whether anyone pays has not gotten any cheaper."
-        />
+        <meta property="og:description" content={ARTICLE_DESCRIPTION} />
         <meta property="og:url" content="https://winzenburg.com/articles/the-product-got-cheap-the-customer-didnt" />
         <meta property="og:image" content="https://winzenburg.com/images/articles/the-product-got-cheap-the-customer-didnt-hero.webp" />
         <meta property="og:image:alt" content={HERO_ALT} />
@@ -38,7 +35,7 @@ export default function TheProductGotCheapTheCustomerDidnt() {
           "@context": "https://schema.org",
           "@type": "Article",
           headline: "The Product Got Cheap. The Customer Didn't.",
-          description: "That speed is good news. It also hides a problem, because the part of the business that decides whether anyone pays has not gotten any cheaper.",
+          description: ARTICLE_DESCRIPTION,
           author: {
             "@type": "Person",
             name: "Ryan Winzenburg",
@@ -72,7 +69,7 @@ export default function TheProductGotCheapTheCustomerDidnt() {
           <div className="flex items-center gap-4 text-sm text-muted-foreground mb-6">
             <span>December 21, 2026</span>
             <span>•</span>
-            <span>6 min read</span>
+            <span>8 min read</span>
           </div>
 
           <div className="mb-12">
@@ -81,7 +78,7 @@ export default function TheProductGotCheapTheCustomerDidnt() {
             </h1>
 
             <p className="text-xl text-muted-foreground leading-relaxed">
-              That speed is good news. It also hides a problem, because the part of the business that decides whether anyone pays has not gotten any cheaper.
+              {ARTICLE_DESCRIPTION}
             </p>
           </div>
 
@@ -104,11 +101,7 @@ export default function TheProductGotCheapTheCustomerDidnt() {
             </h2>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
-              The cost of building dropped for reasons most founders already know. AI coding assistants write and fix code. Design tools and component libraries cut the time to a decent interface. Hosting, payments, email and analytics come as services you switch on. A solo founder can now do work that used to need a small team.
-            </p>
-
-            <p className="text-muted-foreground leading-relaxed mb-6">
-              You can see the result in how many new products launch looking polished on day one, and in how quickly competitors show up once an idea catches on. When building is cheap, building stops being the thing that separates one company from another.
+              The cost of building dropped for reasons most founders already know. AI coding assistants write and fix code. Design tools and component libraries cut the time to a decent interface. Hosting, payments, email and analytics come as services you switch on. New products launch looking polished on day one, and competitors show up quickly once an idea catches on. When building is cheap, building stops being the thing that separates one company from another.
             </p>
 
             <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
@@ -121,10 +114,6 @@ export default function TheProductGotCheapTheCustomerDidnt() {
 
             <p className="text-muted-foreground leading-relaxed mb-6">
               None of those costs fell when build costs did. If anything, some went up. When every category fills with new products that all look credible, buyers get more careful about who they believe. An unknown brand with a great product still starts at zero trust.
-            </p>
-
-            <p className="text-muted-foreground leading-relaxed mb-6">
-              I've watched this in my own projects, and the pattern is consistent enough that I started writing it down.
             </p>
 
             <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
@@ -144,7 +133,7 @@ export default function TheProductGotCheapTheCustomerDidnt() {
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
-              <strong className="text-foreground">Camp Luxe.</strong> Rebuilding a direct-booking hospitality site, along with a partner directory for hosts, is now a fast sprint. The real work comes after: earning organic demand, and giving travelers and hosts a reason to trust an independent brand over the incumbents they already know. The site can be finished long before anyone chooses it.
+              <strong className="text-foreground">Camp Luxe.</strong> Rebuilding a direct-booking hospitality site, along with a partner directory for hosts, is now a fast sprint. The real work comes after: earning organic demand, and giving travelers and hosts a reason to trust an independent brand over the incumbents they already know.
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
@@ -182,7 +171,35 @@ export default function TheProductGotCheapTheCustomerDidnt() {
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
-              Most founders can name their price in dollars. Few can name these five costs from the customer's side, and those are usually the ones that decide the sale.
+              If you know Jobs to Be Done, two of these will look familiar. Bob Moesta and Chris Spiek describe four forces behind every switch: the push of a bad situation and the pull of a better one move a buyer, while anxiety about the new choice and the habit of the old one hold them back. Risk is that anxiety, and switching is that habit. Founders pour their effort into pull. The sale usually turns on the other two.
+            </p>
+
+            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+              Start Before the Real Build
+            </h2>
+
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              In each of the four builds above, most of the customer work came after the build. That raises a question I'm still working through. The old playbook put a big research phase up front, because building was expensive and every wasted month burned runway. Now that a working prototype takes a weekend, does that order still hold? Maybe it's better to build something concrete first, since people react more honestly to a real thing than to a hypothetical, and learn from there.
+            </p>
+
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              My working answer is that research didn't move after the build. It merged with it, and the prototype became the research tool. The old way was research, then build. The new way looks more like a tight loop: start with a hunch, make the cheapest real thing that tests it, watch what people do, and repeat. The catch is that cheap builds make it easy to build the wrong thing fast and then fall in love with it. So the loop still needs a sharp question going in: who is this for, and what pain am I betting on? And the scarce resource is still the customer's attention, along with their willingness to try something and tell you the truth.
+            </p>
+
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              I don't think that's the final word, but it changes how I read the classic customer development tools. They fit inside the loop, and they lower the customer costs before you commit to the real build.
+            </p>
+
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              <strong className="text-foreground">Interview about the past, not the future.</strong> Rob Fitzpatrick's <em>The Mom Test</em> rests on one rule: ask about specifics in the past instead of opinions about the future. "Would you use this?" gets a polite yes. "When did this last happen, and what did you do about it?" tells you whether the problem costs them anything today, and what they use now, which is your switching cost. When you hear "I would" or "I might," steer back to what they actually did. If you've built a prototype, bring it, but keep asking what they did, not whether they like it.
+            </p>
+
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              <strong className="text-foreground">Sell it before you build it.</strong> A paid pre-order or a deposit tests trust and risk at once, because the buyer has to believe you to say yes. A ship date and a refund promise keep the downside small. I'm doing this myself with two small kits that open for pre-order before they're finished, each page stating a ship date and a refund promise.
+            </p>
+
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              <strong className="text-foreground">Do it by hand first.</strong> A concierge first version delivers the outcome by hand to the first few customers. In <em>The Lean Startup</em>, Eric Ries tells how Food on the Table made shopping lists by hand for its first customers before writing the software. You carry the effort instead of the customer, and you learn which parts are worth automating.
             </p>
 
             <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
@@ -190,7 +207,7 @@ export default function TheProductGotCheapTheCustomerDidnt() {
             </h2>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
-              <strong className="text-foreground">Step 1: Write down what the customer has to give up.</strong> Take one specific buyer, not a segment. Go through the five costs and write, in their words as far as you can, what choosing you would cost them. Talk to a few real people if you can. Guessing is fine to start, as long as you mark it as a guess.
+              <strong className="text-foreground">Step 1: Write down what the customer has to give up.</strong> Take one specific buyer, not a segment. Go through the five costs and write, in their words as far as you can, what choosing you would cost them. Base it on what they told you they did, not what they said they would do. Guessing is fine to start, as long as you mark it as a guess.
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
@@ -198,11 +215,11 @@ export default function TheProductGotCheapTheCustomerDidnt() {
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
-              <strong className="text-foreground">Step 3: Spend the saved build time on that cost.</strong> This is where the cheap build pays off. The weeks you no longer spend on code can go to the cost you found. If it's trust, show real work, publish how you think, and make it easy to see who is behind the product. If it's attention, go where the buyer already spends time instead of waiting for them to find you. If it's switching, make the move smaller, with a first step that asks for little. If it's risk, offer a smaller, fixed first engagement so a wrong choice costs less. If it's effort, cut steps until starting feels easy.
+              <strong className="text-foreground">Step 3: Spend the saved build time on that cost.</strong> The weeks you no longer spend on code can go to the cost you found. If it's trust, show real work, publish how you think, and make it easy to see who is behind the product. If it's attention, go where the buyer already spends time instead of waiting for them to find you. If it's switching, make the move smaller, or do the migration for them: move their data, rebuild their spreadsheet, set it up the way they work. If it's risk, make the first step reversible, with a fixed-fee first engagement or a refund promise, so a wrong choice costs little. If it's effort, cut steps until starting feels easy.
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
-              <strong className="text-foreground">Step 4: Measure commitment instead of output.</strong> Count the things a customer does that cost them something: a reply, a call booked, a trial they finish, a referral, a renewal. Features shipped, pages built and posts published measure your effort. Customer commitment measures theirs.
+              <strong className="text-foreground">Step 4: Climb the commitment ladder.</strong> Fitzpatrick judges a customer conversation by whether it ends in commitment, meaning the buyer gives up something they value: time, reputation or money. Treat those as rungs. Time is a follow-up meeting or a trial they finish. Reputation is an introduction to their boss or a peer, or a quote you can use. Money is a deposit, a pre-order or a signed order. Ask for the next rung every time, and count how many buyers climbed one this month. Even a no tells you which cost is too high. Features shipped and pages built measure your effort. The ladder measures theirs.
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
@@ -218,11 +235,7 @@ export default function TheProductGotCheapTheCustomerDidnt() {
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
-              Another mistake is treating launch as the finish line. Launch is the moment the customer costs start to matter. Before launch, nobody has to trust you. After launch, everyone who might buy has to.
-            </p>
-
-            <p className="text-muted-foreground leading-relaxed mb-6">
-              A third is copying the speed of other founders' builds without seeing the slow work behind their customers. A product can go from idea to live in weeks and still take a long time to earn its first committed customers. Both can be true, and the second one decides whether the business works.
+              The other is waiting until launch to start. Launch is when the customer costs become impossible to ignore, but they were there the whole time, and they were cheaper to work on before.
             </p>
 
             <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
@@ -230,7 +243,7 @@ export default function TheProductGotCheapTheCustomerDidnt() {
             </h2>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
-              Pick the one buyer you most want to win. Write the five costs from their side, and circle the one that costs them the most. Then take the time your AI tools saved you this month and put it there, whether that's showing your work, going where buyers already are, or making the first step smaller. Keep building, because building is cheap now. The customer still costs what a customer costs, and that's where the saved time belongs.
+              Pick the one buyer you most want to win. Before you build the next feature, talk to a few people like them about the last time they had the problem. Write the five costs from their side, circle the one that costs them the most, and ask for one rung of commitment that tests it. Then take the time your AI tools saved you this month and put it there. Keep building, because building is cheap now. The customer still costs what a customer costs, and that's where the saved time belongs.
             </p>
           </div>
 
