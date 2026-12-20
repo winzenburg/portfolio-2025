@@ -140,6 +140,15 @@ const BUILD_WHAT_I_RECOMMEND: FounderProductCard[] = [
 
 const SELECTED_WRITING = [
   {
+    title: "The Product Got Cheap. The Customer Didn't.",
+    excerpt:
+      "That speed is good news. It also hides a problem, because the part of the business that decides whether anyone pays has not gotten any cheaper.",
+    href: "/articles/the-product-got-cheap-the-customer-didnt",
+    image: "/images/articles/the-product-got-cheap-the-customer-didnt-hero-1456w.webp",
+    imageSrcSet:
+      "/images/articles/the-product-got-cheap-the-customer-didnt-hero-1456w.webp 1456w, /images/articles/the-product-got-cheap-the-customer-didnt-hero.webp 2880w",
+  },
+  {
     title: "Map the Work Before You Automate It",
     excerpt:
       "AI projects stall when teams automate a process nobody has mapped. Find the real workflow, sort every step, and design the moments where a person decides.",
@@ -157,15 +166,6 @@ const SELECTED_WRITING = [
       "/images/articles/the-agent-layer-is-becoming-the-business-layer-hero-1456w.webp",
     imageSrcSet:
       "/images/articles/the-agent-layer-is-becoming-the-business-layer-hero-1456w.webp 1456w, /images/articles/the-agent-layer-is-becoming-the-business-layer-hero.webp 2880w",
-  },
-  {
-    title: "Asking Better Strategic Questions About AI in Product Design",
-    excerpt:
-      "A lot of noise, most of it fear-driven, and most of the questions being asked are the wrong ones. Start with investment decisions and evidence.",
-    href: "/articles/strategic-questions-ai-product-design",
-    image: "/images/articles/strategic-questions-ai-hero-1456w.webp",
-    imageSrcSet:
-      "/images/articles/strategic-questions-ai-hero-1456w.webp 1456w, /images/articles/strategic-questions-ai-hero.webp 2880w",
   },
 ] as const;
 

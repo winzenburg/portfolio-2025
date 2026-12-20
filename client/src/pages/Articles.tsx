@@ -55,6 +55,17 @@ interface Article {
 
 const articles: Article[] = [
   {
+    id: "57",
+    title: "The Product Got Cheap. The Customer Didn't.",
+    excerpt: "That speed is good news. It also hides a problem, because the part of the business that decides whether anyone pays has not gotten any cheaper. A customer still pays in more than money.",
+    date: "December 21, 2026",
+    readTime: "6 min read",
+    slug: "the-product-got-cheap-the-customer-didnt",
+    category: "Business Strategy",
+    heroImage: "/images/articles/the-product-got-cheap-the-customer-didnt-hero.webp",
+    heroAlt: "A founder in a cobalt coat stands beside a blue machine stacked high with cream boxes on a dark ridge, while a winding cream path leads past five red-flagged gates toward a buyer pausing on the opposite hill."
+  },
+  {
     id: "56",
     title: "Map the Work Before You Automate It",
     excerpt: "AI projects stall when teams automate a process nobody has mapped. How to find the real workflow, sort every step into four buckets, and design the moments where a person decides.",
