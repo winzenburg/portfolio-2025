@@ -5,6 +5,7 @@ import ResponsiveNav from "@/components/ResponsiveNav";
 import { Link } from "wouter";
 import { Helmet } from "react-helmet-async";
 import HeroImage from "@/components/HeroImage";
+import CustomerCostMapDiagram from "@/components/CustomerCostMapDiagram";
 
 const HERO_ALT =
   "A founder in a cobalt coat stands beside a blue machine stacked high with cream boxes on a dark ridge, while a winding cream path leads past five red-flagged gates toward a buyer pausing on the opposite hill.";
@@ -157,6 +158,8 @@ export default function TheProductGotCheapTheCustomerDidnt() {
             <p className="text-muted-foreground leading-relaxed mb-6">
               The Customer Cost Map is a way to see what a customer actually pays to choose you, so you can spend your time on the cost that is holding them back. It has five costs.
             </p>
+
+            <CustomerCostMapDiagram />
 
             <p className="text-muted-foreground leading-relaxed mb-6">
               <strong className="text-foreground">Attention.</strong> Does the right person ever see you, and do they understand what you do in a few seconds? If they never arrive, or arrive and leave confused, nothing else on the map matters yet.
