@@ -57,9 +57,9 @@ const articles: Article[] = [
   {
     id: "57",
     title: "The Product Got Cheap. The Customer Didn't.",
-    excerpt: "That speed is good news. It also hides a problem, because the part of the business that decides whether anyone pays has not gotten any cheaper. A customer still pays in more than money.",
+    excerpt: "Building got cheap. The customer didn't. Attention, trust and commitment still take time, and those costs are cheapest to lower before the real build.",
     date: "December 21, 2026",
-    readTime: "6 min read",
+    readTime: "8 min read",
     slug: "the-product-got-cheap-the-customer-didnt",
     category: "Business Strategy",
     heroImage: "/images/articles/the-product-got-cheap-the-customer-didnt-hero.webp",

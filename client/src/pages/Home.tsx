@@ -142,7 +142,7 @@ const SELECTED_WRITING = [
   {
     title: "The Product Got Cheap. The Customer Didn't.",
     excerpt:
-      "That speed is good news. It also hides a problem, because the part of the business that decides whether anyone pays has not gotten any cheaper.",
+      "Building got cheap. The customer didn't. Those costs are cheapest to lower before the real build.",
     href: "/articles/the-product-got-cheap-the-customer-didnt",
     image: "/images/articles/the-product-got-cheap-the-customer-didnt-hero-1456w.webp",
     imageSrcSet:

@@ -25,7 +25,7 @@ const STEPS = [
   "Write down what one specific buyer gives up",
   "Find the most expensive cost",
   "Spend the saved build time on that cost",
-  "Measure customer commitment, then repeat",
+  "Climb the commitment ladder: time, reputation, money",
 ] as const;
 
 /**
@@ -139,7 +139,7 @@ export default function CustomerCostMapDiagram() {
             Four step loop
           </h4>
           <p className="mt-2 text-base leading-relaxed text-ink-muted">
-            How to spend the saved build time.
+            How to spend the saved build time. Costs are cheapest to lower before the real build.
           </p>
           <ol className="mt-4 grid gap-3 md:grid-cols-2">
             {STEPS.map((step, index) => (
