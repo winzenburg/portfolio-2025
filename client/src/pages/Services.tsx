@@ -52,7 +52,7 @@ const OFFER_PATHS: OfferPath[] = [
       "Your competing priorities ranked by the growth or cost saving each one is meant to deliver, with the evidence behind each ranking and what each would take to pursue. A 90-day plan for the top ones. AI opportunities identified where they belong. A run-cost check: what an AI feature would cost per user or per task at scale.",
     nextStep:
       "Review your roadmap. If a top priority is an AI workflow or feature, AI Product Validation tests it next.",
-    meta: "$7,500 fixed. 5 business days.",
+    meta: "$7,500 fixed. 5 business days. Half at kickoff, half at the readout.",
     anchor: "product-investment-review",
     cta: "Review your roadmap",
     service: "product-investment-review",

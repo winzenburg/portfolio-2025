@@ -172,7 +172,7 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "What are the payment terms?",
         answer:
-          "AI Product Validation: 50% on signature, 50% on delivery, Net 15. Embedded Product and AI Lead: billed monthly in advance, with 30 days' notice to end. Scope changes go through a written change order, priced and approved before any work begins. Participant incentives, recruiting, and research tooling are billed at cost with no markup, estimated in the proposal, and anything above $500 is pre-approved in writing.",
+          "Product Investment Review: half at kickoff, half at the readout. AI Product Validation: 50% on signature, 50% on delivery, Net 15. Embedded Product and AI Lead: billed monthly in advance, with 30 days' notice to end. Scope changes go through a written change order, priced and approved before any work begins. Participant incentives, recruiting, and research tooling are billed at cost with no markup, estimated in the proposal, and anything above $500 is pre-approved in writing.",
       },
     ],
   },
@@ -199,7 +199,7 @@ export const WORKING_TOGETHER = [
   },
   {
     title: "Fixed fee, in writing",
-    body: "AI Product Validation: 50% on signature, 50% on delivery, Net 15. Embedded Product and AI Lead: monthly in advance, 30 days' notice. Scope changes get a written change order before any extra work starts.",
+    body: "Product Investment Review: half at kickoff, half at the readout. AI Product Validation: 50% on signature, 50% on delivery, Net 15. Embedded Product and AI Lead: monthly in advance, 30 days' notice. Scope changes get a written change order before any extra work starts.",
   },
 ] as const;
 
