@@ -20,6 +20,14 @@ export type PulseIssue = {
 
 export const allPulseIssues: PulseIssue[] = [
   {
+    slug: "2026-12-21",
+    title: "Signal Over Noise: Week of December 21, 2026",
+    weekOf: "2026-12-21",
+    publishedAt: "2026-12-21",
+    centralSignal:
+      "The agent is becoming an employee, so the business being built is the governance harness.",
+  },
+  {
     slug: "2026-12-14",
     title: "Signal Over Noise: Week of December 14, 2026",
     weekOf: "2026-12-14",

@@ -164,6 +164,7 @@ const MapTheWorkBeforeYouAutomate = lazy(
 const TheProductGotCheapTheCustomerDidnt = lazy(
   () => import("./pages/articles/TheProductGotCheapTheCustomerDidnt"),
 );
+const Pulse20261221 = lazy(() => import("./pages/pulse/2026-12-21"));
 const Pulse20261214 = lazy(() => import("./pages/pulse/2026-12-14"));
 const Pulse20261207 = lazy(() => import("./pages/pulse/2026-12-07"));
 const Pulse20261123 = lazy(() => import("./pages/pulse/2026-11-23"));
@@ -457,6 +458,9 @@ function Router() {
         </Route>
         <Route path="/articles/the-product-got-cheap-the-customer-didnt">
           {() => <LazyRoute component={TheProductGotCheapTheCustomerDidnt} />}
+        </Route>
+        <Route path="/pulse/2026-12-21">
+          {() => <LazyRoute component={Pulse20261221} />}
         </Route>
         <Route path="/pulse/2026-12-14">
           {() => <LazyRoute component={Pulse20261214} />}
