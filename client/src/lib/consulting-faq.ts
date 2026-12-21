@@ -48,9 +48,14 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
           "Book a 30-minute call on Calendly, or use the contact form if that is easier. Bring the growth or cost target you are working toward. You don't need a brief. Most teams start with the Product Investment Review, a five-day engagement that ranks your competing priorities by the growth or savings each is meant to deliver and gives you a 90-day plan. If one of those priorities is an AI workflow or feature, AI Product Validation tests it with real users before engineering funds a quarter of build. If the need is ongoing senior product strategy, we talk about Embedded Product and AI Lead instead. If there is a fit, you get a scoped proposal with a fixed price and dates within three business days.",
       },
       {
+        question: "What is the v1 hi-fi prototype?",
+        answer:
+          "It's a clickable version of one core flow, tested with your customers or staff and filled with real AI answers from your cases. The AI is tested separately against your scorecard. It is not production software. A version running on live AI is available as added scope.",
+      },
+      {
         question: "What is not included in AI Product Validation?",
         answer:
-          "Feasibility and production engineering stay with your engineers. AI Product Validation ends in a v1 hi-fi prototype, a definition of good scorecard, a go / no-go / pivot call, and a written scope. A clickable version of one core flow, tested with your customers or staff and filled with real AI answers from your cases. The AI is tested separately against your scorecard. It is not production software. A version running on live AI is available as added scope. Building production React or Angular, standing up a design system, and ongoing embedded leadership are outside that fee. Embedded Product and AI Lead covers ongoing judgment after Prove if you want it.",
+          "Feasibility and production engineering stay with your engineers. AI Product Validation ends in a v1 hi-fi prototype, a definition of good scorecard, a go / no-go / pivot call, and a written scope. Building production React or Angular, standing up a design system, and ongoing embedded leadership are outside that fee. Embedded Product and AI Lead covers ongoing judgment after Prove if you want it.",
       },
       {
         question: "Do you work alone?",
@@ -208,7 +213,7 @@ export function sprintServiceJsonLd(): Record<string, unknown> {
     url: "https://winzenburg.com/consulting",
     provider: { "@id": "https://winzenburg.com/#organization" },
     description:
-      "Fixed-fee engagement for enterprise B2B product leaders about to fund an unproven AI workflow or feature. 4 weeks, From $24,000. Ends in a tested prototype, a definition of good scorecard, a go, no-go, or pivot recommendation, and a written scope. Feasibility and production engineering stay with the client's engineers.",
+      "Fixed-fee engagement for enterprise B2B product leaders about to fund an unproven AI workflow or feature. 4 weeks, from $24,000. Ends in a tested prototype, a definition of good scorecard, a go, no-go, or pivot recommendation, and a written scope. Feasibility and production engineering stay with the client's engineers.",
     offers: {
       "@type": "Offer",
       name: "AI Product Validation",
