@@ -364,6 +364,54 @@ export default function CaseStudyCampLuxe() {
           </ul>
         </CaseSection>
 
+        <CaseSection title="Getting past the customer costs">
+          <p className={paragraphClass}>
+            Rebuilding the site and the host offer was the fast part. The slower
+            part is getting travelers and property managers to find Camp Luxe,
+            believe it, and book direct. The Customer Cost Map in{" "}
+            <Link
+              href="/articles/the-product-got-cheap-the-customer-didnt"
+              className={linkClass}
+            >
+              The Product Got Cheap. The Customer Didn&apos;t.
+            </Link>{" "}
+            sorts what a customer pays to choose a business into five costs:
+            Attention, Trust, Switching, Risk and Effort. Here is how the Camp
+            Luxe work lines up with each one.
+          </p>
+          <ul className={`${listClass} list-disc`}>
+            <li>
+              <strong className={leadClass}>Attention.</strong> Local guides and
+              event pages, such as game days, festivals and tournaments, are
+              built to bring in search traffic, so travelers can find the homes
+              without starting on a booking platform.
+            </li>
+            <li>
+              <strong className={leadClass}>Trust.</strong> Property pages show
+              photos, facts and guest ratings, and a property manager weighing
+              the host offer can look at camp-luxe.com, where the same setup
+              runs on the owner&apos;s vacation rentals.
+            </li>
+            <li>
+              <strong className={leadClass}>Switching.</strong> The direct
+              booking site goes on the booking software a manager already uses,
+              so adding a direct channel does not mean replacing their tools.
+            </li>
+            <li>
+              <strong className={leadClass}>Risk.</strong> Booking runs on the
+              manager&apos;s current booking engine, with a live price and
+              calendar on every property page, and the review of pricing and
+              channel settings happens before anything changes for guests.
+            </li>
+            <li>
+              <strong className={leadClass}>Effort.</strong> Guests book on the
+              property page itself. Before the rebuild, a read of manager sites
+              found about a dozen that made guests call or send an inquiry to
+              book.
+            </li>
+          </ul>
+        </CaseSection>
+
         <section className="rounded-xl border border-amber-600/40 bg-gradient-to-br from-amber-900/10 to-orange-900/10 p-8 md:p-10">
           <h2 className="mb-4 font-serif text-3xl font-bold">
             Have a product problem hiding behind a growth problem?

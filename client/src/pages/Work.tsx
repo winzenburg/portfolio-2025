@@ -253,14 +253,15 @@ const foundedProjects: Project[] = [
     kicker: "FOUNDER WORK · AI-NATIVE PRODUCT · 2026",
     title: "Foundpath",
     image: "/images/foundpath-hero-2026.webp",
-    imageAlt: "Foundpath career discovery product",
+    imageAlt:
+      "Foundpath homepage leading with individuals: You know what you're done with. Find out what you want next.",
 
-    role: "Solo founder, product strategy, UX design, full-stack development, and AI orchestration. Designed and built a guided interview of about 45 minutes that ends in an AI-written report, then ran a free beta to choose coaches as the lead buyer. Founder work, not an external client engagement.",
+    role: "Solo founder, product strategy, UX design, full-stack development, and AI orchestration. Designed and built guided interviews and workbooks for finding meaningful work at any point, then ran a free beta with real users. The live site leads with individuals, with paths for changing careers and retiring. Coaches remain a secondary path. Founder work, not an external client engagement.",
     metricsLabel: "WHAT CHANGED",
     metrics: [
       { value: "~45 min", label: "Guided interview" },
       { value: "Beta", label: "Free, no marketing" },
-      { value: "Coaches", label: "Lead buyer direction" },
+      { value: "Individuals", label: "Lead buyer direction" },
       { value: "Live", label: "foundpath.app" },
     ],
     highlightsLabel: "KEY CAPABILITIES",
@@ -279,7 +280,8 @@ const foundedProjects: Project[] = [
       },
       {
         title: "Live Product",
-        detail: "Site now leads with coaches, individual path secondary",
+        detail:
+          "Site now leads with individuals; coaches remain a secondary path",
       },
     ],
     liveUrl: "https://foundpath.app",
@@ -311,6 +313,11 @@ const foundedProjects: Project[] = [
         title: "Proof of concept",
         detail:
           "camp-luxe.com takes bookings on every property page with a live calendar",
+      },
+      {
+        title: "Customer costs",
+        detail:
+          "Local guides, guest ratings and booking on the page help travelers and hosts find and trust an independent brand",
       },
     ],
     liveUrl: "https://camp-luxe.com/for-hosts",

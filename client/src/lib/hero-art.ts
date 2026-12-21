@@ -1,8 +1,8 @@
 /**
  * Hi-res hero art. Most files are about 2880–2912px wide and have a 1456px
  * sibling for smaller screens. Focal points keep heads inside a cover crop.
- * Framed case-study heroes (2400×1500) ship as a single file with no 1456w
- * sibling. Paths are site-root paths (no base prefix).
+ * Framed case-study heroes ship as a single file with no 1456w sibling.
+ * Paths are site-root paths (no base prefix).
  */
 export interface HeroSpec {
   width: number;
@@ -45,14 +45,14 @@ const HEROES: Record<string, HeroSpec> = {
     responsive: false,
   },
   "/images/foundpath-hero-2026.webp": {
-    width: 2400,
-    height: 1500,
+    width: 1600,
+    height: 1000,
     focus: "50% 50%",
     responsive: false,
   },
   "/images/camp-luxe-for-hosts-hero-2026.webp": {
-    width: 2400,
-    height: 1500,
+    width: 1600,
+    height: 1000,
     focus: "50% 50%",
     responsive: false,
   },
