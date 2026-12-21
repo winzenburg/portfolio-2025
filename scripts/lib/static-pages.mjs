@@ -200,7 +200,7 @@ export const STATIC_PAGES = [
     path: "/case-study/foundpath",
     title: "Foundpath: Validating an AI-Assisted Interview | Ryan Winzenburg",
     description:
-      "Foundpath is a guided interview of about 45 minutes that ends in an AI-written report. Once the first version worked, I ran a free beta and chose coaches as the lead buyer from that evidence.",
+      "Foundpath is guided interviews and workbooks for finding meaningful work at any point. The live site leads with individuals, with paths for changing careers and retiring. Coaches remain a secondary path.",
     ogImage: "/images/foundpath-hero-2026.webp",
 
     ogType: "article",

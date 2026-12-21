@@ -9,7 +9,7 @@ const CASE_STUDY_PATH = "/case-study/foundpath";
 const CASE_STUDY_TITLE =
   "Foundpath: Validating an AI-Assisted Interview | Ryan Winzenburg";
 const CASE_STUDY_DESCRIPTION =
-  "Foundpath is a guided interview of about 45 minutes that ends in an AI-written report. Once the first version worked, I ran a free beta and chose coaches as the lead buyer from that evidence.";
+  "Foundpath is guided interviews and workbooks for finding meaningful work at any point. The live site leads with individuals, with paths for changing careers and retiring. Coaches remain a secondary path.";
 const CASE_STUDY_OG_IMAGE = "/images/foundpath-hero-2026.webp";
 
 const caseStudyJsonLd: Record<string, unknown>[] = [
@@ -73,7 +73,7 @@ export default function CaseStudyFoundpath() {
         <div className="absolute inset-0">
           <HeroImage
             src="/images/foundpath-hero-2026.webp"
-            alt="Foundpath homepage hero"
+            alt="Foundpath homepage leading with individuals: You know what you're done with. Find out what you want next."
             sizes="100vw"
             className="h-full w-full object-contain"
           />
@@ -94,11 +94,12 @@ export default function CaseStudyFoundpath() {
           </p>
           <div className="mx-auto mb-8 h-px w-12 bg-amber-600" />
           <p className="mx-auto mb-10 max-w-2xl text-xl leading-relaxed text-muted-foreground">
-            Foundpath is a guided interview of about 45 minutes that ends in an
-            AI-written report. I designed and built it. Once the first version
-            worked, the open question was who it was really for, so I ran a free
-            beta, looked at what real users did, and chose a direction from that
-            evidence.
+            Foundpath is guided interviews and workbooks for finding meaningful
+            work at any point, including a guided interview of about 45 minutes
+            that ends in an AI-written report. I designed and built it. Once the
+            first version worked, I ran a free beta and looked at what real
+            users did. The live site now leads with individuals: a next chapter
+            in their work, or after it.
           </p>
 
           <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
@@ -206,17 +207,17 @@ export default function CaseStudyFoundpath() {
           <h2 className="mb-6 font-serif text-4xl font-bold">What changed</h2>
           <div className="prose prose-lg max-w-none">
             <p className="mb-4 leading-relaxed text-muted-foreground">
-              The written report already read like something a coach would want
-              before a first session. A coach also works with many clients, so
-              one buyer could mean repeat use, and coaches are well placed to
-              judge whether the output is any good.
+              After the beta I pointed the product at coaches. The written
+              report already read like something a coach would want, a coach
+              works with many clients, and coaches are well placed to judge
+              whether the output is any good.
             </p>
             <p className="leading-relaxed text-muted-foreground">
-              I chose coaches as the lead buyer and kept the individual product
-              as a secondary path. The live site now leads with coaches: the
-              coach sends a client a private link, the client does the interview
-              on their own time, and the coach gets a written brief. It sits
-              alongside the coach&apos;s own method.
+              The live site now leads with individuals. The homepage opens on a
+              next chapter in your work, or after it, with paths for changing
+              careers and retiring. Coaches remain a secondary path: a coach
+              sends a client a private link, the client does the interview on
+              their own time, and the coach gets a written brief.
             </p>
           </div>
         </section>
@@ -260,9 +261,10 @@ export default function CaseStudyFoundpath() {
           <h2 className="mb-6 font-serif text-4xl font-bold">Where it landed</h2>
           <div className="prose prose-lg max-w-none">
             <p className="leading-relaxed text-muted-foreground">
-              That left a direction backed by beta evidence and a live product
-              pointed at coaches. The next assumptions, whether coaches would
-              send it to real clients and pay for it, got their own checkpoints.
+              The live product now leads with individuals finding meaningful
+              work at any point, including changing careers and retiring. The
+              coach path is still there as a secondary option. The beta figures
+              above are the evidence from that first round of real use.
             </p>
           </div>
         </section>

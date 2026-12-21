@@ -441,6 +441,39 @@ const CaseStudyWinzinvest: React.FC = () => {
           </div>
         </section>
 
+        <section className="mb-16">
+          <h2 className="font-serif text-4xl font-bold mb-6">Where the customer costs are</h2>
+          <div className="prose prose-lg max-w-none">
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              The product can be built quickly now. Getting an advisor to choose it is the part that stays slow. In{" "}
+              <Link
+                href="/articles/the-product-got-cheap-the-customer-didnt"
+                className="text-primary underline-offset-4 hover:underline"
+              >
+                The Product Got Cheap. The Customer Didn&apos;t.
+              </Link>
+              , Winzinvest is one of four builds where credibility and distribution stayed hard, because the buyers are skeptical by training and the market is regulated. The Customer Cost Map in that article sorts what a buyer pays to choose a product into five costs: Attention, Trust, Switching, Risk and Effort.
+            </p>
+            <ul className="mb-4 space-y-3 pl-6 leading-relaxed text-muted-foreground list-disc">
+              <li>
+                <strong className="text-foreground">Attention.</strong> The early positioning was &quot;better trading signals,&quot; and it didn&apos;t land. Leading with execution controls gives an advisor a clearer answer to what the product is for.
+              </li>
+              <li>
+                <strong className="text-foreground">Trust.</strong> &quot;What Happened Today&quot; shows what executed, what was blocked and which risk gate blocked it, so an advisor can see the logic and hand it to a compliance officer.
+              </li>
+              <li>
+                <strong className="text-foreground">Switching.</strong> Winzinvest connects to Interactive Brokers through its API, and client assets stay at the custodian. An advisor does not change custodian to use it.
+              </li>
+              <li>
+                <strong className="text-foreground">Risk.</strong> Every order clears 17 checks before it reaches the broker, and a blocked order is logged with the gate that stopped it. Hard stops are placed at the broker level.
+              </li>
+              <li>
+                <strong className="text-foreground">Effort.</strong> The engine handles the repeatable mechanics, such as options rolls and stop adjustments, across client accounts. The platform overview page supports advisor onboarding.
+              </li>
+            </ul>
+          </div>
+        </section>
+
         {/* CTA */}
         <section className="border-t border-border pt-12 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
           <div>
