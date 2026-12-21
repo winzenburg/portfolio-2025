@@ -318,7 +318,8 @@ export default function Home() {
             <p className="mt-6 text-lg leading-relaxed text-ink-muted">
               In four weeks I prototype one workflow and test it with your
               customers or your staff. You get the evidence, a first-release
-              scope sized to it, and a clear call: build it, change it, or stop.
+              scope sized to it, a definition of good scorecard, and a clear
+              call: build it, change it, or stop.
             </p>
             <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
               4 weeks · From $16,000 · Fixed fee set in your proposal
