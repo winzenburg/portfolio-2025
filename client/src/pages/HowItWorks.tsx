@@ -37,7 +37,7 @@ const HERO_FACTS: Fact[] = [
   {
     label: "Prove",
     value: "4 weeks",
-    note: "From $16,000",
+    note: "From $24,000",
   },
   {
     label: "Run",
@@ -66,10 +66,10 @@ const STAGES: Stage[] = [
     offerHref: "/consulting#ai-product-validation",
     offerCta: "See AI Product Validation on consulting",
     question: "Does this AI workflow or feature hold up with real users?",
-    body: "I test the bet with research and synthesis, then leave you with a go, no-go, or pivot call and a v1 hi-fi prototype. Next to the prototype, I build a definition of good scorecard. I collect 20 to 30 real cases from your history, and your domain expert compares two answers, A and B, for each case and explains why one is better. Those reasons become the criteria the prototype is judged against. Includes a run-cost check for what the AI feature will cost per user or per task at scale. Feasibility and production engineering stay with your team.",
-    meta: "4 weeks · From $16,000, fixed fee set in your proposal",
+    body: "I test the bet with research and synthesis, then leave you with a go, no-go, or pivot call and a clickable v1 hi-fi prototype. Next to the prototype, I build a definition of good scorecard. I collect 20 to 30 real cases from your history, and your domain expert compares two answers, A and B, for each case and explains why one is better. Those reasons become the criteria the prototype is judged against. Includes a run-cost check for what the AI feature will cost per user or per task at scale. Feasibility and production engineering stay with your team.",
+    meta: "4 weeks · From $24,000, fixed fee set in your proposal",
     deliverable:
-      "A go / no-go / pivot call, a v1 hi-fi prototype, a definition of good scorecard you keep, a written scope with stated assumptions, and a run-cost check.",
+      "A go / no-go / pivot call, a clickable v1 hi-fi prototype, a definition of good scorecard you keep, a written scope with stated assumptions, and a run-cost check.",
   },
   {
     slug: "run",

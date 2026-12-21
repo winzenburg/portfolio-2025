@@ -48,6 +48,11 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
           "Book a 30-minute call on Calendly, or use the contact form if that is easier. Bring the growth or cost target you are working toward. You don't need a brief. Most teams start with the Product Investment Review, a five-day engagement that ranks your competing priorities by the growth or savings each is meant to deliver and gives you a 90-day plan. If one of those priorities is an AI workflow or feature, AI Product Validation tests it with real users before engineering funds a quarter of build. If the need is ongoing senior product strategy, we talk about Embedded Product and AI Lead instead. If there is a fit, you get a scoped proposal with a fixed price and dates within three business days.",
       },
       {
+        question: "What is the v1 hi-fi prototype?",
+        answer:
+          "It's a clickable version of one core flow, tested with your customers or staff and filled with real AI answers from your cases. The AI is tested separately against your scorecard. It is not production software. A version running on live AI is available as added scope.",
+      },
+      {
         question: "What is not included in AI Product Validation?",
         answer:
           "Feasibility and production engineering stay with your engineers. AI Product Validation ends in a v1 hi-fi prototype, a definition of good scorecard, a go / no-go / pivot call, and a written scope. Building production React or Angular, standing up a design system, and ongoing embedded leadership are outside that fee. Embedded Product and AI Lead covers ongoing judgment after Prove if you want it.",
@@ -152,7 +157,7 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "How does pricing work?",
         answer:
-          "Fixed fees for projects, flat monthly for ongoing work. Hourly only for approved changes in scope. The number in the proposal is the number on the invoice, and it does not vary with how long the work takes me. AI Product Validation starts at $16,000. Embedded Product and AI Lead starts at $13,000 per month.",
+          "Fixed fees for projects, flat monthly for ongoing work. Hourly only for approved changes in scope. The number in the proposal is the number on the invoice, and it does not vary with how long the work takes me. AI Product Validation starts at $24,000. Embedded Product and AI Lead starts at $13,000 per month.",
       },
       {
         question: "Do you work hourly?",
@@ -167,7 +172,7 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "What are the payment terms?",
         answer:
-          "AI Product Validation: 50% on signature, 50% on delivery, Net 15. Embedded Product and AI Lead: billed monthly in advance, with 30 days' notice to end. Scope changes go through a written change order, priced and approved before any work begins. Participant incentives, recruiting, and research tooling are billed at cost with no markup, estimated in the proposal, and anything above $500 is pre-approved in writing.",
+          "Product Investment Review: half at kickoff, half at the readout. AI Product Validation: 50% on signature, 50% on delivery, Net 15. Embedded Product and AI Lead: billed monthly in advance, with 30 days' notice to end. Scope changes go through a written change order, priced and approved before any work begins. Participant incentives, recruiting, and research tooling are billed at cost with no markup, estimated in the proposal, and anything above $500 is pre-approved in writing.",
       },
     ],
   },
@@ -194,11 +199,11 @@ export const WORKING_TOGETHER = [
   },
   {
     title: "Fixed fee, in writing",
-    body: "AI Product Validation: 50% on signature, 50% on delivery, Net 15. Embedded Product and AI Lead: monthly in advance, 30 days' notice. Scope changes get a written change order before any extra work starts.",
+    body: "Product Investment Review: half at kickoff, half at the readout. AI Product Validation: 50% on signature, 50% on delivery, Net 15. Embedded Product and AI Lead: monthly in advance, 30 days' notice. Scope changes get a written change order before any extra work starts.",
   },
 ] as const;
 
-/** Service + Offer for AI Product Validation. Public floor is starting at $16,000. */
+/** Service + Offer for AI Product Validation. Public floor is starting at $24,000. */
 export function sprintServiceJsonLd(): Record<string, unknown> {
   return {
     "@context": "https://schema.org",
@@ -208,13 +213,13 @@ export function sprintServiceJsonLd(): Record<string, unknown> {
     url: "https://winzenburg.com/consulting",
     provider: { "@id": "https://winzenburg.com/#organization" },
     description:
-      "Fixed-fee engagement for enterprise B2B product leaders about to fund an unproven AI workflow or feature. 4 weeks, From $16,000. Ends in a tested prototype, a definition of good scorecard, a go, no-go, or pivot recommendation, and a written scope. Feasibility and production engineering stay with the client's engineers.",
+      "Fixed-fee engagement for enterprise B2B product leaders about to fund an unproven AI workflow or feature. 4 weeks, from $24,000. Ends in a tested prototype, a definition of good scorecard, a go, no-go, or pivot recommendation, and a written scope. Feasibility and production engineering stay with the client's engineers.",
     offers: {
       "@type": "Offer",
       name: "AI Product Validation",
       priceSpecification: {
         "@type": "PriceSpecification",
-        minPrice: 16000,
+        minPrice: 24000,
         priceCurrency: "USD",
       },
     },
