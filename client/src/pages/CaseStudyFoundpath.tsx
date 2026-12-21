@@ -276,7 +276,7 @@ export default function CaseStudyFoundpath() {
           <p className="mb-6 leading-relaxed text-muted-foreground">
             AI Product Validation tests whether an AI workflow or feature holds up with
             real users before your engineers spend a quarter building it. It
-            runs 4 weeks, From $16,000, and ends with a go, no-go, or
+            runs 4 weeks, From $24,000, and ends with a go, no-go, or
             pivot call and a tested prototype.
           </p>
           <div className="flex flex-col gap-3 sm:flex-row">

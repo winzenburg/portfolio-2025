@@ -65,10 +65,10 @@ const OFFER_PATHS: OfferPath[] = [
     whoFor:
       "Product leaders about to fund an AI workflow or feature who need proof it helps real users.",
     whatYouWalkAwayWith:
-      "A working prototype tested with your customers or staff. Evidence on whether it improves the job they are trying to do. A definition of good scorecard: 20 to 30 real cases from your history, where your domain expert compares two answers, A and B, for each case and explains why one is better. Their reasons become the pass and fail criteria, and you keep the frozen scorecard. A first-release scope sized to that evidence. A build, change, or stop call. A run-cost check: what the AI feature will cost per user or per task at scale. Feasibility and production engineering stay with your engineers.",
+      "A clickable prototype tested with your customers or staff. Evidence on whether it improves the job they are trying to do. A definition of good scorecard: 20 to 30 real cases from your history, where your domain expert compares two answers, A and B, for each case and explains why one is better. Their reasons become the pass and fail criteria, and you keep the frozen scorecard. A first-release scope sized to that evidence. A build, change, or stop call. A run-cost check: what the AI feature will cost per user or per task at scale. Feasibility and production engineering stay with your engineers.",
     nextStep:
       "Discuss your AI initiative. If you want senior product strategy to stay in the room while your engineers build, Embedded Product and AI Lead covers that. The weekly review there checks what the agents got wrong and what changed against the scorecard you keep from Validation.",
-    meta: "From $16,000, fixed fee set in your proposal. 4 weeks.",
+    meta: "From $24,000, fixed fee set in your proposal. 4 weeks.",
     anchor: "ai-product-validation",
     cta: "Discuss your AI initiative",
     service: "ai-product-validation",
@@ -271,7 +271,7 @@ export default function Services() {
               call: build it, change it, or stop.
             </p>
             <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
-              4 weeks · From $16,000, fixed fee set in your proposal
+              4 weeks · From $24,000, fixed fee set in your proposal
             </p>
             <div className="mt-8">
               <Button size="lg" asChild>

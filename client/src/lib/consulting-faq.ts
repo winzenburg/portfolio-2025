@@ -50,7 +50,7 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "What is not included in AI Product Validation?",
         answer:
-          "Feasibility and production engineering stay with your engineers. AI Product Validation ends in a v1 hi-fi prototype, a definition of good scorecard, a go / no-go / pivot call, and a written scope. Building production React or Angular, standing up a design system, and ongoing embedded leadership are outside that fee. Embedded Product and AI Lead covers ongoing judgment after Prove if you want it.",
+          "Feasibility and production engineering stay with your engineers. AI Product Validation ends in a v1 hi-fi prototype, a definition of good scorecard, a go / no-go / pivot call, and a written scope. A clickable version of one core flow, tested with your customers or staff and filled with real AI answers from your cases. The AI is tested separately against your scorecard. It is not production software. A version running on live AI is available as added scope. Building production React or Angular, standing up a design system, and ongoing embedded leadership are outside that fee. Embedded Product and AI Lead covers ongoing judgment after Prove if you want it.",
       },
       {
         question: "Do you work alone?",
@@ -152,7 +152,7 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "How does pricing work?",
         answer:
-          "Fixed fees for projects, flat monthly for ongoing work. Hourly only for approved changes in scope. The number in the proposal is the number on the invoice, and it does not vary with how long the work takes me. AI Product Validation starts at $16,000. Embedded Product and AI Lead starts at $13,000 per month.",
+          "Fixed fees for projects, flat monthly for ongoing work. Hourly only for approved changes in scope. The number in the proposal is the number on the invoice, and it does not vary with how long the work takes me. AI Product Validation starts at $24,000. Embedded Product and AI Lead starts at $13,000 per month.",
       },
       {
         question: "Do you work hourly?",
@@ -198,7 +198,7 @@ export const WORKING_TOGETHER = [
   },
 ] as const;
 
-/** Service + Offer for AI Product Validation. Public floor is starting at $16,000. */
+/** Service + Offer for AI Product Validation. Public floor is starting at $24,000. */
 export function sprintServiceJsonLd(): Record<string, unknown> {
   return {
     "@context": "https://schema.org",
@@ -208,13 +208,13 @@ export function sprintServiceJsonLd(): Record<string, unknown> {
     url: "https://winzenburg.com/consulting",
     provider: { "@id": "https://winzenburg.com/#organization" },
     description:
-      "Fixed-fee engagement for enterprise B2B product leaders about to fund an unproven AI workflow or feature. 4 weeks, From $16,000. Ends in a tested prototype, a definition of good scorecard, a go, no-go, or pivot recommendation, and a written scope. Feasibility and production engineering stay with the client's engineers.",
+      "Fixed-fee engagement for enterprise B2B product leaders about to fund an unproven AI workflow or feature. 4 weeks, From $24,000. Ends in a tested prototype, a definition of good scorecard, a go, no-go, or pivot recommendation, and a written scope. Feasibility and production engineering stay with the client's engineers.",
     offers: {
       "@type": "Offer",
       name: "AI Product Validation",
       priceSpecification: {
         "@type": "PriceSpecification",
-        minPrice: 16000,
+        minPrice: 24000,
         priceCurrency: "USD",
       },
     },

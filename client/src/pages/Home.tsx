@@ -37,7 +37,7 @@ const START_WAYS = [
   {
     result: "Prove one change in four weeks before you fund the build",
     name: "AI Product Validation",
-    meta: "From $16,000, 4 weeks",
+    meta: "From $24,000, 4 weeks",
     stage: "Prove (Validation)",
     href: "/consulting#ai-product-validation",
   },
@@ -322,7 +322,7 @@ export default function Home() {
               call: build it, change it, or stop.
             </p>
             <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
-              4 weeks · From $16,000 · Fixed fee set in your proposal
+              4 weeks · From $24,000 · Fixed fee set in your proposal
             </p>
             <Link
               href="/consulting#ai-product-validation"

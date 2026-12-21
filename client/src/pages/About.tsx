@@ -142,7 +142,7 @@ const capabilities = [
       "Testing whether an AI workflow or feature holds up with real users before engineering spends a quarter building it.",
     points: [
       "Go, no-go, or pivot with evidence",
-      "V1 hi-fi prototype; production stays with your engineers",
+      "V1 hi-fi prototype: A clickable version of one core flow, tested with your customers or staff and filled with real AI answers from your cases. The AI is tested separately against your scorecard. It is not production software. A version running on live AI is available as added scope. Production stays with your engineers.",
       "Written scope with stated assumptions",
     ],
   },
