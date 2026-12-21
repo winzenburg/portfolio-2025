@@ -50,7 +50,7 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "What is not included in AI Product Validation?",
         answer:
-          "Feasibility and production engineering stay with your engineers. AI Product Validation ends in a v1 hi-fi prototype, a go / no-go / pivot call, and a written scope. Building production React or Angular, standing up a design system, and ongoing embedded leadership are outside that fee. Embedded Product and AI Lead covers ongoing judgment after Prove if you want it.",
+          "Feasibility and production engineering stay with your engineers. AI Product Validation ends in a v1 hi-fi prototype, a definition of good scorecard, a go / no-go / pivot call, and a written scope. Building production React or Angular, standing up a design system, and ongoing embedded leadership are outside that fee. Embedded Product and AI Lead covers ongoing judgment after Prove if you want it.",
       },
       {
         question: "Do you work alone?",
@@ -208,7 +208,7 @@ export function sprintServiceJsonLd(): Record<string, unknown> {
     url: "https://winzenburg.com/consulting",
     provider: { "@id": "https://winzenburg.com/#organization" },
     description:
-      "Fixed-fee engagement for enterprise B2B product leaders about to fund an unproven AI workflow or feature. 4 weeks, From $16,000. Ends in a tested prototype, a go, no-go, or pivot recommendation, and a written scope. Feasibility and production engineering stay with the client's engineers.",
+      "Fixed-fee engagement for enterprise B2B product leaders about to fund an unproven AI workflow or feature. 4 weeks, From $16,000. Ends in a tested prototype, a definition of good scorecard, a go, no-go, or pivot recommendation, and a written scope. Feasibility and production engineering stay with the client's engineers.",
     offers: {
       "@type": "Offer",
       name: "AI Product Validation",

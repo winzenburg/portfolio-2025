@@ -66,10 +66,10 @@ const STAGES: Stage[] = [
     offerHref: "/consulting#ai-product-validation",
     offerCta: "See AI Product Validation on consulting",
     question: "Does this AI workflow or feature hold up with real users?",
-    body: "I test the bet with research and synthesis, then leave you with a go, no-go, or pivot call and a v1 hi-fi prototype. Includes a run-cost check for what the AI feature will cost per user or per task at scale. Feasibility and production engineering stay with your team.",
+    body: "I test the bet with research and synthesis, then leave you with a go, no-go, or pivot call and a v1 hi-fi prototype. Next to the prototype, I build a definition of good scorecard. I collect 20 to 30 real cases from your history, and your domain expert compares two answers, A and B, for each case and explains why one is better. Those reasons become the criteria the prototype is judged against. Includes a run-cost check for what the AI feature will cost per user or per task at scale. Feasibility and production engineering stay with your team.",
     meta: "4 weeks · From $16,000, fixed fee set in your proposal",
     deliverable:
-      "A go / no-go / pivot call, a v1 hi-fi prototype, a written scope with stated assumptions, and a run-cost check.",
+      "A go / no-go / pivot call, a v1 hi-fi prototype, a definition of good scorecard you keep, a written scope with stated assumptions, and a run-cost check.",
   },
   {
     slug: "run",
@@ -78,7 +78,7 @@ const STAGES: Stage[] = [
     offerHref: "/consulting#embedded-product-and-ai-lead",
     offerCta: "See Embedded Product and AI Lead on consulting",
     question: "Who owns whether the AI workflows and product bets pay back?",
-    body: "I own the AI workflows and product bets, the targets they tie to, a weekly review of what the agents got wrong and what changed, and a monthly business review. Design systems sit here when you need the next initiative to ship faster and stay consistent. Your engineers own production code.",
+    body: "I own the AI workflows and product bets, the targets they tie to, a weekly review of what the agents got wrong and what changed, and a monthly business review. If you came through AI Product Validation, that weekly review checks the agents against the definition of good scorecard you kept. Design systems sit here when you need the next initiative to ship faster and stay consistent. Your engineers own production code.",
     meta: "From $13K/month · billed monthly in advance · 30 days' notice",
     deliverable:
       "Ongoing ownership of the workflows and bets, weekly agent review, monthly business review, and design system direction when scoped.",
@@ -99,7 +99,7 @@ const GOVERNANCE = [
   {
     question: "What do you hand back when the engagement ends?",
     answer:
-      "You keep the deliverables, decision log, prototypes, and working files. Access credentials are revoked. Methods and templates I walked in with stay mine, with a perpetual license for anything embedded in your deliverables.",
+      "You keep the deliverables, decision log, prototypes, the definition of good scorecard, and working files. Access credentials are revoked. Methods and templates I walked in with stay mine, with a perpetual license for anything embedded in your deliverables.",
   },
 ] as const;
 
