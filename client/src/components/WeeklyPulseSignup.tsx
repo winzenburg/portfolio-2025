@@ -1,6 +1,8 @@
 import { useId, useState, type FormEvent } from "react";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
+import { SignupHoneypot, TurnstileWidget } from "@/components/SignupBotFields";
+import { useSignupGuard } from "@/lib/signupGuard";
 
 type SubscribeStatus = "idle" | "loading" | "success" | "error";
 
@@ -35,6 +37,8 @@ export function WeeklyPulseSignupForm() {
   const firstNameId = useId();
   const emailId = useId();
   const errorId = useId();
+  const { honeypotRef, guardFields, turnstileSiteKey, setTurnstileToken } =
+    useSignupGuard("/api/subscribe-weekly-scan");
 
   const handleSubmit = async (event: FormEvent) => {
     event.preventDefault();
@@ -42,12 +46,18 @@ export function WeeklyPulseSignupForm() {
     setErrorMessage("");
 
     try {
+      const guard = await guardFields();
+      if (!guard) {
+        throw new Error("Something went wrong. Please refresh the page and try again.");
+      }
+
       const response = await fetch("/api/subscribe-weekly-scan", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           email,
           ...(firstName.trim() ? { firstName: firstName.trim() } : {}),
+          ...guard,
         }),
       });
 
@@ -98,7 +108,8 @@ export function WeeklyPulseSignupForm() {
       </div>
 
       {status === "success" ? null : (
-        <form onSubmit={handleSubmit} className="mt-6 space-y-4">
+        <form onSubmit={handleSubmit} className="relative mt-6 space-y-4">
+          <SignupHoneypot inputRef={honeypotRef} />
           <div>
             <label
               htmlFor={firstNameId}
@@ -141,6 +152,10 @@ export function WeeklyPulseSignupForm() {
               className={FIELD_CLASS}
             />
           </div>
+
+          {turnstileSiteKey ? (
+            <TurnstileWidget siteKey={turnstileSiteKey} onToken={setTurnstileToken} />
+          ) : null}
 
           <Button type="submit" size="lg" className="w-full" disabled={status === "loading"}>
             {status === "loading" ? "Subscribing…" : "Subscribe"}

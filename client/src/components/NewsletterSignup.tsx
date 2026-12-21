@@ -2,6 +2,8 @@ import { useId, useState } from "react";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { trackNewsletterSignup } from "@/lib/analytics";
+import { SignupHoneypot, TurnstileWidget } from "@/components/SignupBotFields";
+import { useSignupGuard } from "@/lib/signupGuard";
 
 const NEWSLETTER_ENABLED = true;
 
@@ -12,6 +14,8 @@ export default function NewsletterSignup() {
   >("idle");
   const [errorMessage, setErrorMessage] = useState("");
   const emailId = useId();
+  const { honeypotRef, guardFields, turnstileSiteKey, setTurnstileToken } =
+    useSignupGuard("/api/subscribe");
 
   // Return nothing when disabled
   if (!NEWSLETTER_ENABLED) {
@@ -24,10 +28,15 @@ export default function NewsletterSignup() {
     setErrorMessage("");
 
     try {
+      const guard = await guardFields();
+      if (!guard) {
+        throw new Error("Something went wrong. Please refresh the page and try again.");
+      }
+
       const response = await fetch("/api/subscribe", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email }),
+        body: JSON.stringify({ email, ...guard }),
       });
 
       const data: { success?: boolean; error?: string } = await response.json();
@@ -75,7 +84,8 @@ export default function NewsletterSignup() {
             </p>
           </div>
         ) : (
-          <form onSubmit={handleNewsletterSubmit} className="mx-auto max-w-xl">
+          <form onSubmit={handleNewsletterSubmit} className="relative mx-auto max-w-xl">
+              <SignupHoneypot inputRef={honeypotRef} />
             <label htmlFor={emailId} className="sr-only">
               Email address
             </label>
@@ -100,6 +110,9 @@ export default function NewsletterSignup() {
                 {subscribeStatus === "loading" ? "Subscribing…" : "Subscribe"}
               </Button>
             </div>
+            {turnstileSiteKey ? (
+              <TurnstileWidget siteKey={turnstileSiteKey} onToken={setTurnstileToken} />
+            ) : null}
             {subscribeStatus === "error" ? (
               <p
                 role="alert"

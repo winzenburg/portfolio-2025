@@ -1,66 +1,14 @@
-const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+import {
+  guardSignupRequest,
+  handleFormTokenRequest,
+  jsonResponse,
+  type GuardEvent,
+  type GuardResponse,
+} from "./lib/signup-guard";
+
 const RESEND_API_BASE = "https://api.resend.com";
 
-interface NetlifyFunctionEvent {
-  httpMethod: string;
-  body: string | null;
-}
-
-interface NetlifyFunctionResponse {
-  statusCode: number;
-  headers: Record<string, string>;
-  body: string;
-}
-
-type NetlifyFunctionHandler = (
-  event: NetlifyFunctionEvent,
-) => Promise<NetlifyFunctionResponse>;
-
-function jsonResponse(
-  statusCode: number,
-  body: Record<string, unknown>,
-): NetlifyFunctionResponse {
-  return {
-    statusCode,
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(body),
-  };
-}
-
-interface ParsedBody {
-  email: string;
-  firstName?: string;
-}
-
-function parseBody(event: NetlifyFunctionEvent): ParsedBody | null {
-  if (!event.body) return null;
-
-  try {
-    const parsed = JSON.parse(event.body) as unknown;
-    if (
-      typeof parsed !== "object" ||
-      parsed === null ||
-      !("email" in parsed) ||
-      typeof (parsed as { email: unknown }).email !== "string"
-    ) {
-      return null;
-    }
-
-    const email = (parsed as { email: string }).email.trim();
-    const rawFirstName =
-      "firstName" in parsed &&
-      typeof (parsed as { firstName: unknown }).firstName === "string"
-        ? (parsed as { firstName: string }).firstName.trim()
-        : undefined;
-
-    return {
-      email,
-      firstName: rawFirstName || undefined,
-    };
-  } catch {
-    return null;
-  }
-}
+type NetlifyFunctionHandler = (event: GuardEvent) => Promise<GuardResponse>;
 
 function isAlreadyExistsError(status: number, body: unknown): boolean {
   if (status === 409) return true;
@@ -78,6 +26,10 @@ function isAlreadyExistsError(status: number, body: unknown): boolean {
 }
 
 export const handler: NetlifyFunctionHandler = async (event) => {
+  if (event.httpMethod === "GET") {
+    return handleFormTokenRequest();
+  }
+
   if (event.httpMethod !== "POST") {
     return jsonResponse(405, { error: "Method not allowed" });
   }
@@ -97,10 +49,11 @@ export const handler: NetlifyFunctionHandler = async (event) => {
     return jsonResponse(500, { error: "Subscription is not configured." });
   }
 
-  const parsed = parseBody(event);
-  if (!parsed || !EMAIL_REGEX.test(parsed.email)) {
-    return jsonResponse(400, { error: "Please enter a valid email address." });
+  const guard = await guardSignupRequest(event);
+  if (guard.kind === "respond") {
+    return guard.response;
   }
+  const parsed = guard.body;
 
   const { email, firstName } = parsed;
 
