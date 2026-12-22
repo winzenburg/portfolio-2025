@@ -164,6 +164,9 @@ const MapTheWorkBeforeYouAutomate = lazy(
 const TheProductGotCheapTheCustomerDidnt = lazy(
   () => import("./pages/articles/TheProductGotCheapTheCustomerDidnt"),
 );
+const AskForTheWorstMonth = lazy(() => import("./pages/articles/AskForTheWorstMonth"));
+const AutonomyIsEarned = lazy(() => import("./pages/articles/AutonomyIsEarned"));
+const WhatDoesOneDecisionCost = lazy(() => import("./pages/articles/WhatDoesOneDecisionCost"));
 const Pulse20261214 = lazy(() => import("./pages/pulse/2026-12-14"));
 const Pulse20261207 = lazy(() => import("./pages/pulse/2026-12-07"));
 const Pulse20261123 = lazy(() => import("./pages/pulse/2026-11-23"));
@@ -457,6 +460,15 @@ function Router() {
         </Route>
         <Route path="/articles/the-product-got-cheap-the-customer-didnt">
           {() => <LazyRoute component={TheProductGotCheapTheCustomerDidnt} />}
+        </Route>
+        <Route path="/articles/ask-for-the-worst-month">
+          {() => <LazyRoute component={AskForTheWorstMonth} />}
+        </Route>
+        <Route path="/articles/autonomy-is-earned">
+          {() => <LazyRoute component={AutonomyIsEarned} />}
+        </Route>
+        <Route path="/articles/what-does-one-decision-cost">
+          {() => <LazyRoute component={WhatDoesOneDecisionCost} />}
         </Route>
         <Route path="/pulse/2026-12-14">
           {() => <LazyRoute component={Pulse20261214} />}
