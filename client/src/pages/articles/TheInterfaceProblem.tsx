@@ -336,6 +336,10 @@ export default function TheInterfaceProblem() {
               We over-built the engine. The work now is the vehicle non-technical people can actually drive.
             </p>
 
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              If you've bought an AI platform and adoption is flat, the question is whether to keep funding it, fix how people meet it, or stop. That's the call the <Link href="/consulting#product-investment-review" className="text-primary underline underline-offset-4 hover:text-primary/80">Product Investment Review</Link> makes in five business days.
+            </p>
+
             <h3 className="text-xl font-bold text-foreground mt-12 mb-4">
               References
             </h3>

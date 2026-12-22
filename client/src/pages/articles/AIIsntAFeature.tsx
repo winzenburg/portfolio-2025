@@ -93,7 +93,7 @@ export default function AIIsntAFeature() {
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
-              The first is AI getting bolted into existing software. Microsoft Copilot in Office. Google Gemini in Docs and Gmail. Legacy product management tools adding a "summarize this" button. These integrations are real and they're useful. But they're also limited. You're getting a 10-30% productivity improvement on individual tasks. The underlying process, with all its handoffs, silos, and friction, stays exactly the same.
+              The first is AI getting bolted into existing software. Microsoft Copilot in Office. Google Gemini in Docs and Gmail. Legacy product management tools adding a "summarize this" button. These integrations are real and they're useful. But they're also limited. Field studies put the gain at roughly 15 to 25% on individual tasks: 15% more issues resolved per hour for customer support agents, and consultants finishing tasks 25% faster. The underlying process, with all its handoffs, silos, and friction, stays exactly the same.
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
@@ -106,7 +106,7 @@ export default function AIIsntAFeature() {
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
                     <span className="text-destructive">✗</span>
-                    <span className="text-muted-foreground">10-30% faster on individual tasks</span>
+                    <span className="text-muted-foreground">15-25% faster on individual tasks</span>
                   </div>
                   <div className="flex items-start gap-2">
                     <span className="text-destructive">✗</span>
@@ -232,6 +232,10 @@ export default function AIIsntAFeature() {
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
+              They also need a sponsor who can change how work crosses team lines. In most companies, that's the COO, not whoever bought the tool.
+            </p>
+
+            <p className="text-muted-foreground leading-relaxed mb-6">
               This also means that design ops and product ops are in a different position than they were two years ago. The role used to be about creating consistency and reducing friction at the margins. Now it's about something bigger: figuring out which parts of the organization's product process are ready to be rebuilt, and building the case for doing it. That's a strategic seat, if they choose to take it.
             </p>
 
@@ -248,34 +252,34 @@ export default function AIIsntAFeature() {
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
-              Mediocre execution becomes harder to defend. The table stakes just went up.
-            </p>
-
-            <p className="text-muted-foreground leading-relaxed mb-6">
-              A lot of product and design teams are using AI to protect the old model, to do the same work with less effort. That's the wrong frame. The better question is what becomes possible now that the economics of building have changed.
+              For a COO, this is an operations question as much as a product one. The work that disappears in a real redesign is mostly coordination: handoffs, status meetings, and rework when something got lost between teams. That's where the hours, and the cost, actually sit.
             </p>
 
             <div className="my-8 bg-muted border border-primary/20 rounded-lg p-6">
-              <h3 className="text-lg font-semibold text-primary mb-4">Better questions to be asking</h3>
+              <h3 className="text-lg font-semibold text-primary mb-4">Questions to ask about one workflow</h3>
               <div className="space-y-3">
                 <div className="flex items-start gap-3 text-muted-foreground">
                   <span className="text-primary mt-1 text-lg leading-none">→</span>
-                  <span>What can you offer users now that wasn't viable six months ago, because you lacked the capacity to build it?</span>
+                  <span>Which steps exist only because of an old system, an old policy or one person's habit?</span>
                 </div>
                 <div className="flex items-start gap-3 text-muted-foreground">
                   <span className="text-primary mt-1 text-lg leading-none">→</span>
-                  <span>What friction inside your design and engineering teams has just become optional?</span>
+                  <span>Where does work sit waiting between teams, and for how long?</span>
                 </div>
                 <div className="flex items-start gap-3 text-muted-foreground">
                   <span className="text-primary mt-1 text-lg leading-none">→</span>
-                  <span>What decisions can you make faster, and with more confidence, because the feedback loop is now measured in hours instead of weeks?</span>
+                  <span>Which decisions need a named person, and which only need a rule?</span>
                 </div>
                 <div className="flex items-start gap-3 text-muted-foreground">
                   <span className="text-primary mt-1 text-lg leading-none">→</span>
-                  <span>What becomes possible when your best people spend their time on judgment instead of overhead?</span>
+                  <span>What will you measure before and after, so you know the redesign worked?</span>
                 </div>
               </div>
             </div>
+
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              I walk through how to answer those in <Link href="/articles/map-the-work-before-you-automate-it" className="text-primary underline underline-offset-4 hover:text-primary/80">Map the Work Before You Automate It</Link>.
+            </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
               The teams that win with AI won't be the ones who automated their existing process. They'll be the ones who looked at what the automation made possible, and redesigned around that.
@@ -287,12 +291,25 @@ export default function AIIsntAFeature() {
               </p>
             </div>
 
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              If you're about to fund an AI rollout and nobody has decided which workflow it should change, that's the decision I help product leaders and COOs work through. The <Link href="/consulting#product-investment-review" className="text-primary underline underline-offset-4 hover:text-primary/80">Product Investment Review</Link> gives you a keep, fix or stop call in five business days.
+            </p>
+
+            <h3 className="text-xl font-bold text-foreground mt-12 mb-4">
+              References
+            </h3>
+
+            <ul className="text-muted-foreground text-sm leading-relaxed mb-10 space-y-2">
+              <li>Brynjolfsson, E., Li, D., & Raymond, L. "Generative AI at Work." <em>The Quarterly Journal of Economics</em>, 2025.</li>
+              <li>Dell'Acqua, F., et al. "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality." Harvard Business School Working Paper 24-013, 2023.</li>
+            </ul>
+
             <ArticleFaq
               items={[
                 {
                   question: "Why isn't AI just another product feature?",
                   answer:
-                    "Feature bolt-ons improve individual tasks by roughly 10 to 30% while leaving handoffs, silos, and process friction intact. The durable advantage comes from redesigning the workflow around AI, not from adding a summarize button to the old process.",
+                    "Feature bolt-ons improve individual tasks by roughly 15 to 25% in field studies while leaving handoffs, silos, and process friction intact. The durable advantage comes from redesigning the workflow around AI, not from adding a summarize button to the old process.",
                 },
                 {
                   question: "Who should own AI workflow redesign inside a product org?",

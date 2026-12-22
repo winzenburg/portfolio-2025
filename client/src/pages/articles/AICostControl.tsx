@@ -62,6 +62,10 @@ export default function AICostControl() {
           {/* Article Body */}
           <div className="prose prose-lg max-w-none [&_p]:mb-6 [&_p:last-child]:mb-0 [&_blockquote]:my-8 [&_blockquote:last-child]:mb-0 [&_ul]:my-6 [&_ol]:my-6 [&_ul]:pl-6 [&_ol]:pl-6 [&_ul]:list-disc [&_ol]:list-decimal [&_li]:my-2 [&_li]:marker:text-primary [&_li]:text-foreground">
             <p className="text-muted-foreground leading-relaxed mb-6">
+              If you're a CFO or COO looking at a growing AI bill, the model's price per call is rarely the number to chase. The bigger line is the work you pay for twice: calls repeated because people couldn't tell whether the first one worked, and outputs generated again because nobody saved the last ones. That's an operations problem, and it's fixable without slowing the team down. The rest of this piece shows how, starting with what I found in my own builds.
+            </p>
+
+            <p className="text-muted-foreground leading-relaxed mb-6">
               I learned this lesson the expensive way. When I first started building AI-powered workflows, I watched costs spike in ways that seemed random. One week would be cheap, the next week would blow the budget. It took months of digging through logs to understand what was actually happening.
             </p>
 
@@ -315,6 +319,10 @@ export default function AICostControl() {
                 </div>
               </div>
             </div>
+
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              If your AI spend is growing and nobody can say what it's buying, the <Link href="/consulting#product-investment-review" className="text-primary underline underline-offset-4 hover:text-primary/80">Product Investment Review</Link> gives you a keep, fix or stop call on each AI bet in five business days.
+            </p>
 
             <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
               <h3 className="text-2xl font-bold text-foreground mb-4">When the AI bill grows faster than usage</h3>

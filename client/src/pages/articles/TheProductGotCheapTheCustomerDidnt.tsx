@@ -227,11 +227,15 @@ export default function TheProductGotCheapTheCustomerDidnt() {
             </p>
 
             <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
-              Where Founders Go Wrong
+              Where Teams Go Wrong
             </h2>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
               The most common mistake is answering a customer problem with more product. Traffic is low, so we build a feature. Nobody books a call, so we redesign the page. Those are build tasks, and build tasks feel productive because you can finish them. The customer costs take longer and have no obvious finish line, which is exactly why they're easy to avoid.
+            </p>
+
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              Large product teams make the same mistake at a bigger scale. When adoption is flat, the roadmap fills with more features, because features are the work the team knows how to plan, staff and finish. The customer's cost to switch or to trust the new thing stays exactly where it was.
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6">

@@ -78,7 +78,7 @@ export default function DesignSystemsFail() {
             </div>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
-              The data reveals three core problems that kill design systems. But more importantly, I've discovered three AI-powered solutions that actually work. Here's what I've learned.
+              In my experience, three problems kill design systems. But more importantly, I've found three AI-powered solutions that actually work. Here's what I've learned.
             </p>
 
             <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
@@ -105,7 +105,7 @@ export default function DesignSystemsFail() {
             <div className="my-10 grid md:grid-cols-3 gap-6">
               <div className="bg-muted/50 border border-destructive/30 rounded-lg p-6 text-center">
                 <div className="text-3xl font-bold text-destructive mb-2">$800K+</div>
-                <div className="text-muted-foreground text-sm">Wasted investment</div>
+                <div className="text-muted-foreground text-sm">Typical spend before launch</div>
               </div>
               <div className="bg-muted/50 border border-destructive/30 rounded-lg p-6 text-center">
                 <div className="text-3xl font-bold text-destructive mb-2">&lt;20%</div>
@@ -113,9 +113,12 @@ export default function DesignSystemsFail() {
               </div>
               <div className="bg-muted/50 border border-destructive/30 rounded-lg p-6 text-center">
                 <div className="text-3xl font-bold text-destructive mb-2">12-18 mo</div>
-                <div className="text-muted-foreground text-sm">Build time wasted</div>
+                <div className="text-muted-foreground text-sm">Typical build time</div>
               </div>
             </div>
+            <p className="text-muted-foreground text-sm text-center -mt-6 mb-10">
+              The pattern I've seen most often in the programs I've led and been called into, not an industry survey.
+            </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
               The cost of this failure extends beyond the wasted investment. There's also the ongoing burden of maintaining a system that nobody uses, the continued inconsistency across products, and the growing cynicism about design systems in general. I've seen this pattern kill design system initiatives at multiple organizations, and it's remarkably consistent across company size and industry.
@@ -427,7 +430,7 @@ export default function DesignSystemsFail() {
             </h2>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
-              We're at an inflection point in how design systems get built and maintained. Companies that adopt AI-powered approaches will scale adoption through intelligent documentation, maintain systems through automation, and evolve quickly through data-driven governance. They'll ship systems in weeks instead of months, achieve 90%+ adoption instead of 20%, and maintain them with small teams instead of large ones.
+              We're at an inflection point in how design systems get built and maintained. Companies that adopt AI-powered approaches will scale adoption through intelligent documentation, maintain systems through automation, and evolve quickly through data-driven governance. They'll ship systems in weeks instead of months and maintain them with small teams instead of large ones. The team I described above went from 30% to 90% adoption in a month without changing a component.
             </p>
 
             {/* Traditional vs AI-Powered Comparison */}
@@ -445,7 +448,7 @@ export default function DesignSystemsFail() {
                   </div>
                   <div className="flex items-start gap-2">
                     <span className="text-destructive">✗</span>
-                    <span className="text-muted-foreground">20+ hours/week maintenance</span>
+                    <span className="text-muted-foreground">Manual audits every release</span>
                   </div>
                   <div className="flex items-start gap-2">
                     <span className="text-destructive">✗</span>
@@ -466,11 +469,11 @@ export default function DesignSystemsFail() {
                   </div>
                   <div className="flex items-start gap-2">
                     <span className="text-primary">✓</span>
-                    <span className="text-muted-foreground">90%+ adoption</span>
+                    <span className="text-muted-foreground">Adoption that keeps climbing</span>
                   </div>
                   <div className="flex items-start gap-2">
                     <span className="text-primary">✓</span>
-                    <span className="text-muted-foreground">2 hours/week oversight</span>
+                    <span className="text-muted-foreground">Automated checks at every commit</span>
                   </div>
                   <div className="flex items-start gap-2">
                     <span className="text-primary">✓</span>
@@ -490,6 +493,10 @@ export default function DesignSystemsFail() {
 
             <p className="text-muted-foreground leading-relaxed mb-6">
               The tools exist today to build design systems the new way. The frameworks are proven. The only question is how quickly organizations will recognize that the old approach no longer works at the pace modern product development demands.
+            </p>
+
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              If you're deciding whether to keep funding a design system nobody uses, fix how teams adopt it, or stop, that's the call the <Link href="/consulting#product-investment-review" className="text-primary underline underline-offset-4 hover:text-primary/80">Product Investment Review</Link> makes in five business days.
             </p>
 
             <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
