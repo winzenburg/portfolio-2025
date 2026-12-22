@@ -10,7 +10,7 @@ import HeroImage from "@/components/HeroImage";
 const ARTICLE_TITLE = "What Does One Decision Cost?";
 
 const HERO_ALT =
-  "A cobalt machine feeds cream cards along a belt toward a brass balance, where one card on one pan weighs against a stack of gold coins on the other, as a figure in a dark coat and hat looks on under a terracotta sky.";
+  "Two balance scales on warm paper. One pan holds a single checklist page and the other is piled with coins, hourglasses and crumpled papers, while a woman in orange shrugs between them and a small blue robot waits nearby.";
 
 const ARTICLE_DESCRIPTION =
   "AI spend shows up as seats and API invoices. The number that decides whether a workflow pays is the cost of one decision against its value, and design sets it.";

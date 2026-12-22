@@ -10,7 +10,7 @@ import HeroImage from "@/components/HeroImage";
 const ARTICLE_TITLE = "Autonomy Is Earned";
 
 const HERO_ALT =
-  "A small cobalt robot carrying a cream card rolls along a path up three dark terraces, past open gates with red flags and people watching, toward a closed gate and a gold coin at the top.";
+  "A person and a small blue robot walk up a moonlit hill on cream stepping stones, past three blue gates with red flags, toward a gold coin at the top.";
 
 const ARTICLE_DESCRIPTION =
   "The real decision about an AI agent isn't whether to use it. It's how much it may do alone today, and what evidence moves it up to the next rung.";

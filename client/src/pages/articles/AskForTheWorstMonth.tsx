@@ -10,7 +10,7 @@ import HeroImage from "@/components/HeroImage";
 const ARTICLE_TITLE = "Ask for the Worst Month";
 
 const HERO_ALT =
-  "A figure in a cobalt coat holds a lantern beside the shortest of twelve cream stone columns on a dark hillside, while the tallest column flies a red flag and a figure in a dark coat and hat looks up at it.";
+  "On a night hill under a yellow moon, stacks of painted paper blocks form a bar chart. The tallest stack carries a red flag, two people stand reading a report, and a kneeling figure holds a lantern up to the shortest stack.";
 
 const ARTICLE_DESCRIPTION =
   "Most AI numbers that reach a budget meeting are projections, annualized weeks or install counts. Before you fund the bet, turn each one back into what actually happened.";

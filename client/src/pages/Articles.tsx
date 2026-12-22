@@ -63,7 +63,7 @@ const articles: Article[] = [
     slug: "ask-for-the-worst-month",
     category: "Business Strategy",
     heroImage: "/images/articles/ask-for-the-worst-month-hero.webp",
-    heroAlt: "A figure in a cobalt coat holds a lantern beside the shortest of twelve cream stone columns on a dark hillside, while the tallest column flies a red flag and a figure in a dark coat and hat looks up at it."
+    heroAlt: "On a night hill under a yellow moon, stacks of painted paper blocks form a bar chart. The tallest stack carries a red flag, two people stand reading a report, and a kneeling figure holds a lantern up to the shortest stack."
   },
   {
     id: "59",
@@ -74,7 +74,7 @@ const articles: Article[] = [
     slug: "autonomy-is-earned",
     category: "AI Workflow",
     heroImage: "/images/articles/autonomy-is-earned-hero.webp",
-    heroAlt: "A small cobalt robot carrying a cream card rolls along a path up three dark terraces, past open gates with red flags and people watching, toward a closed gate and a gold coin at the top."
+    heroAlt: "A person and a small blue robot walk up a moonlit hill on cream stepping stones, past three blue gates with red flags, toward a gold coin at the top."
   },
   {
     id: "58",
@@ -85,7 +85,7 @@ const articles: Article[] = [
     slug: "what-does-one-decision-cost",
     category: "Business Strategy",
     heroImage: "/images/articles/what-does-one-decision-cost-hero.webp",
-    heroAlt: "A cobalt machine feeds cream cards along a belt toward a brass balance, where one card on one pan weighs against a stack of gold coins on the other, as a figure in a dark coat and hat looks on under a terracotta sky."
+    heroAlt: "Two balance scales on warm paper. One pan holds a single checklist page and the other is piled with coins, hourglasses and crumpled papers, while a woman in orange shrugs between them and a small blue robot waits nearby."
   },
   {
     id: "57",
