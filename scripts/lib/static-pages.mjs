@@ -171,7 +171,7 @@ export const STATIC_PAGES = [
     title: "SaaS Design System Case Study | Ryan Winzenburg",
     description:
       "How a SaaS design system was structured for velocity, consistency, and adoption across product teams.",
-    ogImage: "/project-saas-design-system.webp",
+    ogImage: "/images/kinetic-ui-site-og.webp",
     ogType: "article",
     changefreq: "monthly",
     priority: "0.7",

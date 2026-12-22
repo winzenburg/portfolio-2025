@@ -144,8 +144,8 @@ const clientProjects: Project[] = [
     slug: "/case-study/saas-design-system",
     kicker: "RUN · SERIES C SAAS · 2024",
     title: "Kinetic UI Design System",
-    image: "/saas-ds-welcome.webp",
-    imageAlt: "Kinetic UI Design System",
+    image: "/images/kinetic-ui-site-hero.webp",
+    imageAlt: "The kinetic-ui.com home page: Ship on-brand UI without the rework",
     role: "Led the design system from strategy through execution. Built AI-augmented workflows so a 2-person team could deliver 48 components, tokens, and Storybook docs. Trained the internal team on the new process. Separate from Comcast design system work.",
     metricsLabel: "LEADERSHIP IMPACT",
     metrics: [
