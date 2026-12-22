@@ -36,10 +36,10 @@ const START_WAYS = [
   },
   {
     result: "Prove one change in four weeks before you fund the build",
-    name: "AI Product Validation",
+    name: "Product Validation",
     meta: "From $24,000, 4 weeks",
     stage: "Prove (Validation)",
-    href: "/consulting#ai-product-validation",
+    href: "/consulting#product-validation",
   },
   {
     result: "Keep the AI workflows and product bets pointed at your targets every week",
@@ -100,8 +100,8 @@ const SITUATIONS = [
   },
   {
     title:
-      "We want AI to cut cost or help customers, and need proof it works before we build.",
-    href: "/consulting#ai-product-validation",
+      "We have a new feature, workflow or AI idea to help customers or cut cost, and need proof it works before we build.",
+    href: "/consulting#product-validation",
   },
   {
     title:
@@ -186,8 +186,8 @@ export default function Home() {
   return (
     <SiteLayout currentPage="home">
       <PageSeo
-        title="Fewer features, more revenue and lower costs | AI Product Validation and Embedded Product and AI Lead | Ryan Winzenburg"
-        description="Fewer features. More revenue and lower costs. I work with enterprise B2B product leaders on the changes that win and keep customers or take waste out of how the business runs. Product Investment Review, AI Product Validation, and Embedded Product and AI Lead."
+        title="Fewer features, more revenue and lower costs | Product Validation and Embedded Product and AI Lead | Ryan Winzenburg"
+        description="Fewer features. More revenue and lower costs. I work with enterprise B2B product leaders on the changes that win and keep customers or take waste out of how the business runs. Product Investment Review, Product Validation, and Embedded Product and AI Lead."
         path="/"
         ogImage="/images/home-hero-map.webp"
         ogType="website"
@@ -319,18 +319,19 @@ export default function Home() {
         </ul>
       </Section>
 
-      {/* 4. AI Product Validation & Sample Decision Brief */}
+      {/* 4. Product Validation & Sample Decision Brief */}
       <Section tone="muted" labelledBy="home-validation-heading">
         <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
           <div>
             <Eyebrow className="mb-4">Prove (Validation)</Eyebrow>
             <SectionTitle id="home-validation-heading">
-              Find out whether an AI workflow helps your customers or cuts your
+              Find out whether a product idea helps your customers or cuts your
               costs.
             </SectionTitle>
             <p className="mt-6 text-lg leading-relaxed text-ink-muted">
-              In four weeks I prototype one workflow and test it with your
-              customers or your staff. You get the evidence, a first-release
+              In four weeks I prototype one feature, workflow or AI capability
+              and test it with your customers or your staff against pass marks we
+              agree up front. You get the evidence, a first-release
               scope sized to it, a definition of good scorecard, and a clear
               call: build it, change it, or stop.
             </p>
@@ -338,10 +339,10 @@ export default function Home() {
               4 weeks · From $24,000 · Fixed fee set in your proposal
             </p>
             <Link
-              href="/consulting#ai-product-validation"
+              href="/consulting#product-validation"
               className="group mt-8 inline-flex items-center gap-2 text-sm font-medium text-primary transition-colors hover:text-primary/80"
             >
-              Explore AI Product Validation
+              Explore Product Validation
               <ArrowRight
                 className="h-4 w-4 transition-transform motion-safe:group-hover:translate-x-1"
                 aria-hidden="true"
