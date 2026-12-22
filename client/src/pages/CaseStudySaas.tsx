@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'wouter';
+import { ArrowUpRight } from 'lucide-react';
 import PageSeo from "@/components/PageSeo";
 
 const CASE_STUDY_PATH = "/case-study/saas-design-system";
@@ -7,6 +8,7 @@ const CASE_STUDY_TITLE = "SaaS Design System Case Study | Ryan Winzenburg";
 const CASE_STUDY_DESCRIPTION =
   "How a SaaS design system was structured for velocity, consistency, and adoption across product teams.";
 const CASE_STUDY_OG_IMAGE = "/project-saas-design-system.webp";
+const KINETIC_UI_URL = "https://kinetic-ui.com";
 
 const caseStudyJsonLd: Record<string, unknown>[] = [
   {
@@ -71,8 +73,21 @@ const CaseStudySaas: React.FC = () => {
           <h1 className="font-['Playfair_Display'] text-5xl md:text-6xl font-bold mb-6">
             Kinetic UI Design System
           </h1>
-          <p className="text-xl text-muted-foreground mb-8">
+          <p className="text-xl text-muted-foreground mb-4">
             Automated token governance, delivered in 4 weeks
+          </p>
+          <p className="text-pretty text-base text-muted-foreground mb-8">
+            Now the design system behind my client work.{" "}
+            <a
+              href={KINETIC_UI_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 font-medium text-primary underline underline-offset-4 hover:text-primary/80"
+            >
+              See it at kinetic-ui.com
+              <span className="sr-only"> (opens in a new tab)</span>
+              <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+            </a>
           </p>
           
           {/* Key Metrics */}
@@ -444,6 +459,24 @@ const CaseStudySaas: React.FC = () => {
               </p>
             </div>
           </div>
+        </section>
+
+        {/* Kinetic UI today */}
+        <section className="mb-16 bg-muted border border-primary/20 rounded-lg p-8">
+          <h2 className="font-['Playfair_Display'] text-3xl font-bold mb-4">Kinetic UI today</h2>
+          <p className="text-pretty text-muted-foreground leading-relaxed mb-6">
+            Kinetic UI is now the design system behind my client work. When I start an engagement, I bring it in as the base: your brand goes into the design tokens first, the components read from those tokens, and the whole system is designed to WCAG&nbsp;AA.
+          </p>
+          <a
+            href={KINETIC_UI_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-6 py-3 border border-primary/40 text-primary font-semibold rounded-lg hover:bg-primary/10 transition-colors"
+          >
+            Visit kinetic-ui.com
+            <span className="sr-only"> (opens in a new tab)</span>
+            <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+          </a>
         </section>
 
         {/* CTA */}

@@ -172,6 +172,7 @@ const clientProjects: Project[] = [
         detail: "Runbooks for sustainable maintenance",
       },
     ],
+    liveUrl: "https://kinetic-ui.com",
     analyticsKey: "saas-design-system",
   },
 ];
