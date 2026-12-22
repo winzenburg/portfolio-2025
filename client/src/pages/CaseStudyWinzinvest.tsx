@@ -167,6 +167,9 @@ const CaseStudyWinzinvest: React.FC = () => {
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed mb-12">
             Every order across every client account must clear the same rules-based framework before it reaches Interactive Brokers. AI assisted product development and GTM. Trading and investment decisions stay rules-based; there is no AI in that path.
           </p>
+          <p className="text-base text-muted-foreground max-w-2xl mx-auto leading-relaxed mb-12 -mt-6">
+            Winzinvest went live in about two months. It does the work of a quant and a trade desk, and scales without hiring.
+          </p>
 
           {/* Key Metrics */}
           <div className="grid grid-cols-1 gap-4 max-w-sm mx-auto mb-8">
@@ -188,6 +191,9 @@ const CaseStudyWinzinvest: React.FC = () => {
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
             </svg>
           </a>
+          <p className="mt-6 text-sm text-muted-foreground">
+            Winzinvest is software, not an investment&nbsp;adviser.
+          </p>
         </div>
       </section>
 
@@ -247,7 +253,7 @@ const CaseStudyWinzinvest: React.FC = () => {
         <section className="mb-16">
           <h2 className="font-serif text-4xl font-bold mb-6">The Dashboard</h2>
           <p className="text-muted-foreground leading-relaxed mb-8">
-            The dashboard is the operational nerve center. It surfaces immediate risk state at a glance: net liquidation value, leverage, daily P&L, execution regime, and active macro events. When real capital is at risk, the screen shows risk state first and leaves vanity metrics out.
+            The dashboard is the operational nerve center. It surfaces risk state at a glance: leverage, execution regime, gate status, and active macro events. The screen shows risk state first and leaves vanity metrics out.
           </p>
 
           <Screenshot
@@ -256,24 +262,6 @@ const CaseStudyWinzinvest: React.FC = () => {
             caption="Dashboard overview: system health, setup progress, and live macro events driving execution context"
           />
 
-          <div className="grid md:grid-cols-2 gap-4 mb-8">
-            <div className="rounded-lg overflow-hidden border border-border/50">
-              <img loading="lazy" src={IMG('02_dashboard_equity_curve.webp')} alt="Equity curve" className="w-full" />
-              <div className="bg-muted px-4 py-2 text-sm text-muted-foreground italic">Equity curve and portfolio-level performance metrics</div>
-            </div>
-            <div className="rounded-lg overflow-hidden border border-border/50">
-              <img loading="lazy" src={IMG('06_dashboard_performance.webp')} alt="Performance tab" className="w-full" />
-              <div className="bg-muted px-4 py-2 text-sm text-muted-foreground italic">Performance tab with detailed return attribution</div>
-            </div>
-            <div className="rounded-lg overflow-hidden border border-border/50">
-              <img loading="lazy" src={IMG('04_dashboard_portfolio.webp')} alt="Portfolio tab" className="w-full" />
-              <div className="bg-muted px-4 py-2 text-sm text-muted-foreground italic">Portfolio tab: open positions with real-time P&L</div>
-            </div>
-            <div className="rounded-lg overflow-hidden border border-border/50">
-              <img loading="lazy" src={IMG('05_dashboard_risk.webp')} alt="Risk tab" className="w-full" />
-              <div className="bg-muted px-4 py-2 text-sm text-muted-foreground italic">Risk tab: exposure limits and gate status</div>
-            </div>
-          </div>
         </section>
 
         {/* Product Breakthrough */}
@@ -330,7 +318,7 @@ const CaseStudyWinzinvest: React.FC = () => {
               { n: '01', title: 'Signal Generation', desc: 'Screens strategy candidates (momentum longs, shorts, mean reversion) and options overlay opportunities against the current market regime' },
               { n: '02', title: 'Validation Center', desc: 'Orders pass through the 17-gate framework. If data is missing or risk state is ambiguous, the order is rejected and logged with the specific gate that blocked it' },
               { n: '03', title: 'Broker Routing', desc: 'Eligible orders route directly to IBKR. Hard stops are placed immediately at the broker level, ensuring protection even if software connectivity drops' },
-              { n: '04', title: 'Session Monitoring', desc: 'Positions are tracked continuously, managing profit targets, failed-setup exits, and auto-rolling options at 7 DTE' },
+              { n: '04', title: 'Session Monitoring', desc: 'Positions are tracked continuously, managing exit targets, failed-setup exits, and auto-rolling options at 7 DTE' },
             ].map((s) => (
               <div key={s.n} className="flex gap-5 bg-muted border border-border rounded-lg p-5">
                 <div className="text-2xl font-bold text-primary/80 font-serif w-8 shrink-0">{s.n}</div>
@@ -355,11 +343,6 @@ const CaseStudyWinzinvest: React.FC = () => {
           <p className="text-muted-foreground leading-relaxed mb-8">
             Phase 3 of the product introduces multi-account oversight. Advisors get firm-wide status, a sleeve registry, and a governance queue that surfaces items requiring compliance attention. The authenticated workspace keeps the firm's context persistent across all views, so context never gets lost when switching between accounts.
           </p>
-          <Screenshot
-            src={IMG('10_firm_command_center.webp')}
-            alt="Firm Command Center"
-            caption="Firm Command Center: multi-account NLV, P&L, open positions, and governance queue from a single authenticated workspace"
-          />
         </section>
 
         <section className="mb-16">
@@ -371,12 +354,6 @@ const CaseStudyWinzinvest: React.FC = () => {
               <div className="bg-muted px-4 py-2 text-sm text-muted-foreground italic">Platform overview page for advisor onboarding</div>
             </div>
           </div>
-
-          <Screenshot
-            src={IMG('11_pricing.webp')}
-            alt="Pricing page"
-            caption="Pricing: tiered access from manual signals to full automation, structured for RIA firm billing"
-          />
         </section>
 
         {/* Technical Stack */}
@@ -477,7 +454,7 @@ const CaseStudyWinzinvest: React.FC = () => {
         {/* CTA */}
         <section className="border-t border-border pt-12 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
           <div>
-            <p className="text-muted-foreground text-sm mb-1">See it live</p>
+            <p className="text-muted-foreground text-sm mb-1">See it live. Winzinvest is software, not an investment&nbsp;adviser.</p>
             <a
               href="https://winzinvest.com"
               target="_blank"

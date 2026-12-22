@@ -48,7 +48,7 @@ export default function OverviewVideoBand({
             controls
             playsInline
             preload="metadata"
-            poster="/images/winzenburg-overview-poster.webp"
+            poster="/images/winzenburg-overview-poster-2026-12.webp"
           >
             <source
               src="/videos/winzenburg-overview.mp4"
