@@ -185,7 +185,7 @@ const foundedProjects: Project[] = [
     image: "/images/winzinvest-hero-2026.webp",
     imageAlt: "Winzinvest execution platform for RIAs",
 
-    role: "Founder and product lead. AI-assisted product development and GTM for a rules-based trade execution platform for RIAs and family offices. Trading and investment decisions stay rules-based; there is no AI in that path. Founder work, not an external client engagement.",
+    role: "Founder and product lead. AI-assisted product development and GTM for a rules-based trade execution platform for RIAs and family offices. Trading and investment decisions stay rules-based; there is no AI in that path. Founder work, not an external client engagement. Winzinvest is software, not an investment adviser.",
     metrics: [
       { value: "17", label: "Risk Gates / Order" },
       { value: "Live", label: "Rules-based execution product" },
