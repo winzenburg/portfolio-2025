@@ -42,7 +42,7 @@ const HERO_FACTS: Fact[] = [
   {
     label: "Run",
     value: "Monthly",
-    note: "From $13K · 30 days' notice",
+    note: "30 days' notice",
   },
 ];
 
@@ -79,7 +79,7 @@ const STAGES: Stage[] = [
     offerCta: "See Embedded Product and AI Lead on consulting",
     question: "Who owns whether the AI workflows and product bets pay back?",
     body: "I own the AI workflows and product bets, the targets they tie to, a weekly review of what the agents got wrong and what changed, and a monthly business review. If you came through AI Product Validation, that weekly review checks the agents against the definition of good scorecard you kept. Design systems sit here when you need the next initiative to ship faster and stay consistent. Your engineers own production code.",
-    meta: "From $13K/month · billed monthly in advance · 30 days' notice",
+    meta: "Monthly fee set in your proposal · billed monthly in advance · 30 days' notice",
     deliverable:
       "Ongoing ownership of the workflows and bets, weekly agent review, monthly business review, and design system direction when scoped.",
   },
