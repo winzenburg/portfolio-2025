@@ -176,7 +176,7 @@ export default function Pulse20261207() {
               {CENTRAL_SIGNAL}
             </p>
             <p className="text-muted-foreground leading-relaxed text-lg">
-              Agents stopped being a feature you add to software and started showing up as the org chart: three founders running an $80M run rate out of a Slack full of bots, a chief-of-staff agent managing three specialists, a phone agent answering when the owner is closed. What separates the deployments that work from the ones that demo well is the same thing every time: a governed context layer with shared memory, review gates that come off only as trust is earned, and a record of why the agent did what it did. Build that and the agent is a business layer; skip it and you have an expensive chatbot.
+              Agents stopped being a feature you add to software and started showing up as the org chart: three founders projecting an $80M run rate out of a Slack full of bots, a chief-of-staff agent managing three specialists, a phone agent answering when the owner is closed. What separates the deployments that work from the ones that demo well is the same thing every time: a governed context layer with shared memory, review gates that come off only as trust is earned, and a record of why the agent did what it did. Build that and the agent is a business layer; skip it and you have an expensive chatbot.
             </p>
 
             <h2>Five signals that matter</h2>
@@ -276,7 +276,7 @@ export default function Pulse20261207() {
                 </ul>
               </div>
               <p className="text-muted-foreground leading-relaxed text-sm">
-                The week&apos;s most concrete operating model: Eric Siu&apos;s episode profiles a company called heyyyy at an $80M annualized run rate eight months after launch, run by three founders and a Slack full of agents: one channel per department, one thread per task, agents writing lessons into a shared memory bank, and one agent whose job is building the others. Human review gates start on and are removed only as trust is earned; revenue reportedly grew 25% while the founder was away. Sabrina Ramonov runs the same shape at solo scale, with a chief-of-staff bot managing three specialists. Latent Space supplies the unglamorous counterweight: 11,000 pull requests merged in October, under 20% of them for new features.
+                The week&apos;s most concrete operating model: Eric Siu&apos;s episode profiles a company called heyyyy, about seven months after launch, whose co-founder projects an $80M annualized run rate for December (his own unaudited figure), run by three founders and a Slack full of agents: one channel per department, one thread per task, agents writing lessons into a shared memory bank, and one agent whose job is building the others. Human review gates start on and are removed only as trust is earned; revenue reportedly grew 25% while the founder was away. Sabrina Ramonov runs the same shape at solo scale, with a chief-of-staff bot managing three specialists. Latent Space supplies the unglamorous counterweight: 11,000 pull requests merged in October, under 20% of them for new features.
               </p>
             </div>
             <div className="rounded-lg border border-border/50 bg-muted/40 px-6 py-5 mb-6 not-prose">

@@ -55,6 +55,39 @@ interface Article {
 
 const articles: Article[] = [
   {
+    id: "60",
+    title: "Ask for the Worst Month",
+    excerpt: "Most AI numbers that reach a budget meeting are projections, annualized weeks or install counts. Before you fund the next AI bet, turn each number back into what actually happened.",
+    date: "December 22, 2026",
+    readTime: "6 min read",
+    slug: "ask-for-the-worst-month",
+    category: "Business Strategy",
+    heroImage: "/images/articles/ask-for-the-worst-month-hero.webp",
+    heroAlt: "A figure in a cobalt coat holds a lantern beside the shortest of twelve cream stone columns on a dark hillside, while the tallest column flies a red flag and a figure in a dark coat and hat looks up at it."
+  },
+  {
+    id: "59",
+    title: "Autonomy Is Earned",
+    excerpt: "The real decision about an AI agent isn't whether to use it. It's how much it may do alone today, and what evidence moves it to the next rung. Give every agent a ladder before you give it a budget.",
+    date: "December 22, 2026",
+    readTime: "5 min read",
+    slug: "autonomy-is-earned",
+    category: "AI Workflow",
+    heroImage: "/images/articles/autonomy-is-earned-hero.webp",
+    heroAlt: "A small cobalt robot carrying a cream card rolls along a path up three dark terraces, past open gates with red flags and people watching, toward a closed gate and a gold coin at the top."
+  },
+  {
+    id: "58",
+    title: "What Does One Decision Cost?",
+    excerpt: "AI spend shows up as seats and API invoices, which hides which work actually pays. The number that decides it is the cost of one decision against the value of that decision, and the design sets it, not procurement.",
+    date: "December 22, 2026",
+    readTime: "5 min read",
+    slug: "what-does-one-decision-cost",
+    category: "Business Strategy",
+    heroImage: "/images/articles/what-does-one-decision-cost-hero.webp",
+    heroAlt: "A cobalt machine feeds cream cards along a belt toward a brass balance, where one card on one pan weighs against a stack of gold coins on the other, as a figure in a dark coat and hat looks on under a terracotta sky."
+  },
+  {
     id: "57",
     title: "The Product Got Cheap. The Customer Didn't.",
     excerpt: "Building got cheap. The customer didn't. Attention, trust and commitment still take time, and those costs are cheapest to lower before the real build.",
