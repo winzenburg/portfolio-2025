@@ -83,7 +83,7 @@ const OFFER_PATHS: OfferPath[] = [
     whatYouWalkAwayWith:
       "The AI workflows and product bets I own, the targets they tie to, a weekly review of what the agents got wrong and what changed, and a monthly business review. A decision log so the reasons survive turnover. You work with me directly, with no account manager and no junior bench.",
     nextStep: "Discuss monthly support.",
-    meta: "From $13,000 per month. Billed monthly in advance, 30 days' notice to end. No three-month minimum.",
+    meta: "Monthly fee set in your proposal. Billed monthly in advance, 30 days' notice to end. No three-month minimum.",
     anchor: "embedded-product-and-ai-lead",
     cta: "Discuss monthly support",
     service: "embedded-product-and-ai-lead",

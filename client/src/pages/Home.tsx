@@ -44,7 +44,7 @@ const START_WAYS = [
   {
     result: "Keep the AI workflows and product bets pointed at your targets every week",
     name: "Embedded Product and AI Lead",
-    meta: "From $13,000 per month",
+    meta: "Monthly, priced in your proposal",
     stage: "Run (Embedded Product and AI Lead)",
     href: "/consulting#embedded-product-and-ai-lead",
   },
@@ -115,26 +115,39 @@ const SITUATIONS = [
   },
 ] as const;
 
-type FounderProductCard = {
+type BuildingInPublicCard = {
   name: string;
+  label: string;
   body: string;
   href: string;
-  /** Shown only when Ryan approves a real figure. Never invent. */
-  result?: string;
+  /** Short approved stat. Never invent one. */
+  stat?: string;
+  /** Required wording that sits on the card, such as Winzinvest's disclaimer. */
+  note?: string;
 };
 
-const BUILD_WHAT_I_RECOMMEND: FounderProductCard[] = [
+/** Ryan's own products, shown as proof he builds what he recommends. Order: Foundpath, Winzinvest, Kinlet. */
+const BUILDING_IN_PUBLIC: BuildingInPublicCard[] = [
   {
     name: "Foundpath",
-    body: "Automated marketing and customer outreach with a person approving before anything goes out. The same AI workflow pattern I recommend to clients, run on a product I built.",
+    label: "Coaching tech",
+    body: "Foundpath went from idea to launch in three months. The usual path is a year.",
     href: "/case-study/foundpath",
-    // TODO(Ryan): Add Foundpath result number once approved. Do not invent metrics.
+    stat: "3 months to launch",
   },
   {
     name: "Winzinvest",
-    body: "Rules-based trade execution for RIAs and family offices. A person approves marketing and outreach before anything goes out. No AI in the trading path.",
+    label: "Trade execution software",
+    body: "Winzinvest went live in about two months. It does the work of a quant and a trade desk, and scales without hiring.",
     href: "/case-study/winzinvest",
-    // TODO(Ryan): Add Winzinvest result number once approved. Do not invent metrics. No performance figures or returns.
+    stat: "2 months to live trading",
+    note: "Winzinvest is software, not an investment adviser.",
+  },
+  {
+    name: "Kinlet",
+    label: "Caregiver support",
+    body: "Kinlet helps dementia caregivers support each other. I cut the features that looked strong in demos and failed in real caregiver use.",
+    href: "/case-study/kinlet",
   },
 ];
 
@@ -403,27 +416,39 @@ export default function Home() {
         </div>
       </Section>
 
-      {/* 6. Products I built and run */}
-      <Section tone="muted" labelledBy="build-recommend-heading">
+      {/* 6. Building in public */}
+      <Section tone="muted" labelledBy="building-in-public-heading">
         <SectionHeading
-          id="build-recommend-heading"
-          eyebrow="Products I built and run"
-          title="I build what I recommend"
+          id="building-in-public-heading"
+          eyebrow="Proof"
+          title="Building in public"
+          lede="Products I build and run myself. They're how I test what I recommend."
         />
-        <ul className="grid gap-4 md:grid-cols-2">
-          {BUILD_WHAT_I_RECOMMEND.map((item) => (
+        <ul className="grid gap-4 md:grid-cols-3">
+          {BUILDING_IN_PUBLIC.map((item) => (
             <li key={item.name}>
               <Link
                 href={item.href}
                 className="studio-lift flex h-full flex-col justify-between rounded-sm border border-ink/15 bg-studio-card p-7 text-ink transition-colors hover:border-ink/30 md:p-8"
               >
                 <div>
-                  <h3 className="text-xl font-medium leading-snug">{item.name}</h3>
-                  <p className="mt-4 leading-relaxed text-ink-muted">{item.body}</p>
-                  {/* TODO(Ryan): Result number for {item.name} renders below once approved. */}
-                  {item.result ? (
-                    <p className="mt-5 text-2xl font-semibold tracking-tight text-ink">
-                      {item.result}
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-verm-text">
+                    {item.label}
+                  </p>
+                  <h3 className="mt-3 text-xl font-medium leading-snug">
+                    {item.name}
+                  </h3>
+                  {item.stat ? (
+                    <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
+                      {item.stat}
+                    </p>
+                  ) : null}
+                  <p className="mt-4 text-pretty leading-relaxed text-ink-muted">
+                    {item.body}
+                  </p>
+                  {item.note ? (
+                    <p className="mt-4 text-pretty text-sm leading-relaxed text-ink-muted">
+                      {item.note}
                     </p>
                   ) : null}
                 </div>

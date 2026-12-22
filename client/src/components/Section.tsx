@@ -152,7 +152,7 @@ export function SectionHeading({
       {lede ? (
         <p
           className={cn(
-            "mt-6 max-w-2xl text-lg leading-relaxed",
+            "mt-6 max-w-2xl text-pretty text-lg leading-relaxed",
             onNavy ? "text-band-muted" : "text-ink-muted",
           )}
         >

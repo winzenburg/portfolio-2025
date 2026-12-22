@@ -157,7 +157,7 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "How does pricing work?",
         answer:
-          "Fixed fees for projects, flat monthly for ongoing work. Hourly only for approved changes in scope. The number in the proposal is the number on the invoice, and it does not vary with how long the work takes me. AI Product Validation starts at $24,000. Embedded Product and AI Lead starts at $13,000 per month.",
+          "Fixed fees for projects, flat monthly for ongoing work. Hourly only for approved changes in scope. The number in the proposal is the number on the invoice, and it does not vary with how long the work takes me. AI Product Validation starts at $24,000. Embedded Product and AI Lead is a monthly fee set in your proposal.",
       },
       {
         question: "Do you work hourly?",

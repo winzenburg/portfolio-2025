@@ -402,7 +402,7 @@ export const RECOMMENDATIONS: Record<DimensionId, EngagementRecommendation> = {
   },
   capability: {
     name: "Embedded Product and AI Lead",
-    timing: "From $13,000 per month. Billed monthly in advance. 30 days' notice. No three-month minimum.",
+    timing: "Monthly fee set in your proposal. Billed monthly in advance. 30 days' notice. No three-month minimum.",
     why: "Your weakest dimension is capability and capacity. This is rarely fixed by a project, because the project ends and the gap returns. It is fixed by senior product strategy applied continuously, which is what Embedded Product and AI Lead is for.",
     includes: [
       "Roadmap input from a product and customer perspective",
@@ -428,7 +428,7 @@ export const RECOMMENDATIONS: Record<DimensionId, EngagementRecommendation> = {
   },
   scale: {
     name: "Embedded Product and AI Lead",
-    timing: "From $13,000 per month. Billed monthly in advance. 30 days' notice. No three-month minimum.",
+    timing: "Monthly fee set in your proposal. Billed monthly in advance. 30 days' notice. No three-month minimum.",
     why: "Your weakest dimension is consistency and scale. Teams are rebuilding the same things and diverging as they do it. That is usually a decision-rights and operating-model problem, not a component-library problem. Embedded Product and AI Lead is the Run path: ongoing senior judgment so the product keeps one direction as it grows.",
     includes: [
       "Operating-model clarity: who decides what, and when",
