@@ -166,32 +166,12 @@ export default function TheAgentLayerBusinessLayer() {
               The third is the one I'd watch closest, because it hides inside good intentions. "A person will check it" is not a control system. It's an unpriced dependency, usually priced later by whoever is already overloaded. Review has to be aimed at the points where judgment, trust, risk, or irreversibility are actually concentrated. Everything else needs to validate itself against criteria someone wrote down in advance.
             </p>
 
-            <div className="my-8 bg-muted border border-primary/20 rounded-lg p-6">
-              <h3 className="text-lg font-semibold text-primary mb-5">Three ways this goes wrong</h3>
-              <div className="space-y-6">
-                <div>
-                  <div className="text-foreground font-semibold mb-2">Automating a broken workflow</div>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
-                    Unclear ownership, contradictory rules, weak source data, no definition of done. An agent doesn't fix any of that. It runs the dysfunction faster and more consistently than the people who were quietly patching it by hand.
-                  </p>
-                </div>
-                <div>
-                  <div className="text-foreground font-semibold mb-2">Designing for magic instead of reliability</div>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
-                    Broad access, open-ended goals, and an impressive live demo. Then unpredictable cost, inconsistent quality, and a security conversation nobody scheduled.
-                  </p>
-                </div>
-                <div>
-                  <div className="text-foreground font-semibold mb-2">Treating "a person will check it" as a control system</div>
-                  <p className="text-muted-foreground text-sm leading-relaxed">
-                    It's an unpriced dependency, usually priced later by whoever is already overloaded. Review has to go where judgment, trust, risk, or irreversibility are actually concentrated, not everywhere at once.
-                  </p>
-                </div>
-              </div>
-            </div>
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              I learned that one on my own build, when AI-written access rules looked clean in review and still let people read data from organizations they had already left. I wrote about that near miss, and the review gate I built after it, in <Link href="/articles/map-the-work-before-you-automate-it" className="text-primary underline underline-offset-4 hover:text-primary/80">Map the Work Before You Automate It</Link>.
+            </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
-              This gets non-negotiable in high-stakes domains. A decision-support agent should assemble evidence, surface alternatives, name the gaps, and preserve provenance, and it should not quietly make the call. A financial operations agent should monitor, reconcile, explain, and flag exceptions, and it should not present an unverified conclusion as advice.
+              This gets non-negotiable in high-stakes domains, where the line between preparing a decision and making it has to be written down.
             </p>
 
             <div className="my-10 grid md:grid-cols-2 gap-6">
@@ -258,6 +238,10 @@ export default function TheAgentLayerBusinessLayer() {
                 "I don't think most companies have figured out who that is. I'm less sure we've decided whether we want it to be us."
               </p>
             </div>
+
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              If you're about to fund an agent pilot and nobody has decided what it's allowed to do, that's the decision I help product leaders work through. The <Link href="/consulting#product-investment-review" className="text-primary underline underline-offset-4 hover:text-primary/80">Product Investment Review</Link> gives you a keep, fix or stop call on it in five business days.
+            </p>
 
             <ArticleFaq
               items={[
