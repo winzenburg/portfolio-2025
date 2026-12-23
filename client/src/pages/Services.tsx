@@ -51,7 +51,7 @@ const OFFER_PATHS: OfferPath[] = [
     whatYouWalkAwayWith:
       "Your competing priorities ranked by the growth or cost saving each one is meant to deliver, with the evidence behind each ranking and what each would take to pursue. A 90-day plan for the top ones. AI opportunities identified where they belong. A run-cost check: what an AI feature would cost per user or per task at scale.",
     nextStep:
-      "Review your roadmap. If a top priority is an AI workflow or feature, AI Product Validation tests it next.",
+      "Review your roadmap. If a top priority is a new feature, workflow or AI capability that needs proof, Product Validation tests it next.",
     meta: "$7,500 fixed. 5 business days. Half at kickoff, half at the readout.",
     anchor: "product-investment-review",
     cta: "Review your roadmap",
@@ -59,19 +59,19 @@ const OFFER_PATHS: OfferPath[] = [
   },
   {
     label: "Prove (Validation)",
-    name: "AI Product Validation",
+    name: "Product Validation",
     outcome:
-      "Growth, customer value, or efficiency, business value, depending on the workflow. You find out whether the AI workflow helps your customers finish the job or saves your staff time, and you keep the build budget if it does not.",
+      "Growth, customer value, or efficiency, business value, depending on the idea. You find out whether the feature, workflow or AI capability helps your customers finish the job or saves your staff time, and you keep the build budget if it does not.",
     whoFor:
-      "Product leaders about to fund an AI workflow or feature who need proof it helps real users.",
+      "Product leaders about to fund a new feature, workflow or AI capability who need proof it helps real users.",
     whatYouWalkAwayWith:
-      "A clickable prototype tested with your customers or staff. Evidence on whether it improves the job they are trying to do. A definition of good scorecard: 20 to 30 real cases from your history, where your domain expert compares two answers, A and B, for each case and explains why one is better. Their reasons become the pass and fail criteria, and you keep the frozen scorecard. A first-release scope sized to that evidence. A build, change, or stop call. A run-cost check: what the AI feature will cost per user or per task at scale. Feasibility and production engineering stay with your engineers.",
+      "A clickable prototype of one core flow, tested against real cases from your business and with your customers or staff. Evidence on whether it improves the job they are trying to do. A definition of good scorecard: pass marks agreed up front and locked before anyone sees results, plus a final check on cases held back from the start. You keep the scorecard. A first-release scope sized to that evidence. A build, change, or stop call. A cost check: what the idea will cost to build and run. When the idea is an AI feature, your domain expert also compares two answers to each of 20 to 30 real cases without knowing which approach wrote which, and the cost check covers cost per user or per task at scale. Feasibility and production engineering stay with your engineers.",
     nextStep:
-      "Discuss your AI initiative. If you want senior product strategy to stay in the room while your engineers build, Embedded Product and AI Lead covers that. The weekly review there checks what the agents got wrong and what changed against the scorecard you keep from Validation.",
+      "Talk through your product idea. If you want senior product strategy to stay in the room while your engineers build, Embedded Product and AI Lead covers that. The weekly review there checks what the agents got wrong and what changed against the scorecard you keep from Validation.",
     meta: "From $24,000, fixed fee set in your proposal. 4 weeks.",
-    anchor: "ai-product-validation",
-    cta: "Discuss your AI initiative",
-    service: "ai-product-validation",
+    anchor: "product-validation",
+    cta: "Talk through your product idea",
+    service: "product-validation",
   },
   {
     label: "Run (Embedded Product and AI Lead)",
@@ -183,7 +183,7 @@ export default function Services() {
     <SiteLayout currentPage="consulting">
       <PageSeo
         title="Consulting and Services for Enterprise B2B Product Leaders | Ryan Winzenburg"
-        description="Three engagements for enterprise B2B product leaders: Product Investment Review, AI Product Validation, and Embedded Product and AI Lead, a monthly engagement, like a fractional role."
+        description="Three engagements for enterprise B2B product leaders: Product Investment Review, Product Validation, and Embedded Product and AI Lead, a monthly engagement, like a fractional role."
         path="/consulting"
         ogImage="/images/services-hero.webp"
         jsonLd={[consultingFaqJsonLd(), sprintServiceJsonLd()]}
@@ -240,13 +240,14 @@ export default function Services() {
         }
       />
 
-      {/* 2. AI Validation + Sample Brief */}
+      {/* 2. Product Validation + Sample Brief */}
       <Section
-        id="ai-product-validation"
+        id="product-validation"
         tone="muted"
         labelledBy="featured-validation-heading"
         className="scroll-mt-24"
       >
+        <div id="ai-product-validation" className="sr-only" aria-hidden="true" />
         <div id="offer-ai-validation" className="sr-only" aria-hidden="true" />
         <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-12">
           <div>
@@ -259,14 +260,15 @@ export default function Services() {
                 decoding="async"
               />
             </div>
-            <Eyebrow className="mb-4">AI Product Validation</Eyebrow>
+            <Eyebrow className="mb-4">Product Validation</Eyebrow>
             <SectionTitle id="featured-validation-heading">
-              Find out whether an AI workflow helps your customers or cuts your
+              Find out whether a product idea helps your customers or cuts your
               costs.
             </SectionTitle>
             <p className="mt-6 text-lg leading-relaxed text-ink-muted">
-              In four weeks I prototype one workflow and test it with your
-              customers or your staff. You get the evidence, a first-release
+              In four weeks I prototype one feature, workflow or AI capability
+              and test it with your customers or your staff against pass marks we
+              agree up front. You get the evidence, a first-release
               scope sized to it, a definition of good scorecard, and a clear
               call: build it, change it, or stop.
             </p>
@@ -280,13 +282,13 @@ export default function Services() {
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() =>
-                    trackCalendlyClick("Discuss your AI initiative", {
+                    trackCalendlyClick("Talk through your product idea", {
                       placement: "consulting-validation-band",
-                      service: "ai-product-validation",
+                      service: "product-validation",
                     })
                   }
                 >
-                  Discuss your AI initiative
+                  Talk through your product idea
                 </a>
               </Button>
             </div>
@@ -326,7 +328,7 @@ export default function Services() {
               <div
                 key={offer.name}
                 id={
-                  offer.anchor === "ai-product-validation"
+                  offer.anchor === "product-validation"
                     ? undefined
                     : offer.anchor
                 }
@@ -722,7 +724,7 @@ export default function Services() {
                 ryan@winzenburg.com
               </a>
               <span className="mt-1 block">
-                AI Product Validation can usually begin within two weeks.
+                Product Validation can usually begin within two weeks.
               </span>
             </p>
           </div>

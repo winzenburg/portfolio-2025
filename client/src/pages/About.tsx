@@ -121,7 +121,7 @@ const heroFacts = [
 ];
 
 /**
- * Canonical capability order. Lead with product strategy and AI Product Validation.
+ * Canonical capability order. Lead with product strategy and Product Validation.
  */
 const capabilities = [
   {
@@ -137,9 +137,9 @@ const capabilities = [
   },
   {
     index: "02",
-    name: "AI Product Validation",
+    name: "Product Validation",
     summary:
-      "Testing whether an AI workflow or feature holds up with real users before engineering spends a quarter building it.",
+      "Testing a product idea, AI features included, with real customers and real cases, so the build starts from what worked.",
     points: [
       "Go, no-go, or pivot with evidence",
       "Clickable v1 hi-fi prototype; production stays with your engineers",
@@ -195,7 +195,7 @@ const careerTimeline = [
     years: "2025 to present",
     title: "Product and AI Partner",
     detail:
-      "Independent consulting for B2B product teams. AI Product Validation and Embedded Product and AI Lead (recent product work: Foundpath, Kinlet, Winzinvest).",
+      "Independent consulting for B2B product teams. Product Validation and Embedded Product and AI Lead (recent product work: Foundpath, Kinlet, Winzinvest).",
   },
   {
     years: "2023 to 2026",

@@ -181,7 +181,7 @@ export default function AutonomyIsEarned() {
               Pick one agent you&apos;re being asked to approve. Write down which rung it&apos;s on today, which rung it&apos;s being asked for and what evidence would justify the move. If the request skips a rung, or the evidence is a demo, send it back with the bar written in.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
-              If you&apos;re about to fund an AI workflow and want that evidence before you give it more room, <Link href="/consulting#ai-product-validation" className="text-primary underline underline-offset-4 hover:text-primary/80">AI Product Validation</Link> is built for exactly this: four weeks, your expert judging real cases blind, and a scorecard you keep.
+              If you&apos;re about to fund an AI workflow and want that evidence before you give it more room, <Link href="/consulting#product-validation" className="text-primary underline underline-offset-4 hover:text-primary/80">Product Validation</Link> is built for exactly this: four weeks, your expert judging real cases blind, and a scorecard you keep.
             </p>
             <h3 className="text-xl font-bold text-foreground mt-12 mb-4">
               References

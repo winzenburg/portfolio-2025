@@ -25,9 +25,9 @@ import { SITE_ORIGIN } from "./articles-metadata.mjs";
 export const STATIC_PAGES = [
   {
     path: "/",
-    title: "Fewer features, more revenue and lower costs | AI Product Validation and Embedded Product and AI Lead | Ryan Winzenburg",
+    title: "Fewer features, more revenue and lower costs | Product Validation and Embedded Product and AI Lead | Ryan Winzenburg",
     description:
-      "Fewer features. More revenue and lower costs. I work with enterprise B2B product leaders on the changes that win and keep customers or take waste out of how the business runs. Product Investment Review, AI Product Validation, and Embedded Product and AI Lead.",
+      "Fewer features. More revenue and lower costs. I work with enterprise B2B product leaders on the changes that win and keep customers or take waste out of how the business runs. Product Investment Review, Product Validation, and Embedded Product and AI Lead.",
     ogImage: "/images/about-hero.webp",
     ogType: "website",
     changefreq: "weekly",
@@ -36,9 +36,9 @@ export const STATIC_PAGES = [
   },
   {
     path: "/work",
-    title: "Case Studies | AI Product Validation and Product Strategy, Enterprise B2B | Ryan Winzenburg",
+    title: "Case Studies | Product Validation and Product Strategy, Enterprise B2B | Ryan Winzenburg",
     description:
-      "Case studies in enterprise B2B product strategy: AI Product Validation, design systems, and product operating model across Fortune 50 and recent founder engagements.",
+      "Case studies in enterprise B2B product strategy: Product Validation, design systems, and product operating model across Fortune 50 and recent founder engagements.",
     ogImage: "/images/work-hero.webp",
     changefreq: "monthly",
     priority: "0.9",
@@ -57,7 +57,7 @@ export const STATIC_PAGES = [
     path: "/how-it-works",
     title: "How it works | Decide, Prove, Run | Ryan Winzenburg",
     description:
-      "How Product Investment Review, AI Product Validation, and Embedded Product and AI Lead run as one method: Decide, Prove, Run. People make the strategic calls. A person approves before anything ships or sends.",
+      "How Product Investment Review, Product Validation, and Embedded Product and AI Lead run as one method: Decide, Prove, Run. People make the strategic calls. A person approves before anything ships or sends.",
     ogImage: "/images/methodology-hero.webp",
     changefreq: "monthly",
     priority: "0.8",
@@ -66,7 +66,7 @@ export const STATIC_PAGES = [
     path: "/consulting",
     title: "Consulting and Services for Enterprise B2B Product Leaders | Ryan Winzenburg",
     description:
-      "Three engagements for enterprise B2B product leaders: Product Investment Review, AI Product Validation, and Embedded Product and AI Lead, a monthly engagement, like a fractional role.",
+      "Three engagements for enterprise B2B product leaders: Product Investment Review, Product Validation, and Embedded Product and AI Lead, a monthly engagement, like a fractional role.",
     ogImage: "/images/services-hero.webp",
     changefreq: "monthly",
     priority: "0.9",
@@ -75,7 +75,7 @@ export const STATIC_PAGES = [
     path: "/services",
     title: "Consulting and Services for Enterprise B2B Product Leaders | Ryan Winzenburg",
     description:
-      "Three engagements for enterprise B2B product leaders: Product Investment Review, AI Product Validation, and Embedded Product and AI Lead, a monthly engagement, like a fractional role.",
+      "Three engagements for enterprise B2B product leaders: Product Investment Review, Product Validation, and Embedded Product and AI Lead, a monthly engagement, like a fractional role.",
     ogImage: "/images/services-hero.webp",
     changefreq: "monthly",
     priority: "0.6",

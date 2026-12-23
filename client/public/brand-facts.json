@@ -8,7 +8,7 @@
     "@id": "https://winzenburg.com/#ryan-winzenburg",
     "jobTitle": "Product and AI Partner",
     "linkedInHeadline": "Product and AI Partner for Enterprise B2B. Founder of Winzinvest, Kinlet, and Foundpath.",
-    "shortBio": "Twenty-five years in enterprise B2B across healthcare, financial services, telecom, and technology. Helps product leaders validate AI workflows and features before engineering funds the build. Recent product work includes Winzinvest, Kinlet, and Foundpath.",
+    "shortBio": "Twenty-five years in enterprise B2B across healthcare, financial services, telecom, and technology. Helps product leaders test product ideas, AI features included, with real customers before engineering funds the build. Recent product work includes Winzinvest, Kinlet, and Foundpath.",
     "location": {
       "addressLocality": "Wheat Ridge",
       "addressRegion": "CO",
@@ -19,12 +19,12 @@
     "roles": [
       "Product and AI Partner",
       "Product Strategy",
-      "AI Product Validation",
+      "Product Validation",
       "Founder"
     ],
     "knowsAbout": [
       "Product Strategy",
-      "AI Product Validation",
+      "Product Validation",
       "Enterprise B2B Product Design",
       "Product Operating Model",
       "Design Systems",
@@ -42,7 +42,7 @@
     "name": "Ryan Winzenburg",
     "type": "ProfessionalService",
     "url": "https://winzenburg.com",
-    "description": "Product and AI strategy for enterprise B2B. Fewer features. More revenue and lower costs. Product Investment Review, AI Product Validation, and Embedded Product and AI Lead."
+    "description": "Product and AI strategy for enterprise B2B. Fewer features. More revenue and lower costs. Product Investment Review, Product Validation, and Embedded Product and AI Lead."
   },
   "ventures": [
     {
@@ -123,9 +123,9 @@
       "note": "$7,500 fixed \u00b7 5 business days. One-time engagement to rank competing priorities and fold in AI opportunity identification. Ends in ranked priorities and a 90-day plan."
     },
     {
-      "title": "AI Product Validation",
+      "title": "Product Validation",
       "url": "https://winzenburg.com/consulting",
-      "note": "From $24,000, fixed fee set in your proposal \u00b7 4 weeks. Tests whether an AI workflow or feature holds up with real users before engineering spends a quarter building it. Ends in a tested prototype and a definition of good scorecard; feasibility and production engineering stay with the client's engineers."
+      "note": "From $24,000, fixed fee set in your proposal \u00b7 4 weeks. Tests one product idea, whether a new feature, a workflow or an AI capability, with real customers and real cases before engineering spends a quarter building it. Ends in a tested prototype and a definition of good scorecard; feasibility and production engineering stay with the client's engineers."
     },
     {
       "title": "Embedded Product and AI Lead",
@@ -135,7 +135,7 @@
     {
       "title": "Consulting",
       "url": "https://winzenburg.com/consulting",
-      "note": "Primary commercial route. Product Investment Review, AI Product Validation, then Embedded Product and AI Lead. Decide, Prove, Run. /services is an alias."
+      "note": "Primary commercial route. Product Investment Review, Product Validation, then Embedded Product and AI Lead. Decide, Prove, Run. /services is an alias."
     },
     {
       "title": "AI and Product Risk Check",
