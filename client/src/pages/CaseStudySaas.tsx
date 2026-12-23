@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { Suspense, lazy } from 'react';
 import { Link } from 'wouter';
 import { ArrowUpRight } from 'lucide-react';
 import PageSeo from "@/components/PageSeo";
@@ -9,6 +9,8 @@ const CASE_STUDY_DESCRIPTION =
   "How a SaaS design system was structured for velocity, consistency, and adoption across product teams.";
 const CASE_STUDY_OG_IMAGE = "/images/kinetic-ui-site-og.webp";
 const KINETIC_UI_URL = "https://kinetic-ui.com";
+
+const KineticEssentialDemo = lazy(() => import("@/components/kinetic-demo/KineticEssentialDemo"));
 
 const caseStudyJsonLd: Record<string, unknown>[] = [
   {
@@ -477,6 +479,25 @@ const CaseStudySaas: React.FC = () => {
             <span className="sr-only"> (opens in a new tab)</span>
             <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
           </a>
+        </section>
+
+        {/* Live Essential demo */}
+        <section className="mb-16" aria-labelledby="essential-demo-title">
+          <h2 id="essential-demo-title" className="font-['Playfair_Display'] text-3xl font-bold mb-4">
+            Try the free theme
+          </h2>
+          <p className="text-pretty text-muted-foreground leading-relaxed mb-8 max-w-2xl">
+            This is Essential, the free theme that ships with Kinetic UI, running live on this page. Pick a preset, switch to dark mode or tighten the density. The components stay the same, and only the tokens&nbsp;change.
+          </p>
+          <Suspense
+            fallback={
+              <div className="rounded-lg border border-border bg-muted p-8 text-sm text-muted-foreground">
+                Loading the demo
+              </div>
+            }
+          >
+            <KineticEssentialDemo />
+          </Suspense>
         </section>
 
         {/* CTA */}
