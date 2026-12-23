@@ -25,9 +25,9 @@ import { SITE_ORIGIN } from "./articles-metadata.mjs";
 export const STATIC_PAGES = [
   {
     path: "/",
-    title: "Fewer features, more revenue and lower costs | Product Validation and Embedded Product and AI Lead | Ryan Winzenburg",
+    title: "Ryan Winzenburg | Product and AI Partner for Enterprise B2B",
     description:
-      "Fewer features. More revenue and lower costs. I work with enterprise B2B product leaders on the changes that win and keep customers or take waste out of how the business runs. Product Investment Review, Product Validation, and Embedded Product and AI Lead.",
+      "Product and AI strategy for enterprise B2B product leaders, from 25 years in product and UX. Start with a Product Investment Review: five business days, $7,500 fixed, a ranked plan for the changes most likely to pay back.",
     ogImage: "/images/about-hero.webp",
     ogType: "website",
     changefreq: "weekly",

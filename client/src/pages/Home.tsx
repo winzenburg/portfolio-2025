@@ -1,13 +1,14 @@
 import { Helmet } from "react-helmet-async";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import PageSeo from "@/components/PageSeo";
 import PageHero from "@/components/PageHero";
 import OverviewVideoBand from "@/components/OverviewVideoBand";
 import Reveal from "@/components/Reveal";
 import SampleDecisionBrief from "@/components/SampleDecisionBrief";
 import SiteLayout from "@/components/SiteLayout";
+import WeeklyPulseSignup from "@/components/WeeklyPulseSignup";
 import {
   Eyebrow,
   Section,
@@ -28,24 +29,26 @@ const CREDENTIALS = [
 
 const START_WAYS = [
   {
-    result: "Know which three changes will pay back next quarter",
+    stage: "01 Start here",
     name: "Product Investment Review",
+    result: "Know which three changes will pay back next quarter.",
     meta: "$7,500 fixed, 5 business days",
-    stage: "Decide (Review)",
     href: "/consulting#product-investment-review",
   },
   {
-    result: "Prove one change in four weeks before you fund the build",
+    stage: "02 Prove it",
     name: "Product Validation",
+    result:
+      "Test one product idea with your real customers, with the numbers to fund the build.",
     meta: "From $24,000, 4 weeks",
-    stage: "Prove (Validation)",
     href: "/consulting#product-validation",
   },
   {
-    result: "Keep the AI workflows and product bets pointed at your targets every week",
+    stage: "03 See it through",
     name: "Embedded Product and AI Lead",
+    result:
+      "Keep product and AI work pointed at your growth and cost targets every week.",
     meta: "Monthly, priced in your proposal",
-    stage: "Run (Embedded Product and AI Lead)",
     href: "/consulting#embedded-product-and-ai-lead",
   },
 ] as const;
@@ -58,37 +61,31 @@ type ResultCard = {
   href?: string;
 };
 
+/** Client work only, newest first. Every figure here is already on the site. */
 const RESULTS: ResultCard[] = [
+  {
+    company: "Comcast Business",
+    headline:
+      "62 design system components in React and Storybook, and a prototype of the AI virtual assistant.",
+    label: "Telecom · 2023 to 2024",
+    body: "I designed the Voice components, reviewed the rest, and used AI tools to speed up the build.",
+    href: "/case-study/comcast-design-system",
+  },
   {
     company: "CVS Health / Aetna",
     headline:
       "Task completion rose from below 50% to over 90% in selected restructured workflows.",
-    label: "Enterprise · Healthcare",
-    body: "Enterprise UX across CVS and Aetna digital domains during the merger.",
+    label: "Healthcare · 2018 to 2020",
+    body: "I led a team of 24 through the CVS Health and Aetna merger.",
     href: "/case-study/cvs-aetna",
   },
   {
     company: "Pitney Bowes",
     headline:
-      "A design system rolled out across 300+ products cut development time by roughly 50%.",
-    label: "Enterprise · Design systems",
-    body: "Led the design system rollout so teams stopped rebuilding the same screens.",
+      "A design system across 300+ products cut development time by about half.",
+    label: "Design systems · 2012 to 2015",
+    body: "Teams stopped rebuilding the same screens.",
     href: "/case-study/pitney-bowes",
-  },
-  {
-    company: "Foundpath",
-    headline: "A free beta picked the first buyer: coaches.",
-    label: "Founder Work · Coaching tech",
-    body: "Founder work. The product now leads with coaches.",
-    href: "/case-study/foundpath",
-  },
-  {
-    company: "Kinlet",
-    headline:
-      "Removed features that looked strong in demos and failed in real caregiver use.",
-    label: "Founder Work · AI-native SaaS",
-    body: "Founder work. Scope that failed real caregiver workflows came out.",
-    href: "/case-study/kinlet",
   },
 ];
 
@@ -126,28 +123,28 @@ type BuildingInPublicCard = {
   note?: string;
 };
 
-/** Ryan's own products, shown as proof he builds what he recommends. Order: Foundpath, Winzinvest, Kinlet. */
+/** Ryan's own products, shown as proof he builds what he recommends. Order: Foundpath, Winzinvest, Camp Luxe. */
 const BUILDING_IN_PUBLIC: BuildingInPublicCard[] = [
   {
     name: "Foundpath",
     label: "Coaching tech",
-    body: "Foundpath went from idea to launch in three months. The usual path is a year.",
+    body: "Guided interviews that end in a written report on what work to do next. I took it from idea to launch in three months. The usual path is a year.",
     href: "/case-study/foundpath",
     stat: "3 months to launch",
   },
   {
     name: "Winzinvest",
     label: "Trade execution software",
-    body: "Winzinvest went live in about two months. It does the work of a quant and a trade desk, and scales without hiring.",
+    body: "Rules-based trade execution software for advisers and family offices. It went live in about two months, does the work of a quant and a trade desk, and scales without hiring.",
     href: "/case-study/winzinvest",
     stat: "2 months to live trading",
     note: "Winzinvest is software, not an investment adviser.",
   },
   {
-    name: "Kinlet",
-    label: "Caregiver support",
-    body: "Kinlet helps dementia caregivers support each other. I cut the features that looked strong in demos and failed in real caregiver use.",
-    href: "/case-study/kinlet",
+    name: "Camp Luxe",
+    label: "Vacation rentals",
+    body: "My own short-term rental business since 2008, rebuilt around direct booking, with a new site and an offer for other hosts.",
+    href: "/case-study/camp-luxe",
   },
 ];
 
@@ -186,8 +183,8 @@ export default function Home() {
   return (
     <SiteLayout currentPage="home">
       <PageSeo
-        title="Fewer features, more revenue and lower costs | Product Validation and Embedded Product and AI Lead | Ryan Winzenburg"
-        description="Fewer features. More revenue and lower costs. I work with enterprise B2B product leaders on the changes that win and keep customers or take waste out of how the business runs. Product Investment Review, Product Validation, and Embedded Product and AI Lead."
+        title="Ryan Winzenburg | Product and AI Partner for Enterprise B2B"
+        description="Product and AI strategy for enterprise B2B product leaders, from 25 years in product and UX. Start with a Product Investment Review: five business days, $7,500 fixed, a ranked plan for the changes most likely to pay back."
         path="/"
         ogImage="/images/home-hero-map.webp"
         ogType="website"
@@ -209,9 +206,9 @@ export default function Home() {
         priority
         showEyebrowRule={false}
         titleId="home-hero-title"
-        eyebrow="Product and AI strategy for enterprise B2B"
-        titleClassName="font-display font-bold tracking-[-0.03em] text-[#F6F3EC] text-[clamp(2.6rem,4.6vw,4.5rem)] sm:text-[clamp(2.6rem,4.6vw,4.5rem)] lg:text-[clamp(2.6rem,4.6vw,4.5rem)]"
-        ledeClassName="max-w-[22rem] text-base leading-snug text-[#F6F3EC]/90 md:max-w-md md:text-lg"
+        eyebrow="Product and AI partner for enterprise B2B"
+        titleClassName="text-balance font-display font-bold tracking-[-0.03em] text-[#F6F3EC] text-[clamp(2.6rem,4.6vw,4.5rem)] sm:text-[clamp(2.6rem,4.6vw,4.5rem)] lg:text-[clamp(2.6rem,4.6vw,4.5rem)]"
+        ledeClassName="max-w-[24rem] text-pretty text-base leading-snug text-[#F6F3EC]/90 md:max-w-lg md:text-lg"
         media={{
           src: "/images/home-hero-map.webp",
           focus: "50% 50%",
@@ -219,12 +216,13 @@ export default function Home() {
         }}
         title={
           <>
-            Fewer features. More revenue
-            <br />
-            and lower <em className="italic">costs.</em>
+            Build what moves the{"\u00a0"}
+            <em className="italic">numbers.</em>
           </>
         }
-        lede="I work with enterprise B2B product leaders on the changes that win and keep customers or take waste out of how the business runs. One senior person. Fixed fees for projects, flat monthly for ongoing work."
+        lede={
+          "I help enterprise B2B product leaders turn product and AI work into revenue they can count and costs they can cut. I came up through design, so the strategy ends in something your customers actually use. One senior person, start to\u00a0finish."
+        }
         actions={
           <>
             <Button
@@ -237,12 +235,14 @@ export default function Home() {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() =>
-                  trackCalendlyClick("Bring me your target", {
+                  trackCalendlyClick("Book a strategy call", {
                     placement: "home-hero",
                   })
                 }
               >
-                Bring me your target ↗
+                Book a strategy call
+                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                <span className="sr-only"> (opens in a new tab)</span>
               </a>
             </Button>
             <a
@@ -259,7 +259,7 @@ export default function Home() {
       <div className="overflow-x-hidden border-b border-ink/10 bg-paper">
         <div className="container py-5">
           <p className="mb-3 text-center text-[11px] font-semibold uppercase tracking-[0.16em] text-ink-muted">
-            Where I&apos;ve led product work
+            Where I&apos;ve led product and design work
           </p>
           <ul className="flex flex-wrap items-center justify-between gap-x-0 gap-y-3 font-display text-base font-bold leading-tight text-ink sm:text-lg md:justify-evenly md:text-xl">
             {CREDENTIALS.map((item, index) => (
@@ -277,16 +277,17 @@ export default function Home() {
         </div>
       </div>
 
-      {/* 3. Three ways to start */}
+      {/* 3. Three ways to work together */}
       <Section labelledBy="start-ways-heading">
         <SectionHeading
           id="start-ways-heading"
-          eyebrow="How to engage"
-          title="Three ways to start"
+          eyebrow="How to start"
+          title="Three ways to work together"
         />
-        <p className="mb-8 max-w-3xl text-lg leading-relaxed text-ink-muted">
-          Most clients start with a Review, prove one change in four weeks, then
-          keep me on monthly to run it.
+        <p className="mb-8 max-w-3xl text-pretty text-lg leading-relaxed text-ink-muted">
+          Most clients start with a Review. If a top priority needs proof with
+          real customers, Validation tests it in four weeks. Then I stay on
+          monthly to see it{"\u00a0"}through.
         </p>
         <ul className="grid gap-4 md:grid-cols-3">
           {START_WAYS.map((offer) => (
@@ -299,7 +300,7 @@ export default function Home() {
                   <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink-muted">
                     {offer.stage}
                   </p>
-                  <h3 className="mt-3 text-xl font-medium leading-snug">
+                  <h3 className="mt-3 text-pretty text-xl font-medium leading-snug">
                     {offer.result}
                   </h3>
                   <p className="mt-4 text-base font-medium text-ink">
@@ -310,7 +311,7 @@ export default function Home() {
                   </p>
                 </div>
                 <span className="mt-8 inline-flex items-center gap-2 text-sm font-medium text-primary">
-                  See the offer
+                  See what&apos;s included
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </span>
               </Link>
@@ -319,30 +320,37 @@ export default function Home() {
         </ul>
       </Section>
 
-      {/* 4. Product Validation & Sample Decision Brief */}
-      <Section tone="muted" labelledBy="home-validation-heading">
+      {/* 4. Start here: Product Investment Review & Sample Decision Brief */}
+      <Section tone="muted" labelledBy="home-review-heading">
         <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
           <div>
-            <Eyebrow className="mb-4">Prove (Validation)</Eyebrow>
-            <SectionTitle id="home-validation-heading">
-              Find out whether a product idea helps your customers or cuts your
-              costs.
+            <Eyebrow className="mb-4">Start here</Eyebrow>
+            <SectionTitle id="home-review-heading" className="text-balance">
+              Start with the three changes most likely to pay{"\u00a0"}back.
             </SectionTitle>
-            <p className="mt-6 text-lg leading-relaxed text-ink-muted">
-              In four weeks I prototype one feature, workflow or AI capability
-              and test it with your customers or your staff against pass marks we
-              agree up front. You get the evidence, a first-release
-              scope sized to it, a definition of good scorecard, and a clear
-              call: build it, change it, or stop.
+            <p className="mt-6 text-pretty text-lg leading-relaxed text-ink-muted">
+              In five business days I rank your competing priorities by the
+              growth or savings each one should deliver. You get the evidence
+              behind each ranking, what to stop so the winners get the budget,
+              and a 90-day plan for the top{"\u00a0"}three.
             </p>
             <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
-              4 weeks · From $24,000 · Fixed fee set in your proposal
+              $7,500 fixed · 5 business days · half at kickoff, half at the
+              readout
+            </p>
+            <p className="mt-6 text-pretty leading-relaxed text-ink-muted">
+              Five business days from kickoff. Before that, we book your
+              stakeholder interviews and gather the docs I{"\u00a0"}need.
+            </p>
+            <p className="mt-3 text-pretty leading-relaxed text-ink-muted">
+              One fixed fee for the decision and the plan, not for the hours it
+              takes to get{"\u00a0"}there.
             </p>
             <Link
-              href="/consulting#product-validation"
+              href="/consulting#product-investment-review"
               className="group mt-8 inline-flex items-center gap-2 text-sm font-medium text-primary transition-colors hover:text-primary/80"
             >
-              Explore Product Validation
+              See what&apos;s in a Review
               <ArrowRight
                 className="h-4 w-4 transition-transform motion-safe:group-hover:translate-x-1"
                 aria-hidden="true"
@@ -353,12 +361,12 @@ export default function Home() {
         </div>
       </Section>
 
-      {/* 5. Results from past work */}
+      {/* 5. Results from client work */}
       <Section labelledBy="results-heading">
         <SectionHeading
           id="results-heading"
           eyebrow="Selected outcomes"
-          title="Results from past work"
+          title="Results from client work"
           trailing={
             <Link
               href="/work"
@@ -372,7 +380,7 @@ export default function Home() {
             </Link>
           }
         />
-        <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        <div className="grid gap-4 md:grid-cols-3">
           {RESULTS.map((item, index) => {
             const cardInner = (
               <>
@@ -382,10 +390,10 @@ export default function Home() {
                 <p className="mt-3 text-sm font-medium text-ink-muted">
                   {item.company}
                 </p>
-                <h3 className="mt-2 text-xl font-medium leading-snug">
+                <h3 className="mt-2 text-pretty text-xl font-medium leading-snug">
                   {item.headline}
                 </h3>
-                <p className="mt-4 flex-1 leading-relaxed text-ink-muted">
+                <p className="mt-4 flex-1 text-pretty leading-relaxed text-ink-muted">
                   {item.body}
                 </p>
                 {item.href ? (
@@ -421,9 +429,9 @@ export default function Home() {
       <Section tone="muted" labelledBy="building-in-public-heading">
         <SectionHeading
           id="building-in-public-heading"
-          eyebrow="Proof"
-          title="Building in public"
-          lede="Products I build and run myself. They're how I test what I recommend."
+          eyebrow="Building in public"
+          title="Products I build and run myself"
+          lede="They're how I test what I recommend."
         />
         <ul className="grid gap-4 md:grid-cols-3">
           {BUILDING_IN_PUBLIC.map((item) => (
@@ -463,7 +471,7 @@ export default function Home() {
         </ul>
       </Section>
 
-      {/* 7. Enterprise experience, and a founder's view */}
+      {/* 7. Design roots, and an owner's view of the return */}
       <Section tone="slate" labelledBy="founder-heading">
         <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,260px)_minmax(0,1fr)] lg:gap-14">
           <img
@@ -477,12 +485,20 @@ export default function Home() {
           />
           <div>
             <Eyebrow className="mb-4">Product and AI Partner</Eyebrow>
-            <SectionTitle id="founder-heading">
-              Enterprise experience, and a founder&apos;s view of the return.
+            <SectionTitle id="founder-heading" className="text-balance">
+              A designer&apos;s eye, and an owner&apos;s view of the{"\u00a0"}return.
             </SectionTitle>
-            <p className="mt-6 text-lg leading-relaxed text-ink-muted">
-              I&apos;ve worked inside large enterprises and built products of my
-              own. Having funded a bet myself, I ask what each one has to return.
+            <p className="mt-6 text-pretty text-lg leading-relaxed text-ink-muted">
+              I spent 25 years leading UX and product work inside Comcast, CVS
+              Health / Aetna and Pitney Bowes. That&apos;s why my work ends in
+              things people can use: a prototype, a design system, a flow your
+              customers{"\u00a0"}finish.
+            </p>
+            <p className="mt-4 text-pretty text-lg leading-relaxed text-ink-muted">
+              I also fund and run products of my own, so I ask every bet what an
+              owner would ask. What does this have to return? I also bring my
+              own design system, Kinetic UI, into client teams, so new work
+              starts from patterns that are already built and{"\u00a0"}documented.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
               <Link
@@ -499,7 +515,7 @@ export default function Home() {
                 href="/how-it-works"
                 className="text-sm font-medium text-ink-muted underline decoration-ink/25 underline-offset-4 transition-colors hover:text-ink hover:decoration-ink/50"
               >
-                How Decide, Prove, and Run fit together
+                How the three engagements fit together
               </Link>
             </div>
           </div>
@@ -590,15 +606,23 @@ export default function Home() {
         </ul>
       </Section>
 
-      {/* 11. Final booking invitation */}
+      {/* 11. Newsletter: Signal Over Noise */}
+      <div className="container pb-20 md:pb-28">
+        <div className="mx-auto max-w-3xl">
+          <WeeklyPulseSignup />
+        </div>
+      </div>
+
+      {/* 12. Final booking invitation */}
       <Section tone="navy" labelledBy="home-cta-heading">
         <div className="mx-auto max-w-3xl text-center">
           <SectionTitle id="home-cta-heading">
             What does your product need to deliver this year?
           </SectionTitle>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-band-muted">
-            Bring the growth or cost target you are working toward. We&apos;ll
-            look at what is in the way and where to start.
+            Bring the growth or cost target you&apos;re working toward. In 30
+            minutes we&apos;ll look at what&apos;s in the way, and I&apos;ll
+            tell you where I&apos;d{"\u00a0"}start.
           </p>
           <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6">
             <Button
@@ -626,7 +650,7 @@ export default function Home() {
                 "transition-colors hover:text-white hover:decoration-white",
               )}
             >
-              Or write via contact
+              Or send a note
             </Link>
           </div>
         </div>
