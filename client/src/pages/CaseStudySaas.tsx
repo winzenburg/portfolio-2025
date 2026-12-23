@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { Suspense, lazy } from 'react';
 import { Link } from 'wouter';
 import { ArrowUpRight } from 'lucide-react';
 import PageSeo from "@/components/PageSeo";
@@ -7,8 +7,10 @@ const CASE_STUDY_PATH = "/case-study/saas-design-system";
 const CASE_STUDY_TITLE = "SaaS Design System Case Study | Ryan Winzenburg";
 const CASE_STUDY_DESCRIPTION =
   "How a SaaS design system was structured for velocity, consistency, and adoption across product teams.";
-const CASE_STUDY_OG_IMAGE = "/project-saas-design-system.webp";
+const CASE_STUDY_OG_IMAGE = "/images/kinetic-ui-site-og.webp";
 const KINETIC_UI_URL = "https://kinetic-ui.com";
+
+const KineticEssentialDemo = lazy(() => import("@/components/kinetic-demo/KineticEssentialDemo"));
 
 const caseStudyJsonLd: Record<string, unknown>[] = [
   {
@@ -31,7 +33,7 @@ const caseStudyJsonLd: Record<string, unknown>[] = [
     headline: "SaaS Design System Case Study",
     description: CASE_STUDY_DESCRIPTION,
     url: "https://winzenburg.com/case-study/saas-design-system",
-    image: "https://winzenburg.com/project-saas-design-system.webp",
+    image: "https://winzenburg.com/images/kinetic-ui-site-og.webp",
   },
 ];
 
@@ -60,8 +62,8 @@ const CaseStudySaas: React.FC = () => {
       <section className="studio-case-hero relative h-[60vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
-          src={`${import.meta.env.BASE_URL}project-saas-design-system.webp`} 
-          alt="Kinetic UI Design System"
+          src={`${import.meta.env.BASE_URL}images/kinetic-ui-site-hero.webp`}
+          alt="The kinetic-ui.com home page: Ship on-brand UI without the rework"
           className="w-full h-full object-cover opacity-40"
         />
                   <div className="absolute inset-0 bg-gradient-to-b from-background/40 via-background/60 to-background" />
@@ -127,8 +129,8 @@ const CaseStudySaas: React.FC = () => {
           {/* Design System Screenshot */}
           <div className="my-8 rounded-lg overflow-hidden border border-primary/20">
             <img loading="lazy" 
-              src={`${import.meta.env.BASE_URL}saas-ds-welcome.webp`}
-              alt="Winzenburg Design System - Production-ready React components"
+              src={`${import.meta.env.BASE_URL}images/kinetic-ui-site-components.webp`}
+              alt="Kinetic UI components on kinetic-ui.com: a settings form, a record detail card, alerts with a progress bar, and a sign-up form"
               className="w-full"
             />
             <div className="bg-muted px-4 py-3 text-sm text-muted-foreground">
@@ -477,6 +479,25 @@ const CaseStudySaas: React.FC = () => {
             <span className="sr-only"> (opens in a new tab)</span>
             <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
           </a>
+        </section>
+
+        {/* Live Essential demo */}
+        <section className="mb-16" aria-labelledby="essential-demo-title">
+          <h2 id="essential-demo-title" className="font-['Playfair_Display'] text-3xl font-bold mb-4">
+            Try the free theme
+          </h2>
+          <p className="text-pretty text-muted-foreground leading-relaxed mb-8 max-w-2xl">
+            This is Essential, the free theme that ships with Kinetic UI, running live on this page. Pick a preset, switch to dark mode or tighten the density. The components stay the same, and only the tokens&nbsp;change.
+          </p>
+          <Suspense
+            fallback={
+              <div className="rounded-lg border border-border bg-muted p-8 text-sm text-muted-foreground">
+                Loading the demo
+              </div>
+            }
+          >
+            <KineticEssentialDemo />
+          </Suspense>
         </section>
 
         {/* CTA */}
