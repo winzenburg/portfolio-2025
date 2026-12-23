@@ -481,6 +481,75 @@ const CaseStudySaas: React.FC = () => {
           </a>
         </section>
 
+        {/* Signature themes (stills only; the signature code stays private) */}
+        <section className="mb-16" aria-labelledby="signature-themes-title">
+          <h2 id="signature-themes-title" className="font-['Playfair_Display'] text-3xl font-bold mb-4">
+            The signature themes
+          </h2>
+          <p className="text-pretty text-muted-foreground leading-relaxed mb-8 max-w-2xl">
+            Essential is the free base. For client work I bring one of three signature directions on top of it. The components and tokens stay the same, and the feel changes. These come with my engagements and aren't in the public&nbsp;package.
+          </p>
+          <div className="mb-6">
+            <figure className="rounded-lg overflow-hidden border border-border bg-muted">
+              <img
+                loading="lazy"
+                src={`${import.meta.env.BASE_URL}images/kinetic-ui-signature-precision.webp`}
+                alt="A sample accounts screen in the Precision theme: stat cards, a renewals alert, status filters and an accounts table"
+                width={1600}
+                height={909}
+                className="w-full h-auto"
+              />
+              <figcaption className="text-pretty px-4 py-3 text-sm text-muted-foreground">Precision, the signature default: sharp, quiet and&nbsp;fast.</figcaption>
+            </figure>
+          </div>
+          <div className="grid gap-6 md:grid-cols-2">
+            <figure className="rounded-lg overflow-hidden border border-border bg-muted">
+              <img
+                loading="lazy"
+                src={`${import.meta.env.BASE_URL}images/kinetic-ui-signature-atelier.webp`}
+                alt="The same accounts screen in the Atelier theme, with a serif heading face and warmer surfaces"
+                width={1200}
+                height={712}
+                className="w-full h-auto"
+              />
+              <figcaption className="text-pretty px-4 py-3 text-sm text-muted-foreground">Atelier on the same screen: editorial, warm and&nbsp;unhurried.</figcaption>
+            </figure>
+            <figure className="rounded-lg overflow-hidden border border-border bg-muted">
+              <img
+                loading="lazy"
+                src={`${import.meta.env.BASE_URL}images/kinetic-ui-signature-kinetic.webp`}
+                alt="The same accounts screen in the Kinetic theme, with rounder controls and bolder type"
+                width={1200}
+                height={712}
+                className="w-full h-auto"
+              />
+              <figcaption className="text-pretty px-4 py-3 text-sm text-muted-foreground">Kinetic: bold, tactile and&nbsp;springy.</figcaption>
+            </figure>
+            <figure className="rounded-lg overflow-hidden border border-border bg-muted">
+              <img
+                loading="lazy"
+                src={`${import.meta.env.BASE_URL}images/kinetic-ui-signature-precision-dark.webp`}
+                alt="The same accounts screen in Precision, dark mode"
+                width={1200}
+                height={681}
+                className="w-full h-auto"
+              />
+              <figcaption className="text-pretty px-4 py-3 text-sm text-muted-foreground">Precision in dark&nbsp;mode.</figcaption>
+            </figure>
+            <figure className="rounded-lg overflow-hidden border border-border bg-muted">
+              <img
+                loading="lazy"
+                src={`${import.meta.env.BASE_URL}images/kinetic-ui-signature-precision-calm.webp`}
+                alt="The same accounts screen in Precision with the Calm preset, in muted greens"
+                width={1200}
+                height={681}
+                className="w-full h-auto"
+              />
+              <figcaption className="text-pretty px-4 py-3 text-sm text-muted-foreground">Precision with the Calm preset, made for wellness and care&nbsp;products.</figcaption>
+            </figure>
+          </div>
+        </section>
+
         {/* Live Essential demo */}
         <section className="mb-16" aria-labelledby="essential-demo-title">
           <h2 id="essential-demo-title" className="font-['Playfair_Display'] text-3xl font-bold mb-4">
