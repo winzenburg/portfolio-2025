@@ -376,9 +376,9 @@ export const MATURITY_LEVELS: readonly MaturityLevel[] = [
 
 export const RECOMMENDATIONS: Record<DimensionId, EngagementRecommendation> = {
   evidence: {
-    name: "AI Product Validation",
+    name: "Product Validation",
     timing: "4 weeks. Fixed fee, scoped before it starts. From $24,000.",
-    why: "Your weakest dimension is customer evidence. AI Product Validation puts stakeholder and customer research under the AI workflow or feature you are about to fund, then ends in a go, no-go, or pivot plus a clickable v1 hi-fi prototype. Feasibility and production engineering stay with your engineers.",
+    why: "Your weakest dimension is customer evidence. Product Validation puts stakeholder and customer research under the feature, workflow or AI capability you are about to fund, then ends in a go, no-go, or pivot plus a clickable v1 hi-fi prototype. Feasibility and production engineering stay with your engineers.",
     includes: [
       "Stakeholder interviews as needed",
       "Customer research as needed (typical path: 5 customer sessions, confirmed in the proposal)",
@@ -388,7 +388,7 @@ export const RECOMMENDATIONS: Record<DimensionId, EngagementRecommendation> = {
     ],
   },
   definition: {
-    name: "AI Product Validation",
+    name: "Product Validation",
     timing: "4 weeks. Fixed fee, scoped before it starts. From $24,000.",
     why: "Your weakest dimension is problem definition. You are building things without an agreed statement of the problem they solve, which is the most expensive failure mode on this list because the cost lands in engineering rather than in strategy.",
     includes: [
@@ -414,7 +414,7 @@ export const RECOMMENDATIONS: Record<DimensionId, EngagementRecommendation> = {
     ],
   },
   delivery: {
-    name: "AI Product Validation, then Embedded Product and AI Lead through delivery",
+    name: "Product Validation, then Embedded Product and AI Lead through delivery",
     timing: "Prove in 4 weeks (from $24,000), then monthly Embedded Product and AI Lead if you want continuity through the build.",
     why: "Your weakest dimension is delivery. Intent is being lost between the decision and production. Start by validating the direction with a clickable v1 hi-fi prototype, then keep senior product strategy in the room while your engineers own the build.",
     includes: [

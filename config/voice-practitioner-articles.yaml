@@ -65,7 +65,7 @@ writing_principles:
         - "I spent six months building the wrong product. Then I spent six hours with AI tools and discovered what I should've built all along."
       avoid:
         - "AI is revolutionizing product management. Let's explore how."
-        - "This article will teach you about AI Product Validation."
+        - "This article will teach you about Product Validation."
 
   use_real_stories:
     description: "Anecdotes beat abstractions. Share the messy middle, not just the polished outcome."

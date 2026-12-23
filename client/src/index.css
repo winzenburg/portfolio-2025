@@ -554,7 +554,7 @@ article > .container > div:has(> img:only-child) > img,
 
 /*
  * Homepage split hero: compact desktop height so the credential strip and the
- * top of AI Product Validation peek into a 1440x900 viewport.
+ * top of Product Validation peek into a 1440x900 viewport.
  */
 /*
  * Home hero headline only. Keep wrapped lines from touching without
