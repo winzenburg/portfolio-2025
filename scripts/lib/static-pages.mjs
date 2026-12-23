@@ -66,7 +66,7 @@ export const STATIC_PAGES = [
     path: "/consulting",
     title: "Consulting and Services for Enterprise B2B Product Leaders | Ryan Winzenburg",
     description:
-      "Three engagements for enterprise B2B product leaders: Product Investment Review, Product Validation, and Embedded Product and AI Lead, a monthly engagement, like a fractional role.",
+      "Three engagements for enterprise B2B product leaders: Product Investment Review ($7,500, five business days), Product Validation (from $24,000, four weeks) and Embedded Product and AI Lead (monthly).",
     ogImage: "/images/services-hero.webp",
     changefreq: "monthly",
     priority: "0.9",
@@ -75,7 +75,7 @@ export const STATIC_PAGES = [
     path: "/services",
     title: "Consulting and Services for Enterprise B2B Product Leaders | Ryan Winzenburg",
     description:
-      "Three engagements for enterprise B2B product leaders: Product Investment Review, Product Validation, and Embedded Product and AI Lead, a monthly engagement, like a fractional role.",
+      "Three engagements for enterprise B2B product leaders: Product Investment Review ($7,500, five business days), Product Validation (from $24,000, four weeks) and Embedded Product and AI Lead (monthly).",
     ogImage: "/images/services-hero.webp",
     changefreq: "monthly",
     priority: "0.6",

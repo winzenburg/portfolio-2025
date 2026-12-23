@@ -30,62 +30,66 @@ type OfferPath = {
   outcome: string;
   whoFor: string;
   whatYouWalkAwayWith: string;
-  nextStep: string;
+  nextStep?: string;
+  notIncluded?: string;
   meta: string;
   anchor: string;
+  /** Older anchors that should still land on this card. */
+  legacyAnchors?: string[];
   cta: string;
   service: string;
 };
 
 /**
- * Three public offers as one path. Order: Decide (Review), Prove (Validation), Run (Embedded Product and AI Lead).
+ * Three public offers as one path. Order: Start here (Review), Prove it (Validation), See it through (Embedded Product and AI Lead).
  */
 const OFFER_PATHS: OfferPath[] = [
   {
-    label: "Decide (Review)",
+    label: "Start here",
     name: "Product Investment Review",
     outcome:
-      "Growth and efficiency, business value. Your next quarter of product money goes to the changes with the strongest case for growth or savings.",
-    whoFor:
-      "Product leaders with more priorities than budget who need to know which ones are most likely to pay back.",
+      "Your next quarter of product money goes to the changes with the strongest case for growth or savings.",
+    whoFor: "Product leaders, COOs and CFOs with more priorities than budget.",
     whatYouWalkAwayWith:
-      "Your competing priorities ranked by the growth or cost saving each one is meant to deliver, with the evidence behind each ranking and what each would take to pursue. A 90-day plan for the top ones. AI opportunities identified where they belong. A run-cost check: what an AI feature would cost per user or per task at scale.",
+      "Up to five initiatives ranked by the revenue or savings each should deliver, with the evidence behind each call. What to stop or delay so the winners get the budget. A 90-day plan for the top three. AI opportunities flagged where they fit, with what each would cost to run at scale. A readout with your decision-maker.",
     nextStep:
-      "Review your roadmap. If a top priority is a new feature, workflow or AI capability that needs proof, Product Validation tests it next.",
-    meta: "$7,500 fixed. 5 business days. Half at kickoff, half at the readout.",
+      "If a top priority needs proof with real customers, Product Validation tests it next.",
+    meta: "$7,500 fixed · 5 business days from kickoff · half at kickoff, half at the readout. Before kickoff, we book your stakeholder interviews and gather the docs I need.",
     anchor: "product-investment-review",
-    cta: "Review your roadmap",
+    cta: "Book a Review call",
     service: "product-investment-review",
   },
   {
-    label: "Prove (Validation)",
+    label: "Prove it",
     name: "Product Validation",
     outcome:
-      "Growth, customer value, or efficiency, business value, depending on the idea. You find out whether the feature, workflow or AI capability helps your customers finish the job or saves your staff time, and you keep the build budget if it does not.",
+      "One product idea tested with your real customers and real cases, with a first release sized to what worked.",
     whoFor:
-      "Product leaders about to fund a new feature, workflow or AI capability who need proof it helps real users.",
+      "Product leaders about to put budget behind a new feature, workflow or AI capability.",
     whatYouWalkAwayWith:
-      "A clickable prototype of one core flow, tested against real cases from your business and with your customers or staff. Evidence on whether it improves the job they are trying to do. A definition of good scorecard: pass marks agreed up front and locked before anyone sees results, plus a final check on cases held back from the start. You keep the scorecard. A first-release scope sized to that evidence. A build, change, or stop call. A cost check: what the idea will cost to build and run. When the idea is an AI feature, your domain expert also compares two answers to each of 20 to 30 real cases without knowing which approach wrote which, and the cost check covers cost per user or per task at scale. Feasibility and production engineering stay with your engineers.",
+      "A clickable prototype of one core flow, tested against real cases from your business and in five sessions with your customers or staff. Pass marks agreed up front, a final check on cases held back, and what the idea will cost to build and run. For an AI feature, your domain expert also judges the answers blind on 20 to 30 real cases. A first-release scope and a clear call: build it, change it, or stop.",
+    notIncluded: "Production engineering stays with your engineers.",
     nextStep:
-      "Talk through your product idea. If you want senior product strategy to stay in the room while your engineers build, Embedded Product and AI Lead covers that. The weekly review there checks what the agents got wrong and what changed against the scorecard you keep from Validation.",
-    meta: "From $24,000, fixed fee set in your proposal. 4 weeks.",
+      "If you build it, the Embedded Product and AI Lead keeps it on target.",
+    meta: "From $24,000 · 4 weeks · fixed fee set in your proposal · 50% on signature, 50% at the final readout, Net 15",
     anchor: "product-validation",
+    legacyAnchors: ["ai-product-validation", "offer-ai-validation"],
     cta: "Talk through your product idea",
     service: "product-validation",
   },
   {
-    label: "Run (Embedded Product and AI Lead)",
+    label: "See it through",
     name: "Embedded Product and AI Lead",
     outcome:
-      "Growth and efficiency, business and customer value, kept in view every week. Product work stays pointed at the targets you set, and the same work stops being rebuilt.",
+      "Product and AI work stays pointed at your growth and cost targets every week, and the same work stops getting rebuilt.",
     whoFor:
-      "Product leaders with a growth or cost target who need senior product strategy every week, not once.",
+      "Product leaders with a growth or cost target who need senior product and AI leadership every week, and companies with AI pilots running that nobody owns.",
     whatYouWalkAwayWith:
-      "The AI workflows and product bets I own, the targets they tie to, a weekly review of what the agents got wrong and what changed, and a monthly business review. A decision log so the reasons survive turnover. You work with me directly, with no account manager and no junior bench.",
-    nextStep: "Discuss monthly support.",
-    meta: "Monthly fee set in your proposal. Billed monthly in advance, 30 days' notice to end. No three-month minimum.",
+      "A 90-day plan with goals for day 30, 60 and 90. A weekly review of priorities, and of what the AI got wrong where AI is part of the work. A weekly working session with your team. A monthly business review against the targets. A decision log so the reasons survive turnover. You work with me directly, with no account manager and no junior bench.",
+    meta: "Monthly fee set in your proposal · billed monthly in advance · 30 days' notice · no minimum term",
     anchor: "embedded-product-and-ai-lead",
-    cta: "Discuss monthly support",
+    legacyAnchors: ["offer-fractional", "fractional-product-strategist"],
+    cta: "Talk through monthly support",
     service: "embedded-product-and-ai-lead",
   },
 ];
@@ -107,7 +111,7 @@ type RetainerScope = {
 const RETAINER_SCOPES: RetainerScope[] = [
   {
     heading: "Take the cost out of an aging internal tool.",
-    body: "Some companies, including portfolio companies owned by private equity firms, pay a lot to keep old internal tools running and changing. Within Embedded Product and AI Lead, I work out what the replacement has to do, which users it serves, and what can be cut. I set the product direction and the scope. Your engineers own the production code.",
+    body: "Some companies, including private equity portfolio companies, pay a lot to keep old internal tools running and changing. Within Embedded Product and AI Lead, I work out what the replacement has to do, which users it serves, and what can be cut. I set the product direction and the scope. Your engineers own the production code.",
     outcome: "Efficiency, business value.",
     whoFor:
       "Product and operating leaders, including those at private equity portfolio companies, deciding whether an internal tool should be replaced, rebuilt, or retired.",
@@ -119,15 +123,15 @@ const RETAINER_SCOPES: RetainerScope[] = [
   },
   {
     id: "design-systems",
-    heading: "Each new initiative ships faster and stays consistent.",
-    body: "After the first release, every new team starts rebuilding the same screens and re-arguing the same decisions. Inside the Run stage, a shared design system stops that. I turn what you proved and shipped into the patterns, components, and rules your teams share, so the next initiative starts from what already works. Your engineers own the code. I set the direction, decide what goes in first, and keep the system in use. Design systems are scoped per engagement, inside Embedded Product and AI Lead.",
+    heading: "A design system, so each new initiative ships faster.",
+    body: "After the first release, every new team starts rebuilding the same screens and re-arguing the same decisions. Inside the monthly engagement, a shared design system stops that. I turn what you proved and shipped into the patterns, components, and rules your teams share, so the next initiative starts from what already works. Your engineers own the code. I set the direction, decide what goes in first, and keep the system in use. Design systems are scoped per engagement, inside Embedded Product and AI Lead.",
     outcome: "Efficiency, business value. Each new initiative ships faster and stays consistent.",
     whoFor:
       "Product and design leaders whose teams keep rebuilding the same screens across products.",
     whatYouWalkAwayWith:
       "A shared set of patterns, components, and rules in use by your teams, and a plan for which go in first.",
     proof:
-      "At Pitney Bowes, I led the design system rollout across 300+ products, cutting development time by roughly 50%.",
+      "At Pitney Bowes, a design system across 300+ products cut development time by about half.",
     proofHref: "/case-study/pitney-bowes",
     nextStep: "Talk through your design system.",
     cta: "Talk through your design system",
@@ -143,32 +147,52 @@ type WorkSample = {
   href?: string;
 };
 
+/** Client work only, newest first. Same three cards as the home page. */
 const SELECTED_OUTCOMES: WorkSample[] = [
   {
-    name: "CVS / Aetna",
-    meta: "Healthcare · Enterprise",
-    body: "Enterprise UX across CVS and Aetna digital domains during the merger.",
+    name: "Comcast Business",
+    meta: "Telecom · 2023 to 2024",
+    body: "I designed the Voice components, reviewed the rest, and used AI tools to speed up the build.",
+    result:
+      "62 design system components in React and Storybook, and a prototype of the AI virtual assistant.",
+    href: "/case-study/comcast-design-system",
+  },
+  {
+    name: "CVS Health / Aetna",
+    meta: "Healthcare · 2018 to 2020",
+    body: "I led a team of 24 through the CVS Health and Aetna merger.",
     result:
       "Task completion rose from below 50% to over 90% in selected restructured workflows.",
     href: "/case-study/cvs-aetna",
   },
   {
     name: "Pitney Bowes",
-    meta: "Enterprise · Design systems",
-    body: "Design system work across product teams.",
+    meta: "Design systems · 2012 to 2015",
+    body: "Teams stopped rebuilding the same screens.",
     result:
-      "A design system rolled out across 300+ products cut development time by roughly 50%.",
+      "A design system across 300+ products cut development time by about half.",
     href: "/case-study/pitney-bowes",
   },
-  {
-    name: "Foundpath",
-    meta: "Founder Work · Coaching tech",
-    body: "Guided interview product ending in an AI-written report.",
-    result:
-      "A free beta picked the first buyer: coaches. Founder work.",
-    href: "/case-study/foundpath",
-  },
 ];
+
+const REVIEW_STEPS = [
+  {
+    name: "Prep",
+    body: "I meet your sponsor, map who matters, book the stakeholder interviews and pull the documents together. It moves at your pace.",
+  },
+  {
+    name: "Kickoff",
+    body: "Your targets, the initiatives on the table and the one person who decides.",
+  },
+  {
+    name: "Research",
+    body: "I read the evidence you already have and talk with the people who own each initiative.",
+  },
+  {
+    name: "Readout",
+    body: "A fund, fix or stop call on each initiative, what to stop so the winners get the budget, and a 90-day plan for the top three.",
+  },
+] as const;
 
 function faqGroupId(heading: string): string {
   const slug = heading
@@ -183,7 +207,7 @@ export default function Services() {
     <SiteLayout currentPage="consulting">
       <PageSeo
         title="Consulting and Services for Enterprise B2B Product Leaders | Ryan Winzenburg"
-        description="Three engagements for enterprise B2B product leaders: Product Investment Review, Product Validation, and Embedded Product and AI Lead, a monthly engagement, like a fractional role."
+        description="Three engagements for enterprise B2B product leaders: Product Investment Review ($7,500, five business days), Product Validation (from $24,000, four weeks) and Embedded Product and AI Lead (monthly)."
         path="/consulting"
         ogImage="/images/services-hero.webp"
         jsonLd={[consultingFaqJsonLd(), sprintServiceJsonLd()]}
@@ -194,21 +218,24 @@ export default function Services() {
         variant="bleed"
         titleId="services-hero-title"
         eyebrow="Consulting"
-        eyebrowNote="Enterprise B2B product leaders"
+        eyebrowNote="For enterprise B2B product leaders"
         media={{
           src: "/images/services-hero.webp",
           focus: "40% 48%",
           alt: "A figure in a dark coat stands before a tower with an eye-shaped dish and a field of tall patterned plants.",
         }}
-        title={<>Fewer features. More revenue and lower costs.</>}
+        titleClassName="text-balance"
+        title={
+          <>
+            Three engagements, each aimed at a number you{"\u00a0"}report.
+          </>
+        }
         lede={
           <>
             I work with enterprise B2B product leaders on the changes that win
-            and keep customers or take waste out of how the business runs. One
-            senior person. Fixed fees for projects, flat monthly for ongoing
-            work. Winzenburg runs your product and AI roadmap on a monthly
-            retainer, like a fractional role. Three engagements, each aimed at
-            one outcome. Start with a short call, or compare them below.
+            and keep customers or take cost out of how the business runs. One
+            senior person, with 25 years in product and UX. Fixed fees for
+            projects, flat monthly for ongoing{"\u00a0"}work.
           </>
         }
         actions={
@@ -228,52 +255,49 @@ export default function Services() {
               </a>
             </Button>
             <Button size="lg" variant="outline" asChild>
-              <a href="#offer">Compare engagements</a>
+              <a href="#offer">Compare the three</a>
             </Button>
           </>
         }
         footnote={
           <span className="block">
-            Book 30 minutes on Calendly. Prefer writing first? The contact form
-            works too.
+            Thirty minutes on Calendly. Prefer to write first?{" "}
+            <Link
+              href={formHref}
+              className="underline underline-offset-4"
+            >
+              Send a note
+            </Link>
+            .
           </span>
         }
       />
 
-      {/* 2. Product Validation + Sample Brief */}
-      <Section
-        id="product-validation"
-        tone="muted"
-        labelledBy="featured-validation-heading"
-        className="scroll-mt-24"
-      >
-        <div id="ai-product-validation" className="sr-only" aria-hidden="true" />
-        <div id="offer-ai-validation" className="sr-only" aria-hidden="true" />
-        <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-12">
+      {/* 2. Start here: the Review */}
+      <Section tone="muted" labelledBy="review-heading">
+        <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
           <div>
-            <div className="mb-8 overflow-hidden rounded-sm border border-ink/15">
-              <img
-                src="/images/home-hero-climb.webp"
-                alt="Illustration of a roped climber testing the first section of a tall wall while the team holds the rope below."
-                className="aspect-[16/9] w-full object-cover object-[45%_50%]"
-                loading="lazy"
-                decoding="async"
-              />
-            </div>
-            <Eyebrow className="mb-4">Product Validation</Eyebrow>
-            <SectionTitle id="featured-validation-heading">
-              Find out whether a product idea helps your customers or cuts your
-              costs.
+            <Eyebrow className="mb-4">Start here</Eyebrow>
+            <SectionTitle id="review-heading" className="text-balance">
+              Know which three changes will pay back next{"\u00a0"}quarter.
             </SectionTitle>
-            <p className="mt-6 text-lg leading-relaxed text-ink-muted">
-              In four weeks I prototype one feature, workflow or AI capability
-              and test it with your customers or your staff against pass marks we
-              agree up front. You get the evidence, a first-release
-              scope sized to it, a definition of good scorecard, and a clear
-              call: build it, change it, or stop.
+            <p className="mt-6 text-pretty text-lg leading-relaxed text-ink-muted">
+              In five business days I rank your competing priorities by the
+              growth or savings each one should deliver. You get the evidence
+              behind each ranking, what to stop so the winners get the budget,
+              and a 90-day plan for the top{"\u00a0"}three.
             </p>
             <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
-              4 weeks · From $24,000, fixed fee set in your proposal
+              $7,500 fixed · 5 business days · half at kickoff, half at the
+              readout
+            </p>
+            <p className="mt-6 text-pretty leading-relaxed text-ink-muted">
+              Five business days from kickoff. Before that, we book your
+              stakeholder interviews and gather the docs I{"\u00a0"}need.
+            </p>
+            <p className="mt-3 text-pretty leading-relaxed text-ink-muted">
+              One fixed fee for the decision and the plan, not for the hours it
+              takes to get{"\u00a0"}there.
             </p>
             <div className="mt-8">
               <Button size="lg" asChild>
@@ -282,72 +306,70 @@ export default function Services() {
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() =>
-                    trackCalendlyClick("Talk through your product idea", {
-                      placement: "consulting-validation-band",
-                      service: "product-validation",
+                    trackCalendlyClick("Book a Review call", {
+                      placement: "consulting-review-band",
+                      service: "product-investment-review",
                     })
                   }
                 >
-                  Talk through your product idea
+                  Book a Review call
                 </a>
               </Button>
             </div>
-            <ul className="mt-6 space-y-2 text-sm leading-relaxed text-ink-muted">
-              <li>
-                We&apos;ll confirm access to customers together before kickoff.
-              </li>
-              <li>
-                Your engineering team owns production feasibility and
-                implementation.
-              </li>
-            </ul>
           </div>
-          <SampleDecisionBrief variant="full" className="lg:sticky lg:top-28" />
+          <div className="rounded-sm border border-ink/15 bg-studio-card p-8 text-ink md:p-10">
+            <h3 className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink-muted">
+              How a Review runs
+            </h3>
+            <ol className="mt-6 space-y-6">
+              {REVIEW_STEPS.map((step, index) => (
+                <li key={step.name} className="grid grid-cols-[2.5rem_1fr] gap-x-2">
+                  <span
+                    className="font-display text-sm tracking-[0.18em] text-verm-text"
+                    aria-hidden="true"
+                  >
+                    0{index + 1}
+                  </span>
+                  <div>
+                    <p className="font-semibold text-ink">{step.name}</p>
+                    <p className="mt-1 text-pretty leading-relaxed text-ink-muted">
+                      {step.body}
+                    </p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
         </div>
       </Section>
 
-      {/* 3. Three engagements, each aimed at an outcome */}
+      {/* 3. Three ways to work together */}
       <Section id="offer" labelledBy="offer-heading">
         <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
             <SectionTitle id="offer-heading">
-              Three engagements, each aimed at an outcome.
+              Three ways to work together
             </SectionTitle>
-            <p className="mt-6 text-lg leading-relaxed text-ink-muted">
-              Most teams come in chasing one thing, either growth or efficiency.
-              Some keep going from there. You can start at any step and stop
-              after any step.
-            </p>
-            <p className="mt-4 text-base leading-relaxed text-ink-muted">
-              Start with the smallest engagement that shows you where to aim.
-              Adding scope later is easy.
+            <p className="mt-6 text-pretty text-lg leading-relaxed text-ink-muted">
+              Most teams come in for one outcome, growth or savings. You can
+              start at any step and stop after any{"\u00a0"}step.
             </p>
           </div>
           <div className="grid gap-6 lg:col-span-7">
             {OFFER_PATHS.map((offer, index) => (
               <div
                 key={offer.name}
-                id={
-                  offer.anchor === "product-validation"
-                    ? undefined
-                    : offer.anchor
-                }
+                id={offer.anchor}
                 className="relative scroll-mt-24 rounded-sm border border-ink/15 bg-studio-card p-8 text-ink md:p-10"
               >
-                {offer.anchor === "embedded-product-and-ai-lead" ? (
-                  <>
-                    <div
-                      id="offer-fractional"
-                      className="pointer-events-none absolute left-0 top-0 h-0 w-full scroll-mt-24"
-                      aria-hidden="true"
-                    />
-                    <div
-                      id="fractional-product-strategist"
-                      className="pointer-events-none absolute left-0 top-0 h-0 w-full scroll-mt-24"
-                      aria-hidden="true"
-                    />
-                  </>
-                ) : null}
+                {offer.legacyAnchors?.map((legacyId) => (
+                  <div
+                    key={legacyId}
+                    id={legacyId}
+                    className="pointer-events-none absolute left-0 top-0 h-0 w-full scroll-mt-24"
+                    aria-hidden="true"
+                  />
+                ))}
                 <p className="font-display text-sm tracking-[0.18em] text-verm-text">
                   0{index + 1}
                 </p>
@@ -383,12 +405,24 @@ export default function Services() {
                       {offer.whatYouWalkAwayWith}
                     </dd>
                   </div>
-                  <div>
-                    <dt className="text-sm font-semibold text-ink">Next step</dt>
-                    <dd className="mt-1 leading-relaxed text-ink-muted">
-                      {offer.nextStep}
-                    </dd>
-                  </div>
+                  {offer.notIncluded ? (
+                    <div>
+                      <dt className="text-sm font-semibold text-ink">
+                        Not included
+                      </dt>
+                      <dd className="mt-1 leading-relaxed text-ink-muted">
+                        {offer.notIncluded}
+                      </dd>
+                    </div>
+                  ) : null}
+                  {offer.nextStep ? (
+                    <div>
+                      <dt className="text-sm font-semibold text-ink">Next step</dt>
+                      <dd className="mt-1 leading-relaxed text-ink-muted">
+                        {offer.nextStep}
+                      </dd>
+                    </div>
+                  ) : null}
                 </dl>
                 <div className="mt-6 flex flex-col items-start gap-3">
                   <Button size="lg" asChild>
@@ -419,10 +453,10 @@ export default function Services() {
         </div>
       </Section>
 
-      {/* 4. Inside the monthly retainer: two scopes */}
+      {/* 4. Inside the monthly engagement: two scopes */}
       <Section tone="muted" labelledBy="retainer-scopes-heading">
         <SectionTitle id="retainer-scopes-heading" className="mb-12 md:mb-16">
-          Inside the monthly retainer: two scopes
+          Inside the monthly engagement: two scopes
         </SectionTitle>
         <div className="grid gap-6 lg:grid-cols-2">
           {RETAINER_SCOPES.map((scope) => (
@@ -508,12 +542,74 @@ export default function Services() {
         </div>
       </Section>
 
-      {/* 5. Outcomes from past work */}
+      {/* 5. Validation spotlight + Sample Brief */}
+      <Section
+        id="validation-brief"
+        tone="plain"
+        labelledBy="featured-validation-heading"
+        className="scroll-mt-24"
+      >
+        <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-12">
+          <div>
+            <div className="mb-8 overflow-hidden rounded-sm border border-ink/15">
+              <img
+                src="/images/home-hero-climb.webp"
+                alt="Illustration of a roped climber testing the first section of a tall wall while the team holds the rope below."
+                className="aspect-[16/9] w-full object-cover object-[45%_50%]"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <Eyebrow className="mb-4">Product Validation</Eyebrow>
+            <SectionTitle id="featured-validation-heading" className="text-balance">
+              See what a Validation brief looks{"\u00a0"}like.
+            </SectionTitle>
+            <p className="mt-6 text-pretty text-lg leading-relaxed text-ink-muted">
+              In four weeks I prototype one product idea and test it with your
+              customers or your staff. You get the evidence, a first-release
+              scope sized to it, a scorecard you keep, and a clear call: build
+              it, change it, or{"\u00a0"}stop.
+            </p>
+            <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
+              4 weeks · From $24,000, fixed fee set in your proposal
+            </p>
+            <div className="mt-8">
+              <Button size="lg" asChild>
+                <a
+                  href={CALENDLY_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() =>
+                    trackCalendlyClick("Talk through your product idea", {
+                      placement: "consulting-validation-band",
+                      service: "product-validation",
+                    })
+                  }
+                >
+                  Talk through your product idea
+                </a>
+              </Button>
+            </div>
+            <ul className="mt-6 space-y-2 text-sm leading-relaxed text-ink-muted">
+              <li>
+                We&apos;ll confirm access to customers together before kickoff.
+              </li>
+              <li>
+                Your engineering team owns production feasibility and
+                implementation.
+              </li>
+            </ul>
+          </div>
+          <SampleDecisionBrief variant="full" className="lg:sticky lg:top-28" />
+        </div>
+      </Section>
+
+      {/* 6. Outcomes from client work */}
       <Section tone="navy" labelledBy="work-heading">
         <SectionHeading
           id="work-heading"
           eyebrow="Selected outcomes"
-          title="Outcomes from past work"
+          title="Outcomes from client work"
           trailing={
             <Link
               href="/work"
@@ -568,31 +664,6 @@ export default function Services() {
               </Reveal>
             );
           })}
-        </div>
-      </Section>
-
-      {/* 6. For small business owners */}
-      <Section labelledBy="small-business-heading">
-        <div className="max-w-3xl">
-          <SectionTitle id="small-business-heading">
-            For small business owners
-          </SectionTitle>
-          <p className="mt-6 text-lg leading-relaxed text-ink-muted">
-            I help owner-led small businesses get hours back and stop losing
-            jobs to one broken workflow. The Workflow Fix starts with a
-            diagnosis week, then I build the fix. If you want it kept running,
-            Monthly Ops is optional.
-          </p>
-          {/* Switch to /small-business when that page launches; link text becomes "See the small business page". */}
-          <p className="mt-8">
-            <a
-              href="mailto:ryan@winzenburg.com?subject=Small%20business%20inquiry"
-              className="inline-flex items-center gap-2 text-base font-medium text-cobalt underline decoration-ink/25 underline-offset-4 transition-colors hover:text-ink hover:decoration-ink/50"
-            >
-              Email me about your business
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </a>
-          </p>
         </div>
       </Section>
 
@@ -681,14 +752,14 @@ export default function Services() {
         <div className="grid gap-8 lg:grid-cols-12 lg:items-center lg:gap-16">
           <div className="lg:col-span-7">
             <SectionTitle id="consulting-cta-heading">
-              Bring me the outcome you need from your product this year.
+              Bring me the outcome you need from your product this{"\u00a0"}year.
             </SectionTitle>
             <p className="mt-5 max-w-2xl leading-relaxed text-band-muted">
               Thirty minutes, no deck. Tell me whether the target is growth or
-              savings and what is in the way. I will tell you where I would look
-              first and which engagement fits, if any. If there is a fit, you
-              get a proposal within three business days. Fixed fees for
-              projects, flat monthly for ongoing work.
+              savings and what&apos;s in the way. I&apos;ll tell you where
+              I&apos;d look first and which engagement fits, if any. If
+              there&apos;s a fit, you&apos;ll have a proposal within three
+              business{"\u00a0"}days.
             </p>
           </div>
           <div className="lg:col-span-5">
@@ -708,7 +779,7 @@ export default function Services() {
                 </a>
               </Button>
               <Button size="lg" variant="outline" asChild>
-                <Link href={formHref}>Or use the form</Link>
+                <Link href={formHref}>Or send a note</Link>
               </Button>
             </div>
             <p className="mt-3 text-sm leading-relaxed text-band-muted lg:text-right">
