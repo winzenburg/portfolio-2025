@@ -154,7 +154,7 @@ export default function KineticEssentialDemo() {
             <div className="kx-card">
               <p className="kx-eyebrow">At risk</p>
               <p className="kx-stat">6</p>
-              <p className="kx-trend kx-trend--down">
+              <p className="kx-trend kx-trend--up">
                 <ArrowDown aria-hidden="true" className="kx-icon kx-icon--sm" />
                 <span>2 fewer than last month</span>
               </p>
