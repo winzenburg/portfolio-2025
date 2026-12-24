@@ -4,6 +4,7 @@ import { Menu, X } from "lucide-react";
 import ArticleChrome from "@/components/ArticleChrome";
 import { Button } from "@/components/ui/button";
 import { CALENDLY_URL, trackCalendlyClick } from "@/lib/calendly";
+import { CLIENT_PORTAL_LABEL, CLIENT_PORTAL_URL } from "@/lib/client-portal";
 import { cn } from "@/lib/utils";
 
 interface ResponsiveNavProps {
@@ -25,6 +26,8 @@ interface NavItem {
  * Contact stays in the footer and beside final page CTAs.
  * Demoted to footer: How it works, Gallery, Resources, Brand Hub.
  * Writing maps to /articles; Consulting maps to /consulting (Services page).
+ * Client login sits beside Book a call, and only once the portal's address is set. Between 768 and
+ * 1023 pixels the row is full, so there it's in the footer only.
  */
 const NAV_ITEMS: NavItem[] = [
   { label: "Work", href: "/work", matches: ["work"] },
@@ -173,6 +176,14 @@ export default function ResponsiveNav({ currentPage }: ResponsiveNavProps) {
                 }
               />
             </div>
+            {CLIENT_PORTAL_URL ? (
+              <a
+                href={CLIENT_PORTAL_URL}
+                className="ml-2 hidden whitespace-nowrap rounded-sm px-3 py-2 text-sm font-medium text-ink-muted transition-colors duration-200 hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 lg:inline-flex"
+              >
+                {CLIENT_PORTAL_LABEL}
+              </a>
+            ) : null}
             <Button size="sm" className="ml-3" asChild>
               <a
                 href={CALENDLY_URL}
@@ -241,6 +252,17 @@ export default function ResponsiveNav({ currentPage }: ResponsiveNavProps) {
                   </li>
                 );
               })}
+              {CLIENT_PORTAL_URL ? (
+                <li className="mt-2 border-t border-border/60 pt-2">
+                  <a
+                    href={CLIENT_PORTAL_URL}
+                    className="flex items-center gap-3 rounded-sm px-1 py-3 text-base font-medium text-ink-muted transition-colors hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                  >
+                    <span aria-hidden="true" className="h-4 w-px" />
+                    {CLIENT_PORTAL_LABEL}
+                  </a>
+                </li>
+              ) : null}
               <li className="pt-2">
                 <Button className="w-full" asChild>
                   <a
