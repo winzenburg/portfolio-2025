@@ -4,6 +4,7 @@ import { Link } from "wouter";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import PageSeo from "@/components/PageSeo";
 import PageHero from "@/components/PageHero";
+import { DesignSystemSetupBand } from "@/components/DesignSystemSetup";
 import OverviewVideoBand from "@/components/OverviewVideoBand";
 import Reveal from "@/components/Reveal";
 import SampleDecisionBrief from "@/components/SampleDecisionBrief";
@@ -319,6 +320,8 @@ export default function Home() {
           ))}
         </ul>
       </Section>
+
+      <DesignSystemSetupBand placement="home" />
 
       {/* 4. Start here: Product Investment Review & Sample Decision Brief */}
       <Section tone="muted" labelledBy="home-review-heading">

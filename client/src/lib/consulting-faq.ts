@@ -55,7 +55,19 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "What is not included in Product Validation?",
         answer:
-          "Feasibility and production engineering stay with your engineers. Product Validation ends in a v1 hi-fi prototype, a definition of good scorecard, a go / no-go / pivot call, and a written scope. Building production React or Angular, standing up a design system, and ongoing embedded leadership are outside that fee. Embedded Product and AI Lead covers ongoing judgment after Prove if you want it.",
+          "Feasibility and production engineering stay with your engineers. Product Validation ends in a v1 hi-fi prototype, a definition of good scorecard, a go / no-go / pivot call, and a written scope. Building production React or Angular, setting up a design system, which is its own four-week service, and ongoing embedded leadership are outside that fee. Embedded Product and AI Lead covers ongoing judgment after Prove if you want it.",
+      },
+      {
+        question: "Can you set up a design system without a monthly engagement?",
+        answer:
+          "Yes. The setup takes four weeks. You get a confirmed price after the first week, and you can stop there and keep what we made. Monthly help is there if you want me to stay while your teams move over.",
+        relatedHref: "/consulting#design-systems",
+        relatedLabel: "See the design system setup",
+      },
+      {
+        question: "We don't use React. Can you still help?",
+        answer:
+          "Yes. The components are ready in React today, and I can build them in Angular, Vue or web components for your stack. Your colors, type and spacing carry over. The components are rebuilt and tested, so it's quoted separately after the first week.",
       },
       {
         question: "Do you work alone?",
@@ -97,7 +109,7 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "How long do engagements take?",
         answer:
-          "Product Validation runs four weeks. Product Investment Review runs five business days. Embedded Product and AI Lead is billed monthly in advance with 30 days' notice to end. Decide, Prove, and Run describe the path, not a single bundled timeline.",
+          "Product Investment Review runs five business days. Product Validation runs four weeks. A design system setup runs four weeks, and you can stop after the first. Embedded Product and AI Lead is billed monthly in advance, with 30 days' notice to end.",
       },
       {
         question: "Is there a three-month minimum?",
@@ -157,7 +169,7 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
       {
         question: "How does pricing work?",
         answer:
-          "Fixed fees for projects, flat monthly for ongoing work. Hourly only for approved changes in scope. The number in the proposal is the number on the invoice, and it does not vary with how long the work takes me. Product Validation starts at $24,000. Embedded Product and AI Lead is a monthly fee set in your proposal.",
+          "Fixed fees for projects, flat monthly for ongoing work. Hourly only for approved changes in scope. The number in the proposal is the number on the invoice, and it does not vary with how long the work takes me. Product Validation starts at $24,000. A design system setup starts at $28,000. The first week is $7,500, and you get a confirmed price for the rest when it ends. Embedded Product and AI Lead is a monthly fee set in your proposal.",
       },
       {
         question: "Do you work hourly?",
