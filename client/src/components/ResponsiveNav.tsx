@@ -26,7 +26,8 @@ interface NavItem {
  * Contact stays in the footer and beside final page CTAs.
  * Demoted to footer: How it works, Gallery, Resources, Brand Hub.
  * Writing maps to /articles; Consulting maps to /consulting (Services page).
- * Client login sits beside Book a call, and only once the portal's address is set.
+ * Client login sits beside Book a call, and only once the portal's address is set. Between 768 and
+ * 1023 pixels the row is full, so there it's in the footer only.
  */
 const NAV_ITEMS: NavItem[] = [
   { label: "Work", href: "/work", matches: ["work"] },
@@ -178,7 +179,7 @@ export default function ResponsiveNav({ currentPage }: ResponsiveNavProps) {
             {CLIENT_PORTAL_URL ? (
               <a
                 href={CLIENT_PORTAL_URL}
-                className="ml-2 whitespace-nowrap rounded-sm border-l border-line px-3 py-2 text-sm font-medium text-ink-muted transition-colors duration-200 hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1"
+                className="ml-2 hidden whitespace-nowrap rounded-sm px-3 lg:inline-flex py-2 text-sm font-medium text-ink-muted transition-colors duration-200 hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1"
               >
                 {CLIENT_PORTAL_LABEL}
               </a>
