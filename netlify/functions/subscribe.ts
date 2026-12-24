@@ -1,49 +1,19 @@
 import { Resend } from "resend";
+import {
+  guardSignupRequest,
+  handleFormTokenRequest,
+  jsonResponse,
+  type GuardEvent,
+  type GuardResponse,
+} from "./lib/signup-guard";
 
-const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-interface NetlifyFunctionEvent {
-  httpMethod: string;
-  body: string | null;
-}
-
-interface NetlifyFunctionResponse {
-  statusCode: number;
-  headers: Record<string, string>;
-  body: string;
-}
-
-type NetlifyFunctionHandler = (event: NetlifyFunctionEvent) => Promise<NetlifyFunctionResponse>;
-
-function jsonResponse(statusCode: number, body: Record<string, unknown>): NetlifyFunctionResponse {
-  return {
-    statusCode,
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify(body),
-  };
-}
-
-function parseEmail(event: NetlifyFunctionEvent): string | null {
-  if (!event.body) return null;
-
-  try {
-    const parsed = JSON.parse(event.body) as unknown;
-    if (
-      typeof parsed === "object" &&
-      parsed !== null &&
-      "email" in parsed &&
-      typeof (parsed as { email: unknown }).email === "string"
-    ) {
-      return (parsed as { email: string }).email.trim();
-    }
-  } catch {
-    // fall through
-  }
-
-  return null;
-}
+type NetlifyFunctionHandler = (event: GuardEvent) => Promise<GuardResponse>;
 
 export const handler: NetlifyFunctionHandler = async (event) => {
+  if (event.httpMethod === "GET") {
+    return handleFormTokenRequest();
+  }
+
   if (event.httpMethod !== "POST") {
     return jsonResponse(405, { error: "Method not allowed" });
   }
@@ -56,10 +26,11 @@ export const handler: NetlifyFunctionHandler = async (event) => {
     return jsonResponse(500, { error: "Newsletter signup is not configured." });
   }
 
-  const email = parseEmail(event);
-  if (!email || !EMAIL_REGEX.test(email)) {
-    return jsonResponse(400, { error: "Please enter a valid email address." });
+  const guard = await guardSignupRequest(event);
+  if (guard.kind === "respond") {
+    return guard.response;
   }
+  const { email } = guard.body;
 
   const resend = new Resend(apiKey);
 

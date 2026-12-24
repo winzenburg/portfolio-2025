@@ -376,33 +376,33 @@ export const MATURITY_LEVELS: readonly MaturityLevel[] = [
 
 export const RECOMMENDATIONS: Record<DimensionId, EngagementRecommendation> = {
   evidence: {
-    name: "AI Product Validation",
-    timing: "4 weeks. Fixed fee, scoped before it starts. From $16,000.",
-    why: "Your weakest dimension is customer evidence. AI Product Validation puts stakeholder and customer research under the AI workflow or feature you are about to fund, then ends in a go, no-go, or pivot plus a v1 hi-fi prototype. Feasibility and production engineering stay with your engineers.",
+    name: "Product Validation",
+    timing: "4 weeks. Fixed fee, scoped before it starts. From $24,000.",
+    why: "Your weakest dimension is customer evidence. Product Validation puts stakeholder and customer research under the feature, workflow or AI capability you are about to fund, then ends in a go, no-go, or pivot plus a clickable v1 hi-fi prototype. Feasibility and production engineering stay with your engineers.",
     includes: [
       "Stakeholder interviews as needed",
-      "Customer research as needed (typical path: 5 to 8 interviews, confirmed in the proposal)",
+      "Customer research as needed (typical path: 5 customer sessions, confirmed in the proposal)",
       "AI-assisted synthesis into prioritized problem themes",
       "A go, no-go, or pivot recommendation with the evidence behind it",
-      "A v1 hi-fi prototype and written scope your engineers can take forward",
+      "A clickable v1 hi-fi prototype and written scope your engineers can take forward",
     ],
   },
   definition: {
-    name: "AI Product Validation",
-    timing: "4 weeks. Fixed fee, scoped before it starts. From $16,000.",
+    name: "Product Validation",
+    timing: "4 weeks. Fixed fee, scoped before it starts. From $24,000.",
     why: "Your weakest dimension is problem definition. You are building things without an agreed statement of the problem they solve, which is the most expensive failure mode on this list because the cost lands in engineering rather than in strategy.",
     includes: [
       "Stakeholder interviews as needed",
-      "Customer research as needed (typical path: 5 to 8 interviews, confirmed in the proposal)",
+      "Customer research as needed (typical path: 5 customer sessions, confirmed in the proposal)",
       "AI-assisted synthesis into prioritized problem themes",
       "Journey mapping and opportunity framing",
       "A go, no-go, or pivot recommendation",
-      "A v1 hi-fi prototype and written scope your engineers can take forward",
+      "A clickable v1 hi-fi prototype and written scope your engineers can take forward",
     ],
   },
   capability: {
     name: "Embedded Product and AI Lead",
-    timing: "From $13,000 per month. Billed monthly in advance. 30 days' notice. No three-month minimum.",
+    timing: "Monthly fee set in your proposal. Billed monthly in advance. 30 days' notice. No three-month minimum.",
     why: "Your weakest dimension is capability and capacity. This is rarely fixed by a project, because the project ends and the gap returns. It is fixed by senior product strategy applied continuously, which is what Embedded Product and AI Lead is for.",
     includes: [
       "Roadmap input from a product and customer perspective",
@@ -414,12 +414,12 @@ export const RECOMMENDATIONS: Record<DimensionId, EngagementRecommendation> = {
     ],
   },
   delivery: {
-    name: "AI Product Validation, then Embedded Product and AI Lead through delivery",
-    timing: "Prove in 4 weeks (From $16,000), then monthly Embedded Product and AI Lead if you want continuity through the build.",
-    why: "Your weakest dimension is delivery. Intent is being lost between the decision and production. Start by validating the direction with a v1 hi-fi prototype, then keep senior product strategy in the room while your engineers own the build.",
+    name: "Product Validation, then Embedded Product and AI Lead through delivery",
+    timing: "Prove in 4 weeks (from $24,000), then monthly Embedded Product and AI Lead if you want continuity through the build.",
+    why: "Your weakest dimension is delivery. Intent is being lost between the decision and production. Start by validating the direction with a clickable v1 hi-fi prototype, then keep senior product strategy in the room while your engineers own the build.",
     includes: [
       "Concept framing and end-to-end flows",
-      "Interactive v1 hi-fi prototype at the fidelity the decision requires",
+      "A clickable v1 hi-fi prototype at the fidelity the decision requires",
       "Usability testing with real users",
       "A go, no-go, or pivot recommendation",
       "Written scope with stated assumptions",
@@ -428,7 +428,7 @@ export const RECOMMENDATIONS: Record<DimensionId, EngagementRecommendation> = {
   },
   scale: {
     name: "Embedded Product and AI Lead",
-    timing: "From $13,000 per month. Billed monthly in advance. 30 days' notice. No three-month minimum.",
+    timing: "Monthly fee set in your proposal. Billed monthly in advance. 30 days' notice. No three-month minimum.",
     why: "Your weakest dimension is consistency and scale. Teams are rebuilding the same things and diverging as they do it. That is usually a decision-rights and operating-model problem, not a component-library problem. Embedded Product and AI Lead is the Run path: ongoing senior judgment so the product keeps one direction as it grows.",
     includes: [
       "Operating-model clarity: who decides what, and when",

@@ -25,9 +25,9 @@ import { SITE_ORIGIN } from "./articles-metadata.mjs";
 export const STATIC_PAGES = [
   {
     path: "/",
-    title: "Fewer features, more revenue and lower costs | AI Product Validation and Embedded Product and AI Lead | Ryan Winzenburg",
+    title: "Ryan Winzenburg | Product and AI Partner for Enterprise B2B",
     description:
-      "Fewer features. More revenue and lower costs. I work with enterprise B2B product leaders on the changes that win and keep customers or take waste out of how the business runs. Product Investment Review, AI Product Validation, and Embedded Product and AI Lead.",
+      "Product and AI strategy for enterprise B2B product leaders, from 25 years in product and UX. Start with a Product Investment Review: five business days, $7,500 fixed, a ranked plan for the changes most likely to pay back.",
     ogImage: "/images/about-hero.webp",
     ogType: "website",
     changefreq: "weekly",
@@ -36,9 +36,9 @@ export const STATIC_PAGES = [
   },
   {
     path: "/work",
-    title: "Case Studies | AI Product Validation and Product Strategy, Enterprise B2B | Ryan Winzenburg",
+    title: "Case Studies | Product Validation and Product Strategy, Enterprise B2B | Ryan Winzenburg",
     description:
-      "Case studies in enterprise B2B product strategy: AI Product Validation, design systems, and product operating model across Fortune 50 and recent founder engagements.",
+      "Case studies in enterprise B2B product strategy: Product Validation, design systems, and product operating model across Fortune 50 and recent founder engagements.",
     ogImage: "/images/work-hero.webp",
     changefreq: "monthly",
     priority: "0.9",
@@ -57,7 +57,7 @@ export const STATIC_PAGES = [
     path: "/how-it-works",
     title: "How it works | Decide, Prove, Run | Ryan Winzenburg",
     description:
-      "How Product Investment Review, AI Product Validation, and Embedded Product and AI Lead run as one method: Decide, Prove, Run. People make the strategic calls. A person approves before anything ships or sends.",
+      "How Product Investment Review, Product Validation, and Embedded Product and AI Lead run as one method: Decide, Prove, Run. People make the strategic calls. A person approves before anything ships or sends.",
     ogImage: "/images/methodology-hero.webp",
     changefreq: "monthly",
     priority: "0.8",
@@ -66,7 +66,7 @@ export const STATIC_PAGES = [
     path: "/consulting",
     title: "Consulting and Services for Enterprise B2B Product Leaders | Ryan Winzenburg",
     description:
-      "Three engagements for enterprise B2B product leaders: Product Investment Review, AI Product Validation, and Embedded Product and AI Lead, a monthly engagement, like a fractional role.",
+      "Three engagements for enterprise B2B product leaders: Product Investment Review ($7,500, five business days), Product Validation (from $24,000, four weeks) and Embedded Product and AI Lead (monthly).",
     ogImage: "/images/services-hero.webp",
     changefreq: "monthly",
     priority: "0.9",
@@ -75,7 +75,7 @@ export const STATIC_PAGES = [
     path: "/services",
     title: "Consulting and Services for Enterprise B2B Product Leaders | Ryan Winzenburg",
     description:
-      "Three engagements for enterprise B2B product leaders: Product Investment Review, AI Product Validation, and Embedded Product and AI Lead, a monthly engagement, like a fractional role.",
+      "Three engagements for enterprise B2B product leaders: Product Investment Review ($7,500, five business days), Product Validation (from $24,000, four weeks) and Embedded Product and AI Lead (monthly).",
     ogImage: "/images/services-hero.webp",
     changefreq: "monthly",
     priority: "0.6",
@@ -171,7 +171,7 @@ export const STATIC_PAGES = [
     title: "SaaS Design System Case Study | Ryan Winzenburg",
     description:
       "How a SaaS design system was structured for velocity, consistency, and adoption across product teams.",
-    ogImage: "/project-saas-design-system.webp",
+    ogImage: "/images/kinetic-ui-site-og.webp",
     ogType: "article",
     changefreq: "monthly",
     priority: "0.7",

@@ -181,6 +181,24 @@
 
   <!-- Articles (generated from Articles.tsx) -->
   <url>
+    <loc>https://winzenburg.com/articles/ask-for-the-worst-month/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://winzenburg.com/articles/autonomy-is-earned/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://winzenburg.com/articles/what-does-one-decision-cost/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://winzenburg.com/articles/the-product-got-cheap-the-customer-didnt/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>

@@ -67,6 +67,7 @@ document.addEventListener("click", (e) => {
     else if (url.includes("github.com")) platform = "github";
     else if (url.includes("cultivate")) platform = "cultivate";
     else if (url.includes("kinlet")) platform = "kinlet";
+    else if (url.includes("kinetic-ui.com")) platform = "kinetic-ui";
     else platform = new URL(url).hostname;
 
     trackExternalLink(url, platform);

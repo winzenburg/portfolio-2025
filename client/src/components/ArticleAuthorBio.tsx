@@ -6,7 +6,7 @@ import { CALENDLY_URL, trackCalendlyClick } from "@/lib/calendly";
 const AUTHOR_NAME = brandFacts.person.legalName;
 const AUTHOR_TITLE = brandFacts.person.jobTitle;
 const AUTHOR_BLURB =
-  "Ryan Winzenburg is a Product and AI Partner for enterprise B2B teams. He helps product leaders test an AI workflow with real users before the build is funded, and writes about AI-enabled delivery and operating models from 25 years of product work.";
+  "Ryan Winzenburg is a Product and AI Partner for enterprise B2B teams. He helps product leaders test a product idea, AI features included, with real customers before the build is funded, and writes about AI-enabled delivery and operating models from 25 years of product work.";
 
 /**
  * Visible E-E-A-T author block for every article.
@@ -24,12 +24,12 @@ export default function ArticleAuthorBio() {
         aria-label="Next step"
       >
         <p className="text-sm leading-relaxed text-ink-muted">
-          Testing an AI workflow before you fund it?{" "}
+          Testing a product idea before you fund it?{" "}
           <Link
-            href="/consulting#ai-product-validation"
+            href="/consulting#product-validation"
             className="font-medium text-primary underline underline-offset-2 transition-colors hover:text-primary/80"
           >
-            See AI Product Validation
+            See Product Validation
           </Link>
           {" · "}
           <a
@@ -39,7 +39,7 @@ export default function ArticleAuthorBio() {
             onClick={() =>
               trackCalendlyClick("Book a strategy call", {
                 placement: "article-author-bio",
-                service: "ai-product-validation",
+                service: "product-validation",
               })
             }
             className="font-medium text-primary underline underline-offset-2 transition-colors hover:text-primary/80"

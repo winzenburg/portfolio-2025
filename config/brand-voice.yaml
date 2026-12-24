@@ -52,7 +52,7 @@ voice_principles:
         - "I spent six months building the wrong product. Then I spent six hours with AI tools and discovered what I should've built all along. Guess which story I'm about to tell you?"
       avoid:
         - "AI is revolutionizing product management. Let's explore how." (too generic, no personality)
-        - "This article will teach you about AI Product Validation." (boring, sounds like a textbook)
+        - "This article will teach you about Product Validation." (boring, sounds like a textbook)
 
   2_use_real_stories:
     description: "Anecdotes beat abstractions. Share the messy middle, not just the polished outcome."

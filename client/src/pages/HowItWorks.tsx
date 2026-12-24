@@ -37,12 +37,12 @@ const HERO_FACTS: Fact[] = [
   {
     label: "Prove",
     value: "4 weeks",
-    note: "From $16,000",
+    note: "From $24,000",
   },
   {
     label: "Run",
     value: "Monthly",
-    note: "From $13K · 30 days' notice",
+    note: "30 days' notice",
   },
 ];
 
@@ -62,14 +62,14 @@ const STAGES: Stage[] = [
   {
     slug: "prove",
     name: "Prove",
-    offer: "AI Product Validation",
-    offerHref: "/consulting#ai-product-validation",
-    offerCta: "See AI Product Validation on consulting",
-    question: "Does this AI workflow or feature hold up with real users?",
-    body: "I test the bet with research and synthesis, then leave you with a go, no-go, or pivot call and a v1 hi-fi prototype. Next to the prototype, I build a definition of good scorecard. I collect 20 to 30 real cases from your history, and your domain expert compares two answers, A and B, for each case and explains why one is better. Those reasons become the criteria the prototype is judged against. Includes a run-cost check for what the AI feature will cost per user or per task at scale. Feasibility and production engineering stay with your team.",
-    meta: "4 weeks · From $16,000, fixed fee set in your proposal",
+    offer: "Product Validation",
+    offerHref: "/consulting#product-validation",
+    offerCta: "See Product Validation on consulting",
+    question: "Does this product idea hold up with real users?",
+    body: "I test the bet with research and synthesis, then leave you with a go, no-go, or pivot call and a clickable v1 hi-fi prototype. Next to the prototype, I build a definition of good scorecard: pass marks agreed with you up front, tested against real cases from your business and in sessions with your customers or staff. Includes a cost check for what the idea will cost to build and run. When the idea is an AI feature, your domain expert also compares two answers to each of 20 to 30 real cases without knowing which approach wrote which, and the cost check covers cost per user or per task at scale. Feasibility and production engineering stay with your team.",
+    meta: "4 weeks · From $24,000, fixed fee set in your proposal",
     deliverable:
-      "A go / no-go / pivot call, a v1 hi-fi prototype, a definition of good scorecard you keep, a written scope with stated assumptions, and a run-cost check.",
+      "A go / no-go / pivot call, a clickable v1 hi-fi prototype, a definition of good scorecard you keep, a written scope with stated assumptions, and a run-cost check.",
   },
   {
     slug: "run",
@@ -78,8 +78,8 @@ const STAGES: Stage[] = [
     offerHref: "/consulting#embedded-product-and-ai-lead",
     offerCta: "See Embedded Product and AI Lead on consulting",
     question: "Who owns whether the AI workflows and product bets pay back?",
-    body: "I own the AI workflows and product bets, the targets they tie to, a weekly review of what the agents got wrong and what changed, and a monthly business review. If you came through AI Product Validation, that weekly review checks the agents against the definition of good scorecard you kept. Design systems sit here when you need the next initiative to ship faster and stay consistent. Your engineers own production code.",
-    meta: "From $13K/month · billed monthly in advance · 30 days' notice",
+    body: "I own the AI workflows and product bets, the targets they tie to, a weekly review of what the agents got wrong and what changed, and a monthly business review. If you came through Product Validation, that weekly review checks the agents against the definition of good scorecard you kept. Design systems sit here when you need the next initiative to ship faster and stay consistent. Your engineers own production code.",
+    meta: "Monthly fee set in your proposal · billed monthly in advance · 30 days' notice",
     deliverable:
       "Ongoing ownership of the workflows and bets, weekly agent review, monthly business review, and design system direction when scoped.",
   },
@@ -108,7 +108,7 @@ export default function HowItWorks() {
     <SiteLayout currentPage="how-it-works">
       <PageSeo
         title="How it works | Decide, Prove, Run | Ryan Winzenburg"
-        description="How Product Investment Review, AI Product Validation, and Embedded Product and AI Lead run as one method: Decide, Prove, Run. People make the strategic calls. A person approves before anything ships or sends."
+        description="How Product Investment Review, Product Validation, and Embedded Product and AI Lead run as one method: Decide, Prove, Run. People make the strategic calls. A person approves before anything ships or sends."
         path="/how-it-works"
         ogImage="/images/methodology-hero.webp"
       />
@@ -166,7 +166,7 @@ export default function HowItWorks() {
             </p>
           </div>
           <p className="text-sm leading-relaxed text-muted-foreground lg:col-span-5 lg:text-right">
-            Product Investment Review is Decide. AI Product Validation is Prove.
+            Product Investment Review is Decide. Product Validation is Prove.
             Staying through Run is Embedded Product and AI Lead work, not part
             of the Review or Validation fee.
           </p>

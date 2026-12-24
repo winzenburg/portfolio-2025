@@ -144,8 +144,8 @@ const clientProjects: Project[] = [
     slug: "/case-study/saas-design-system",
     kicker: "RUN · SERIES C SAAS · 2024",
     title: "Kinetic UI Design System",
-    image: "/saas-ds-welcome.webp",
-    imageAlt: "Kinetic UI Design System",
+    image: "/images/kinetic-ui-site-hero.webp",
+    imageAlt: "The kinetic-ui.com home page: Ship on-brand UI without the rework",
     role: "Led the design system from strategy through execution. Built AI-augmented workflows so a 2-person team could deliver 48 components, tokens, and Storybook docs. Trained the internal team on the new process. Separate from Comcast design system work.",
     metricsLabel: "LEADERSHIP IMPACT",
     metrics: [
@@ -172,6 +172,7 @@ const clientProjects: Project[] = [
         detail: "Runbooks for sustainable maintenance",
       },
     ],
+    liveUrl: "https://kinetic-ui.com",
     analyticsKey: "saas-design-system",
   },
 ];
@@ -185,7 +186,7 @@ const foundedProjects: Project[] = [
     image: "/images/winzinvest-hero-2026.webp",
     imageAlt: "Winzinvest execution platform for RIAs",
 
-    role: "Founder and product lead. AI-assisted product development and GTM for a rules-based trade execution platform for RIAs and family offices. Trading and investment decisions stay rules-based; there is no AI in that path. Founder work, not an external client engagement.",
+    role: "Founder and product lead. AI-assisted product development and GTM for a rules-based trade execution platform for RIAs and family offices. Trading and investment decisions stay rules-based; there is no AI in that path. Founder work, not an external client engagement. Winzinvest is software, not an investment adviser.",
     metrics: [
       { value: "17", label: "Risk Gates / Order" },
       { value: "Live", label: "Rules-based execution product" },
@@ -458,8 +459,8 @@ export default function Work() {
   return (
     <SiteLayout currentPage="work">
       <PageSeo
-        title="Case Studies | AI Product Validation and Product Strategy, Enterprise B2B | Ryan Winzenburg"
-        description="Case studies in enterprise B2B product strategy: AI Product Validation, design systems, and product operating model across Fortune 50 and recent founder engagements."
+        title="Case Studies | Product Validation and Product Strategy, Enterprise B2B | Ryan Winzenburg"
+        description="Case studies in enterprise B2B product strategy: Product Validation, design systems, and product operating model across Fortune 50 and recent founder engagements."
         path="/work"
         ogImage="/images/work-hero.webp"
       />

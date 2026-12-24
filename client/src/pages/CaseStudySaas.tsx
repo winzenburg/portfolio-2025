@@ -1,12 +1,16 @@
-import React from 'react';
+import React, { Suspense, lazy } from 'react';
 import { Link } from 'wouter';
+import { ArrowUpRight } from 'lucide-react';
 import PageSeo from "@/components/PageSeo";
 
 const CASE_STUDY_PATH = "/case-study/saas-design-system";
 const CASE_STUDY_TITLE = "SaaS Design System Case Study | Ryan Winzenburg";
 const CASE_STUDY_DESCRIPTION =
   "How a SaaS design system was structured for velocity, consistency, and adoption across product teams.";
-const CASE_STUDY_OG_IMAGE = "/project-saas-design-system.webp";
+const CASE_STUDY_OG_IMAGE = "/images/kinetic-ui-site-og.webp";
+const KINETIC_UI_URL = "https://kinetic-ui.com";
+
+const KineticEssentialDemo = lazy(() => import("@/components/kinetic-demo/KineticEssentialDemo"));
 
 const caseStudyJsonLd: Record<string, unknown>[] = [
   {
@@ -29,7 +33,7 @@ const caseStudyJsonLd: Record<string, unknown>[] = [
     headline: "SaaS Design System Case Study",
     description: CASE_STUDY_DESCRIPTION,
     url: "https://winzenburg.com/case-study/saas-design-system",
-    image: "https://winzenburg.com/project-saas-design-system.webp",
+    image: "https://winzenburg.com/images/kinetic-ui-site-og.webp",
   },
 ];
 
@@ -58,8 +62,8 @@ const CaseStudySaas: React.FC = () => {
       <section className="studio-case-hero relative h-[60vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
-          src={`${import.meta.env.BASE_URL}project-saas-design-system.webp`} 
-          alt="Kinetic UI Design System"
+          src={`${import.meta.env.BASE_URL}images/kinetic-ui-site-hero.webp`}
+          alt="The kinetic-ui.com home page: Ship on-brand UI without the rework"
           className="w-full h-full object-cover opacity-40"
         />
                   <div className="absolute inset-0 bg-gradient-to-b from-background/40 via-background/60 to-background" />
@@ -71,8 +75,21 @@ const CaseStudySaas: React.FC = () => {
           <h1 className="font-['Playfair_Display'] text-5xl md:text-6xl font-bold mb-6">
             Kinetic UI Design System
           </h1>
-          <p className="text-xl text-muted-foreground mb-8">
+          <p className="text-xl text-muted-foreground mb-4">
             Automated token governance, delivered in 4 weeks
+          </p>
+          <p className="text-pretty text-base text-muted-foreground mb-8">
+            Now the design system behind my client work.{" "}
+            <a
+              href={KINETIC_UI_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 font-medium text-primary underline underline-offset-4 hover:text-primary/80"
+            >
+              See it at kinetic-ui.com
+              <span className="sr-only"> (opens in a new tab)</span>
+              <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+            </a>
           </p>
           
           {/* Key Metrics */}
@@ -112,8 +129,8 @@ const CaseStudySaas: React.FC = () => {
           {/* Design System Screenshot */}
           <div className="my-8 rounded-lg overflow-hidden border border-primary/20">
             <img loading="lazy" 
-              src={`${import.meta.env.BASE_URL}saas-ds-welcome.webp`}
-              alt="Winzenburg Design System - Production-ready React components"
+              src={`${import.meta.env.BASE_URL}images/kinetic-ui-site-components.webp`}
+              alt="Kinetic UI components on kinetic-ui.com: a settings form, a record detail card, alerts with a progress bar, and a sign-up form"
               className="w-full"
             />
             <div className="bg-muted px-4 py-3 text-sm text-muted-foreground">
@@ -444,6 +461,112 @@ const CaseStudySaas: React.FC = () => {
               </p>
             </div>
           </div>
+        </section>
+
+        {/* Kinetic UI today */}
+        <section className="mb-16 bg-muted border border-primary/20 rounded-lg p-8">
+          <h2 className="font-['Playfair_Display'] text-3xl font-bold mb-4">Kinetic UI today</h2>
+          <p className="text-pretty text-muted-foreground leading-relaxed mb-6">
+            Kinetic UI is now the design system behind my client work. When I start an engagement, I bring it in as the base: your brand goes into the design tokens first, the components read from those tokens, and the whole system is designed to WCAG&nbsp;AA.
+          </p>
+          <a
+            href={KINETIC_UI_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-6 py-3 border border-primary/40 text-primary font-semibold rounded-lg hover:bg-primary/10 transition-colors"
+          >
+            Visit kinetic-ui.com
+            <span className="sr-only"> (opens in a new tab)</span>
+            <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
+          </a>
+        </section>
+
+        {/* Signature themes (stills only; the signature code stays private) */}
+        <section className="mb-16" aria-labelledby="signature-themes-title">
+          <h2 id="signature-themes-title" className="font-['Playfair_Display'] text-3xl font-bold mb-4">
+            The signature themes
+          </h2>
+          <p className="text-pretty text-muted-foreground leading-relaxed mb-8 max-w-2xl">
+            Essential is the free base. For client work I bring one of three signature directions on top of it. The components and tokens stay the same, and the feel changes. These come with my engagements and aren't in the public&nbsp;package.
+          </p>
+          <div className="mb-6">
+            <figure className="rounded-lg overflow-hidden border border-border bg-muted">
+              <img
+                loading="lazy"
+                src={`${import.meta.env.BASE_URL}images/kinetic-ui-signature-precision.webp`}
+                alt="A sample accounts screen in the Precision theme: stat cards, a renewals alert, status filters and an accounts table"
+                width={1600}
+                height={909}
+                className="w-full h-auto"
+              />
+              <figcaption className="text-pretty px-4 py-3 text-sm text-muted-foreground">Precision, the signature default: sharp, quiet and&nbsp;fast.</figcaption>
+            </figure>
+          </div>
+          <div className="grid gap-6 md:grid-cols-2">
+            <figure className="rounded-lg overflow-hidden border border-border bg-muted">
+              <img
+                loading="lazy"
+                src={`${import.meta.env.BASE_URL}images/kinetic-ui-signature-atelier.webp`}
+                alt="The same accounts screen in the Atelier theme, with a serif heading face and warmer surfaces"
+                width={1200}
+                height={712}
+                className="w-full h-auto"
+              />
+              <figcaption className="text-pretty px-4 py-3 text-sm text-muted-foreground">Atelier on the same screen: editorial, warm and&nbsp;unhurried.</figcaption>
+            </figure>
+            <figure className="rounded-lg overflow-hidden border border-border bg-muted">
+              <img
+                loading="lazy"
+                src={`${import.meta.env.BASE_URL}images/kinetic-ui-signature-kinetic.webp`}
+                alt="The same accounts screen in the Kinetic theme, with rounder controls and bolder type"
+                width={1200}
+                height={712}
+                className="w-full h-auto"
+              />
+              <figcaption className="text-pretty px-4 py-3 text-sm text-muted-foreground">Kinetic: bold, tactile and&nbsp;springy.</figcaption>
+            </figure>
+            <figure className="rounded-lg overflow-hidden border border-border bg-muted">
+              <img
+                loading="lazy"
+                src={`${import.meta.env.BASE_URL}images/kinetic-ui-signature-precision-dark.webp`}
+                alt="The same accounts screen in Precision, dark mode"
+                width={1200}
+                height={681}
+                className="w-full h-auto"
+              />
+              <figcaption className="text-pretty px-4 py-3 text-sm text-muted-foreground">Precision in dark&nbsp;mode.</figcaption>
+            </figure>
+            <figure className="rounded-lg overflow-hidden border border-border bg-muted">
+              <img
+                loading="lazy"
+                src={`${import.meta.env.BASE_URL}images/kinetic-ui-signature-precision-calm.webp`}
+                alt="The same accounts screen in Precision with the Calm preset, in muted greens"
+                width={1200}
+                height={681}
+                className="w-full h-auto"
+              />
+              <figcaption className="text-pretty px-4 py-3 text-sm text-muted-foreground">Precision with the Calm preset, made for wellness and care&nbsp;products.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        {/* Live Essential demo */}
+        <section className="mb-16" aria-labelledby="essential-demo-title">
+          <h2 id="essential-demo-title" className="font-['Playfair_Display'] text-3xl font-bold mb-4">
+            Try the free theme
+          </h2>
+          <p className="text-pretty text-muted-foreground leading-relaxed mb-8 max-w-2xl">
+            This is Essential, the free theme that ships with Kinetic UI, running live on this page. Pick a preset, switch to dark mode or tighten the density. The components stay the same, and only the tokens&nbsp;change.
+          </p>
+          <Suspense
+            fallback={
+              <div className="rounded-lg border border-border bg-muted p-8 text-sm text-muted-foreground">
+                Loading the demo
+              </div>
+            }
+          >
+            <KineticEssentialDemo />
+          </Suspense>
         </section>
 
         {/* CTA */}

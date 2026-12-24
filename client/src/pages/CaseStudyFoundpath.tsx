@@ -271,12 +271,12 @@ export default function CaseStudyFoundpath() {
 
         <section className="rounded-xl border border-amber-600/40 bg-gradient-to-br from-amber-900/10 to-orange-900/10 p-8 md:p-10">
           <h2 className="mb-4 font-serif text-3xl font-bold">
-            Have an AI product bet to test?
+            Have a product bet to test?
           </h2>
           <p className="mb-6 leading-relaxed text-muted-foreground">
-            AI Product Validation tests whether an AI workflow or feature holds up with
-            real users before your engineers spend a quarter building it. It
-            runs 4 weeks, From $16,000, and ends with a go, no-go, or
+            Product Validation tests whether a new feature, workflow or AI
+            capability holds up with real users before your engineers spend a quarter building it. It
+            runs 4 weeks, starts at $24,000, and ends with a go, no-go, or
             pivot call and a tested prototype.
           </p>
           <div className="flex flex-col gap-3 sm:flex-row">
@@ -290,10 +290,10 @@ export default function CaseStudyFoundpath() {
               Talk through your product bet
             </a>
             <Link
-              href="/consulting#ai-product-validation"
+              href="/consulting#product-validation"
               className="inline-flex items-center justify-center gap-2 rounded-lg border border-border bg-muted px-6 py-3 font-semibold text-foreground transition-colors hover:bg-white/15"
             >
-              See AI Product Validation
+              See Product Validation
             </Link>
           </div>
         </section>

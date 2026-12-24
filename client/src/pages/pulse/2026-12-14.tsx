@@ -179,8 +179,9 @@ export default function Pulse20261214() {
             </p>
             <p className="text-muted-foreground leading-relaxed text-lg">
               One company, three people, nine agent departments, roughly $1,700
-              a day in compute: Kenshi Arasaki&apos;s heyyyy reached an $80M run
-              rate in seven months by treating agents as staff, with each
+              a day in compute: Kenshi Arasaki&apos;s heyyyy projects an $80M run
+              rate for December, seven months after launch (his own unaudited
+              figure), by treating agents as staff, with each
               department having its own skills, Git-backed memory, and a
               feedback loop. Cognition crossed $1.3B in revenue in two years on
               the same premise, with Devin as the wedge, and Eric Siu&apos;s

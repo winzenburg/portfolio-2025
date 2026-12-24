@@ -182,8 +182,8 @@ export default function Pulse20261123() {
             <p className="text-muted-foreground leading-relaxed text-lg">
               Three unrelated conversations this week described the same architecture. Gamma&apos;s
               chief product officer walked through a single finished presentation that consumes
-              roughly twenty models and two hundred calls. Linear&apos;s COO reported that more than
-              half the issues created in her product now come from agents, not people. Single
+              roughly twenty models and two hundred calls. Linear&apos;s COO described a product where
+              agents now create just under half of the issues in its paid workspaces. Single
               Grain&apos;s CEO ran 450,000 AI decisions for thirty dollars by sending classification
               work to a cheap model and reserving the expensive ones for prose.
             </p>
@@ -322,7 +322,7 @@ export default function Pulse20261123() {
                 </ul>
               </div>
               <p className="text-muted-foreground leading-relaxed text-sm">
-                More than half of the issues created in Linear now come from agents rather than people,
+                Agents now create just under half of the issues in Linear&apos;s paid workspaces, by Linear&apos;s own count,
                 which forced the company to ask why a human opens the app at all. Products designed
                 around human clicks need a machine-facing surface, whether that is MCP, machine-readable
                 state, or an API an agent can reason over. Anthropic&apos;s $17B quarter and IPO
@@ -434,7 +434,7 @@ export default function Pulse20261123() {
                   index="02"
                   href="https://www.youtube.com/watch?v=x0VSm6IjcDQ"
                   title="Latent Space x Cristina Cordova, Nov 19: Scaling Linear&apos;s GTM to $100M+ ARR"
-                  detail="The sharpest single data point of the week: agents create more than half of Linear&apos;s issues. A COO explaining how go-to-market changes when the user is software, and why they never hired an SDR."
+                  detail="The sharpest single data point of the week: agents create just under half of the issues in Linear&apos;s paid workspaces. A COO explaining how go-to-market changes when the user is software, and why they never hired an SDR."
                 />
                 <WatchItem
                   index="03"
