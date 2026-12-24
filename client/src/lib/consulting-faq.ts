@@ -61,8 +61,6 @@ export const CONSULTING_FAQ_GROUPS: readonly ConsultingFaqGroup[] = [
         question: "Can you set up a design system without a monthly engagement?",
         answer:
           "Yes. The setup takes four weeks. You get a confirmed price after the first week, and you can stop there and keep what we made. Monthly help is there if you want me to stay while your teams move over.",
-        relatedHref: "/consulting#design-systems",
-        relatedLabel: "See the design system setup",
       },
       {
         question: "We don't use React. Can you still help?",

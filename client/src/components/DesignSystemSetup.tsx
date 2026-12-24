@@ -89,7 +89,7 @@ export function WhichOneFits() {
               className="studio-lift flex h-full flex-col rounded-sm border border-ink/15 bg-studio-card p-7 text-ink transition-colors hover:border-ink/30 md:p-8"
             >
               <h3 className="text-pretty text-xl font-medium leading-snug">{item.question}</h3>
-              <p className="mt-4 text-base font-medium text-ink">Start with {item.offer}</p>
+              <p className="mt-4 text-base font-medium text-ink">Start with: {item.offer}</p>
               <p className="mt-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
                 {item.meta}
               </p>
