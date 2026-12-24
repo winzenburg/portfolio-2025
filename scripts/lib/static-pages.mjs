@@ -249,6 +249,16 @@ export const STATIC_PAGES = [
     priority: "0.6",
   },
   {
+    path: "/pulse/2026-12-21",
+    title: "Signal Over Noise: Week of December 21, 2026 | Ryan Winzenburg",
+    description:
+      "The agent is becoming an employee, so the business being built is the governance harness.",
+    ogImage: "/images/articles/weekly-rhythm-hero.webp",
+    ogType: "article",
+    changefreq: "yearly",
+    priority: "0.5",
+  },
+  {
     path: "/pulse/2026-12-14",
     title: "Signal Over Noise: Week of December 14, 2026 | Ryan Winzenburg",
     description:
