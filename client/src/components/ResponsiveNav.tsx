@@ -179,7 +179,7 @@ export default function ResponsiveNav({ currentPage }: ResponsiveNavProps) {
             {CLIENT_PORTAL_URL ? (
               <a
                 href={CLIENT_PORTAL_URL}
-                className="ml-2 hidden whitespace-nowrap rounded-sm px-3 lg:inline-flex py-2 text-sm font-medium text-ink-muted transition-colors duration-200 hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1"
+                className="ml-2 hidden whitespace-nowrap rounded-sm px-3 py-2 text-sm font-medium text-ink-muted transition-colors duration-200 hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 lg:inline-flex"
               >
                 {CLIENT_PORTAL_LABEL}
               </a>
