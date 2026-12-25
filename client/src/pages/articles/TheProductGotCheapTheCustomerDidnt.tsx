@@ -18,11 +18,12 @@ export default function TheProductGotCheapTheCustomerDidnt() {
     <div className="min-h-screen bg-background">
       <ResponsiveNav currentPage="articles" />
 
+      {/* Literal strings here: generate-indexable-html.mjs reads these tags from source and can't resolve constants. */}
       <Helmet>
         <title>The Product Got Cheap. The Customer Didn't. | Ryan Winzenburg</title>
-        <meta name="description" content={ARTICLE_DESCRIPTION} />
+        <meta name="description" content="Building got cheap. The customer didn't. Attention, trust and commitment still take time, and those costs are cheapest to lower before the real build." />
         <meta property="og:title" content="The Product Got Cheap. The Customer Didn't." />
-        <meta property="og:description" content={ARTICLE_DESCRIPTION} />
+        <meta property="og:description" content="Building got cheap. The customer didn't. Attention, trust and commitment still take time, and those costs are cheapest to lower before the real build." />
         <meta property="og:url" content="https://winzenburg.com/articles/the-product-got-cheap-the-customer-didnt" />
         <meta property="og:image" content="https://winzenburg.com/images/articles/the-product-got-cheap-the-customer-didnt-hero.webp" />
         <meta property="og:image:alt" content={HERO_ALT} />

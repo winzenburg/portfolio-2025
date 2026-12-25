@@ -20,11 +20,12 @@ export default function AskForTheWorstMonth() {
     <div className="min-h-screen bg-background">
       <ResponsiveNav currentPage="articles" />
 
+      {/* Literal strings here: generate-indexable-html.mjs reads these tags from source and can't resolve constants. */}
       <Helmet>
-        <title>{`${ARTICLE_TITLE} | Ryan Winzenburg`}</title>
-        <meta name="description" content={ARTICLE_DESCRIPTION} />
-        <meta property="og:title" content={ARTICLE_TITLE} />
-        <meta property="og:description" content={ARTICLE_DESCRIPTION} />
+        <title>Ask for the Worst Month | Ryan Winzenburg</title>
+        <meta name="description" content="Most AI numbers that reach a budget meeting are projections, annualized weeks or install counts. Before you fund the bet, turn each one back into what actually happened." />
+        <meta property="og:title" content="Ask for the Worst Month" />
+        <meta property="og:description" content="Most AI numbers that reach a budget meeting are projections, annualized weeks or install counts. Before you fund the bet, turn each one back into what actually happened." />
         <meta property="og:url" content="https://winzenburg.com/articles/ask-for-the-worst-month" />
         <meta property="og:image" content="https://winzenburg.com/images/articles/ask-for-the-worst-month-hero.webp" />
         <meta property="og:image:alt" content={HERO_ALT} />
