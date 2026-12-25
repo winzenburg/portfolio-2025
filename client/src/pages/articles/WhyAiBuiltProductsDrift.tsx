@@ -111,6 +111,12 @@ export default function WhyAiBuiltProductsDrift() {
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               The parts look close enough that nobody flags them, and that&apos;s what makes them expensive. They have to be found before they can be fixed.
             </p>
+            <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
+              I saw this up close on a project I recently worked on, a website built largely with AI tools. Its code held 178 one-off color styles and 21 different type sizes. When the design moved from dark to light, the change missed more than 70 places across 19 pages. Each one still had pale text made for a dark background, now sitting on a light one.
+            </p>
+            <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
+              Nobody sat down and chose 178 color styles. They added up, and when the design changed, there was no one place to change them.
+            </p>
             <h2 className="text-3xl font-bold text-foreground mt-12 mb-6 text-balance">
               What the Evidence Says So Far
             </h2>
