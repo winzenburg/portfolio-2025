@@ -2,6 +2,11 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import PageSeo from "@/components/PageSeo";
+import {
+  DESIGN_SYSTEM_SETUP_URL,
+  DesignSystemSetupBand,
+  WhichOneFits,
+} from "@/components/DesignSystemSetup";
 import PageHero from "@/components/PageHero";
 import Reveal from "@/components/Reveal";
 import SampleDecisionBrief from "@/components/SampleDecisionBrief";
@@ -104,6 +109,8 @@ type RetainerScope = {
   proof?: string;
   proofHref?: string;
   nextStep: string;
+  /** Opens in a new tab. */
+  nextStepHref?: string;
   cta: string;
   service: string;
 };
@@ -123,17 +130,18 @@ const RETAINER_SCOPES: RetainerScope[] = [
   },
   {
     id: "design-systems",
-    heading: "A design system, so each new initiative ships faster.",
-    body: "After the first release, every new team starts rebuilding the same screens and re-arguing the same decisions. Inside the monthly engagement, a shared design system stops that. I turn what you proved and shipped into the patterns, components, and rules your teams share, so the next initiative starts from what already works. Your engineers own the code. I set the direction, decide what goes in first, and keep the system in use. Design systems are scoped per engagement, inside Embedded Product and AI Lead.",
+    heading: "A design system your team will use.",
+    body: "Every new team starts rebuilding the same screens and re-arguing the same decisions. A shared design system stops that. I set it up in your brand and your code in four weeks, then stay on monthly if you want help getting more teams onto it. Your engineers own the code.",
     outcome: "Efficiency, business value. Each new initiative ships faster and stays consistent.",
     whoFor:
-      "Product and design leaders whose teams keep rebuilding the same screens across products.",
+      "Engineering, product and design leaders whose teams keep rebuilding the same screens.",
     whatYouWalkAwayWith:
-      "A shared set of patterns, components, and rules in use by your teams, and a plan for which go in first.",
+      "Up to 50 components in your code, a Storybook, a matching Figma library, and an AI setup that keeps your tools on brand.",
     proof:
       "At Pitney Bowes, a design system across 300+ products cut development time by about half.",
     proofHref: "/case-study/pitney-bowes",
-    nextStep: "Talk through your design system.",
+    nextStep: "Read the full list at kinetic-ui.com, then bring me what you have today.",
+    nextStepHref: DESIGN_SYSTEM_SETUP_URL,
     cta: "Talk through your design system",
     service: "design-systems",
   },
@@ -453,10 +461,14 @@ export default function Services() {
         </div>
       </Section>
 
-      {/* 4. Inside the monthly engagement: two scopes */}
+      {/* The design system setup sits beside the main path, then the fixed offers side by side */}
+      <DesignSystemSetupBand placement="consulting" />
+      <WhichOneFits />
+
+      {/* 4. Two jobs with their own scope: an aging tool (monthly) and a design system (its own setup) */}
       <Section tone="muted" labelledBy="retainer-scopes-heading">
         <SectionTitle id="retainer-scopes-heading" className="mb-12 md:mb-16">
-          Inside the monthly engagement: two scopes
+          Two specific jobs I take on
         </SectionTitle>
         <div className="grid gap-6 lg:grid-cols-2">
           {RETAINER_SCOPES.map((scope) => (
@@ -516,7 +528,19 @@ export default function Services() {
                 <div>
                   <dt className="text-sm font-semibold text-ink">Next step</dt>
                   <dd className="mt-1 leading-relaxed text-ink-muted">
-                    {scope.nextStep}
+                    {scope.nextStepHref ? (
+                      <a
+                        href={scope.nextStepHref}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-cobalt underline decoration-ink/25 underline-offset-4 transition-colors hover:text-ink hover:decoration-ink/50"
+                      >
+                        {scope.nextStep}
+                        <span className="sr-only"> (opens in a new tab)</span>
+                      </a>
+                    ) : (
+                      scope.nextStep
+                    )}
                   </dd>
                 </div>
               </dl>

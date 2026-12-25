@@ -139,8 +139,8 @@ export default function CaseStudyPitneyBowes() {
             Need the next initiative to ship faster and stay consistent?
           </h2>
           <p className="mt-4 leading-relaxed text-muted-foreground">
-            Design systems sit inside the Run stage, scoped per engagement under
-            Embedded Product and AI Lead.
+            A design system setup takes four weeks, and I can stay on monthly
+            while your teams move{"\u00a0"}over.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <Button asChild>
