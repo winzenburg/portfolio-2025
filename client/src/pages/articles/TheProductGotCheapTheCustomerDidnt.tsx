@@ -74,7 +74,7 @@ export default function TheProductGotCheapTheCustomerDidnt() {
           </div>
 
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Product Got Cheap. The Customer Didn't.
             </h1>
 
@@ -97,7 +97,7 @@ export default function TheProductGotCheapTheCustomerDidnt() {
               That speed is good news. It also hides a problem, because the part of the business that decides whether anyone pays has not gotten any cheaper.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Building Got Cheap
             </h2>
 
@@ -105,7 +105,7 @@ export default function TheProductGotCheapTheCustomerDidnt() {
               The cost of building dropped for reasons most founders already know. AI coding assistants write and fix code. Design tools and component libraries cut the time to a decent interface. Hosting, payments, email and analytics come as services you switch on. New products launch looking polished on day one, and competitors show up quickly once an idea catches on. When building is cheap, building stops being the thing that separates one company from another.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What Stayed Expensive
             </h2>
 
@@ -117,7 +117,7 @@ export default function TheProductGotCheapTheCustomerDidnt() {
               None of those costs fell when build costs did. If anything, some went up. When every category fills with new products that all look credible, buyers get more careful about who they believe. An unknown brand with a great product still starts at zero trust.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Four Builds, One Gap
             </h2>
 
@@ -141,7 +141,7 @@ export default function TheProductGotCheapTheCustomerDidnt() {
               Four different businesses, and the same shape every time: the build moved fast while the customer kept moving at the old speed.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Customer Cost Map
             </h2>
 
@@ -175,7 +175,7 @@ export default function TheProductGotCheapTheCustomerDidnt() {
               If you know Jobs to Be Done, two of these will look familiar. Bob Moesta and Chris Spiek describe four forces behind every switch: the push of a bad situation and the pull of a better one move a buyer, while anxiety about the new choice and the habit of the old one hold them back. Risk is that anxiety, and switching is that habit. Founders pour their effort into pull. The sale usually turns on the other two.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Start Before the Real Build
             </h2>
 
@@ -203,7 +203,7 @@ export default function TheProductGotCheapTheCustomerDidnt() {
               <strong className="text-foreground">Do it by hand first.</strong> A concierge first version delivers the outcome by hand to the first few customers. In <em>The Lean Startup</em>, Eric Ries tells how Food on the Table made shopping lists by hand for its first customers before writing the software. You carry the effort instead of the customer, and you learn which parts are worth automating.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               How to Use the Map
             </h2>
 
@@ -227,7 +227,7 @@ export default function TheProductGotCheapTheCustomerDidnt() {
               Then repeat. Once the top cost comes down, the next one shows up, and the map tells you where to look.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Where Teams Go Wrong
             </h2>
 
@@ -243,7 +243,7 @@ export default function TheProductGotCheapTheCustomerDidnt() {
               The other is waiting until launch to start. Launch is when the customer costs become impossible to ignore, but they were there the whole time, and they were cheaper to work on before.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What I'd Do on Monday
             </h2>
 

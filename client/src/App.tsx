@@ -570,7 +570,7 @@ function App() {
   return (
     <HelmetProvider>
       <ErrorBoundary>
-        <ThemeProvider defaultTheme="light">
+        <ThemeProvider>
           <TooltipProvider>
             <Toaster />
             <Router />

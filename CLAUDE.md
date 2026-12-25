@@ -13,7 +13,7 @@ This is Ryan Winzenburg's professional portfolio website showcasing expertise in
 
 - **Frontend**: React 18 + TypeScript + Vite
 - **Routing**: Wouter (v3) with `/portfolio-2025/` base path
-- **Styling**: TailwindCSS v4 with custom dark theme
+- **Styling**: TailwindCSS v4 through Kinetic UI roles, in light and dark
 - **UI Components**: Radix UI + shadcn/ui pattern
 - **Deployment**: GitHub Pages via GitHub Actions
 - **Package Manager**: pnpm (required - has patches for wouter)
@@ -180,7 +180,7 @@ import YourArticle from "./pages/articles/YourArticle";
 - **pnpm required**: Project uses pnpm patches for wouter
 - **Base path critical**: All internal links must use `/portfolio-2025/` prefix
 - **Port flexibility**: Dev server tries 3000, but will use next available port
-- **Theme**: Currently set to light mode default (can be made switchable)
+- **Theme**: Follows the visitor's device, with a switch in the header
 - **UI components**: Use shadcn/ui pattern - components in `components/ui/` are wrappers around Radix UI
 
 ## React Patterns & Conventions
@@ -204,243 +204,45 @@ import { Card } from "@/components/ui/card"
 **Typography in articles:**
 ```tsx
 // Standard paragraph
-<p className="text-slate-300 leading-relaxed mb-6">
+<p className="text-muted-foreground leading-relaxed mb-6">
 
 // Section headings
-<h2 className="text-3xl font-bold text-white mb-6">
-<h3 className="text-2xl font-semibold text-white mb-4">
+<h2 className="text-3xl font-bold text-foreground mb-6">
+<h3 className="text-2xl font-semibold text-foreground mb-4">
 ```
 
 ## Color System
 
-The site uses a **dark theme** with a carefully structured color palette. Always use these exact color values to maintain visual consistency.
+The site runs on **Kinetic UI**, Ryan's design system. Colors, type, corners and shadows are roles, and each role has a value for light, for dark and for the closing band. Never write a color in a page.
 
-### Base Colors (Backgrounds & Surfaces)
+| File | What it holds |
+|---|---|
+| `client/src/kinetic/tokens.css`, `components.css`, `components/` | Kinetic UI's free parts, copied by `pnpm sync-kinetic-ui`. Don't edit by hand. |
+| `client/src/kinetic/brand-winzenburg.css` | This site's value for every role. Change colors here, then run `pnpm check-contrast`. |
+| `client/src/index.css` | Gives the roles their Tailwind names. |
+| `scripts/lib/email-kit.mjs` | The same light values, written out for emails. |
 
-**Backgrounds:**
-- `bg-slate-950` - Darkest background (article detail pages)
-- `bg-slate-900` - Primary dark background (main pages)
-- `bg-slate-800` or `bg-slate-800/50` - Card backgrounds, secondary surfaces
-- `bg-slate-900/50` or `bg-slate-900/30` - Overlay backgrounds with transparency
+This repo is public, so only Kinetic UI's free parts belong in it.
 
-**Gradients (Page Backgrounds):**
-```tsx
-className="bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900"
-```
+**Light and dark.** The visitor's device decides, and the sun and moon switch in the header overrides it. A script in `client/index.html` sets `data-theme` before the page paints. Roles switch by themselves, so don't add `dark:` classes.
 
-### Text Colors
+### Roles
 
-**Hierarchy (from most to least prominent):**
-- `text-white` - Primary headings (h1, h2), important UI text
-- `text-slate-300` - Body text, paragraphs, article content
-- `text-slate-400` - Meta information (dates, read time, labels)
-- `text-slate-500` - Muted text, disabled states
+- **Surfaces:** `bg-background` (page), `bg-muted` (quiet section), `bg-card` (card)
+- **Text:** `text-foreground` (headings, key text), `text-muted-foreground` (body, labels)
+- **Edges:** `border-border` (cards, dividers), `border-input` (form fields)
+- **Cobalt, for actions:** `bg-primary text-primary-foreground`, `text-primary`. Callouts: `bg-note-tint border-note-line`
+- **Clay, for small labels and marks:** `text-clay`, `bg-clay-mark`, `bg-clay-tint border-clay-line`
+- **Status, for meaning only:** `text-success`, `text-warning`, `text-destructive`, each with `-tint`, `-line` and `-solid`
 
-**Usage:**
-```tsx
-<h1 className="text-white">Main Heading</h1>
-<p className="text-slate-300">Body paragraph text</p>
-<span className="text-slate-400">March 17, 2025 • 5 min read</span>
-```
+### Rules
 
-### Border & Divider Colors
-
-- `border-slate-700` or `border-slate-700/50` - Default borders on cards, sections
-- `border-slate-800` - Subtle dividers
-- `border-slate-600` - Input borders, stronger dividers
-
-### Accent Colors
-
-#### Blue (Primary Brand Color)
-**Usage:** Primary CTAs, buttons, links, interactive states
-
-- `bg-blue-600` → `hover:bg-blue-700` - Primary buttons
-- `bg-blue-500` or `border-blue-500` - Active/selected states
-- `text-blue-400` → `hover:text-blue-300` - Links
-- `bg-blue-900/30 border-blue-700/50` - Category badges (Design Systems)
-
-```tsx
-// Primary CTA button
-<button className="bg-blue-600 hover:bg-blue-700 text-white">
-  Schedule a Call
-</button>
-
-// Link
-<a className="text-blue-400 hover:text-blue-300">Read Article</a>
-
-// Selected filter badge
-<button className="bg-blue-500 text-white border-blue-500">
-  Design Systems (3)
-</button>
-```
-
-#### Cyan (Secondary Accent)
-**Usage:** Success states, highlights, secondary CTAs, article accents
-
-- `text-cyan-400` → `hover:text-cyan-300` - Article links, highlights
-- `bg-cyan-500` → `hover:bg-cyan-400` - Secondary CTAs
-- `border-cyan-700/50` - Accent borders
-- `bg-cyan-900/30 border-cyan-700/50` - Category badges (Business Strategy)
-
-**Gradients (Special sections like newsletter, success callouts):**
-```tsx
-className="bg-gradient-to-br from-blue-900/20 to-cyan-900/20 border-cyan-700/50"
-className="bg-gradient-to-r from-cyan-900/30 to-blue-900/30 border-cyan-700/50"
-```
-
-```tsx
-// Newsletter box
-<div className="bg-gradient-to-br from-blue-900/20 to-cyan-900/20 border border-blue-700/50">
-
-// Article highlight link
-<a className="text-cyan-400 hover:text-cyan-300">
-  Back to Articles
-</a>
-```
-
-#### Purple (Tertiary Accent)
-**Usage:** AI Workflow category only
-
-- `bg-purple-500` or `border-purple-500` - Active state
-- `bg-purple-900/30 border-purple-700/50 text-purple-300` - Category badge
-
-```tsx
-// AI Workflow category badge
-<span className="bg-purple-900/30 border border-purple-700/50 text-purple-300">
-  AI Workflow (1)
-</span>
-```
-
-### Semantic Colors
-
-#### Success
-**Usage:** Success messages, confirmation states, positive outcomes
-
-- `text-green-400` or `text-green-500` - Success text
-- `bg-green-900/30 border-green-700/50` - Success backgrounds
-- `bg-green-500/20` - Icon backgrounds
-
-```tsx
-// Success message
-<div className="bg-green-900/30 border border-green-700/50 rounded-lg p-6">
-  <div className="text-green-400">✓ Success!</div>
-  <p className="text-slate-300">You're subscribed!</p>
-</div>
-```
-
-#### Error/Warning
-**Usage:** Error messages, warnings, problem callouts
-
-- `text-red-400` - Error text
-- `bg-red-900/50 border-red-900/50` - Error/warning backgrounds
-- `text-red-400 border-red-900/50` - Problem metrics, warnings
-
-```tsx
-// Error state
-<p className="text-red-400">Error: Please try again</p>
-
-// Problem callout card
-<div className="bg-slate-900/50 border border-red-900/50 rounded-lg">
-  <div className="text-red-400 font-bold">Traditional Approach</div>
-</div>
-```
-
-### Interactive States
-
-**Hover States:**
-```tsx
-// Cards
-className="border-slate-700/50 hover:border-blue-500/50"
-
-// Buttons
-className="bg-blue-600 hover:bg-blue-700"
-
-// Links
-className="text-blue-400 hover:text-blue-300"
-
-// Filter badges (unselected)
-className="bg-slate-800/50 hover:bg-slate-700/50 hover:border-slate-500"
-```
-
-**Active/Selected States:**
-```tsx
-// Selected filter badge
-className="bg-blue-500 text-white border-blue-500"
-
-// Active navigation
-className="text-white" // vs text-slate-400 for inactive
-```
-
-**Disabled States:**
-```tsx
-className="opacity-50 cursor-not-allowed"
-```
-
-### Opacity Levels
-
-Use consistent opacity values for depth and layering:
-- `/10` - Very subtle tints
-- `/20` - Light backgrounds (gradients, special sections)
-- `/30` - Medium backgrounds (cards, badges)
-- `/50` - Standard overlays, borders
-- No opacity - Solid colors for text and primary elements
-
-### Color Usage Rules
-
-**DO:**
-- ✅ Use `text-white` for all h1, h2, h3 headings
-- ✅ Use `text-slate-300` for body text and paragraphs
-- ✅ Use blue for primary CTAs and links
-- ✅ Use cyan for highlights and secondary actions
-- ✅ Maintain consistent hover states (always darken buttons, lighten text)
-- ✅ Use opacity variants for depth (`/30`, `/50`)
-
-**DON'T:**
-- ❌ Don't introduce new colors outside this palette
-- ❌ Don't use `text-gray-*` (use `text-slate-*` instead)
-- ❌ Don't use arbitrary opacity values (stick to /10, /20, /30, /50)
-- ❌ Don't mix color families (e.g., blue borders with cyan backgrounds)
-- ❌ Don't use black (`bg-black`) - use `bg-slate-950` or `bg-slate-900`
-
-### Quick Reference by Component Type
-
-**Buttons:**
-```tsx
-// Primary CTA
-className="bg-blue-600 hover:bg-blue-700 text-white"
-
-// Secondary CTA
-className="bg-cyan-500 hover:bg-cyan-400 text-slate-900"
-
-// Outline
-className="border border-slate-600 text-slate-300 hover:bg-slate-700/50"
-```
-
-**Cards:**
-```tsx
-// Standard card
-className="bg-slate-800/50 border border-slate-700/50 hover:border-blue-500/50"
-
-// Article card
-className="bg-slate-800/50 backdrop-blur-sm border border-slate-700/50 rounded-lg"
-
-// Special callout
-className="bg-gradient-to-br from-blue-900/20 to-cyan-900/20 border border-cyan-700/50"
-```
-
-**Inputs:**
-```tsx
-className="bg-slate-800/50 border border-slate-600 text-white placeholder-slate-400 focus:ring-2 focus:ring-blue-500"
-```
-
-**Badges:**
-```tsx
-// Category badge (unselected)
-className="bg-blue-900/30 border border-blue-700/50 text-blue-300"
-
-// Selected state
-className="bg-blue-500 text-white border-blue-500"
-```
+- Use the `Button`, `Input`, `Textarea`, `Label` and `Card` in `components/ui`. They are Kinetic UI's.
+- One primary button per view. The second button is `variant="outline"`, which is neutral.
+- Buttons and cards don't grow or lift on hover.
+- A page has at most one `<Section tone="band">`, for its closing call to action.
+- No Tailwind palette classes (`text-slate-300`, `bg-blue-600`), hex values or gradients in pages.
+- No emoji as icons. Use `lucide-react`, or `Yes`, `No` and `Caution` from `components/Mark`.
 
 ### Navigation Patterns
 **Internal links (use wouter's Link):**
@@ -528,14 +330,14 @@ Articles MUST be written in **long-form narrative prose**, like Medium or Substa
 ```tsx
 <h3>Figma (Strategic Design Foundation)</h3>
 
-<p className="text-slate-300 leading-relaxed mb-6">
+<p className="text-muted-foreground leading-relaxed mb-6">
   The first tool in the stack is Figma, and it remains essential for a reason that might surprise you.
   I've experimented with fully AI-driven design workflows. They don't work. What I've learned through
   years of building design systems is that strategic design decisions still require the kind of human
   judgment that no AI currently provides.
 </p>
 
-<p className="text-slate-300 leading-relaxed mb-6">
+<p className="text-muted-foreground leading-relaxed mb-6">
   When I'm working in Figma, I'm making decisions about component architecture that will affect how
   designers work for years. Which variants should exist? How should props be structured? What's the
   right level of flexibility versus constraint? These questions require deep understanding of the
@@ -543,7 +345,7 @@ Articles MUST be written in **long-form narrative prose**, like Medium or Substa
   strategic calls.
 </p>
 
-<p className="text-slate-300 leading-relaxed mb-6">
+<p className="text-muted-foreground leading-relaxed mb-6">
   This is where I maintain control. The design system structure, the visual design quality standards,
   the collaboration patterns with the team—all of this happens in Figma because it's where strategic
   thinking meets tactical execution.
@@ -834,8 +636,8 @@ Articles must balance narrative flow with visual engagement. Use these elements 
 #### 1. Pull Quotes (1-2 per article)
 Highlight the most memorable insights:
 ```tsx
-<div className="my-12 pl-6 border-l-4 border-cyan-500">
-  <p className="text-2xl text-cyan-400 font-semibold italic leading-relaxed">
+<div className="my-12 pl-6 border-l-4 border-primary">
+  <p className="text-2xl text-primary font-semibold italic leading-relaxed">
     "Your memorable quote here."
   </p>
 </div>
@@ -845,9 +647,9 @@ Highlight the most memorable insights:
 Display key metrics, costs, ROI, or before/after data:
 ```tsx
 <div className="my-10 grid md:grid-cols-3 gap-6">
-  <div className="bg-slate-900/50 border border-red-900/50 rounded-lg p-6 text-center">
-    <div className="text-3xl font-bold text-red-400 mb-2">$800K+</div>
-    <div className="text-slate-400 text-sm">Problem metric</div>
+  <div className="bg-muted border border-destructive-line rounded-lg p-6 text-center">
+    <div className="text-3xl font-bold text-destructive mb-2">$800K+</div>
+    <div className="text-muted-foreground text-sm">Problem metric</div>
   </div>
   {/* More cards... */}
 </div>
@@ -856,11 +658,11 @@ Display key metrics, costs, ROI, or before/after data:
 #### 3. Styled Lists in Cards
 For questions, features, or grouped items (3+ items):
 ```tsx
-<div className="my-8 bg-slate-900/30 border border-slate-800 rounded-lg p-6">
-  <div className="text-white font-semibold mb-4">Key considerations:</div>
-  <ul className="space-y-3 text-slate-300">
+<div className="my-8 bg-muted border border-border rounded-lg p-6">
+  <div className="text-foreground font-semibold mb-4">Key considerations:</div>
+  <ul className="space-y-3 text-muted-foreground">
     <li className="flex items-start gap-3">
-      <span className="text-cyan-400 mt-1">→</span>
+      <span className="text-primary mt-1">→</span>
       <span>Item with context</span>
     </li>
   </ul>
@@ -871,21 +673,21 @@ For questions, features, or grouped items (3+ items):
 Show traditional vs. AI-powered approaches:
 ```tsx
 <div className="my-12 grid md:grid-cols-2 gap-6">
-  <div className="bg-slate-900/30 border border-red-900/30 rounded-lg p-6">
-    <div className="text-red-400 font-semibold mb-4">Traditional Approach</div>
+  <div className="bg-muted border border-destructive-line rounded-lg p-6">
+    <div className="text-destructive font-semibold mb-4">Traditional Approach</div>
     <div className="space-y-3 text-sm">
       <div className="flex items-start gap-2">
-        <span className="text-red-400">✗</span>
-        <span className="text-slate-400">Problem or limitation</span>
+        <span className="text-destructive"><No /></span>
+        <span className="text-muted-foreground">Problem or limitation</span>
       </div>
     </div>
   </div>
-  <div className="bg-gradient-to-br from-cyan-900/20 to-blue-900/20 border border-cyan-700/50 rounded-lg p-6">
-    <div className="text-cyan-400 font-semibold mb-4">AI-Powered Approach</div>
+  <div className="bg-note-tint border border-note-line rounded-lg p-6">
+    <div className="text-primary font-semibold mb-4">AI-Powered Approach</div>
     <div className="space-y-3 text-sm">
       <div className="flex items-start gap-2">
-        <span className="text-cyan-400">✓</span>
-        <span className="text-slate-300">Benefit or advantage</span>
+        <span className="text-primary"><Yes /></span>
+        <span className="text-muted-foreground">Benefit or advantage</span>
       </div>
     </div>
   </div>
@@ -896,9 +698,9 @@ Show traditional vs. AI-powered approaches:
 Create visual breaks between major sections:
 ```tsx
 <div className="my-16 flex items-center gap-4">
-  <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
-  <div className="text-slate-500 text-sm">•••</div>
-  <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+  <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
+  <div className="text-muted-foreground text-sm">•••</div>
+  <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
 </div>
 ```
 
@@ -911,10 +713,10 @@ Create visual breaks between major sections:
 
 **Color Coding**:
 Follow the [Color System](#color-system) guidelines above. Quick reference:
-- **Problems/Costs**: Red theme (`text-red-400`, `bg-red-900/50`, `border-red-900/50`)
-- **Success/Results**: Cyan/Blue theme (`text-cyan-400`, `text-blue-400`, gradients with cyan/blue)
-- **Neutral/Info**: Slate theme (`text-slate-300`, `text-slate-400`, `bg-slate-900/50`)
-- **Gradients**: `from-cyan-900/20 to-blue-900/20` for success stories and special sections
+- **Problems/Costs**: `text-destructive`, `bg-destructive-tint`, `border-destructive-line`
+- **Success/Results**: `text-primary`, or `text-success` when it means success
+- **Neutral/Info**: `text-muted-foreground` on `bg-muted`
+- **Callouts**: `bg-note-tint border-note-line`, never a gradient
 
 ## Image & Asset Management
 
@@ -1157,7 +959,7 @@ pnpm format           # Format with Prettier
 - ❌ Walls of text without visual breaks
 
 **Technical Quality**:
-- ✅ Follows [Color System](#color-system) guidelines (cyan/blue/slate/red)
+- ✅ Follows [Color System](#color-system) guidelines (roles only)
 - ✅ Proper heading hierarchy (h1 → h2 → h3)
 - ✅ Responsive design (mobile-friendly)
 - ✅ Accessible (semantic HTML, proper contrast)

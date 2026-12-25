@@ -35,7 +35,7 @@ export default function FactRow({
   return (
     <dl
       className={cn(
-        "grid border-t border-ink/15",
+        "grid border-t border-border",
         contact ? "studio-fact-contact" : "grid-cols-2 md:grid-cols-4",
         className,
       )}
@@ -48,7 +48,7 @@ export default function FactRow({
             contact
               ? "studio-fact-contact-cell"
               : cn(
-                  "border-b border-ink/15",
+                  "border-b border-border",
                   "pl-0 pr-6 max-md:[&:nth-child(even)]:pl-6 max-md:[&:nth-child(even)]:pr-0",
                   "md:border-b-0 md:border-r md:pl-6 md:pr-6 md:last:border-r-0",
                   "md:[&:nth-child(4n+1)]:pl-0 md:[&:nth-child(4n)]:pr-0",
@@ -57,13 +57,13 @@ export default function FactRow({
                 ),
           )}
         >
-          <dt className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink-muted">
+          <dt className="text-xs font-semibold uppercase tracking-[0.1em] text-muted-foreground">
             {fact.label}
           </dt>
-          <dd className="mt-2 max-w-full font-display text-[1.65rem] leading-tight break-words text-ink">
+          <dd className={cn("mt-2 max-w-full font-display text-xl leading-tight break-words text-foreground", !contact && "lg:text-2xl")}>
             {fact.href ? <a href={fact.href}>{fact.value}</a> : fact.value}
             {fact.note ? (
-              <span className="mt-1 block font-sans text-[15px] font-normal leading-snug tracking-normal text-ink-muted">
+              <span className="mt-1 block font-sans text-sm font-normal leading-snug tracking-normal text-muted-foreground">
                 {fact.note}
               </span>
             ) : null}

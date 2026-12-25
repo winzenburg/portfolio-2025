@@ -50,7 +50,7 @@ export default function RuleConsolidation() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Rule Consolidation: How We Kept 40+ Rules Manageable Without Losing Power
             </h1>
 
@@ -81,7 +81,7 @@ export default function RuleConsolidation() {
               Here's exactly how we went from chaos to clarity, and the framework you can use for any complex system.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Complexity Crisis (Or: How I Learned to Stop Worrying and Love Taxonomy)
             </h2>
 
@@ -94,9 +94,9 @@ export default function RuleConsolidation() {
             </p>
 
             {/* Symptoms Card */}
-            <div className="my-8 bg-destructive/20 border border-red-700/50 rounded-lg p-6">
-              <h3 className="text-lg font-semibold text-destructive mb-4">The Symptoms of Rule Sprawl</h3>
-              <ul className="space-y-3 text-red-300">
+            <div className="my-8 bg-destructive/20 border border-destructive-line rounded-lg p-6">
+              <h3 className="text-lg font-medium text-destructive mb-4">The Symptoms of Rule Sprawl</h3>
+              <ul className="space-y-3 text-destructive">
                 <li className="flex items-start gap-3">
                   <span className="text-destructive mt-1">•</span>
                   <span><strong className="text-foreground">Duplicate rules everywhere:</strong> Cursor agent responsibilities in both 003 and 028 series</span>
@@ -120,7 +120,7 @@ export default function RuleConsolidation() {
               The system was still powerful, it enforced quality gates, captured institutional knowledge, guided our workflow. But it was becoming unmaintainable. And here's what I learned watching this pattern up close: <em>unmaintainable systems don't gradually decline, they collapse suddenly</em>.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Breakthrough: Three Concepts That Changed Everything
             </h2>
 
@@ -128,7 +128,7 @@ export default function RuleConsolidation() {
               The solution came from borrowing ideas from everywhere, military command structures, software architecture, even how libraries organize books. Three interlocking concepts saved us:
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               1. Four-Tier Taxonomy (Because Everything Needs a Home)
             </h3>
 
@@ -143,15 +143,15 @@ export default function RuleConsolidation() {
                 <p className="text-muted-foreground text-sm">Always-on constraints that gate every phase. Accessibility standards, testing requirements, document quality. These never get ignored.</p>
               </div>
               <div className="bg-muted/30 border border-border rounded-lg p-6">
-                <h4 className="font-semibold text-blue-600 mb-2">Stack & Integrations (100-199)</h4>
+                <h4 className="font-semibold text-primary mb-2">Stack & Integrations (100-199)</h4>
                 <p className="text-muted-foreground text-sm">Technology conventions that activate only when a specific agent is working. Next.js patterns, Drizzle schemas, tRPC conventions.</p>
               </div>
-              <div className="bg-muted/30 border border-purple-700/50 rounded-lg p-6">
-                <h4 className="font-semibold text-purple-700 mb-2">Playbooks (200-260)</h4>
+              <div className="bg-muted/30 border border-clay-line rounded-lg p-6">
+                <h4 className="font-semibold text-clay mb-2">Playbooks (200-260)</h4>
                 <p className="text-muted-foreground text-sm">Step-by-step workflows with explicit handoffs. How-to guides that orchestrate multiple agents in sequence.</p>
               </div>
               <div className="bg-muted/30 border border-border rounded-lg p-6">
-                <h4 className="font-semibold text-green-700 mb-2">Discovery Pack (300-340)</h4>
+                <h4 className="font-semibold text-success mb-2">Discovery Pack (300-340)</h4>
                 <p className="text-muted-foreground text-sm">Templates and AI orchestration specific to the heat filter phase. Only loaded when Discovery pod is active.</p>
               </div>
             </div>
@@ -160,7 +160,7 @@ export default function RuleConsolidation() {
               This taxonomy gave us a mental model: "Is this a universal constraint? A specialist's tool? A workflow? Or a discovery template?" Every rule now had a clear home. No more guessing.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               2. Single Foreman Orchestrator (One Boss to Rule Them All)
             </h3>
 
@@ -193,7 +193,7 @@ export default function RuleConsolidation() {
               This gave us one place to understand the end-to-end flow. Every other rule became a specialist's handbook that the foreman calls when needed. Simple. Clean. It actually works.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               3. Rule-Agent Matrix (Our Rosetta Stone)
             </h3>
 
@@ -202,7 +202,7 @@ export default function RuleConsolidation() {
             </p>
 
             {/* Matrix Table */}
-            <div className="my-8 overflow-x-auto">
+            <div tabIndex={0} role="region" aria-label="Table, scrolls sideways" className="my-8 overflow-x-auto">
               <table className="min-w-full bg-muted/30 border border-border text-sm rounded-lg">
                 <thead className="bg-muted/50">
                   <tr>
@@ -219,14 +219,14 @@ export default function RuleConsolidation() {
                     <td className="px-4 py-3 border-b border-border text-muted-foreground">Core</td>
                     <td className="px-4 py-3 border-b border-border text-muted-foreground">All</td>
                     <td className="px-4 py-3 border-b border-border text-muted-foreground">Orchestrator</td>
-                    <td className="px-4 py-3 border-b border-border text-green-700">Active</td>
+                    <td className="px-4 py-3 border-b border-border text-success">Active</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3 border-b border-border font-mono text-xs text-primary">118-brand-landscape</td>
                     <td className="px-4 py-3 border-b border-border text-muted-foreground">Stack</td>
                     <td className="px-4 py-3 border-b border-border text-muted-foreground">Validation → Build</td>
                     <td className="px-4 py-3 border-b border-border text-muted-foreground">Brand Strategist</td>
-                    <td className="px-4 py-3 border-b border-border text-green-700">Active</td>
+                    <td className="px-4 py-3 border-b border-border text-success">Active</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3 border-b border-border font-mono text-xs text-primary">050-manus-integration</td>
@@ -250,7 +250,7 @@ export default function RuleConsolidation() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Consolidation Process (Or: How to Untangle Spaghetti Code)
             </h2>
 
@@ -258,7 +258,7 @@ export default function RuleConsolidation() {
               Here's how we actually executed the consolidation. Fair warning: this took about 40 hours of focused work, but it was worth every minute.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 1: Inventory & Mapping
             </h3>
 
@@ -287,7 +287,7 @@ export default function RuleConsolidation() {
               Boring? Yes. Essential? You bet.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 2: Merge & Deprecate (The Hard Part)
             </h3>
 
@@ -325,7 +325,7 @@ export default function RuleConsolidation() {
               Then we replaced the old files with one-line pointers:
             </p>
 
-            <div className="my-6 bg-muted/50 border-l-4 border-yellow-400 p-4">
+            <div className="my-6 bg-muted/50 border-l-4 border-warning-solid p-4">
               <code className="text-sm text-primary">
                 # Rule 050: Manus Integration (DEPRECATED)<br />
                 &gt; This rule has been merged into `190-ai-tool-integrations.mdc`. See the Manus section.
@@ -340,7 +340,7 @@ export default function RuleConsolidation() {
               Now there's one place to learn how the Hub works. Obvious, I know.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 3: Fix the Numbering Collisions
             </h3>
 
@@ -352,11 +352,11 @@ export default function RuleConsolidation() {
               <ul className="space-y-3 text-muted-foreground">
                 <li className="flex items-start gap-3">
                   <span className="text-primary mt-1">→</span>
-                  <span><code className="text-primary">198-ai-prompt-templates.mdc</code> → <code className="text-green-700">199-ai-prompt-templates.mdc</code></span>
+                  <span><code className="text-primary">198-ai-prompt-templates.mdc</code> → <code className="text-success">199-ai-prompt-templates.mdc</code></span>
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="text-primary mt-1">→</span>
-                  <span><code className="text-primary">199-ai-error-handling.mdc</code> → <code className="text-green-700">201-ai-error-handling.mdc</code></span>
+                  <span><code className="text-primary">199-ai-error-handling.mdc</code> → <code className="text-success">201-ai-error-handling.mdc</code></span>
                 </li>
               </ul>
             </div>
@@ -365,7 +365,7 @@ export default function RuleConsolidation() {
               Then came the fun part: updating every reference across the entire codebase. Matrix, playbooks, orchestrator, agent prompts, everything.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 4: Update All References (The Tedious But Critical Part)
             </h3>
 
@@ -377,7 +377,7 @@ export default function RuleConsolidation() {
               We used grep to find every mention of deprecated rule numbers:
             </p>
 
-            <div className="my-6 bg-muted text-green-700 p-4 rounded-lg font-mono text-sm">
+            <div className="my-6 bg-muted text-success p-4 rounded-lg font-mono text-sm">
               # Find all references to the old rule<br />
               grep -r "050-manus" .cursor/rules docs<br /><br />
               # Update each file to reference 190-ai-tool-integrations instead
@@ -387,7 +387,7 @@ export default function RuleConsolidation() {
               We updated the orchestrator, the matrix, all playbooks, agent documentation, everything that might reference the old rules. It took a full day, but it was worth it.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 5: Document the System (So This Never Happens Again)
             </h3>
 
@@ -420,17 +420,17 @@ export default function RuleConsolidation() {
               This checklist ensures future additions don't reintroduce the chaos we just cleaned up. Because humans forget, but checklists don't.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Results (Or: What 40 Hours of Tedium Gets You)
             </h2>
 
             {/* Results Comparison */}
             <div className="my-10 bg-primary/5 border border-primary/20 rounded-lg p-8">
-              <h3 className="text-lg font-semibold mb-6 text-center text-foreground">Before vs. After</h3>
+              <h3 className="text-lg font-medium mb-6 text-center text-foreground">Before vs. After</h3>
               <div className="grid md:grid-cols-2 gap-8">
                 <div>
                   <h4 className="font-semibold text-destructive mb-3">Before: The Chaos</h4>
-                  <ul className="text-sm space-y-2 text-red-300">
+                  <ul className="text-sm space-y-2 text-destructive">
                     <li>• 47 rule files (many duplicated)</li>
                     <li>• 6 different Hub implementation rules</li>
                     <li>• 9 different AI tool rules</li>
@@ -462,7 +462,7 @@ export default function RuleConsolidation() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               How You Can Do This (The Framework That Actually Works)
             </h2>
 
@@ -470,7 +470,7 @@ export default function RuleConsolidation() {
               These principles apply just as well to a multi-agent AI system, a complex codebase, or a team with scattered process docs. Here's how to apply them:
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               1. Create Your Taxonomy
             </h3>
 
@@ -499,7 +499,7 @@ export default function RuleConsolidation() {
               </ul>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               2. Designate a "Foreman" Document
             </h3>
 
@@ -507,7 +507,7 @@ export default function RuleConsolidation() {
               Create one top-level document that orchestrates everything else. It should explain the high-level flow, reference (but not repeat) specialist rules, enforce phase gates, and be readable by a human in 5-10 minutes.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               3. Build Your Matrix
             </h3>
 
@@ -515,7 +515,7 @@ export default function RuleConsolidation() {
               Create a single table mapping every rule to its tier, phase, owner, purpose, and status. This becomes your navigation system and prevents duplication.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               4. Consolidate Ruthlessly
             </h3>
 
@@ -523,7 +523,7 @@ export default function RuleConsolidation() {
               Find overlapping rules and merge them. Use sections and anchor links to preserve findability. Replace old files with pointers to the canonical source.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               5. Document the Change Process
             </h3>
 
@@ -531,7 +531,7 @@ export default function RuleConsolidation() {
               Write down how to add/modify/retire rules in the future. Make it a checklist, not a philosophy doc. Include acceptance criteria before merging.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               6. Enforce at Review Time
             </h3>
 
@@ -539,7 +539,7 @@ export default function RuleConsolidation() {
               If you have code review or doc review, add a check: "Does this follow the change-control checklist?" Make consolidation a habit, not a one-time cleanup.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Trade-Offs and Gotchas (What I Wish Someone Had Told Me)
             </h2>
 
@@ -548,23 +548,23 @@ export default function RuleConsolidation() {
             </p>
 
             {/* Hidden Costs */}
-            <div className="my-8 bg-muted/50 border-l-4 border-yellow-400 px-6 pt-4 pb-5">
-              <h3 className="text-lg font-semibold text-amber-700 mb-3">The Hidden Costs</h3>
+            <div className="my-8 bg-muted/50 border-l-4 border-warning-solid px-6 pt-4 pb-5">
+              <h3 className="text-lg font-medium text-warning mb-3">The Hidden Costs</h3>
               <ul className="space-y-2 text-primary">
                 <li className="flex items-start gap-3">
-                  <span className="text-amber-700 mt-1">•</span>
+                  <span className="text-warning mt-1">•</span>
                   <span><strong className="text-foreground">Upfront Investment:</strong> 40 hours of focused work, not trivial</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-amber-700 mt-1">•</span>
+                  <span className="text-warning mt-1">•</span>
                   <span><strong className="text-foreground">Requires Discipline:</strong> System only works if people follow the checklist</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-amber-700 mt-1">•</span>
+                  <span className="text-warning mt-1">•</span>
                   <span><strong className="text-foreground">Anchor Complexity:</strong> Big files with sections mean agents need to know which section to read</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-amber-700 mt-1">•</span>
+                  <span className="text-warning mt-1">•</span>
                   <span><strong className="text-foreground">Regular Maintenance:</strong> Matrix needs periodic review every 3-6 months</span>
                 </li>
               </ul>
@@ -585,7 +585,7 @@ export default function RuleConsolidation() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What's Next (The Promise of Systematic Consolidation)
             </h2>
 
@@ -622,9 +622,9 @@ export default function RuleConsolidation() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
             <div className="my-12 bg-primary/5 border border-primary/20 rounded-lg p-8">
@@ -642,13 +642,13 @@ export default function RuleConsolidation() {
 
           {/* CTA Card */}
           <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-            <h3 className="text-2xl font-bold text-foreground mb-4">Want More AI Workflow Insights?</h3>
+            <h3 className="text-2xl font-medium text-foreground mb-4">Want More AI Workflow Insights?</h3>
             <p className="text-muted-foreground mb-6">Practical frameworks for AI systems that hold up in production.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+              <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                   Subscribe for updates
               </Link>
-              <Link href="/articles" className="inline-block border border-cyan-500 text-primary hover:bg-primary/10 font-semibold px-8 py-3 rounded-lg transition-colors">
+              <Link href="/articles" className="ds-button ds-button--secondary ds-button--lg">
                   Browse More Articles
               </Link>
             </div>

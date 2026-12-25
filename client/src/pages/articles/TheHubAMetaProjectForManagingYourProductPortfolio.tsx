@@ -1,3 +1,4 @@
+import { Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight, Calendar, Clock, Tag } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -63,7 +64,7 @@ export default function TheHubArticle() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Hub: Why I Built a Meta-Project to Stop Drowning in My Own Ideas
             </h1>
 
@@ -93,7 +94,7 @@ export default function TheHubArticle() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Chaos Before the Hub
             </h2>
 
@@ -109,7 +110,7 @@ export default function TheHubArticle() {
               Real talk: I was drowning in my own productivity system.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What the Hub Actually Does
             </h2>
 
@@ -117,7 +118,7 @@ export default function TheHubArticle() {
               The Hub serves four main functions, and I learned these through painful trial and error:
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               1. Portfolio Dashboard (The 30,000-Foot View)
             </h3>
 
@@ -152,7 +153,7 @@ export default function TheHubArticle() {
               Here's what surprised me: just having this overview changed how I make decisions. Instead of chasing the newest shiny idea, I actually look at my portfolio balance. Too many projects in discovery? Time to validate something. Too many in validation? Time to build.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               2. Workflow Tracking (Because Progress Is Invisible Until You Make It Visible)
             </h3>
 
@@ -164,7 +165,7 @@ export default function TheHubArticle() {
               The cards are accountability, even when they also look good. When a project sits in "Validation" for two months, that card starts looking lonely. Either I move it forward or kill it. No more project purgatory.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               3. Document Discovery (The Time-Saver)
             </h3>
 
@@ -212,7 +213,7 @@ export default function TheHubArticle() {
               </p>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               4. Cross-Navigation (The Glue That Holds It Together)
             </h3>
 
@@ -224,11 +225,11 @@ export default function TheHubArticle() {
               Click a project card → see its workflow status → drill into specific documents → jump back to portfolio view. No breadcrumb trails. No getting lost. Just smooth transitions between the big picture and the details.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Building the Hub: Lessons From the Trenches
             </h2>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Lesson #1: Treat It Like a Real Product
             </h3>
 
@@ -244,7 +245,7 @@ export default function TheHubArticle() {
               Unexpectedly, the Hub became one of my most-used "products" even though it generates zero revenue. Sometimes the best product you build is the one that helps you build everything else.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Lesson #2: Optimize for Portfolio Decisions, Not Project Management
             </h3>
 
@@ -289,7 +290,7 @@ export default function TheHubArticle() {
               </div>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Lesson #3: Automation Is Non-Negotiable
             </h3>
 
@@ -304,19 +305,19 @@ export default function TheHubArticle() {
             <div className="my-8 bg-muted/30 border border-border rounded-lg p-6">
               <ul className="space-y-3 text-muted-foreground">
                 <li className="flex items-start gap-3">
-                  <span className="text-primary mt-1">✓</span>
+                  <span className="text-primary mt-1"><Yes /></span>
                   <span>Document discovery runs continuously in the background</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-primary mt-1">✓</span>
+                  <span className="text-primary mt-1"><Yes /></span>
                   <span>Project status updates based on workflow templates</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-primary mt-1">✓</span>
+                  <span className="text-primary mt-1"><Yes /></span>
                   <span>Portfolio metrics calculate automatically</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-primary mt-1">✓</span>
+                  <span className="text-primary mt-1"><Yes /></span>
                   <span>File organization follows standardized patterns</span>
                 </li>
               </ul>
@@ -326,7 +327,7 @@ export default function TheHubArticle() {
               The result? The Hub stays current without me thinking about it. It's like having a meticulously organized assistant who never sleeps and never forgets to file things.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Your Own Hub: The Practical Playbook
             </h2>
 
@@ -334,7 +335,7 @@ export default function TheHubArticle() {
               Alright, you're convinced. You want your own mission control. Here's exactly how to build it, based on what worked (and what spectacularly didn't):
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 1: Audit Your Current Chaos
             </h3>
 
@@ -346,7 +347,7 @@ export default function TheHubArticle() {
               I literally made a spreadsheet listing every product idea I could find. Twenty-three projects across seventeen different folders. Your mileage may vary, but I bet you've got more projects than you think.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 2: Standardize Your File Structure
             </h3>
 
@@ -355,7 +356,7 @@ export default function TheHubArticle() {
             </p>
 
             <div className="my-8 bg-muted/50 border border-border rounded-lg p-6">
-              <pre className="text-primary text-sm overflow-x-auto">
+              <pre tabIndex={0} className="text-primary text-sm overflow-x-auto">
 {`/projects/
   /discovery/
   /validation/
@@ -370,7 +371,7 @@ export default function TheHubArticle() {
               Don't reorganize everything at once (learned that lesson after doing it wrong once). Just start using the new structure for new projects and gradually migrate the important stuff.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 3: Build the Minimal Viable Dashboard
             </h3>
 
@@ -382,7 +383,7 @@ export default function TheHubArticle() {
               Resist the urge to build the perfect dashboard right away. I spent three weeks perfecting my scoring algorithm before I'd even proven the basic dashboard was useful. Classic product manager mistake.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 4: Add Workflow Tracking
             </h3>
 
@@ -394,7 +395,7 @@ export default function TheHubArticle() {
               This is where the magic happens. You'll start seeing patterns: too many projects stuck in one phase, bottlenecks you didn't notice, abandoned projects that need explicit decisions.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 5: Automate Document Discovery
             </h3>
 
@@ -406,7 +407,7 @@ export default function TheHubArticle() {
               Start with simple file scanning. Get fancy with content indexing later if you need it.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 6: Iterate Based on Actual Usage
             </h3>
 
@@ -425,7 +426,7 @@ export default function TheHubArticle() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Unexpected Benefits
             </h2>
 
@@ -454,7 +455,7 @@ export default function TheHubArticle() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               When NOT to Build a Hub
             </h2>
 
@@ -491,7 +492,7 @@ export default function TheHubArticle() {
               If you're just starting out with product creation, focus on shipping your first product. Build the Hub when document chaos becomes a bigger problem than idea execution.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Real ROI
             </h2>
 
@@ -530,7 +531,7 @@ export default function TheHubArticle() {
               That alone is worth the build effort.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What's Next for the Hub
             </h2>
 
@@ -546,7 +547,7 @@ export default function TheHubArticle() {
               The Hub evolves as my portfolio grows. That's the beauty of building your own tools, they grow with you.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Bottom Line
             </h2>
 
@@ -579,23 +580,23 @@ export default function TheHubArticle() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
           </div>
 
           {/* CTA Card */}
           <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12">
-            <h3 className="text-2xl font-bold text-foreground mb-4">Want to Build Your Own Hub?</h3>
+            <h3 className="text-2xl font-medium text-foreground mb-4">Want to Build Your Own Hub?</h3>
             <p className="text-muted-foreground mb-6">
               I'm working on a step-by-step guide with templates, code examples, and lessons learned from building my own portfolio management system.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
-              <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-6 py-3 rounded-lg transition-colors text-center">
+              <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                   Open the Hub building guide
               </Link>
-              <Link href="/work" className="inline-block border border-cyan-500 text-primary hover:bg-primary/10 font-semibold px-6 py-3 rounded-lg transition-colors text-center">
+              <Link href="/work" className="ds-button ds-button--secondary ds-button--lg">
                   See My Work
               </Link>
             </div>

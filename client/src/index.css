@@ -1,227 +1,118 @@
 @import "tailwindcss";
 @import "tw-animate-css";
-
-@custom-variant dark (&:is(.dark *));
+@import "./kinetic/tokens.css";
+@import "./kinetic/brand-winzenburg.css";
+@import "./kinetic/components.css" layer(components);
 
 /*
- * Illustrated Studio tokens.
- * font-sans    → Source Sans 3 (body / UI, 17–21px in page copy)
- * font-display → Fraunces at a straight optical size (SOFT 0, WONK 0)
+ * winzenburg.com on Kinetic UI.
  *
- * Palette roles are named by purpose. Vermilion (#DF5124) is decoration
- * only. Eyebrow text uses --color-verm-text (#9A3414), which clears 6.7:1
- * on paper and 5:1 on cream. Cobalt is the only action color.
+ * kinetic/tokens.css            Kinetic UI Essential, copied by scripts/sync-kinetic-ui.mjs
+ * kinetic/brand-winzenburg.css  this site's values for each role: light, dark, band
+ * kinetic/components.css        the free components in use
+ *
+ * This file is the bridge: it gives those roles Tailwind names, so
+ * `text-muted-foreground` or `bg-success-tint` follows light, dark and the band.
+ * No color is written here. To change one, change the brand file.
  */
-@theme {
-  --font-sans: 'Source Sans 3', ui-sans-serif, system-ui, sans-serif;
-  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
-
-  --color-paper: #fbf6ea;
-  --color-studio-card: #fffdf7;
-  --color-ink: #112234;
-  --color-ink-muted: #3e4a5c;
-  --color-cobalt: #1c4373;
-  --color-verm: #df5124;
-  --color-verm-text: #9a3414;
-  --color-sun: #fcd875;
-  --color-aqua: #79cacb;
-  --color-blush: #f3c0bf;
-  --color-cream: #f0d1a5;
-  --color-apricot: #efaa77;
-  --color-navy: #112234;
-  --color-band: #f7ebd3;
-  --color-band-muted: #e4d9c2;
-  --color-teal: #4d8b88;
-  --color-focus: #c4441a;
-  /* Control boundaries. 3.81:1 on paper, 4.04:1 on the card. */
-  --color-line: #857c6e;
-
-  /*
-   * Contrast overrides (WCAG 2.2 AA, 4.5:1 on paper).
-   * Default cyan-400 and green-700 sit under 4.5:1 on paper.
-   */
-  --color-cyan-400: #1c4373;
-  --color-green-600: oklch(0.42 0.12 145);
-  --color-green-700: oklch(0.38 0.12 145);
-}
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
 @theme inline {
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-card: var(--card);
-  --color-card-foreground: var(--card-foreground);
-  --color-popover: var(--popover);
-  --color-popover-foreground: var(--popover-foreground);
-  --color-primary: var(--primary);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-secondary: var(--secondary);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-muted: var(--muted);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-accent: var(--accent);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-destructive: var(--destructive);
-  --color-destructive-foreground: var(--destructive-foreground);
-  --color-border: var(--border);
-  --color-input: var(--input);
-  --color-ring: var(--ring);
-  --color-chart-1: var(--chart-1);
-  --color-chart-2: var(--chart-2);
-  --color-chart-3: var(--chart-3);
-  --color-chart-4: var(--chart-4);
-  --color-chart-5: var(--chart-5);
-  --color-sidebar: var(--sidebar);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-ring: var(--sidebar-ring);
-}
+  /* Type */
+  --font-sans: var(--ds-sig-typography-font-family-sans);
+  --font-display: var(--ds-sig-typography-font-family-display);
+  --font-serif: var(--ds-sig-typography-font-family-display);
 
-:root {
-  /*
-   * ── Primitive palette (private — reference via semantic tokens) ──────────
-   *
-   * Paper: warm off-white canvas
-   * Ink:  near-black with slight blue cast (like quality print)
-   * Ink-blue: single quiet accent — deep fountain-pen blue
-   */
-  --primitive-paper:         #fbf6ea;
-  --primitive-paper-subtle:  #f3ecda;
-  --primitive-ink:           #112234;
-  --primitive-ink-muted:     #3e4a5c;   /* 8.33:1 on paper */
-  --primitive-rule:          #e4dccb;
-  --primitive-rule-strong:   #c9bfab;
-  --primitive-accent:        #1c4373;   /* cobalt, white text 10:1 */
-  --primitive-accent-hover:  #16365c;
-  --primitive-accent-focus:  #c4441a;   /* 4.65:1 on paper */
+  --text-xs: var(--ds-font-size-xs);
+  --text-xs--line-height: 1.4;
+  --text-sm: var(--ds-font-size-sm);
+  --text-sm--line-height: 1.45;
+  --text-base: var(--ds-font-size-md);
+  --text-base--line-height: 1.55;
+  --text-lg: var(--ds-font-size-lg);
+  --text-lg--line-height: 1.5;
+  --text-xl: var(--ds-font-size-xl);
+  --text-xl--line-height: 1.4;
+  --text-2xl: var(--ds-font-size-2xl);
+  --text-2xl--line-height: 1.3;
+  --text-3xl: var(--ds-font-size-3xl);
+  --text-3xl--line-height: 1.22;
+  --text-4xl: var(--ds-font-size-4xl);
+  --text-4xl--line-height: 1.16;
+  /* Page titles, one step past Kinetic UI's product scale. */
+  --text-5xl: clamp(2.375rem, 1.75rem + 2.6vw, 3.25rem);
+  --text-5xl--line-height: 1.1;
+  --text-6xl: clamp(2.5rem, 1.75rem + 3.2vw, 3.75rem);
+  --text-6xl--line-height: 1.08;
+  --text-7xl: clamp(2.625rem, 1.75rem + 3.8vw, 4.25rem);
+  --text-7xl--line-height: 1.06;
 
-  /*
-   * ── Semantic tokens — compose page/component styles from these ───────────
-   *
-   * Surface
-   */
-  --color-bg-canvas:          var(--primitive-paper);
-  --color-bg-subtle:          var(--primitive-paper-subtle);
+  /* Corners: controls 6px, cards 8px. */
+  --radius-xs: 2px;
+  --radius-sm: var(--ds-radius-sm);
+  --radius-md: var(--ds-radius-md);
+  --radius-lg: var(--ds-radius-lg);
+  --radius-xl: var(--ds-radius-lg);
+  --radius-2xl: var(--ds-radius-xl);
 
-  /* Text */
-  --color-text-primary:       var(--primitive-ink);
-  --color-text-secondary:     var(--primitive-ink-muted);
-  --color-text-inverse:       var(--primitive-paper);
+  --shadow-xs: var(--ds-shadow-xs);
+  --shadow-sm: var(--ds-shadow-sm);
+  --shadow-md: var(--ds-shadow-md);
+  --shadow-lg: var(--ds-shadow-lg);
 
-  /* Border */
-  --color-border-subtle:      var(--primitive-rule);
-  --color-border-strong:      var(--primitive-rule-strong);
+  /* Surfaces and text */
+  --color-background: var(--ds-color-bg);
+  --color-foreground: var(--ds-color-fg);
+  --color-card: var(--ds-color-bg-surface);
+  --color-card-foreground: var(--ds-color-fg);
+  --color-popover: var(--ds-color-bg-elevated);
+  --color-popover-foreground: var(--ds-color-fg);
+  --color-muted: var(--ds-color-bg-sunken);
+  --color-muted-foreground: var(--ds-color-fg-muted);
+  --color-secondary: var(--ds-color-bg-sunken);
+  --color-secondary-foreground: var(--ds-color-fg);
+  --color-accent: var(--ds-color-bg-sunken);
+  --color-accent-foreground: var(--ds-color-fg);
 
-  /* Action — single accent for links, focus, primary CTA */
-  --color-action-primary:       var(--primitive-accent);
-  --color-action-primary-hover: var(--primitive-accent-hover);
+  /* Edges */
+  --color-border: var(--ds-color-border);
+  --color-border-strong: var(--ds-color-border-strong);
+  --color-input: var(--ds-color-border-input);
+  --color-ring: var(--ds-color-focus);
 
-  /* Focus */
-  --color-focus-ring:          var(--primitive-accent-focus);
+  /* Cobalt: every action. `note` is its quiet form for callouts. */
+  --color-primary: var(--ds-color-brand-primary);
+  --color-primary-foreground: var(--ds-color-brand-on-primary);
+  --color-note-tint: var(--brand-note-tint);
+  --color-note-line: var(--brand-note-line);
 
-  /* Status — form feedback only; not for decorative use */
-  --color-status-success:      oklch(0.40 0.14 145);
-  --color-status-danger:       oklch(0.46 0.20 25);
+  /* Clay: labels and small marks. */
+  --color-clay: var(--ds-color-brand-accent);
+  --color-clay-mark: var(--brand-clay-mark);
+  --color-clay-tint: var(--brand-clay-tint);
+  --color-clay-line: var(--brand-clay-line);
 
-  /*
-   * ── shadcn / Tailwind bridge tokens ──────────────────────────────────────
-   *
-   * These map to Tailwind's @theme inline utilities above.
-   * Values are resolved from primitives where possible.
-   */
-  --radius: 0.25rem;
+  /* Status: meaning only, never decoration. */
+  --color-success: var(--ds-color-status-success-fg);
+  --color-success-solid: var(--ds-color-status-success);
+  --color-success-tint: var(--ds-color-status-success-bg);
+  --color-success-line: var(--brand-success-line);
+  --color-warning: var(--ds-color-status-warning-fg);
+  --color-warning-solid: var(--ds-color-status-warning);
+  --color-warning-tint: var(--ds-color-status-warning-bg);
+  --color-warning-line: var(--brand-warning-line);
+  --color-destructive: var(--ds-color-status-error-fg);
+  --color-destructive-foreground: var(--ds-color-status-on-danger);
+  --color-destructive-solid: var(--ds-color-status-danger);
+  --color-destructive-tint: var(--ds-color-status-error-bg);
+  --color-destructive-line: var(--brand-danger-line);
 
-  --background:             var(--primitive-paper);
-  --foreground:             var(--primitive-ink);
-  --card:                   #fffdf7;
-  --card-foreground:        var(--primitive-ink);
-  --popover:                #fffdf7;
-  --popover-foreground:     var(--primitive-ink);
-  --primary:                var(--primitive-accent);
-  --primary-foreground:     #ffffff;
-  --secondary:              var(--primitive-paper-subtle);
-  --secondary-foreground:   var(--primitive-ink);
-  --muted:                  oklch(0.93 0.006 90);
-  --muted-foreground:       var(--primitive-ink-muted);
-  --accent:                 var(--primitive-paper-subtle);
-  --accent-foreground:      var(--primitive-ink);
-  --destructive:            var(--color-status-danger);
-  --destructive-foreground: var(--primitive-paper);
-  --border:                 var(--primitive-rule);
-  --input:                  #857c6e;
-  --ring:                   #c4441a;
-
-  /* Sidebar — warm paper surface */
-  --sidebar:                  var(--primitive-paper);
-  --sidebar-foreground:       var(--primitive-ink);
-  --sidebar-primary:          var(--primitive-accent);
-  --sidebar-primary-foreground: var(--primitive-paper);
-  --sidebar-accent:           var(--primitive-paper-subtle);
-  --sidebar-accent-foreground: var(--primitive-ink);
-  --sidebar-border:           var(--primitive-rule);
-  --sidebar-ring:             var(--primitive-accent);
-
-  /* Chart — ink-blue series; not project rainbow */
-  --chart-1: var(--primitive-accent);
-  --chart-2: oklch(0.50 0.10 200);
-  --chart-3: oklch(0.55 0.10 140);
-  --chart-4: oklch(0.52 0.10 50);
-  --chart-5: oklch(0.50 0.12 295);
-
-  /*
-   * ── Case-study accent palette ─────────────────────────────────────────────
-   *
-   * Scope: inside individual case-study components only.
-   * Do NOT use as site chrome (nav, cards, badges, buttons).
-   * These are evidence colors that appear within case-study context, not brand.
-   */
-  --cs-accent-saas:      oklch(0.75 0.15 195);   /* SaaS Design System */
-  --cs-accent-isc:       oklch(0.70 0.20 300);   /* ISC Portal */
-  --cs-accent-comcast:   oklch(0.70 0.15 150);   /* Comcast */
-  --cs-accent-buildout:  oklch(0.75 0.15 60);    /* BuildOut */
-  --cs-accent-cvs:       oklch(0.70 0.20 350);   /* CVS */
-}
-
-/*
- * Dark mode — inactive by default (ThemeProvider switchable=false).
- * Values maintain craft/studio feel: warm dark canvas, not the old cyan/navy.
- * Preserved for accessibility tooling and future opt-in.
- */
-.dark {
-  --background:             oklch(0.15 0.015 262);
-  --foreground:             oklch(0.93 0.010 90);
-  --card:                   oklch(0.19 0.015 262);
-  --card-foreground:        oklch(0.93 0.010 90);
-  --popover:                oklch(0.15 0.015 262);
-  --popover-foreground:     oklch(0.93 0.010 90);
-  --primary:                oklch(0.60 0.160 258);
-  --primary-foreground:     oklch(0.15 0.015 262);
-  --secondary:              oklch(0.22 0.015 262);
-  --secondary-foreground:   oklch(0.93 0.010 90);
-  --muted:                  oklch(0.22 0.015 262);
-  --muted-foreground:       oklch(0.64 0.010 90);
-  --accent:                 oklch(0.22 0.015 262);
-  --accent-foreground:      oklch(0.93 0.010 90);
-  --destructive:            oklch(0.60 0.22 25);
-  --destructive-foreground: oklch(0.93 0.010 90);
-  --border:                 oklch(0.28 0.015 262);
-  --input:                  oklch(0.28 0.015 262);
-  --ring:                   oklch(0.60 0.160 258);
-  --sidebar:                oklch(0.19 0.015 262);
-  --sidebar-foreground:     oklch(0.93 0.010 90);
-  --sidebar-primary:        oklch(0.60 0.160 258);
-  --sidebar-primary-foreground: oklch(0.15 0.015 262);
-  --sidebar-accent:         oklch(0.22 0.015 262);
-  --sidebar-accent-foreground: oklch(0.93 0.010 90);
-  --sidebar-border:         oklch(0.28 0.015 262);
-  --sidebar-ring:           oklch(0.60 0.160 258);
+  /* Chart series */
+  --color-chart-1: var(--ds-color-brand-primary);
+  --color-chart-2: var(--ds-color-brand-accent);
+  --color-chart-3: var(--ds-color-status-success);
+  --color-chart-4: var(--ds-color-status-warning);
+  --color-chart-5: var(--ds-color-fg-muted);
 }
 
 @layer base {
@@ -229,10 +120,17 @@
     @apply border-border outline-ring/50;
   }
   body {
-    background-color: var(--background);
-    color: var(--foreground);
+    background-color: var(--ds-color-bg);
+    color: var(--ds-color-fg);
     font-family: var(--font-sans);
     overflow-x: clip;
+  }
+  /* No single word left alone on a last line. */
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+  p, li, dd, figcaption, blockquote {
+    text-wrap: pretty;
   }
   h1, h2, h3, h4, h5, h6, .font-display {
     font-family: var(--font-display);
@@ -254,7 +152,7 @@
     outline-offset: 1px;
   }
   :focus-visible {
-    outline: 2px solid var(--color-focus);
+    outline: 2px solid var(--ds-color-focus);
     outline-offset: 3px;
     transition:
       outline-offset 200ms cubic-bezier(0.22, 1, 0.36, 1),
@@ -307,39 +205,6 @@
     }
   }
 
-  /*
-   * Case-study accent border/text utilities.
-   * Use ONLY inside case-study page components as evidence color.
-   * Not for nav, cards, buttons, or any site-chrome context.
-   */
-  .cs-border-accent-saas     { border-color: var(--cs-accent-saas); }
-  .cs-border-accent-isc      { border-color: var(--cs-accent-isc); }
-  .cs-border-accent-comcast  { border-color: var(--cs-accent-comcast); }
-  .cs-border-accent-buildout { border-color: var(--cs-accent-buildout); }
-  .cs-border-accent-cvs      { border-color: var(--cs-accent-cvs); }
-
-  .cs-text-accent-saas     { color: var(--cs-accent-saas); }
-  .cs-text-accent-isc      { color: var(--cs-accent-isc); }
-  .cs-text-accent-comcast  { color: var(--cs-accent-comcast); }
-  .cs-text-accent-buildout { color: var(--cs-accent-buildout); }
-  .cs-text-accent-cvs      { color: var(--cs-accent-cvs); }
-
-  /*
-   * Legacy aliases kept for backward compat — point to cs-accent vars.
-   * @deprecated Use cs-border-accent-* / cs-text-accent-* instead.
-   */
-  .border-accent-saas     { border-color: var(--cs-accent-saas); }
-  .border-accent-isc      { border-color: var(--cs-accent-isc); }
-  .border-accent-comcast  { border-color: var(--cs-accent-comcast); }
-  .border-accent-buildout { border-color: var(--cs-accent-buildout); }
-  .border-accent-cvs      { border-color: var(--cs-accent-cvs); }
-
-  .text-accent-saas     { color: var(--cs-accent-saas); }
-  .text-accent-isc      { color: var(--cs-accent-isc); }
-  .text-accent-comcast  { color: var(--cs-accent-comcast); }
-  .text-accent-buildout { color: var(--cs-accent-buildout); }
-  .text-accent-cvs      { color: var(--cs-accent-cvs); }
-
   /* Italic emphasis inside a display headline. No marker highlight. */
   .studio-mark {
     font-style: italic;
@@ -350,69 +215,123 @@
   /* Hero art sits clean, full color, with a modest radius. */
   .studio-frame {
     overflow: hidden;
-    border-radius: 2px;
+    border-radius: var(--ds-radius-lg);
   }
 
-  /* Quiet outlined tags. On navy, cream type; selected is a filled chip. */
+  /* Filter tags. Same roles on the page, in dark and on the band. */
   .studio-chip {
-    border-color: var(--color-line);
+    border-color: var(--ds-color-border-input);
+    border-radius: var(--ds-radius-control);
     background: transparent;
-    color: var(--color-ink);
+    color: var(--ds-color-fg);
   }
   .studio-chip:hover {
-    border-color: var(--color-ink);
+    border-color: var(--ds-color-fg);
   }
   .studio-chip[aria-pressed="true"] {
-    border-color: var(--color-navy);
-    background: var(--color-navy);
-    color: var(--color-band);
+    border-color: var(--ds-color-brand-primary);
+    background: var(--ds-color-brand-primary);
+    color: var(--ds-color-brand-on-primary);
   }
-  [data-tone="navy"] .studio-chip {
-    border-color: color-mix(in srgb, var(--color-band) 55%, transparent);
+
+  /*
+   * Kinetic UI components, set for this site.
+   * The secondary button is neutral, so cobalt marks the one main action.
+   * Nothing grows or lifts on hover.
+   */
+  [data-brand] .ds-button {
+    gap: 0.5em;
+    font-family: var(--font-sans);
+    font-weight: 600;
+    box-shadow: none;
+    text-align: center;
+  }
+  [data-brand] .ds-button > svg {
+    flex: none;
+    width: 1.1em;
+    height: 1.1em;
+  }
+  [data-brand] .ds-button__text:has(> svg) {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+  }
+  [data-brand] .ds-button__text > svg {
+    flex: none;
+    width: 1.1em;
+    height: 1.1em;
+  }
+  [data-brand] .ds-button--link {
+    min-height: 0;
+    padding: 0;
+  }
+  [data-brand] .ds-button--secondary {
     background: transparent;
-    color: var(--color-band);
+    color: var(--ds-color-fg);
+    border-color: var(--ds-color-border-input);
   }
-  [data-tone="navy"] .studio-chip:hover {
-    border-color: var(--color-band);
+  [data-brand] .ds-button--sm {
+    min-height: max(2.375rem, var(--ds-button-touch-height, 0px));
   }
-  [data-tone="navy"] .studio-chip[aria-pressed="true"] {
-    border-color: var(--color-band);
-    background: var(--color-band);
-    color: var(--color-ink);
+  [data-brand] .ds-card,
+  [data-brand] .ds-card--default,
+  [data-brand] .ds-card--interactive {
+    background-color: var(--ds-color-bg-surface);
+    border-color: var(--ds-color-border);
+    color: var(--ds-color-fg);
+    box-shadow: none;
+    user-select: auto;
+    transition:
+      border-color var(--ds-motion-short) var(--ds-ease-standard),
+      box-shadow var(--ds-motion-medium) var(--ds-ease-standard);
+  }
+  [data-brand] .ds-card--interactive:hover {
+    border-color: var(--ds-color-border-input);
+    box-shadow: var(--ds-shadow-md);
+    transform: none;
+  }
+  [data-brand] .ds-card__title {
+    font-family: var(--font-display);
+  }
+  [data-brand] .ds-input,
+  [data-brand] .ds-textarea {
+    border-width: 1px;
+    font-family: var(--font-sans);
   }
 }
 
-/*
- * Buttons that sit directly on a navy band. Unlayered so these beat Tailwind
- * utilities. Buttons inside a paper card keep the paper pairing.
- */
-[data-tone="navy"] [data-slot="button"][data-variant="default"] {
-  background-color: var(--color-band);
-  color: var(--color-ink);
-  border-color: transparent;
+/* Phones: long code, wide cards and long button labels stay inside the page. */
+article .grid > * {
+  min-width: 0;
 }
-[data-tone="navy"] [data-slot="button"][data-variant="default"]:hover {
-  background-color: #fffdf7;
+article pre {
+  max-width: 100%;
+  overflow-x: auto;
 }
-[data-tone="navy"] [data-slot="button"][data-variant="outline"] {
-  background-color: transparent;
-  color: var(--color-band);
-  border-color: color-mix(in srgb, var(--color-band) 55%, transparent);
+article :not(pre) > code,
+article li,
+main li :is(p, h3) {
+  overflow-wrap: anywhere;
 }
-[data-tone="navy"] [data-slot="button"][data-variant="outline"]:hover {
-  background-color: var(--color-band);
-  color: var(--color-ink);
-  border-color: var(--color-band);
+@media (max-width: 639px) {
+  [data-brand] .ds-button {
+    height: auto;
+    white-space: normal;
+  }
 }
-[data-tone="navy"] .bg-studio-card [data-slot="button"][data-variant="outline"] {
-  background-color: transparent;
-  color: var(--color-ink);
-  border-color: var(--color-line);
+
+/* The closing band: Kinetic UI's roles in a softer blue, text set slightly
+   heavier so light letters hold their shape on it. */
+.site-band {
+  background-color: var(--ds-color-bg);
+  color: var(--ds-color-fg);
+  font-weight: 450;
+  letter-spacing: 0.01em;
 }
-[data-tone="navy"] .bg-studio-card [data-slot="button"][data-variant="outline"]:hover {
-  background-color: var(--color-navy);
-  color: var(--color-band);
-  border-color: var(--color-navy);
+
+/* Theme change is a short fade of page color, never a flash. */
+body {
+  transition: background-color 200ms ease;
 }
 
 /*
@@ -426,7 +345,7 @@
   grid-template-columns: minmax(0, 1fr);
 }
 .studio-fact-contact-cell {
-  border-bottom: 1px solid color-mix(in srgb, var(--color-ink) 15%, transparent);
+  border-bottom: 1px solid var(--ds-color-border);
   border-right: 0;
   padding-left: 0;
   padding-right: 0;
@@ -437,7 +356,7 @@
   }
   .studio-fact-contact-cell {
     padding-right: 1.5rem;
-    border-right: 1px solid color-mix(in srgb, var(--color-ink) 15%, transparent);
+    border-right: 1px solid var(--ds-color-border);
   }
   .studio-fact-contact-cell:nth-child(even) {
     padding-left: 1.5rem;
@@ -457,7 +376,7 @@
     padding-left: 1.5rem;
     padding-right: 1.5rem;
     border-bottom: 0;
-    border-right: 1px solid color-mix(in srgb, var(--color-ink) 15%, transparent);
+    border-right: 1px solid var(--ds-color-border);
   }
   .studio-fact-contact-cell:nth-child(4n + 1) {
     padding-left: 0;
@@ -487,32 +406,7 @@
   }
 }
 
-/* Button press and a small arrow nudge. No offset shadow. */
-[data-slot="button"] {
-  transition-property: color, background-color, border-color, transform, outline-offset;
-  transition-duration: 200ms;
-  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
-}
-[data-slot="button"]:hover {
-  transform: translateY(-2px);
-}
-[data-slot="button"]:active {
-  transform: translateY(1px);
-}
-[data-slot="button"] :is(svg.lucide-arrow-right, svg.lucide-arrow-up-right) {
-  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
-}
-[data-slot="button"]:hover :is(svg.lucide-arrow-right, svg.lucide-arrow-up-right) {
-  transform: translateX(3px);
-}
-
-/* Card hover: a 2px lift, and a slight zoom on the picture. */
-.studio-lift {
-  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1);
-}
-.studio-lift:hover {
-  transform: translateY(-2px);
-}
+/* A slight zoom on a card's picture. The card itself stays put. */
 .studio-zoom {
   transition: transform 300ms cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -535,8 +429,7 @@
 }
 
 .studio-hero-art,
-article > .container > div:has(> img:only-child) > img,
-.studio-case-hero > .absolute > img {
+article > .container > div:has(> img:only-child) > img {
   transform-origin: center center;
   animation: studio-hero-settle 1.4s cubic-bezier(0, 0, 0.2, 1) both;
 }
@@ -644,129 +537,58 @@ article > .container > div:has(> img:only-child) > img {
   height: auto;
   aspect-ratio: 16 / 9;
   object-fit: cover;
-  background: var(--color-navy);
+  background: var(--ds-color-bg-sunken);
 }
 
 /*
- * Case-study heroes: full-bleed cover art, then the headline on a solid
- * navy band. The band is the scrim, so the type never sits on the picture.
- * Metric tiles keep their own paper fill.
- *
- * `.studio-case-hero--framed` keeps the same navy copy band, but the art
- * sits object-contain on a brand matte (16:10) with padding and a quiet edge.
+ * Case-study heroes: the headline on the page color, then the picture on a
+ * quiet matte below it, so the type never sits on the picture.
  */
 .studio-case-hero {
-  display: block !important;
-  height: auto !important;
-  min-height: 0 !important;
-  overflow: visible !important;
-  background: var(--color-navy);
-  color: var(--color-band);
+  display: flex;
+  flex-direction: column;
+  color: var(--ds-color-fg);
 }
-.studio-case-hero > img,
-.studio-case-hero > .absolute {
-  position: relative !important;
-  inset: auto !important;
-  display: block;
-  height: min(62vh, 680px);
+.studio-case-hero > .studio-case-art {
+  order: 2;
+  height: min(56vh, 600px);
   width: 100%;
   overflow: hidden;
-  opacity: 1 !important;
-  object-fit: cover;
-  background: var(--color-navy);
+  background: var(--ds-color-bg-sunken);
 }
-.studio-case-hero > .absolute img {
-  opacity: 1 !important;
-  width: 100%;
-  height: 100%;
-  max-height: none;
-  object-fit: cover;
-  background: var(--color-navy);
-}
-.studio-case-hero > img {
-  opacity: 1 !important;
-  object-fit: cover;
-}
-.studio-case-hero.studio-case-hero--framed > img,
-.studio-case-hero.studio-case-hero--framed > .absolute {
-  box-sizing: border-box;
-  height: min(62vh, 680px);
-  padding: 1.5rem 1.75rem;
-  object-fit: contain;
-  background: var(--case-hero-matte, var(--color-paper));
-}
-.studio-case-hero.studio-case-hero--framed > .absolute img,
-.studio-case-hero.studio-case-hero--framed > img {
+.studio-case-hero > .studio-case-art img {
   display: block;
   width: 100%;
   height: 100%;
-  max-height: none;
+  object-fit: cover;
+}
+.studio-case-hero--framed > .studio-case-art {
+  box-sizing: border-box;
+  padding: 1.5rem 1.75rem;
+}
+.studio-case-hero--framed > .studio-case-art img {
   object-fit: contain;
   object-position: center;
-  background: transparent;
-  border-radius: 2px;
-  border: 1px solid color-mix(in srgb, var(--color-ink) 12%, transparent);
-  box-shadow:
-    0 1px 2px color-mix(in srgb, var(--color-ink) 6%, transparent),
-    0 10px 28px color-mix(in srgb, var(--color-ink) 10%, transparent);
 }
 @media (max-width: 767px) {
-  .studio-case-hero.studio-case-hero--framed > img,
-  .studio-case-hero.studio-case-hero--framed > .absolute {
-    height: min(46vh, 420px);
+  .studio-case-hero > .studio-case-art {
+    height: min(40vh, 340px);
+  }
+  .studio-case-hero--framed > .studio-case-art {
     padding: 0.75rem 0.875rem;
   }
 }
-.studio-case-hero [class*="bg-gradient-to-b"] {
-  display: none !important;
-}
-.studio-case-hero > .relative {
-  position: relative !important;
-  z-index: 1;
-  width: 100% !important;
-  max-width: none !important;
-  margin-left: 0 !important;
-  margin-right: 0 !important;
-  background: var(--color-navy);
-  color: var(--color-band);
-  padding: 3rem 1.5rem 3.5rem;
-}
-.studio-case-hero h1 {
-  color: var(--color-band) !important;
-}
-.studio-case-hero > .relative > p,
-.studio-case-hero > .relative > div > p {
-  color: var(--color-band-muted) !important;
-}
-.studio-case-hero > .relative > .inline-block,
-.studio-case-hero > .relative > div.inline-block {
-  background-color: transparent !important;
-  border-color: color-mix(in srgb, var(--color-band) 45%, transparent) !important;
-}
-.studio-case-hero > .relative > .inline-block span,
-.studio-case-hero > .relative > div.inline-block span {
-  color: var(--color-band) !important;
-}
-.studio-case-hero > .relative > div > div:first-child {
-  color: var(--color-band-muted);
-}
-.studio-case-hero > .relative img:not([class*="object-cover"]) {
-  background: var(--color-studio-card);
-  border-radius: 2px;
-  padding: 0.25rem;
+.studio-case-copy {
+  width: 100%;
+  padding: 1.5rem 1.5rem 3rem;
 }
 
 @media (prefers-reduced-motion: reduce) {
   .studio-hero-art,
   article > .container > div:has(> img:only-child) > img,
-  .studio-case-hero > .absolute > img,
   .studio-zoom,
   .group:hover .studio-zoom,
-  .studio-lift,
-  .studio-lift:hover,
-  [data-slot="button"]:hover,
-  [data-slot="button"]:active,
-  [data-slot="button"]:hover :is(svg.lucide-arrow-right, svg.lucide-arrow-up-right) {
+  .studio-frame img {
     animation: none !important;
     transform: none !important;
     transition: none !important;

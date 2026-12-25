@@ -30,7 +30,7 @@ export default function PulseIndex() {
       </Helmet>
       <main className="pt-10 pb-20 md:pt-14">
         <div className="container mx-auto px-6 max-w-3xl">
-          <h1 className="text-3xl md:text-4xl font-bold mb-4">Signal Over Noise</h1>
+          <h1 className="text-3xl md:text-4xl font-medium mb-4">Signal Over Noise</h1>
           <p className="text-lg text-muted-foreground mb-10">{DESCRIPTION}</p>
           <ul className="space-y-6">
             {issues.map((issue) => (

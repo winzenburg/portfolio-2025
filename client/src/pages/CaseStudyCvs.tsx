@@ -1,3 +1,4 @@
+import CaseStudyTop from "@/components/CaseStudyTop";
 import { Link } from 'wouter';
 import { Button } from '@/components/ui/button';
 import HeroImage from "@/components/HeroImage";
@@ -40,34 +41,25 @@ export default function CaseStudyCvs() {
         ogType="article"
         jsonLd={caseStudyJsonLd}
       />
-      {/* Back Link */}
-      <div className="fixed top-6 left-6 z-50">
-        <Link href="/work" className="flex items-center gap-2 px-4 py-2 bg-muted/80 backdrop-blur-sm border border-border/50 rounded-full text-muted-foreground hover:text-primary hover:border-primary/50 transition-all duration-200">
-            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-            </svg>
-            <span className="text-sm font-medium">Back to Work</span>
-        </Link>
-      </div>
+      <CaseStudyTop />
 
       {/* Hero Section */}
-      <section className="studio-case-hero relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0">
+      <section className="studio-case-hero">
+        <div className="studio-case-art">
           <HeroImage
             src="/project-cvs-aetna-hero.webp"
             alt="CVS Aetna Health Insurance"
             sizes="100vw"
-            className="w-full h-full object-cover opacity-60"
+            className="h-full w-full"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-background/40 via-background/60 to-background"></div>
         </div>
         
-        <div className="container mx-auto px-6 relative z-10">
+        <div className="studio-case-copy container mx-auto px-6">
           <div className="max-w-4xl">
-            <div className="text-sm font-semibold text-muted-foreground mb-4 uppercase tracking-wider">
+            <p className="mb-5 text-xs font-semibold uppercase tracking-[0.1em] text-clay">
               Traditional UX · Research · 2018-2020
-            </div>
-            <h1 className="font-serif text-4xl md:text-6xl font-bold mb-6">
+            </p>
+            <h1 className="mb-6 text-balance font-display text-4xl md:text-6xl">
               CVS/Aetna: Health Insurance Apps
             </h1>
             <p className="text-xl md:text-2xl text-muted-foreground">
@@ -101,7 +93,7 @@ export default function CaseStudyCvs() {
       <section className="py-24">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl">
-            <h2 className="font-serif text-3xl md:text-4xl font-bold mb-8">Problem Statement</h2>
+            <h2 className="font-display text-3xl md:text-4xl font-medium mb-8">Problem Statement</h2>
             <div className="prose prose-lg max-w-none">
               <p className="text-xl leading-relaxed text-muted-foreground">
                 Aetna is a large healthcare organization with hundreds of medical experts and insurance specialists. Over time, the consumer-facing website and mobile applications began to reflect how these experts viewed healthcare and insurance rather than the customer's understanding of their services. This impacted user satisfaction with the service by making <strong>critical health information and tools hard to understand, find, and use</strong>.
@@ -115,7 +107,7 @@ export default function CaseStudyCvs() {
       <section className="py-24 bg-muted/30">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl">
-            <h2 className="font-serif text-3xl md:text-4xl font-bold mb-8">The Objective</h2>
+            <h2 className="font-display text-3xl md:text-4xl font-medium mb-8">The Objective</h2>
             <div className="prose prose-lg max-w-none">
               <p className="text-xl leading-relaxed text-muted-foreground">
                 Restructure the web and mobile applications to mirror a customer's perspective of insurance and health care to help users successfully find and complete tasks. <strong>Customer success leads to healthier outcomes and cost savings for members</strong>.
@@ -129,16 +121,16 @@ export default function CaseStudyCvs() {
       <section className="py-24">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl">
-            <h2 className="font-serif text-3xl md:text-4xl font-bold mb-12">The Approach</h2>
+            <h2 className="font-display text-3xl md:text-4xl font-medium mb-12">The Approach</h2>
             
             <div className="space-y-12">
               {/* Phase 1 */}
               <div className="border-l-4 border-primary/40 pl-8">
-                <h3 className="text-2xl font-bold mb-4">1. Explore the problem</h3>
+                <h3 className="text-2xl font-medium mb-4">1. Explore the problem</h3>
                 <p className="text-muted-foreground mb-6">
                   My goal was to understand the issue rather than merely assuming it. It involves speaking to and spending time with people who are affected by the issues.
                 </p>
-                <div className="bg-card border border-border/40 rounded-lg p-6">
+                <div className="ds-card ds-card--default border-border/40 p-6">
                   <div className="text-sm font-semibold mb-4">Discovery methods on this project included:</div>
                   <ul className="space-y-2 text-muted-foreground">
                     <li>• Stakeholder interviews</li>
@@ -155,11 +147,11 @@ export default function CaseStudyCvs() {
 
               {/* Phase 2 */}
               <div className="border-l-4 border-primary/40 pl-8">
-                <h3 className="text-2xl font-bold mb-4">2. Decide what to work on</h3>
+                <h3 className="text-2xl font-medium mb-4">2. Decide what to work on</h3>
                 <p className="text-muted-foreground mb-6">
                   The insights gathered from the discovery phase can help to define the challenge in a different way.
                 </p>
-                <div className="bg-card border border-border/40 rounded-lg p-6">
+                <div className="ds-card ds-card--default border-border/40 p-6">
                   <div className="text-sm font-semibold mb-4">Definition methods used on this project included:</div>
                   <ul className="space-y-2 text-muted-foreground">
                     <li>• Product workshops</li>
@@ -184,11 +176,11 @@ export default function CaseStudyCvs() {
 
               {/* Phase 3 */}
               <div className="border-l-4 border-primary/40 pl-8">
-                <h3 className="text-2xl font-bold mb-4">3. Test potential solutions</h3>
+                <h3 className="text-2xl font-medium mb-4">3. Test potential solutions</h3>
                 <p className="text-muted-foreground mb-6">
                   Give different answers to the clearly defined problem, seeking inspiration from elsewhere and co-designing with a range of different people.
                 </p>
-                <div className="bg-card border border-border/40 rounded-lg p-6">
+                <div className="ds-card ds-card--default border-border/40 p-6">
                   <div className="text-sm font-semibold mb-4">Development methods and deliverables used on this project included:</div>
                   <ul className="space-y-2 text-muted-foreground">
                     <li>• Lean MVPs</li>
@@ -207,11 +199,11 @@ export default function CaseStudyCvs() {
 
               {/* Phase 4 */}
               <div className="border-l-4 border-primary/40 pl-8">
-                <h3 className="text-2xl font-bold mb-4">4. Refine final solution</h3>
+                <h3 className="text-2xl font-medium mb-4">4. Refine final solution</h3>
                 <p className="text-muted-foreground mb-6">
                   Testing out different solutions at small-scale, rejecting those that will not work and improving the ones that will.
                 </p>
-                <div className="bg-card border border-border/40 rounded-lg p-6">
+                <div className="ds-card ds-card--default border-border/40 p-6">
                   <div className="text-sm font-semibold mb-4">Delivery methods and deliverables used on this project include:</div>
                   <ul className="space-y-2 text-muted-foreground">
                     <li>• Type scale</li>
@@ -246,7 +238,7 @@ export default function CaseStudyCvs() {
       <section className="py-24 bg-muted/30">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl">
-            <h2 className="font-serif text-3xl md:text-4xl font-bold mb-8">The Outcome</h2>
+            <h2 className="font-display text-3xl md:text-4xl font-medium mb-8">The Outcome</h2>
             <div className="bg-card border-2 border-primary/40 rounded-lg p-8 mb-8">
               <div className="text-center">
                 <div className="text-5xl font-bold text-primary mb-4">50% → 90%</div>
@@ -266,28 +258,28 @@ export default function CaseStudyCvs() {
       <section className="py-24">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl">
-            <h2 className="font-serif text-3xl md:text-4xl font-bold mb-8">Key Learnings</h2>
+            <h2 className="font-display text-3xl md:text-4xl font-medium mb-8">Key Learnings</h2>
             <div className="grid md:grid-cols-2 gap-6">
-              <div className="bg-card border border-border/40 rounded-lg p-6">
-                <h3 className="text-xl font-bold mb-3">Customer Perspective Matters</h3>
+              <div className="ds-card ds-card--default border-border/40 p-6">
+                <h3 className="text-xl font-medium mb-3">Customer Perspective Matters</h3>
                 <p className="text-muted-foreground">
                   Applications must reflect how customers think about services, not how internal experts organize information.
                 </p>
               </div>
-              <div className="bg-card border border-border/40 rounded-lg p-6">
-                <h3 className="text-xl font-bold mb-3">Cross-functional Collaboration</h3>
+              <div className="ds-card ds-card--default border-border/40 p-6">
+                <h3 className="text-xl font-medium mb-3">Cross-functional Collaboration</h3>
                 <p className="text-muted-foreground">
                   Working with SMEs, stakeholders, and customers throughout the process ensures alignment and buy-in.
                 </p>
               </div>
-              <div className="bg-card border border-border/40 rounded-lg p-6">
-                <h3 className="text-xl font-bold mb-3">Iterative Testing</h3>
+              <div className="ds-card ds-card--default border-border/40 p-6">
+                <h3 className="text-xl font-medium mb-3">Iterative Testing</h3>
                 <p className="text-muted-foreground">
                   Multiple rounds of usability testing at different fidelities helped refine the solution before major investment.
                 </p>
               </div>
-              <div className="bg-card border border-border/40 rounded-lg p-6">
-                <h3 className="text-xl font-bold mb-3">Measurable Impact</h3>
+              <div className="ds-card ds-card--default border-border/40 p-6">
+                <h3 className="text-xl font-medium mb-3">Measurable Impact</h3>
                 <p className="text-muted-foreground">
                   Tracking success rates before and after demonstrated clear ROI and validated the design decisions.
                 </p>
@@ -301,7 +293,7 @@ export default function CaseStudyCvs() {
       <section className="py-24 bg-muted/30">
         <div className="container mx-auto px-6">
           <div className="max-w-3xl mx-auto text-center">
-            <h2 className="font-serif text-3xl md:text-4xl font-bold mb-6">
+            <h2 className="font-display text-3xl md:text-4xl font-medium mb-6">
               An app built around your org chart
             </h2>
             <p className="text-xl text-muted-foreground mb-8">

@@ -1,3 +1,4 @@
+import { Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight, Calendar, Clock } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -51,7 +52,7 @@ export default function AIAugmentedWorkflow() {
           {/* Article Title */}
           <div className="mb-12">
 
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The AI-Augmented Workflow: How I Deliver Enterprise-Grade UX Faster with AI
             </h1>
 
@@ -81,7 +82,7 @@ export default function AIAugmentedWorkflow() {
               Here's exactly how this framework works. I'll show you the specific transformations that happened at each phase, the tools that actually deliver results, and the mistakes I made along the way so you can avoid them.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The AI-Powered Build Framework
             </h2>
 
@@ -93,7 +94,7 @@ export default function AIAugmentedWorkflow() {
               I've rebuilt my workflow from the ground up around an AI-first approach. Each phase uses AI differently, but the pattern is consistent: AI handles execution speed, I handle strategic judgment. Let me show you exactly how this plays out across the four critical phases of product development.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               1. Requirements & Analysis (Week 1)
             </h3>
 
@@ -145,7 +146,7 @@ export default function AIAugmentedWorkflow() {
               </ul>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               2. Design Phase (Week 1-2)
             </h3>
 
@@ -227,7 +228,7 @@ export default function AIAugmentedWorkflow() {
               </div>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               3. Development (Week 2-3)
             </h3>
 
@@ -289,7 +290,7 @@ export default function AIAugmentedWorkflow() {
               <strong className="text-foreground">Real impact</strong>: Development time dropped from four to six weeks down to seven to ten days while maintaining, and often exceeding, enterprise-grade code quality standards. My accessibility scores improved. Performance metrics got better. Bug rates decreased. The code reviews from senior engineers consistently come back with minor feedback, not major rewrites.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               4. Prototyping & Scaling (Ongoing)
             </h3>
 
@@ -315,7 +316,7 @@ export default function AIAugmentedWorkflow() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The ROI Framework: Time to Value
             </h2>
 
@@ -350,15 +351,15 @@ export default function AIAugmentedWorkflow() {
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">AI-Augmented Approach</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground"><strong className="text-foreground">Timeline:</strong> 3 weeks</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground"><strong className="text-foreground">Cost:</strong> Similar (tools + expertise)</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground"><strong className="text-foreground">Time to revenue:</strong> &lt;1 month</span>
                   </div>
                 </div>
@@ -383,7 +384,7 @@ export default function AIAugmentedWorkflow() {
               But there's another advantage that matters just as much: significantly reduced project risk. Shorter timelines mean less can change mid-project, requirements, market conditions, competitive landscape, technology stacks. Faster feedback loops mean course corrections happen in days, not months. When you discover a design assumption was wrong, you haven't invested twelve weeks building on that faulty foundation. You've invested three weeks, and you can pivot immediately.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What Actually Makes This Work
             </h2>
 
@@ -401,23 +402,23 @@ export default function AIAugmentedWorkflow() {
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">Where AI Excels</div>
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">High-volume, repetitive tasks</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Pattern recognition and application</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Code generation from specifications</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Automated testing and validation</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Documentation creation</span>
                   </li>
                 </ul>
@@ -456,7 +457,7 @@ export default function AIAugmentedWorkflow() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Lessons From the Trenches
             </h2>
 
@@ -492,7 +493,7 @@ export default function AIAugmentedWorkflow() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Competitive Advantage
             </h2>
 
@@ -541,7 +542,7 @@ export default function AIAugmentedWorkflow() {
               That shift changes everything about how you approach product development. Instead of making big bets based on upfront research, you make smaller bets and learn quickly. Instead of long development cycles followed by painful pivots, you course-correct continuously. Instead of treating launches as high-stakes events, you treat them as the beginning of the learning process. This advantage compounds over time.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Implementation Roadmap
             </h2>
 
@@ -578,9 +579,9 @@ export default function AIAugmentedWorkflow() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
@@ -606,9 +607,9 @@ export default function AIAugmentedWorkflow() {
 
           {/* CTA Card */}
           <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-            <h3 className="text-2xl font-bold text-foreground mb-4">Putting AI into a design process</h3>
+            <h3 className="text-2xl font-medium text-foreground mb-4">Putting AI into a design process</h3>
             <p className="text-muted-foreground mb-6">If your team is about to fund an AI feature and nobody has agreed on the job it does for the user, that is where I start. Thirty minutes, no deck.</p>
-            <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+            <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 Talk through your product bet
             </Link>
           </div>

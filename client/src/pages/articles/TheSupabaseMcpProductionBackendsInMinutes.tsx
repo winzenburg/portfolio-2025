@@ -50,7 +50,7 @@ export default function SupabaseMCPArticle() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Supabase MCP Blueprint: Production-Grade Backends in Minutes, Not Weeks
             </h1>
             <p className="text-xl text-muted-foreground leading-relaxed">
@@ -88,14 +88,14 @@ export default function SupabaseMCPArticle() {
           engineers now follows a blueprint.
         </p>
 
-            <div className="bg-primary/5 border-l-4 border-blue-400 px-6 pt-4 pb-5 my-8">
+            <div className="bg-primary/5 border-l-4 border-primary px-6 pt-4 pb-5 my-8">
               <p className="text-primary italic mb-0">
             "Backend design went from trial-and-error to repeatable blueprint. 
             We ship production-grade architectures in hours, not weeks."
               </p>
             </div>
 
-        <h2 className="text-3xl font-bold mt-12 mb-6">The Problem: Every Backend Starts the Same Way</h2>
+        <h2 className="text-3xl font-medium mt-12 mb-6">The Problem: Every Backend Starts the Same Way</h2>
 
         <p>Let me guess your last backend project:</p>
 
@@ -115,19 +115,19 @@ export default function SupabaseMCPArticle() {
         <div className="bg-muted/50 border border-border rounded-lg p-6 my-8">
           <div className="grid grid-cols-2 gap-4 text-sm">
             <div>
-              <div className="text-2xl font-bold text-yellow-300">6 months</div>
+              <div className="text-2xl font-bold text-warning">6 months</div>
               <div className="text-foreground">Average backend refactor time</div>
             </div>
             <div>
-              <div className="text-2xl font-bold text-yellow-300">$50K+</div>
+              <div className="text-2xl font-bold text-warning">$50K+</div>
               <div className="text-foreground">Cost of major schema migrations</div>
             </div>
             <div>
-              <div className="text-2xl font-bold text-yellow-300">Zero</div>
+              <div className="text-2xl font-bold text-warning">Zero</div>
               <div className="text-foreground">RLS data leaks since using MCP</div>
             </div>
             <div>
-              <div className="text-2xl font-bold text-yellow-300">3 days</div>
+              <div className="text-2xl font-bold text-warning">3 days</div>
               <div className="text-foreground">Time saved per backend</div>
             </div>
           </div>
@@ -139,14 +139,14 @@ export default function SupabaseMCPArticle() {
           plus indexes, plus migrations. One oversight becomes months of work.
         </p>
 
-        <h2 className="text-3xl font-bold mt-12 mb-6">The Solution: Supabase MCP as Your Design Partner</h2>
+        <h2 className="text-3xl font-medium mt-12 mb-6">The Solution: Supabase MCP as Your Design Partner</h2>
 
         <p>
           Supabase MCP (Model Context Protocol) changed everything for us. Instead of 
           Googling "RLS policy examples" at 2 AM, I ask:
         </p>
 
-        <blockquote className="border-l-4 border-gray-400 pl-6 py-2 my-6 italic text-foreground">
+        <blockquote className="border-l-4 border-border pl-6 py-2 my-6 italic text-foreground">
           "Design a PostgreSQL schema for a habit tracking app with personal workspaces 
           and team organizations. Include RLS policies, analytics tables, and audit logging."
         </blockquote>
@@ -163,7 +163,7 @@ export default function SupabaseMCPArticle() {
           we go." No more costly migrations.
         </p>
 
-        <h3 className="text-2xl font-semibold mt-8 mb-4">The 7-Section Blueprint</h3>
+        <h3 className="text-2xl font-medium mt-8 mb-4">The 7-Section Blueprint</h3>
 
         <p>Our Supabase MCP blueprint has seven required sections. Miss any one and you'll pay for it later:</p>
 
@@ -178,7 +178,7 @@ export default function SupabaseMCPArticle() {
         <p>Here's what this looks like for a habit tracker:</p>
 
         <div className="bg-muted/30 rounded-lg p-6 my-6">
-          <pre className="text-sm overflow-x-auto">
+          <pre tabIndex={0} className="text-sm overflow-x-auto">
             <code>{`## Tenancy Model
 
 - Every user gets a personal organization on signup (is_personal = true)
@@ -203,7 +203,7 @@ export default function SupabaseMCPArticle() {
         </p>
 
         <div className="bg-muted/30 rounded-lg p-6 my-6">
-          <pre className="text-sm overflow-x-auto">
+          <pre tabIndex={0} className="text-sm overflow-x-auto">
             <code>{`CREATE TABLE organizations (
   id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
   name TEXT NOT NULL,
@@ -232,7 +232,7 @@ CREATE INDEX idx_organizations_slug ON organizations(slug);`}</code>
         </p>
 
         <div className="bg-muted/30 rounded-lg p-6 my-6">
-          <pre className="text-sm overflow-x-auto">
+          <pre tabIndex={0} className="text-sm overflow-x-auto">
             <code>{`CREATE TABLE habits (
   id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
   organization_id UUID REFERENCES organizations(id) ON DELETE CASCADE,
@@ -263,7 +263,7 @@ CREATE INDEX idx_habits_org ON habits(organization_id);`}</code>
         </p>
 
         <div className="bg-muted/30 rounded-lg p-6 my-6">
-          <pre className="text-sm overflow-x-auto">
+          <pre tabIndex={0} className="text-sm overflow-x-auto">
             <code>{`CREATE TABLE events (
   id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
   organization_id UUID REFERENCES organizations(id),
@@ -293,7 +293,7 @@ CREATE INDEX idx_habits_org ON habits(organization_id);`}</code>
         <p>Our pattern is simple: users can only see data for organizations they're members of.</p>
 
         <div className="bg-muted/30 rounded-lg p-6 my-6">
-          <pre className="text-sm overflow-x-auto">
+          <pre tabIndex={0} className="text-sm overflow-x-auto">
             <code>{`ALTER TABLE habits ENABLE ROW LEVEL SECURITY;
 
 -- Users see habits for orgs they belong to
@@ -323,7 +323,7 @@ USING (
         </p>
 
         <div className="bg-muted/30 rounded-lg p-6 my-6">
-          <pre className="text-sm overflow-x-auto">
+          <pre tabIndex={0} className="text-sm overflow-x-auto">
             <code>{`// create-personal-org Edge Function
 export default async (req: Request) => {
   const { user } = await req.json();
@@ -357,7 +357,7 @@ export default async (req: Request) => {
         </p>
 
         <div className="bg-muted/30 rounded-lg p-6 my-6">
-          <pre className="text-sm overflow-x-auto">
+          <pre tabIndex={0} className="text-sm overflow-x-auto">
             <code>{`-- Consent flags in profiles
 ALTER TABLE profiles ADD COLUMN consent_for_personalization BOOLEAN DEFAULT FALSE;
 
@@ -375,13 +375,13 @@ CREATE TABLE audit_logs (
           </pre>
         </div>
 
-        <h2 className="text-3xl font-bold mt-12 mb-6">Real Example: Building a Habit Tracker in 4 Hours</h2>
+        <h2 className="text-3xl font-medium mt-12 mb-6">Real Example: Building a Habit Tracker in 4 Hours</h2>
 
         <p>Let me show you this in action. We validated demand for a habit tracker with team features.</p>
 
         <p><strong>Step 1: Query Supabase MCP</strong></p>
 
-        <blockquote className="border-l-4 border-gray-400 pl-6 py-2 my-6 italic text-foreground">
+        <blockquote className="border-l-4 border-border pl-6 py-2 my-6 italic text-foreground">
           "Design a Supabase backend for a habit tracking app. Users should have personal 
           workspaces and be able to join team organizations. Include tables for habits, 
           check-ins, and streaks. Add analytics tables for events and sessions. 
@@ -430,7 +430,7 @@ CREATE TABLE audit_logs (
         </p>
 
         <div className="bg-muted/30 rounded-lg p-6 my-6">
-          <pre className="text-sm overflow-x-auto">
+          <pre tabIndex={0} className="text-sm overflow-x-auto">
             <code>{`supabase/migrations/
 ├── 20250101_initial_schema.sql
 ├── 20250101_rls_policies.sql  
@@ -441,7 +441,7 @@ CREATE TABLE audit_logs (
         <p><strong>Step 4: Deploy and Test (2 hours)</strong></p>
 
         <div className="bg-muted/30 rounded-lg p-6 my-6">
-          <pre className="text-sm overflow-x-auto">
+          <pre tabIndex={0} className="text-sm overflow-x-auto">
             <code>{`# Run migrations locally
 supabase db reset
 
@@ -462,12 +462,12 @@ supabase db push`}</code>
           "oops, forgot to add organization_id" migrations.
         </p>
 
-        <h2 className="text-3xl font-bold mt-12 mb-6">The Results: Why This Works</h2>
+        <h2 className="text-3xl font-medium mt-12 mb-6">The Results: Why This Works</h2>
 
         <p>Since adopting the Supabase MCP blueprint six months ago:</p>
 
         <div className="bg-primary/5 border border-primary/20 rounded-lg p-6 my-8">
-          <h3 className="text-lg font-semibold text-primary mb-4">Time Savings per Backend</h3>
+          <h3 className="text-lg font-medium text-primary mb-4">Time Savings per Backend</h3>
           <ul className="text-foreground space-y-2">
             <li>• <strong>Backend design</strong>: 2-4 hours (was 1-2 weeks)</li>
             <li>• <strong>RLS policy creation</strong>: 30 minutes (was 1-2 days + bugs)</li>
@@ -477,7 +477,7 @@ supabase db push`}</code>
         </div>
 
         <div className="bg-muted/50 border border-border rounded-lg p-6 my-8">
-          <h3 className="text-lg font-semibold text-primary mb-4">Quality Improvements</h3>
+          <h3 className="text-lg font-medium text-primary mb-4">Quality Improvements</h3>
           <ul className="text-foreground space-y-2">
             <li>• <strong>Zero RLS data leaks</strong> in production (was 2-3 per quarter)</li>
             <li>• <strong>Zero migration rollbacks</strong> (was 1-2 per quarter)</li>
@@ -494,7 +494,7 @@ supabase db push`}</code>
 
         <p>No more 3 AM "did we remember to add organization_id?" panic attacks.</p>
 
-        <h2 className="text-3xl font-bold mt-12 mb-6">Trade-Offs and When to Skip It</h2>
+        <h2 className="text-3xl font-medium mt-12 mb-6">Trade-Offs and When to Skip It</h2>
 
         <p>The MCP blueprint isn't perfect. Here's when it doesn't make sense:</p>
 
@@ -513,14 +513,14 @@ supabase db push`}</code>
           But it's nothing compared to the 6 months of refactoring you'll avoid.
         </p>
 
-        <div className="bg-muted/50 border-l-4 border-yellow-400 px-6 pt-4 pb-5 my-8">
+        <div className="bg-muted/50 border-l-4 border-warning-solid px-6 pt-4 pb-5 my-8">
           <p className="text-primary italic">
             "The 4 hours of upfront design saves you 6 months of refactoring. 
             Every. Single. Time."
           </p>
         </div>
 
-        <h2 className="text-3xl font-bold mt-12 mb-6">Your Action Plan</h2>
+        <h2 className="text-3xl font-medium mt-12 mb-6">Your Action Plan</h2>
 
         <p>Ready to try this? Here's your roadmap:</p>
 
@@ -532,7 +532,7 @@ supabase db push`}</code>
 
         <p><strong>3. For your next backend, query MCP</strong>:</p>
 
-        <blockquote className="border-l-4 border-gray-400 pl-6 py-2 my-6 italic text-foreground">
+        <blockquote className="border-l-4 border-border pl-6 py-2 my-6 italic text-foreground">
           "Design a Supabase backend for [your app description]. [Your tenancy requirements]. 
           Include analytics tables. Enforce RLS. Provide Edge Function recommendations."
         </blockquote>

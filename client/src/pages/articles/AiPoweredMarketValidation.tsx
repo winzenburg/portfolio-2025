@@ -1,3 +1,4 @@
+import { No, Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -50,7 +51,7 @@ export default function AIMarketValidation() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               AI-Powered Market Validation: Finding Underserved Niches and De-Risking Products
             </h1>
 
@@ -80,11 +81,11 @@ export default function AIMarketValidation() {
               That failure changed how I approach product development. Now I validate demand ruthlessly before writing a single line of code. And with AI-powered research tools, what used to take weeks of manual analysis now happens in days. The framework I'm about to share has helped me and the teams I've worked with avoid building the wrong products and identify opportunities others miss.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Market Validation Framework
             </h2>
 
-            <h3 className="text-2xl font-bold text-primary mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-10 mb-4">
               Step 1: Keyword Research Validation
             </h3>
 
@@ -143,13 +144,13 @@ export default function AIMarketValidation() {
                 <div className="text-3xl font-bold text-primary mb-2">2-3 days</div>
                 <div className="text-muted-foreground text-sm font-semibold">With AI acceleration</div>
               </div>
-              <div className="bg-muted/50 border border-cyan-900/50 rounded-lg p-6 text-center">
+              <div className="bg-muted/50 border border-note-line rounded-lg p-6 text-center">
                 <div className="text-3xl font-bold text-primary mb-2">10x</div>
                 <div className="text-muted-foreground text-sm">Faster validation</div>
               </div>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-10 mb-4">
               Step 2: Pain Point Research
             </h3>
 
@@ -206,7 +207,7 @@ export default function AIMarketValidation() {
               </p>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-10 mb-4">
               Step 3: Competitive Intelligence
             </h3>
 
@@ -240,7 +241,7 @@ export default function AIMarketValidation() {
               The output from this analysis gives me everything I need to make informed positioning decisions: a competitor feature matrix showing exactly what each player offers, pricing analysis that reveals market norms and opportunities, a positioning map that visualizes where the white space is, clear differentiation opportunities based on feature gaps and customer complaints, and go-to-market insights drawn from how competitors are acquiring and retaining customers.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Validation Metrics That Matter
             </h2>
 
@@ -296,7 +297,7 @@ export default function AIMarketValidation() {
               I've seen too many teams move forward with three out of five positive signals and fail. The validation threshold is evidence across all five metrics. If you don't have it, you're not ready to build yet. Either dig deeper to find the evidence, or pivot to a different opportunity that clears all five bars.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What We Learned
             </h2>
 
@@ -344,7 +345,7 @@ export default function AIMarketValidation() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Strategic Advantage
             </h2>
 
@@ -358,9 +359,9 @@ export default function AIMarketValidation() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
@@ -373,19 +374,19 @@ export default function AIMarketValidation() {
                 <div className="text-destructive font-semibold mb-4 uppercase text-sm tracking-wider">Traditional Validation</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Spend weeks on manual research</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Limited opportunity analysis capacity</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Slower decision cycles</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Higher risk of market misses</span>
                   </div>
                 </div>
@@ -394,19 +395,19 @@ export default function AIMarketValidation() {
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">AI-Powered Validation</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Validate markets in days instead of weeks</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Analyze more opportunities in less time</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Make data-informed decisions faster</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Reduce risk of building wrong products</span>
                   </div>
                 </div>
@@ -427,9 +428,9 @@ export default function AIMarketValidation() {
 
           {/* CTA Card */}
           <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-            <h3 className="text-2xl font-bold text-foreground mb-4">Testing a new product idea inside a larger company</h3>
+            <h3 className="text-2xl font-medium text-foreground mb-4">Testing a new product idea inside a larger company</h3>
             <p className="text-muted-foreground mb-6">I wrote this from my own ventures. Inside a larger company the test is the same. Before the build starts, you want to know the idea holds up with real users. If a bet like that is about to be funded, I can help you test it.</p>
-            <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+            <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 Talk through your product bet
             </Link>
           </div>

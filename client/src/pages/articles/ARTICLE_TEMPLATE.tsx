@@ -1,3 +1,4 @@
+import { No, Yes } from "@/components/Mark";
 import ResponsiveNav from "@/components/ResponsiveNav";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
 import ArticleFaq from "@/components/ArticleFaq";
@@ -107,7 +108,7 @@ export default function ARTICLE_TEMPLATE() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               Your Article Title Goes Here
             </h1>
 
@@ -142,7 +143,7 @@ export default function ARTICLE_TEMPLATE() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Problem Nobody Talks About
             </h2>
 
@@ -171,17 +172,17 @@ export default function ARTICLE_TEMPLATE() {
                 <div className="text-3xl font-bold text-destructive mb-2">$800K+</div>
                 <div className="text-muted-foreground text-sm">Problem metric</div>
               </div>
-              <div className="bg-muted/50 border border-cyan-900/50 rounded-lg p-6 text-center">
+              <div className="bg-muted/50 border border-note-line rounded-lg p-6 text-center">
                 <div className="text-3xl font-bold text-primary mb-2">90%</div>
                 <div className="text-muted-foreground text-sm">Success metric</div>
               </div>
-              <div className="bg-muted/50 border border-blue-900/50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-2">4-6x</div>
+              <div className="bg-muted/50 border border-note-line rounded-lg p-6 text-center">
+                <div className="text-3xl font-bold text-primary mb-2">4-6x</div>
                 <div className="text-muted-foreground text-sm">ROI or improvement</div>
               </div>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-10 mb-4">
               What Changed Everything
             </h3>
 
@@ -245,11 +246,11 @@ export default function ARTICLE_TEMPLATE() {
                 <div className="text-destructive font-semibold mb-4 uppercase text-sm tracking-wider">Old Way</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Problem or limitation</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Another drawback</span>
                   </div>
                 </div>
@@ -258,11 +259,11 @@ export default function ARTICLE_TEMPLATE() {
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">New Way</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Benefit or advantage</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Another improvement</span>
                   </div>
                 </div>
@@ -271,12 +272,12 @@ export default function ARTICLE_TEMPLATE() {
 
             {/* Example: Section Divider - Use between major sections */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Hard Lessons
             </h2>
 
@@ -297,7 +298,7 @@ export default function ARTICLE_TEMPLATE() {
               me [specific cost, time, money, credibility] before I figured out [the lesson].
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Why This Matters Now
             </h2>
 
@@ -315,9 +316,9 @@ export default function ARTICLE_TEMPLATE() {
 
             {/* CTA Box */}
             <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-              <h3 className="text-2xl font-bold text-foreground mb-4">Ready to Take Action?</h3>
+              <h3 className="text-2xl font-medium text-foreground mb-4">Ready to Take Action?</h3>
               <p className="text-muted-foreground mb-6">Clear call-to-action that relates to the article topic.</p>
-              <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+              <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                   Book a 30-minute call
               </Link>
             </div>

@@ -1,3 +1,4 @@
+import { No, Yes } from "@/components/Mark";
 import ResponsiveNav from "@/components/ResponsiveNav";
 import { Link } from "wouter";
 import { ArrowLeft, ArrowRight } from "lucide-react";
@@ -50,7 +51,7 @@ export default function WeeklyRhythm() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Weekly Rhythm: A 60-Minute Operating System That Actually Ships
             </h1>
 
@@ -76,7 +77,7 @@ export default function WeeklyRhythm() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Three Moves
             </h2>
 
@@ -106,7 +107,7 @@ export default function WeeklyRhythm() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Move 1: Plan (15-30 Minutes)
             </h2>
 
@@ -118,7 +119,7 @@ export default function WeeklyRhythm() {
               The inputs you need are simple: a focus metric (or one key result), last week's completion rate, last week's learning note, and calendar reality, how much time do you actually have available. Without that last one, you're planning in a vacuum.
             </p>
 
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               The Non-Negotiable Outputs
             </h3>
 
@@ -149,7 +150,7 @@ export default function WeeklyRhythm() {
               </ul>
             </div>
 
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               The Questions That Matter
             </h3>
 
@@ -161,7 +162,7 @@ export default function WeeklyRhythm() {
               If you can answer those four questions, you have a real plan. Everything beyond that is refinement. I've watched teams spend two hours in planning sessions that could have taken twenty minutes if they'd focused on these essentials.
             </p>
 
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               Avoid Planning Task Lists
             </h3>
 
@@ -175,15 +176,15 @@ export default function WeeklyRhythm() {
                 <div className="text-destructive font-semibold mb-4 uppercase text-sm tracking-wider">Tasks (Avoid)</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">"Work on onboarding"</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">"Talk to users"</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">"Fix bugs"</span>
                   </div>
                 </div>
@@ -192,15 +193,15 @@ export default function WeeklyRhythm() {
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">Outcomes (Target)</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">"Ship onboarding checklist + empty state with one next action"</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">"Run 5 walkthroughs, extract top 3 friction points"</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">"Fix 3 bugs blocking primary action + add regression tests"</span>
                   </div>
                 </div>
@@ -211,7 +212,7 @@ export default function WeeklyRhythm() {
               The difference is that outcomes have a finish line. You know when they're done. Tasks don't. Rewriting tasks into outcomes is the single best improvement most teams can make to their weekly planning.
             </p>
 
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               Protect the Week from Over-commitment
             </h3>
 
@@ -221,12 +222,12 @@ export default function WeeklyRhythm() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Move 2: Solve (30-45 Minutes)
             </h2>
 
@@ -238,7 +239,7 @@ export default function WeeklyRhythm() {
               The inputs are simple: open issues captured during the week, this week's outcomes, and the focus metric. The output is equally simple: 1-3 issues selected, 1-3 next actions total with owners and "done looks like" definitions.
             </p>
 
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               The Meeting Structure
             </h3>
 
@@ -246,7 +247,7 @@ export default function WeeklyRhythm() {
               I use a simple three-step structure: Identify, Discuss, Solve. In the Identify phase, you list issues, cluster duplicates, and select the top 1-3 by impact and urgency. In Discuss, you align on what's true, evidence, impact, constraints, while avoiding drifting into solutions too early. In Solve, you decide the smallest next actions that reduce uncertainty or remove the block.
             </p>
 
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               The Anti-Bloat Rules
             </h3>
 
@@ -288,12 +289,12 @@ export default function WeeklyRhythm() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Move 3: Review (10-20 Minutes)
             </h2>
 
@@ -312,7 +313,7 @@ export default function WeeklyRhythm() {
               The output is just two sentences: your key learning (what changed, why, what it implies) and your next experiment (what you will change next week). Then you add one system improvement, tighten definitions of done, split outcomes smaller, add a checklist for a recurring process, or adjust the calendar so deep work happens earlier.
             </p>
 
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               The Two-Sentence Review
             </h3>
 
@@ -336,7 +337,7 @@ export default function WeeklyRhythm() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Running This in Practice
             </h2>
 
@@ -348,7 +349,7 @@ export default function WeeklyRhythm() {
               The key is keeping the documents short and repeatable. The moment your weekly note becomes a chore, you'll stop doing it. Better a simple system you actually use than an elaborate one you abandon after three weeks.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Trade-offs
             </h2>
 
@@ -388,9 +389,9 @@ export default function WeeklyRhythm() {
             </div>
 
             <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-              <h3 className="text-2xl font-bold text-foreground mb-4">Weekly planning that eats the week</h3>
+              <h3 className="text-2xl font-medium text-foreground mb-4">Weekly planning that eats the week</h3>
               <p className="text-muted-foreground mb-6">If your product org plans good outcomes and keeps missing them, I can look at how decisions turn into weekly work. Thirty minutes, no deck.</p>
-              <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+              <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 Talk through your product bet
               </Link>
             </div>

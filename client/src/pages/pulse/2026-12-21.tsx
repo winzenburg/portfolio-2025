@@ -29,10 +29,10 @@ function VideoLink({ href, title }: { href: string; title: string }) {
 function HeatBadge({ level }: { level: "HIGH" | "MEDIUM" | "EMERGING" }) {
   const styles =
     level === "HIGH"
-      ? "text-red-700 bg-red-50 border-red-200"
+      ? "text-destructive bg-destructive-tint border-destructive-line"
       : level === "MEDIUM"
-        ? "text-blue-700 bg-blue-50 border-blue-200"
-        : "text-amber-700 bg-amber-50 border-amber-200";
+        ? "text-primary bg-note-tint border-note-line"
+        : "text-warning bg-warning-tint border-warning-line";
 
   return (
     <span
@@ -136,7 +136,7 @@ export default function Pulse20261221() {
             <p className="text-sm font-medium tracking-widest text-primary uppercase mb-4">
               Signal Over Noise
             </p>
-            <h1 className="text-3xl md:text-4xl font-bold text-foreground leading-tight mb-5">
+            <h1 className="text-3xl md:text-4xl font-medium text-foreground leading-tight mb-5">
               Week of December 21, 2026
             </h1>
             <figure className="mb-8">
@@ -198,7 +198,7 @@ export default function Pulse20261221() {
                   01 / GOVERNED AGENT FUNNELS
                 </p>
               </div>
-              <h3 className="text-base font-semibold text-foreground leading-snug mb-3">
+              <h3 className="text-base font-medium text-foreground leading-snug mb-3">
                 The agent funnel got real numbers this week
               </h3>
               <p className="text-muted-foreground leading-relaxed text-sm mb-4">
@@ -247,7 +247,7 @@ export default function Pulse20261221() {
                   02 / COMPUTER-USE AGENTS
                 </p>
               </div>
-              <h3 className="text-base font-semibold text-foreground leading-snug mb-3">
+              <h3 className="text-base font-medium text-foreground leading-snug mb-3">
                 Agents that drive the desktop crossed the “usable” line
               </h3>
               <p className="text-muted-foreground leading-relaxed text-sm mb-4">
@@ -297,7 +297,7 @@ export default function Pulse20261221() {
                   03 / HARNESS ENGINEERING
                 </p>
               </div>
-              <h3 className="text-base font-semibold text-foreground leading-snug mb-3">
+              <h3 className="text-base font-medium text-foreground leading-snug mb-3">
                 The frontier conversation is about the harness, not the model
               </h3>
               <p className="text-muted-foreground leading-relaxed text-sm mb-4">
@@ -347,7 +347,7 @@ export default function Pulse20261221() {
                   04 / AI-NATIVE PRODUCT DEVELOPMENT
                 </p>
               </div>
-              <h3 className="text-base font-semibold text-foreground leading-snug mb-3">
+              <h3 className="text-base font-medium text-foreground leading-snug mb-3">
                 One-prompt software and “solved” UI reset the build cost
               </h3>
               <p className="text-muted-foreground leading-relaxed text-sm mb-4">
@@ -396,7 +396,7 @@ export default function Pulse20261221() {
                   05 / SOLO BUSINESS &amp; MONETIZATION
                 </p>
               </div>
-              <h3 className="text-base font-semibold text-foreground leading-snug mb-3">
+              <h3 className="text-base font-medium text-foreground leading-snug mb-3">
                 The one-person business is being sold as a productized system
               </h3>
               <p className="text-muted-foreground leading-relaxed text-sm mb-4">
@@ -446,7 +446,7 @@ export default function Pulse20261221() {
                   06 / COUNTER-SIGNAL: DURABLE COMPANIES
                 </p>
               </div>
-              <h3 className="text-base font-semibold text-foreground leading-snug mb-3">
+              <h3 className="text-base font-medium text-foreground leading-snug mb-3">
                 A quieter pushback: dark factories are hype, cash discipline is
                 not
               </h3>
@@ -491,7 +491,7 @@ export default function Pulse20261221() {
             </div>
 
             <div className="my-10 border-t border-border pt-10 not-prose">
-              <h2 className="text-xl font-bold text-foreground mb-2">
+              <h2 className="text-xl font-medium text-foreground mb-2">
                 Curated watchlist: If you only watch three
               </h2>
               <ol className="space-y-5">

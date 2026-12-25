@@ -67,7 +67,7 @@ export default function MapTheWorkBeforeYouAutomate() {
           </div>
 
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               Map the Work Before You Automate It
             </h1>
 
@@ -90,7 +90,7 @@ export default function MapTheWorkBeforeYouAutomate() {
               I recently watched an episode of Greg Isenberg's Startup Ideas Podcast with Vasuman Moza, CEO of Varick Agents, about how his team deploys agents inside large companies (<a href="https://www.youtube.com/watch?v=1a5HxU52vCQ" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4 hover:text-primary/80">watch it here</a>). He comes at the problem as a builder. I come at it from product experience. We end up in the same place. Most of the hard work in an AI project happens before anyone builds an agent.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The documented process is a draft
             </h2>
 
@@ -114,7 +114,7 @@ export default function MapTheWorkBeforeYouAutomate() {
               I've had my own version of that gap. We had AI-generated access rules that looked clean in review. The policy checked that someone had been a member of an organization. It did not check that the membership was still active. During a routine security pass, we found users could read data from organizations they had already left. On paper, the rule was "members only." In the code, it was "anyone who was ever a member." That is the kind of gap mapping is supposed to catch before anyone scales the automation.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Sort every step into four buckets
             </h2>
 
@@ -138,7 +138,7 @@ export default function MapTheWorkBeforeYouAutomate() {
               Don't be surprised if the delete and rules buckets fill up first. Cleaning those up can help before any model is involved.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The human decisions are a design problem
             </h2>
 
@@ -162,7 +162,7 @@ export default function MapTheWorkBeforeYouAutomate() {
               After that near miss, I stopped treating "someone will look at it" as a control. I built a two-tier review for AI-generated code: a short checklist before a commit, and a fuller gate before production. The short list forces a clear verdict, safe to commit or fix first. The fuller gate ends with a risk score and an explicit ship or no-ship call. That is a designed decision surface. It aims review where a wrong call is expensive, instead of asking someone to rubber-stamp a wall of generated text.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Put the work where people already are
             </h2>
 
@@ -174,7 +174,7 @@ export default function MapTheWorkBeforeYouAutomate() {
               From a UX view, this is about adoption. A new surface means new logins and one more place to check. If the agent's output shows up as a record update in the CRM, and the approval arrives where the approver already works, people get the benefit without changing how they spend their day. Before designing any new AI screen, ask whether the work could land somewhere people already look. Often the new dashboard is the expensive option.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Most of the time is lost between steps
             </h2>
 
@@ -194,7 +194,7 @@ export default function MapTheWorkBeforeYouAutomate() {
               So when you map a workflow, measure the gaps as well as the steps. Mark every handoff. Note how long work sits there and why. Count how often it loops back to an earlier step. Those numbers usually point to the real fix, and sometimes the fix is removing a handoff rather than adding an agent.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Where to start
             </h2>
 
@@ -206,7 +206,7 @@ export default function MapTheWorkBeforeYouAutomate() {
               If you're about to fund an AI build and nobody has mapped the workflow yet, that's the decision I help product leaders work through. The <Link href="/consulting" className="text-primary underline underline-offset-4 hover:text-primary/80">Consulting</Link> page explains how that works. I review fit before we book time.
             </p>
 
-            <h3 className="text-xl font-bold text-foreground mt-12 mb-4">
+            <h3 className="text-xl font-medium text-foreground mt-12 mb-4">
               References
             </h3>
 

@@ -1,3 +1,4 @@
+import { No, Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -52,7 +53,7 @@ export default function AiOrchestrationWorkflow() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The AI Orchestration: How to Connect Multiple AI Tools in a Systematic Workflow
             </h1>
             <p className="text-xl text-muted-foreground leading-relaxed">
@@ -74,13 +75,13 @@ export default function AiOrchestrationWorkflow() {
           There was. And once I cracked the code on AI orchestration, everything changed.
             </p>
 
-            <div className="bg-muted/50 border-l-4 border-yellow-400 px-6 pt-4 pb-5 my-8">
+            <div className="bg-muted/50 border-l-4 border-warning-solid px-6 pt-4 pb-5 my-8">
               <p className="text-lg font-medium text-primary mb-0">
             "AI tools are powerful in isolation, but they multiply each other's strengths when they work together."
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">The Lightbulb Moment</h2>
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">The Lightbulb Moment</h2>
 
         <p>
           Imagine conducting a symphony. Each musician is talented on their own, but the magic happens when they play together in perfect harmony. That's exactly what I realized was missing from my AI workflow.
@@ -108,7 +109,7 @@ export default function AiOrchestrationWorkflow() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">The Orchestra in Action</h2>
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">The Orchestra in Action</h2>
 
         <p>
           Here's how this works in practice, with a real example. Last week, I needed to validate a new SaaS idea: an enterprise-grade design system for scaling startups.
@@ -118,7 +119,7 @@ export default function AiOrchestrationWorkflow() {
           Instead of bouncing between tools randomly, I followed my orchestrated workflow:
         </p>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-8 mb-4">Movement 1: Manus Sets the Stage</h3>
+        <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">Movement 1: Manus Sets the Stage</h3>
 
         <p>
           First up: Manus.im. This tool is my research powerhouse. I prompted it to generate a comprehensive discovery pack for the design system product, and it delivered:
@@ -140,7 +141,7 @@ export default function AiOrchestrationWorkflow() {
           Real talk: I used to take AI outputs at face value. Now? Everything gets sourced.
         </p>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-8 mb-4">Movement 2: ChatGPT Adds Structure</h3>
+        <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">Movement 2: ChatGPT Adds Structure</h3>
 
         <p>
           Next, I fed the raw Manus output to ChatGPT with a specific role: refine and synthesize. No more generic "make this better" prompts. I gave it four clear tasks:
@@ -161,7 +162,7 @@ export default function AiOrchestrationWorkflow() {
           <h4 className="text-lg font-semibold text-foreground mb-4"> Before vs. After Orchestration</h4>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div>
-              <h5 className="font-medium text-red-300 mb-2">❌ Old Way (Chaotic)</h5>
+              <h5 className="font-medium text-destructive mb-2"><No /> Old Way (Chaotic)</h5>
               <ul className="text-sm space-y-1">
                 <li>• Random AI tool usage</li>
                 <li>• No citation tracking</li>
@@ -171,7 +172,7 @@ export default function AiOrchestrationWorkflow() {
               </ul>
             </div>
             <div>
-              <h5 className="font-medium text-green-300 mb-2">✅ New Way (Orchestrated)</h5>
+              <h5 className="font-medium text-success mb-2"><Yes /> New Way (Orchestrated)</h5>
               <ul className="text-sm space-y-1">
                 <li>• Systematic tool sequence</li>
                 <li>• Every claim cited</li>
@@ -183,7 +184,7 @@ export default function AiOrchestrationWorkflow() {
           </div>
         </div>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-8 mb-4">Movement 3: Claude Provides Polish</h3>
+        <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">Movement 3: Claude Provides Polish</h3>
 
         <p>
           Here's where I add an optional layer of depth. Claude gets the ChatGPT-refined output and provides editorial polish, think of it as the conductor fine-tuning the performance.
@@ -193,7 +194,7 @@ export default function AiOrchestrationWorkflow() {
           Claude caught something ChatGPT missed: the emotional job wasn't just "reduce design debt anxiety", it was "project a professional image to investors and customers." That insight changed everything about how I positioned the product.
         </p>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-8 mb-4">Movement 4: Cursor Agents Create the Final Documents</h3>
+        <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">Movement 4: Cursor Agents Create the Final Documents</h3>
 
         <p>
           The finale: Cursor agents transform all the refined insights into structured discovery documents. Four specialized agents each handle a specific deliverable:
@@ -210,13 +211,13 @@ export default function AiOrchestrationWorkflow() {
           The result? Four comprehensive documents, fully cited, ready for validation. What used to take me three days now happens in about four hours.
         </p>
 
-        <div className="bg-indigo-50 border-l-4 border-indigo-400 px-6 pt-4 pb-5 my-8">
-          <p className="text-lg font-medium text-indigo-800 mb-0">
+        <div className="bg-note-tint border-l-4 border-primary px-6 pt-4 pb-5 my-8">
+          <p className="text-lg font-medium text-primary mb-0">
             "The magic isn't in the individual AI tools, it's in how they hand off to each other."
           </p>
         </div>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">Quality Gates</h2>
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">Quality Gates</h2>
 
         <p>
           Connecting APIs is the easy part. The useful work is a quality gate between each step.
@@ -240,7 +241,7 @@ export default function AiOrchestrationWorkflow() {
           No more garbage in, garbage out.
         </p>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">Why This Matters More Than You Think</h2>
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">Why This Matters More Than You Think</h2>
 
         <p>
           Look, I get it. Building an orchestrated AI workflow sounds like overengineering. But we're at an inflection point.
@@ -255,7 +256,7 @@ export default function AiOrchestrationWorkflow() {
         </p>
 
         <div className="bg-muted/50 rounded-lg p-6 my-8">
-          <h4 className="text-lg font-semibold text-green-900 mb-4">💡 Quick Wins You Can Implement Today</h4>
+          <h4 className="text-lg font-semibold text-success mb-4">Quick Wins You Can Implement Today</h4>
           <ol className="text-sm space-y-2">
             <li>1. <strong>Start with citations:</strong> Make every AI tool cite its sources</li>
             <li>2. <strong>Define handoffs:</strong> What does Tool A need to give Tool B?</li>
@@ -264,7 +265,7 @@ export default function AiOrchestrationWorkflow() {
           </ol>
         </div>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">The Hard Parts (Because Nothing's Perfect)</h2>
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">The Hard Parts (Because Nothing's Perfect)</h2>
 
         <p>
           Real talk: building this system wasn't all smooth sailing. The biggest challenges I hit:
@@ -286,7 +287,7 @@ export default function AiOrchestrationWorkflow() {
           But honestly? These are good problems to have. They mean you're building something systematic rather than playing with toys.
         </p>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">What This Means for You</h2>
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">What This Means for You</h2>
 
         <p>
           Here's my prediction: within 18 months, every serious product team will have some form of AI orchestration. The teams that start now will have a massive head start.
@@ -308,13 +309,13 @@ export default function AiOrchestrationWorkflow() {
           The goal isn't perfection, it's systematic improvement over ad-hoc chaos.
         </p>
 
-        <div className="bg-primary/5 border-l-4 border-blue-400 px-6 pt-4 pb-5 my-8">
+        <div className="bg-primary/5 border-l-4 border-primary px-6 pt-4 pb-5 my-8">
           <p className="text-lg font-medium text-primary mb-0">
             "The future belongs to teams that orchestrate AI tools instead of merely using them."
           </p>
         </div>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">The Bottom Line</h2>
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">The Bottom Line</h2>
 
         <p>
           AI orchestration isn't about replacing human judgment, it's about enhancing it with systematic, auditable processes. When you connect AI tools with clear roles, quality gates, and proper handoffs, something magical happens: the whole becomes greater than the sum of its parts.
@@ -337,8 +338,8 @@ export default function AiOrchestrationWorkflow() {
             </p>
 
       {/* CTA Section */}
-      <div className="mt-16 bg-muted rounded-xl p-8 text-center">
-        <h3 className="text-2xl font-bold text-foreground mb-4">
+      <div className="mt-16 bg-muted rounded-lg p-8 text-center">
+        <h3 className="text-2xl font-medium text-foreground mb-4">
           Ready to Orchestrate Your AI Workflow?
         </h3>
         <p className="text-muted-foreground mb-6">
@@ -347,7 +348,7 @@ export default function AiOrchestrationWorkflow() {
         <div className="space-y-4 sm:space-y-0 sm:space-x-4 sm:flex sm:justify-center">
           <Link 
             href="/contact?intent=consulting"
-            className="inline-block bg-blue-600 text-primary-foreground px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
+            className="ds-button ds-button--primary ds-button--lg"
           >
             Talk through your product bet
           </Link>

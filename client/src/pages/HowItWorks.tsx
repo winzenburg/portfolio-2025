@@ -177,12 +177,12 @@ export default function HowItWorks() {
             <li
               key={stage.slug}
               id={stage.slug}
-              className="flex flex-col rounded-xl border border-border/60 bg-background/40 p-6 scroll-mt-24 md:p-7"
+              className="flex flex-col rounded-lg border border-border/60 bg-background/40 p-6 scroll-mt-24 md:p-7"
             >
               <p className="font-display text-sm tracking-[0.18em] text-muted-foreground">
                 {String(index + 1).padStart(2, "0")} · {stage.name}
               </p>
-              <h3 className="mt-3 text-2xl font-bold tracking-tight text-foreground">
+              <h3 className="mt-3 text-2xl font-medium tracking-tight text-foreground">
                 {stage.name}
               </h3>
               <p className="mt-2 text-sm font-medium text-primary">{stage.offer}</p>
@@ -190,11 +190,11 @@ export default function HowItWorks() {
               <p className="mt-3 flex-1 leading-relaxed text-muted-foreground">
                 {stage.body}
               </p>
-              <p className="mt-5 border-t border-border/60 pt-4 text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+              <p className="mt-5 border-t border-border/60 pt-4 text-xs font-semibold uppercase tracking-[0.1em] text-muted-foreground">
                 {stage.meta}
               </p>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                <span className="mr-2 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">
+                <span className="mr-2 text-xs font-semibold uppercase tracking-[0.1em] text-muted-foreground">
                   You get
                 </span>
                 {stage.deliverable}

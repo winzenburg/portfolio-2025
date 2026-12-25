@@ -41,7 +41,7 @@ function ReadingProgress() {
 
   return (
     <div
-      className="pointer-events-none fixed inset-x-0 top-0 z-[60] h-0.5 bg-ink/10"
+      className="pointer-events-none fixed inset-x-0 top-0 z-[60] h-0.5 bg-muted"
       role="progressbar"
       aria-label="Reading progress"
       aria-valuemin={0}
@@ -49,7 +49,7 @@ function ReadingProgress() {
       aria-valuenow={percent}
     >
       <div
-        className="h-full bg-verm-text"
+        className="h-full bg-clay"
         style={{ width: `${percent}%` }}
       />
     </div>
@@ -79,7 +79,7 @@ function CopyLink() {
       <button
         type="button"
         onClick={onCopy}
-        className="min-h-11 border border-ink/25 bg-paper px-4 text-sm font-medium text-ink shadow-none transition-colors duration-200 hover:border-ink/50 hover:bg-studio-card focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
+        className="min-h-11 border border-border bg-background px-4 text-sm font-medium text-foreground shadow-none transition-colors duration-200 hover:border-input hover:bg-card focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
       >
         {notice || "Copy link"}
       </button>

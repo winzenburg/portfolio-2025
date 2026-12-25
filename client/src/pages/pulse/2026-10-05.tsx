@@ -11,10 +11,10 @@ const CENTRAL_SIGNAL =
 function HeatBadge({ level }: { level: "HIGH" | "MEDIUM" | "EMERGING" }) {
   const styles =
     level === "HIGH"
-      ? "text-red-700 bg-red-50 border-red-200"
+      ? "text-destructive bg-destructive-tint border-destructive-line"
       : level === "MEDIUM"
-        ? "text-blue-700 bg-blue-50 border-blue-200"
-        : "text-amber-700 bg-amber-50 border-amber-200";
+        ? "text-primary bg-note-tint border-note-line"
+        : "text-warning bg-warning-tint border-warning-line";
 
   return (
     <span
@@ -119,7 +119,7 @@ export default function Pulse20261005() {
             <p className="text-sm font-medium tracking-widest text-primary uppercase mb-4">
               Signal Over Noise
             </p>
-            <h1 className="text-3xl md:text-4xl font-bold text-foreground leading-tight mb-5">
+            <h1 className="text-3xl md:text-4xl font-medium text-foreground leading-tight mb-5">
               Week of October 5, 2026
             </h1>
             <div className="rounded-lg border border-border/60 bg-muted/60 px-5 py-4">
@@ -165,7 +165,7 @@ export default function Pulse20261005() {
                     Agentic AI
                   </p>
                 </div>
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   The personal agent became a named coworker with its own
                   computer
                 </h3>
@@ -202,7 +202,7 @@ export default function Pulse20261005() {
                     Governed automation
                   </p>
                 </div>
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   Human-in-the-loop stopped being a value and became an API call
                 </h3>
               </div>
@@ -240,7 +240,7 @@ export default function Pulse20261005() {
                     Solo-business models
                   </p>
                 </div>
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   The one-person holding company is a real operating model now
                 </h3>
               </div>
@@ -277,7 +277,7 @@ export default function Pulse20261005() {
                     AI-native product development
                   </p>
                 </div>
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   Shipping got cheap, so judgment and context are the only
                   scarce inputs left
                 </h3>
@@ -314,7 +314,7 @@ export default function Pulse20261005() {
                     Monetization patterns
                   </p>
                 </div>
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   Distribution is re-forming around agent discovery, and pricing
                   is splitting in two
                 </h3>
@@ -345,7 +345,7 @@ export default function Pulse20261005() {
             </div>
 
             <div className="my-10 border-t border-border pt-10 not-prose">
-              <h2 className="text-xl font-bold text-foreground mb-5">
+              <h2 className="text-xl font-medium text-foreground mb-5">
                 Curated watchlist
               </h2>
               <ol className="space-y-5">

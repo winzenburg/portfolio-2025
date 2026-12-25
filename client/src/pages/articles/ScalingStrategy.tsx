@@ -1,3 +1,4 @@
+import { No, Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight, Calendar, Clock } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -8,7 +9,7 @@ import HeroImage from "@/components/HeroImage";
 
 export default function ScalingStrategy() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900">
+    <div className="min-h-screen bg-muted">
       {/* Header */}
       <ResponsiveNav currentPage="articles" />
       <Helmet>
@@ -27,7 +28,7 @@ export default function ScalingStrategy() {
       <article className="py-12 px-6">
         <div className="container mx-auto max-w-3xl">
           {/* Back Button */}
-          <Link href="/articles" className="inline-flex items-center gap-2 text-blue-600 hover:text-primary transition-colors mb-8">
+          <Link href="/articles" className="inline-flex items-center gap-2 text-primary hover:text-primary transition-colors mb-8">
               <ArrowLeft className="w-4 h-4" />
               Back to Articles
           </Link>
@@ -55,7 +56,7 @@ export default function ScalingStrategy() {
               </div>
             </div>
 
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               Scaling Strategy: Building a Portfolio of AI-Powered Businesses
             </h1>
 
@@ -75,8 +76,8 @@ export default function ScalingStrategy() {
             </p>
 
             {/* Pull Quote */}
-            <div className="my-12 pl-6 border-l-4 border-blue-500">
-              <p className="text-2xl text-blue-600 font-semibold italic leading-relaxed">
+            <div className="my-12 pl-6 border-l-4 border-primary">
+              <p className="text-2xl text-primary font-semibold italic leading-relaxed">
                 "Build interconnected niche businesses instead of one horizontal platform."
               </p>
             </div>
@@ -85,7 +86,7 @@ export default function ScalingStrategy() {
               Here's what I've learned building and scaling AI-powered business portfolios: the compounding advantages are real, but only if you approach it systematically.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Why the Portfolio Approach Works Now
             </h2>
 
@@ -104,25 +105,25 @@ export default function ScalingStrategy() {
             <div className="my-8 bg-muted/30 border border-border rounded-lg p-6">
               <ul className="space-y-3 text-muted-foreground">
                 <li className="flex items-start gap-3">
-                  <span className="text-blue-600 mt-1">→</span>
+                  <span className="text-primary mt-1">→</span>
                   <span>Diversified revenue streams protect against market volatility</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-blue-600 mt-1">→</span>
+                  <span className="text-primary mt-1">→</span>
                   <span>Shared infrastructure reduces marginal costs dramatically</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-blue-600 mt-1">→</span>
+                  <span className="text-primary mt-1">→</span>
                   <span>Cross-promotion turns existing users into distribution</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-blue-600 mt-1">→</span>
+                  <span className="text-primary mt-1">→</span>
                   <span>Risk mitigation through portfolio diversification</span>
                 </li>
               </ul>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Finding Your Complementary Niches
             </h2>
 
@@ -142,19 +143,19 @@ export default function ScalingStrategy() {
               <p className="text-primary font-semibold mb-4">Portfolio Example:</p>
               <ul className="space-y-3 text-muted-foreground">
                 <li className="flex items-start gap-3">
-                  <span className="text-blue-600 font-bold">1</span>
+                  <span className="text-primary font-bold">1</span>
                   <span>Core product: AI-powered design system builder</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-blue-600 font-bold">2</span>
+                  <span className="text-primary font-bold">2</span>
                   <span>Complementary 1: Design-to-code automation tool</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-blue-600 font-bold">3</span>
+                  <span className="text-primary font-bold">3</span>
                   <span>Complementary 2: Design system analytics platform</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-blue-600 font-bold">4</span>
+                  <span className="text-primary font-bold">4</span>
                   <span>Complementary 3: Component marketplace</span>
                 </li>
               </ul>
@@ -164,7 +165,7 @@ export default function ScalingStrategy() {
               The selection criteria are straightforward but critical. Each product must target the same audience, you're not chasing different markets, you're going deeper with the customers you already understand. They need to share infrastructure wherever possible, because that's where your efficiency gains come from. There should be clear cross-sell potential, so your existing customer base becomes your primary distribution channel. And crucially, they should be non-competitive, solving different problems rather than cannibalizing each other.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Build vs. Acquire Decision
             </h2>
 
@@ -182,44 +183,44 @@ export default function ScalingStrategy() {
 
             {/* Build vs Acquire Comparison */}
             <div className="my-10 grid md:grid-cols-2 gap-6">
-              <div className="bg-muted/50 border border-blue-900/50 rounded-lg p-6">
-                <div className="text-sm font-semibold text-blue-600 uppercase tracking-wider mb-4">Build When</div>
+              <div className="bg-muted/50 border border-note-line rounded-lg p-6">
+                <div className="text-sm font-semibold text-primary uppercase tracking-wider mb-4">Build When</div>
                 <ul className="space-y-3 text-muted-foreground text-sm">
                   <li className="flex items-start gap-2">
-                    <span className="text-blue-600">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span>Low technical complexity</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-blue-600">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span>Clear product-market fit</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-blue-600">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span>4-8 week timeline</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-blue-600">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span>Build on existing infrastructure</span>
                   </li>
                 </ul>
               </div>
-              <div className="bg-gradient-to-br from-blue-900/30 to-purple-900/30 border border-border rounded-lg p-6">
-                <div className="text-sm font-semibold text-blue-600 uppercase tracking-wider mb-4">Acquire When</div>
+              <div className="bg-note-tint border border-border rounded-lg p-6">
+                <div className="text-sm font-semibold text-primary uppercase tracking-wider mb-4">Acquire When</div>
                 <ul className="space-y-3 text-muted-foreground text-sm">
                   <li className="flex items-start gap-2">
-                    <span className="text-blue-600">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span>Existing traction</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-blue-600">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span>Complementary audience</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-blue-600">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span>Faster than building</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-blue-600">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span>Strategic positioning</span>
                   </li>
                 </ul>
@@ -230,7 +231,7 @@ export default function ScalingStrategy() {
               When you do acquire, the framework I follow is rigorous but fast. Target companies that can be bought for 2-3x their annual revenue, anything more and the payback period gets too long for a portfolio play. Validate ruthlessly. Dig into their metrics, audit their code quality, talk to their customers. The acquisition itself is just the beginning. The real work is integration. You migrate them onto your shared infrastructure, set up cross-promotion flows, and unify billing and support. Then you apply your portfolio advantages, your automation, your distribution, your operational playbook, to accelerate their growth.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Building a Unified Brand That Creates Trust
             </h2>
 
@@ -252,18 +253,18 @@ export default function ScalingStrategy() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The 90%+ Automation Philosophy
             </h2>
 
             {/* Pull Quote */}
-            <div className="my-12 pl-6 border-l-4 border-blue-500">
-              <p className="text-2xl text-blue-600 font-semibold italic leading-relaxed">
+            <div className="my-12 pl-6 border-l-4 border-primary">
+              <p className="text-2xl text-primary font-semibold italic leading-relaxed">
                 "Minimize manual operations through AI and automation. The goal: 90%+ automation across all business operations."
               </p>
             </div>
@@ -277,15 +278,15 @@ export default function ScalingStrategy() {
             </p>
 
             {/* Automation Target Card */}
-            <div className="my-10 bg-gradient-to-br from-blue-900/20 to-purple-900/20 border border-border rounded-lg p-8">
+            <div className="my-10 bg-note-tint border border-border rounded-lg p-8">
               <div className="text-center mb-6">
-                <div className="text-sm font-semibold text-blue-600 uppercase tracking-wider mb-2">Automation Target</div>
+                <div className="text-sm font-semibold text-primary uppercase tracking-wider mb-2">Automation Target</div>
                 <div className="text-5xl font-bold text-foreground mb-2">90%+</div>
                 <div className="text-muted-foreground">Of all business operations automated</div>
               </div>
             </div>
 
-            <h3 className="text-2xl font-bold text-foreground mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">
               Marketing That Runs Itself
             </h3>
 
@@ -296,19 +297,19 @@ export default function ScalingStrategy() {
             <div className="my-8 bg-muted/30 border border-border rounded-lg p-6">
               <ul className="space-y-3 text-muted-foreground">
                 <li className="flex items-start gap-3">
-                  <span className="text-blue-600 text-xl">•</span>
+                  <span className="text-primary text-xl">•</span>
                   <span>Blog posts generated from product updates and user stories</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-blue-600 text-xl">•</span>
+                  <span className="text-primary text-xl">•</span>
                   <span>Social media content created from customer wins</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-blue-600 text-xl">•</span>
+                  <span className="text-primary text-xl">•</span>
                   <span>Email campaigns triggered by behavior patterns</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-blue-600 text-xl">•</span>
+                  <span className="text-primary text-xl">•</span>
                   <span>SEO optimization running continuously</span>
                 </li>
               </ul>
@@ -318,7 +319,7 @@ export default function ScalingStrategy() {
               The tools are straightforward: ChatGPT or Claude for content generation, Buffer or similar for scheduling, and analytics platforms that feed insights back into the content engine. The key is treating content as a system that produces itself based on the data your products generate, not as a manual creative process that requires constant human intervention.
             </p>
 
-            <h3 className="text-2xl font-bold text-foreground mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">
               Self-Service Sales Engines
             </h3>
 
@@ -330,7 +331,7 @@ export default function ScalingStrategy() {
               Even enterprise sales can be heavily automated. AI generates customized proposals based on the prospect's profile and needs. Automated follow-up sequences keep deals moving forward. Contract templates adjust dynamically based on deal parameters. ROI calculators demonstrate value automatically. Sales reps only enter the conversation for complex negotiations and relationship building, the high-value activities that actually require human judgment.
             </p>
 
-            <h3 className="text-2xl font-bold text-foreground mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">
               Support That Scales Infinitely
             </h3>
 
@@ -342,7 +343,7 @@ export default function ScalingStrategy() {
               Human support staff focus on the 20% that matters: complex technical issues, strategic account management, and synthesizing feedback into product improvements. This isn't about cutting corners on customer service. It's about using automation to provide instant, accurate responses to routine questions while freeing humans to deliver exceptional service where it actually makes a difference.
             </p>
 
-            <h3 className="text-2xl font-bold text-foreground mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">
               Back-Office Operations You Forget About
             </h3>
 
@@ -354,7 +355,7 @@ export default function ScalingStrategy() {
               This level of automation isn't optional for a portfolio approach. It's the foundation that makes everything else possible. Without it, you're just building multiple jobs for yourself instead of building multiple businesses.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Realistic Timeline for Portfolio Building
             </h2>
 
@@ -363,44 +364,44 @@ export default function ScalingStrategy() {
             </p>
 
             <div className="space-y-4 mb-8">
-              <div className="bg-muted/50 border-l-4 border-blue-500 px-6 pt-4 pb-5">
+              <div className="bg-muted/50 border-l-4 border-primary px-6 pt-4 pb-5">
                 <h4 className="text-foreground font-semibold mb-3 text-lg">Months 1-6: Optimize Core Product</h4>
                 <p className="text-muted-foreground mb-3 leading-relaxed">The first six months are about achieving undeniable product-market fit with your core product. You're not expanding yet. You're building the automation infrastructure that will power everything else, documenting every process so it can be replicated, and proving the unit economics work.</p>
                 <div className="flex items-start gap-2 mt-4">
-                  <span className="text-blue-600 font-bold">→</span>
+                  <span className="text-primary font-bold">→</span>
                   <span className="font-semibold text-foreground">Target: $30K-100K MRR</span>
                 </div>
               </div>
 
-              <div className="bg-muted/50 border-l-4 border-blue-500 px-6 pt-4 pb-5">
+              <div className="bg-muted/50 border-l-4 border-primary px-6 pt-4 pb-5">
                 <h4 className="text-foreground font-semibold mb-3 text-lg">Months 7-12: Launch Product #2</h4>
                 <p className="text-muted-foreground mb-3 leading-relaxed">Now everything you built starts paying off. Your second product sits on the same infrastructure. You're cross-selling to your existing user base, which dramatically lowers customer acquisition costs. You're expanding market reach while keeping operational overhead minimal. This is where the portfolio advantages start compounding.</p>
                 <div className="flex items-start gap-2 mt-4">
-                  <span className="text-blue-600 font-bold">→</span>
+                  <span className="text-primary font-bold">→</span>
                   <span className="font-semibold text-foreground">Portfolio revenue target: $60K-200K MRR</span>
                 </div>
               </div>
 
-              <div className="bg-muted/50 border-l-4 border-blue-500 px-6 pt-4 pb-5">
+              <div className="bg-muted/50 border-l-4 border-primary px-6 pt-4 pb-5">
                 <h4 className="text-foreground font-semibold mb-3 text-lg">Months 13-18: Acquire or Build Product #3</h4>
                 <p className="text-muted-foreground mb-3 leading-relaxed">By now you understand your customer deeply. You know which adjacent pain points they have. Product three fills portfolio gaps, expands your total addressable market, and creates more cross-sell opportunities. This is where you start seeing network effects across your portfolio, each product makes the others more valuable.</p>
                 <div className="flex items-start gap-2 mt-4">
-                  <span className="text-blue-600 font-bold">→</span>
+                  <span className="text-primary font-bold">→</span>
                   <span className="font-semibold text-foreground">Portfolio revenue target: $100K-400K MRR</span>
                 </div>
               </div>
 
-              <div className="bg-gradient-to-br from-blue-900/30 to-purple-900/30 border-l-4 border-blue-400 px-6 pt-4 pb-5">
+              <div className="bg-note-tint border-l-4 border-primary px-6 pt-4 pb-5">
                 <h4 className="text-foreground font-semibold mb-3 text-lg">Months 19-24: Optimize and Scale</h4>
                 <p className="text-muted-foreground mb-3 leading-relaxed">The focus shifts to optimization. You're improving automation everywhere, expanding your team only where it creates a real advantage, and making the strategic decision: do you continue building the portfolio, or do you start exploring exits for individual products or the entire portfolio?</p>
                 <div className="flex items-start gap-2 mt-4">
-                  <span className="text-blue-600 font-bold">→</span>
+                  <span className="text-primary font-bold">→</span>
                   <span className="font-semibold text-foreground">Strategic inflection point</span>
                 </div>
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Mistakes That Kill Portfolio Strategies
             </h2>
 
@@ -438,12 +439,12 @@ export default function ScalingStrategy() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Widening Competitive Gap
             </h2>
 
@@ -465,40 +466,40 @@ export default function ScalingStrategy() {
                 <div className="text-destructive font-semibold mb-4 uppercase text-sm tracking-wider">Traditional Single-Product Approach</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Revenue concentration risk</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Linear scaling challenges</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Limited cross-sell opportunities</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Slower growth trajectory</span>
                   </div>
                 </div>
               </div>
-              <div className="bg-gradient-to-br from-blue-900/20 to-purple-900/20 border border-border rounded-lg p-6">
-                <div className="text-blue-600 font-semibold mb-4 uppercase text-sm tracking-wider">AI-First Portfolio Approach</div>
+              <div className="bg-note-tint border border-border rounded-lg p-6">
+                <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">AI-First Portfolio Approach</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-blue-600">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Diverse revenue streams</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-blue-600">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">90%+ operational efficiency</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-blue-600">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Compounding advantages</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-blue-600">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Strategic optionality</span>
                   </div>
                 </div>
@@ -510,18 +511,18 @@ export default function ScalingStrategy() {
             </p>
 
             {/* Pull Quote */}
-            <div className="my-12 pl-6 border-l-4 border-blue-500">
-              <p className="text-2xl text-blue-600 font-semibold italic leading-relaxed">
+            <div className="my-12 pl-6 border-l-4 border-primary">
+              <p className="text-2xl text-primary font-semibold italic leading-relaxed">
                 "The window: AI-first companies have a 2-3 year advantage. Then it becomes table stakes."
               </p>
             </div>
           </div>
 
           {/* CTA Box */}
-          <div className="bg-gradient-to-r from-blue-900/30 to-purple-900/30 border border-border rounded-lg p-8 my-12 text-center">
-            <h3 className="text-2xl font-bold text-foreground mb-4">One product or several</h3>
+          <div className="bg-note-tint border border-border rounded-lg p-8 my-12 text-center">
+            <h3 className="text-2xl font-medium text-foreground mb-4">One product or several</h3>
             <p className="text-muted-foreground mb-6">I wrote this from my own ventures. Inside a larger company the test is the same. Before the build starts, you want to know the idea holds up with real users. If a bet like that is about to be funded, I can help you test it.</p>
-            <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+            <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 Talk through your product bet
             </Link>
           </div>
@@ -535,7 +536,7 @@ export default function ScalingStrategy() {
           {/* Next Article */}
           <div className="mt-16 pt-8 border-t border-border">
             <p className="text-muted-foreground mb-4">What's Next?</p>
-            <Link href="/articles/design-system-4-weeks" className="inline-flex items-center gap-2 text-blue-600 hover:text-primary transition-colors text-lg font-semibold">
+            <Link href="/articles/design-system-4-weeks" className="inline-flex items-center gap-2 text-primary hover:text-primary transition-colors text-lg font-semibold">
                 Read Next: How I Built an Enterprise Design System in 4 Weeks
                 <ArrowRight className="w-5 h-5" />
             </Link>

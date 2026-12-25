@@ -23,7 +23,7 @@ export default function Privacy() {
           <p className="mb-6 text-sm text-muted-foreground">
             Last updated October 19, 2026.
           </p>
-          <h1 className="mb-6 text-4xl font-bold tracking-tight text-foreground md:text-5xl">
+          <h1 className="mb-6 text-4xl font-medium tracking-tight text-foreground md:text-5xl">
             Privacy
           </h1>
           <p className="mb-6 text-lg leading-relaxed text-muted-foreground">

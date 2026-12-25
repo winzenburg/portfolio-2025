@@ -79,7 +79,7 @@ function useHeroVideoEnabled(enabled: boolean): boolean {
   return shouldPlay;
 }
 
-type PageHeroVariant = "plain" | "framed" | "band" | "bleed";
+type PageHeroVariant = "plain" | "framed" | "bleed";
 
 interface PageHeroProps {
   /** Short label above the headline. Pass a plain string; the rule is drawn here. */
@@ -105,10 +105,8 @@ interface PageHeroProps {
   media?: PageHeroMedia;
   /**
    * `framed` puts full-color art beside the copy, unfiltered.
-   * `band` is a straight navy section.
-   * `bleed` sets the headline on a solid navy panel. From the `lg` breakpoint
-   * the art fills only the visible column to the right of that panel, still
-   * flush with the panel and with the top, right, and bottom of the hero.
+   * `bleed` sets the headline on the page color. From the `lg` breakpoint the
+   * art fills the column to its right, flush with the top, right, and bottom.
    * Smaller screens stack headline, lede, and CTA above the art.
    * Defaults to `framed` when media is set, otherwise `plain`.
    */
@@ -162,8 +160,8 @@ function FramedArt({
 }
 
 /**
- * Shared page hero. Art is never filtered and sits beside the copy.
- * `band` sets the copy on a straight navy field.
+ * Shared page hero. Art is never filtered and sits beside the copy, and the
+ * copy always sits on the page color, in light and in dark.
  */
 export default function PageHero({
   eyebrow,
@@ -186,7 +184,6 @@ export default function PageHero({
 }: PageHeroProps) {
   const resolved: PageHeroVariant = variant ?? (media ? "framed" : "plain");
   const showFrame = resolved !== "plain" && resolved !== "bleed" && media !== undefined;
-  const onBand = resolved === "band" || resolved === "bleed";
   const playVideo = useHeroVideoEnabled(
     media?.kind === "video" && (showFrame || resolved === "bleed"),
   );
@@ -208,26 +205,25 @@ export default function PageHero({
       <>
       <section
         aria-labelledby={titleId}
-        data-tone="navy"
         className={cn(
-          "relative isolate overflow-hidden bg-navy text-band lg:grid lg:grid-cols-[minmax(0,min(42rem,52%))_minmax(0,1fr)]",
+          "relative isolate overflow-hidden border-b border-border text-foreground lg:grid lg:grid-cols-[minmax(0,min(42rem,52%))_minmax(0,1fr)]",
           className,
         )}
       >
         {/* Copy first in the DOM so mobile reads headline → lede → CTA → art.
             Grid placement keeps copy left and art right from lg up. */}
-        <div className="relative z-10 bg-navy lg:col-start-1 lg:row-start-1 lg:min-h-[36rem] lg:w-full">
+        <div className="relative z-10 lg:col-start-1 lg:row-start-1 lg:min-h-[36rem] lg:w-full">
           <div className="px-4 py-12 sm:px-8 lg:px-12 lg:py-16 xl:pl-16">
             {eyebrow ? (
               <div className="mb-5 flex flex-wrap items-center gap-3">
                 {showEyebrowRule ? (
-                  <span aria-hidden="true" className="h-px w-6 bg-band" />
+                  <span aria-hidden="true" className="h-px w-6 bg-clay-mark" />
                 ) : null}
-                <span className="text-[13px] font-bold uppercase tracking-[0.14em] text-band">
+                <span className="text-xs font-bold uppercase tracking-[0.1em] text-clay">
                   {eyebrow}
                 </span>
                 {eyebrowNote ? (
-                  <span className="text-[13px] font-bold uppercase tracking-[0.14em] text-band-muted">
+                  <span className="text-xs font-bold uppercase tracking-[0.1em] text-muted-foreground">
                     {eyebrowNote}
                   </span>
                 ) : null}
@@ -237,7 +233,7 @@ export default function PageHero({
             <h1
               id={titleId}
               className={cn(
-                "text-pretty text-4xl font-medium leading-[1.05] tracking-[-0.03em] text-band sm:text-5xl lg:text-[3.5rem]",
+                "text-pretty text-4xl font-medium leading-[1.05] tracking-[-0.03em] text-foreground sm:text-5xl lg:text-5xl",
                 titleClassName,
               )}
             >
@@ -247,7 +243,7 @@ export default function PageHero({
             {lede ? (
               <p
                 className={cn(
-                  "mt-6 max-w-xl text-lg leading-relaxed text-band-muted md:text-xl",
+                  "mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground md:text-xl",
                   ledeClassName,
                 )}
               >
@@ -262,7 +258,7 @@ export default function PageHero({
             ) : null}
 
             {footnote ? (
-              <div className="mt-6 max-w-xl space-y-1 text-[15px] leading-relaxed text-band-muted">
+              <div className="mt-6 max-w-xl space-y-1 text-sm leading-relaxed text-muted-foreground">
                 {footnote}
               </div>
             ) : null}
@@ -291,7 +287,7 @@ export default function PageHero({
         </div>
       </section>
       {meta ? (
-        <div className="border-b border-ink/15 bg-paper text-ink">
+        <div className="border-b border-border bg-background text-foreground">
           <div className="container">{meta}</div>
         </div>
       ) : null}
@@ -304,7 +300,7 @@ export default function PageHero({
       aria-labelledby={titleId}
       className={cn(
         "relative",
-        onBand ? "z-10 bg-navy text-band" : "text-ink",
+        "text-foreground",
         className,
       )}
     >
@@ -333,14 +329,14 @@ export default function PageHero({
                     aria-hidden="true"
                     className={cn(
                       "h-px w-6",
-                      onBand ? "bg-band" : "bg-verm-text",
+                      "bg-clay-mark",
                     )}
                   />
                 ) : null}
                 <span
                   className={cn(
-                    "text-[13px] font-bold uppercase tracking-[0.14em]",
-                    onBand ? "text-band" : "text-verm-text",
+                    "text-xs font-bold uppercase tracking-[0.1em]",
+                    "text-clay",
                   )}
                 >
                   {eyebrow}
@@ -348,8 +344,8 @@ export default function PageHero({
                 {eyebrowNote ? (
                   <span
                     className={cn(
-                      "text-[13px] font-bold uppercase tracking-[0.14em]",
-                      onBand ? "text-band-muted" : "text-ink-muted",
+                      "text-xs font-bold uppercase tracking-[0.1em]",
+                      "text-muted-foreground",
                     )}
                   >
                     {eyebrowNote}
@@ -361,8 +357,8 @@ export default function PageHero({
             <h1
               id={titleId}
               className={cn(
-                "text-pretty text-4xl font-medium leading-[1.05] tracking-[-0.03em] sm:text-5xl lg:text-[3.5rem]",
-                onBand ? "text-band" : "text-ink",
+                "text-pretty text-4xl font-medium leading-[1.05] tracking-[-0.03em] sm:text-5xl lg:text-5xl",
+                "text-foreground",
                 titleClassName,
               )}
             >
@@ -373,7 +369,7 @@ export default function PageHero({
               <p
                 className={cn(
                   "mt-6 max-w-xl text-lg leading-relaxed md:text-xl",
-                  onBand ? "text-band-muted" : "text-ink-muted",
+                  "text-muted-foreground",
                   isCentered ? "mx-auto" : "",
                   ledeClassName,
                 )}
@@ -396,8 +392,8 @@ export default function PageHero({
             {footnote ? (
               <div
                 className={cn(
-                  "mt-6 max-w-xl space-y-1 text-[15px] leading-relaxed",
-                  onBand ? "text-band-muted" : "text-ink-muted",
+                  "mt-6 max-w-xl space-y-1 text-sm leading-relaxed",
+                  "text-muted-foreground",
                   isCentered ? "mx-auto" : "",
                 )}
               >

@@ -353,7 +353,7 @@ function ProjectCard({ project }: { project: Project }) {
   const { liveUrl } = project;
 
   return (
-    <article className="group border-t border-band/45 py-12 text-band md:py-16">
+    <article className="group border-t border-border py-12 text-foreground md:py-16">
       {/* Explicit placement keeps one stacked reading order on small screens
           and, from lg up, pairs the screenshot with the numbers in the right
           rail while the narrative and build detail hold the left. */}
@@ -368,50 +368,50 @@ function ProjectCard({ project }: { project: Project }) {
         </div>
 
         <div className="lg:col-span-7 lg:col-start-1 lg:row-start-1">
-          <p className="text-xs font-medium uppercase tracking-[0.2em] text-band">
+          <p className="text-xs font-medium uppercase tracking-[0.2em] text-foreground">
             {project.kicker}
           </p>
-          <h3 className="mt-4 text-pretty text-2xl font-bold leading-tight tracking-tight text-band md:text-3xl">
+          <h3 className="mt-4 text-pretty text-2xl font-medium leading-tight tracking-tight text-foreground md:text-3xl">
             {project.title}
           </h3>
 
-          <h4 className="mt-7 text-xs uppercase tracking-[0.16em] text-band-muted">
+          <h4 className="mt-7 text-xs uppercase tracking-[0.1em] text-muted-foreground">
             Result
           </h4>
           <dl className="mt-3 grid gap-x-8 gap-y-6 sm:grid-cols-2">
             {project.metrics.map((metric) => (
               <div
                 key={metric.label}
-                className="flex flex-col border-t border-band/45 pt-4"
+                className="flex flex-col border-t border-border pt-4"
               >
-                <dt className="text-xs uppercase tracking-[0.14em] text-band-muted">
+                <dt className="text-xs uppercase tracking-[0.1em] text-muted-foreground">
                   {metric.label}
                 </dt>
-                <dd className="mt-auto pt-2 text-xl font-semibold tracking-tight text-band">
+                <dd className="mt-auto pt-2 text-xl font-semibold tracking-tight text-foreground">
                   {metric.value}
                 </dd>
               </div>
             ))}
           </dl>
 
-          <h4 className="mt-8 text-xs uppercase tracking-[0.16em] text-band-muted">
+          <h4 className="mt-8 text-xs uppercase tracking-[0.1em] text-muted-foreground">
             Decision
           </h4>
-          <p className="mt-3 leading-relaxed text-band-muted">{project.role}</p>
+          <p className="mt-3 leading-relaxed text-muted-foreground">{project.role}</p>
 
-          <h4 className="mt-8 text-xs uppercase tracking-[0.16em] text-band-muted">
+          <h4 className="mt-8 text-xs uppercase tracking-[0.1em] text-muted-foreground">
             How
           </h4>
           <dl className="mt-3 grid gap-x-10 gap-y-5 sm:grid-cols-2">
             {project.highlights.map((highlight) => (
               <div
                 key={highlight.title}
-                className="border-t border-band/45 pt-4"
+                className="border-t border-border pt-4"
               >
-                <dt className="text-sm font-medium text-band">
+                <dt className="text-sm font-medium text-foreground">
                   {highlight.title}
                 </dt>
-                <dd className="mt-1 text-sm leading-relaxed text-band-muted">
+                <dd className="mt-1 text-sm leading-relaxed text-muted-foreground">
                   {highlight.detail}
                 </dd>
               </div>
@@ -419,7 +419,7 @@ function ProjectCard({ project }: { project: Project }) {
           </dl>
         </div>
 
-        <div className="flex flex-col gap-3 border-t border-band/45 pt-7 sm:flex-row lg:col-span-12 lg:col-start-1 lg:row-start-3">
+        <div className="flex flex-col gap-3 border-t border-border pt-7 sm:flex-row lg:col-span-12 lg:col-start-1 lg:row-start-3">
           <Button asChild>
             <Link
               href={project.slug}
@@ -509,7 +509,7 @@ export default function Work() {
       />
 
       {/* Client decisions: CVS first, then Run (Comcast / Kinetic) */}
-      <Section tone="navy" labelledBy="featured-heading">
+      <Section labelledBy="featured-heading">
         <SectionHeading
           id="featured-heading"
           eyebrow="Client decisions"
@@ -525,12 +525,10 @@ export default function Work() {
         </div>
       </Section>
 
-      {/* Founder work: clearly labeled, never external client results.
-          Hairline separates this navy band from the client navy band above. */}
+      {/* Founder work: clearly labeled, never external client results. */}
       <Section
-        tone="navy"
+        tone="muted"
         labelledBy="founded-heading"
-        className="border-t border-band/30"
       >
         <SectionHeading
           id="founded-heading"
@@ -548,7 +546,7 @@ export default function Work() {
       </Section>
 
       {/* CTA */}
-      <Section tone="muted" compact labelledBy="work-cta-heading">
+      <Section tone="band" compact labelledBy="work-cta-heading">
         <div className="mx-auto max-w-3xl text-center">
           <SectionTitle id="work-cta-heading">
             A product decision you need to test

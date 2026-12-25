@@ -52,7 +52,7 @@ export default function AudienceFirstGoToMarket() {
           {/* Article Title */}
           <div className="mb-12">
 
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Audience-First Go-to-Market Strategy: Building Community Before Launch
             </h1>
 
@@ -82,7 +82,7 @@ export default function AudienceFirstGoToMarket() {
               The strategy that consistently works is deceptively simple: build community before you build product. Choose one platform where your target users already spend time. Master that single channel completely. Then, and only then, expand to others. This audience-first approach transforms the entire launch dynamic from pushing a product into the void to releasing something people are already waiting for.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Single-Platform Strategy
             </h2>
 
@@ -166,7 +166,7 @@ export default function AudienceFirstGoToMarket() {
               <p className="text-foreground text-lg font-semibold">Consistency over perfection. 3x per week beats sporadic posting.</p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Creator Partnership Strategy
             </h2>
 
@@ -228,25 +228,25 @@ export default function AudienceFirstGoToMarket() {
 
             {/* Selection Criteria Grid */}
             <div className="my-8 grid md:grid-cols-2 gap-4">
-              <div className="bg-muted/50 border border-cyan-900/50 rounded-lg p-4">
+              <div className="bg-muted/50 border border-note-line rounded-lg p-4">
                 <div className="text-primary font-semibold mb-2">Aligned audience</div>
                 <p className="text-muted-foreground text-sm">Their followers match your target market</p>
               </div>
-              <div className="bg-muted/50 border border-cyan-900/50 rounded-lg p-4">
+              <div className="bg-muted/50 border border-note-line rounded-lg p-4">
                 <div className="text-primary font-semibold mb-2">Authentic voice</div>
                 <p className="text-muted-foreground text-sm">Genuine content, not forced promotions</p>
               </div>
-              <div className="bg-muted/50 border border-cyan-900/50 rounded-lg p-4">
+              <div className="bg-muted/50 border border-note-line rounded-lg p-4">
                 <div className="text-primary font-semibold mb-2">Consistent engagement</div>
                 <p className="text-muted-foreground text-sm">Active, responsive community</p>
               </div>
-              <div className="bg-muted/50 border border-cyan-900/50 rounded-lg p-4">
+              <div className="bg-muted/50 border border-note-line rounded-lg p-4">
                 <div className="text-primary font-semibold mb-2">Relevant expertise</div>
                 <p className="text-muted-foreground text-sm">Credibility in your niche</p>
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Paid Acquisition Framework
             </h2>
 
@@ -254,7 +254,7 @@ export default function AudienceFirstGoToMarket() {
               Organic content and creator partnerships build your foundation, but paid acquisition is how you accelerate growth once you've validated product-market fit. The key is approaching it systematically, treating the first phase as data collection rather than immediate ROI optimization.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-10 mb-4">
               The Google Ads Approach
             </h3>
 
@@ -306,7 +306,7 @@ export default function AudienceFirstGoToMarket() {
               </ul>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-10 mb-4">
               The Social Media Approach
             </h3>
 
@@ -334,7 +334,7 @@ export default function AudienceFirstGoToMarket() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Integrated Strategy
             </h2>
 
@@ -348,15 +348,15 @@ export default function AudienceFirstGoToMarket() {
 
             {/* Three-Channel Strategy */}
             <div className="my-10 grid md:grid-cols-3 gap-6">
-              <div className="bg-muted/50 border border-cyan-900/50 rounded-lg p-6 text-center">
+              <div className="bg-muted/50 border border-note-line rounded-lg p-6 text-center">
                 <div className="text-primary font-bold text-lg mb-2">Organic</div>
                 <div className="text-muted-foreground text-sm">Builds foundation and credibility</div>
               </div>
-              <div className="bg-muted/50 border border-cyan-900/50 rounded-lg p-6 text-center">
+              <div className="bg-muted/50 border border-note-line rounded-lg p-6 text-center">
                 <div className="text-primary font-bold text-lg mb-2">Creator</div>
                 <div className="text-muted-foreground text-sm">Expands reach to aligned audiences</div>
               </div>
-              <div className="bg-muted/50 border border-cyan-900/50 rounded-lg p-6 text-center">
+              <div className="bg-muted/50 border border-note-line rounded-lg p-6 text-center">
                 <div className="text-primary font-bold text-lg mb-2">Paid</div>
                 <div className="text-muted-foreground text-sm">Accelerates growth where organic shows traction</div>
               </div>
@@ -373,7 +373,7 @@ export default function AudienceFirstGoToMarket() {
               The sequencing matters enormously. Start with organic content to validate that your message resonates and that you can build an audience at all. Add creator partnerships once you've validated product-market fit and have something worth promoting. Layer in paid acquisition only when the economics are clear and you're confident in your conversion funnel. This staged approach prevents the common mistake of burning budget on paid ads before you understand what actually works.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What Actually Works
             </h2>
 
@@ -419,19 +419,19 @@ export default function AudienceFirstGoToMarket() {
 
             {/* Metrics Grid */}
             <div className="my-8 grid md:grid-cols-2 gap-4">
-              <div className="bg-muted/50 border border-cyan-900/50 rounded-lg p-4">
+              <div className="bg-muted/50 border border-note-line rounded-lg p-4">
                 <div className="text-primary font-semibold mb-2">Engagement rate</div>
                 <p className="text-muted-foreground text-sm">Measures actual interaction, beyond raw follower counts</p>
               </div>
-              <div className="bg-muted/50 border border-cyan-900/50 rounded-lg p-4">
+              <div className="bg-muted/50 border border-note-line rounded-lg p-4">
                 <div className="text-primary font-semibold mb-2">Click-through to product</div>
                 <p className="text-muted-foreground text-sm">Are people curious enough to visit?</p>
               </div>
-              <div className="bg-muted/50 border border-cyan-900/50 rounded-lg p-4">
+              <div className="bg-muted/50 border border-note-line rounded-lg p-4">
                 <div className="text-primary font-semibold mb-2">Conversion to users</div>
                 <p className="text-muted-foreground text-sm">Visitors becoming active users</p>
               </div>
-              <div className="bg-muted/50 border border-cyan-900/50 rounded-lg p-4">
+              <div className="bg-muted/50 border border-note-line rounded-lg p-4">
                 <div className="text-primary font-semibold mb-2">Cohort retention</div>
                 <p className="text-muted-foreground text-sm">Are users staying engaged over time?</p>
               </div>
@@ -449,15 +449,15 @@ export default function AudienceFirstGoToMarket() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
             <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-              <h3 className="text-2xl font-bold text-foreground mb-4">Planning a launch inside a larger company</h3>
+              <h3 className="text-2xl font-medium text-foreground mb-4">Planning a launch inside a larger company</h3>
               <p className="text-muted-foreground mb-6">I wrote this from my own ventures. Inside a larger company the test is the same. Before the build starts, you want to know the idea holds up with real users. If a bet like that is about to be funded, I can help you test it.</p>
-              <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+              <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                   Talk through your product bet
               </Link>
             </div>

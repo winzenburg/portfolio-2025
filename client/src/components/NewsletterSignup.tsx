@@ -1,3 +1,4 @@
+import { Input } from "@/components/ui/input";
 import { useId, useState } from "react";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
@@ -59,15 +60,15 @@ export default function NewsletterSignup() {
   };
 
   return (
-    <div className="border border-ink/15 bg-studio-card p-8 text-ink md:p-12">
+    <div className="ds-card ds-card--default p-8 md:p-12">
       <div className="mb-8 text-center">
-        <p className="mb-4 text-[13px] font-bold uppercase tracking-[0.14em] text-verm-text">
+        <p className="mb-4 text-xs font-bold uppercase tracking-[0.1em] text-clay">
           Weekly
         </p>
-        <h2 className="mb-4 text-2xl font-bold text-ink md:text-3xl">
+        <h2 className="mb-4 text-2xl font-medium text-foreground md:text-3xl">
           One email a week on product experience and AI-enabled delivery
         </h2>
-        <p className="mx-auto max-w-xl text-lg leading-relaxed text-ink-muted">
+        <p className="mx-auto max-w-xl text-lg leading-relaxed text-muted-foreground">
           What I&apos;m working on, what broke, and what I&apos;d do
           differently. Written for people running product organizations.
         </p>
@@ -75,11 +76,11 @@ export default function NewsletterSignup() {
 
       <div aria-live="polite">
         {subscribeStatus === "success" ? (
-          <div className="mx-auto max-w-xl border-l-2 border-verm-text p-6 text-center text-ink">
-            <h3 className="mb-2 font-display text-2xl font-bold text-ink">
+          <div className="mx-auto max-w-xl border-l-2 border-clay p-6 text-center text-foreground">
+            <h3 className="mb-2 font-display text-2xl font-medium text-foreground">
               You&apos;re subscribed
             </h3>
-            <p className="text-ink">
+            <p className="text-foreground">
               Thanks for signing up. Keep an eye on your inbox.
             </p>
           </div>
@@ -90,7 +91,7 @@ export default function NewsletterSignup() {
               Email address
             </label>
             <div className="flex flex-col gap-3 sm:flex-row">
-              <input
+              <Input
                 id={emailId}
                 type="email"
                 value={email}
@@ -99,7 +100,7 @@ export default function NewsletterSignup() {
                 required
                 disabled={subscribeStatus === "loading"}
                 aria-invalid={subscribeStatus === "error" || undefined}
-                className="flex-1 rounded-sm border border-ink/40 bg-studio-card px-4 py-3 text-base text-ink placeholder:text-ink-muted focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus disabled:opacity-50"
+                className="flex-1"
               />
               <Button
                 type="submit"
@@ -116,7 +117,7 @@ export default function NewsletterSignup() {
             {subscribeStatus === "error" ? (
               <p
                 role="alert"
-                className="mt-3 border-l-2 border-verm-text px-4 py-2 text-center text-sm text-ink"
+                className="mt-3 border-l-2 border-clay px-4 py-2 text-center text-sm text-foreground"
               >
                 {errorMessage}
               </p>

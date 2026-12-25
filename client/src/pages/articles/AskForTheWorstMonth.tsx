@@ -76,7 +76,7 @@ export default function AskForTheWorstMonth() {
           </div>
 
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight text-balance">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight text-balance">
               {ARTICLE_TITLE}
             </h1>
 
@@ -99,7 +99,7 @@ export default function AskForTheWorstMonth() {
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               So this piece is about one habit. Before you fund, fix or stop an AI bet, turn every number in the case back into what actually happened. Five questions do most of the work.
             </p>
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6 text-balance">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6 text-balance">
               How AI Numbers Grow on the Way to the Slide
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
@@ -120,7 +120,7 @@ export default function AskForTheWorstMonth() {
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               Internal AI work borrows every one of these moves. &quot;Hours saved&quot; gets measured on a two-week pilot and multiplied across the company. &quot;Adoption&quot; counts licenses. &quot;Projected annual savings&quot; sits on a renewal slide next to a price that is very much not projected. No one in that meeting is trying to mislead anyone. The number simply arrives without the parts that would let you judge it.
             </p>
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6 text-balance">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6 text-balance">
               The Five Questions
             </h2>
             <div className="not-prose my-10 rounded-lg border border-border/50 bg-muted/40 px-6 py-6">
@@ -163,7 +163,7 @@ export default function AskForTheWorstMonth() {
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               <strong className="text-foreground">5. What did the worst month look like, and what did it cost to run?</strong> This is the question that changes meetings. The peak tells you what&apos;s possible. The worst month tells you what you can count on. Put the running cost next to it, because a workflow that looks great at the top line can still cost more than it saves. In heyyyy&apos;s case, the founder&apos;s own figure of about $1,700 a day in compute is the kind of number that belongs right beside the headline.
             </p>
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6 text-balance">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6 text-balance">
               Capability Is Not a Result
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
@@ -177,7 +177,7 @@ export default function AskForTheWorstMonth() {
                 The peak tells you what&apos;s possible. The worst month tells you what you can count on.
               </p>
             </blockquote>
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6 text-balance">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6 text-balance">
               Turn the Questions on Your Own Portfolio
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
@@ -192,7 +192,7 @@ export default function AskForTheWorstMonth() {
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               I try to hold my own work to the same standard. When I say Foundpath went from idea to launch in about three months instead of a year, that&apos;s one product, measured once, and I say it that way on purpose. When I test an AI workflow for a client, I only report a success rate from cases we held back and never tuned against, because a rate measured on the examples you practiced on is a projection too.
             </p>
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6 text-balance">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6 text-balance">
               What Actually Wins
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
@@ -201,7 +201,7 @@ export default function AskForTheWorstMonth() {
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               If you want a second set of eyes on your AI bets before Q1 budgets lock, that&apos;s what my <Link href="/consulting#product-investment-review" className="text-primary underline underline-offset-4 hover:text-primary/80">Product Investment Review</Link> is for. In five business days, I rank your competing priorities by the growth or savings each one is meant to deliver, with the evidence behind each ranking and a run-cost check on any AI feature.
             </p>
-            <h3 className="text-xl font-bold text-foreground mt-12 mb-4">
+            <h3 className="text-xl font-medium text-foreground mt-12 mb-4">
               References
             </h3>
             <ol className="text-muted-foreground text-sm space-y-2 list-decimal pl-6">

@@ -706,7 +706,7 @@ const CATEGORY_ORDER: string[] = [
 
 function ArticleMeta({ article }: { article: Article }) {
   return (
-    <div className="flex flex-wrap items-center gap-4 text-sm font-semibold text-ink-muted">
+    <div className="flex flex-wrap items-center gap-4 text-sm font-semibold text-muted-foreground">
       <span className="flex items-center gap-2">
         <Calendar className="h-4 w-4" aria-hidden="true" />
         {article.date}
@@ -735,7 +735,7 @@ function FeaturedArticleCard({ article }: { article: Article }) {
       onClick={() =>
         trackArticleCardClick(article.slug, article.title, article.category)
       }
-      className="studio-lift group grid overflow-hidden rounded-sm bg-studio-card text-ink lg:grid-cols-2"
+      className="group grid overflow-hidden rounded-sm bg-card text-foreground lg:grid-cols-2"
     >
       <div className="aspect-[3/2] overflow-hidden">
         <HeroImage
@@ -747,18 +747,18 @@ function FeaturedArticleCard({ article }: { article: Article }) {
       </div>
       <div className="flex flex-col justify-center p-8 md:p-10">
         <div className="mb-5 flex flex-wrap items-center gap-4">
-          <span className="text-[13px] font-bold uppercase tracking-[0.14em] text-verm-text">
+          <span className="text-xs font-bold uppercase tracking-[0.1em] text-clay">
             Latest
           </span>
           <CategoryBadge category={article.category} />
         </div>
-        <h3 className="text-2xl font-medium leading-snug tracking-[-0.02em] text-ink md:text-3xl">
+        <h3 className="text-2xl font-medium leading-snug tracking-[-0.02em] text-foreground md:text-3xl">
           {article.title}
         </h3>
-        <p className="mt-5 leading-relaxed text-ink-muted">{article.excerpt}</p>
+        <p className="mt-5 leading-relaxed text-muted-foreground">{article.excerpt}</p>
         <div className="mt-7 flex items-center justify-between gap-4 border-t border-border/60 pt-5">
           <ArticleMeta article={article} />
-          <span className="inline-flex items-center gap-2 text-sm text-cobalt">
+          <span className="inline-flex items-center gap-2 text-sm text-primary">
             Read
             <ArrowRight
               className="h-4 w-4 transition-transform motion-safe:group-hover:translate-x-1"
@@ -778,7 +778,7 @@ function ArticleCard({ article }: { article: Article }) {
       onClick={() =>
         trackArticleCardClick(article.slug, article.title, article.category)
       }
-      className="studio-lift group flex h-full flex-col overflow-hidden rounded-sm bg-studio-card text-ink"
+      className="group flex h-full flex-col overflow-hidden rounded-sm bg-card text-foreground"
     >
       <div className="aspect-[3/2] overflow-hidden">
         <HeroImage
@@ -792,16 +792,16 @@ function ArticleCard({ article }: { article: Article }) {
         <div className="mb-4">
           <CategoryBadge category={article.category} />
         </div>
-        <h3 className="mb-3 text-lg font-medium leading-snug tracking-[-0.02em] text-ink">
+        <h3 className="mb-3 text-lg font-medium leading-snug tracking-[-0.02em] text-foreground">
           {article.title}
         </h3>
-        <p className="mb-6 flex-1 text-sm leading-relaxed text-ink-muted">
+        <p className="mb-6 flex-1 text-sm leading-relaxed text-muted-foreground">
           {article.excerpt}
         </p>
         <div className="mt-auto flex items-center justify-between gap-3 border-t border-border/60 pt-4">
           <ArticleMeta article={article} />
           <ArrowRight
-            className="h-4 w-4 shrink-0 text-cobalt transition-transform motion-safe:group-hover:translate-x-1"
+            className="h-4 w-4 shrink-0 text-primary transition-transform motion-safe:group-hover:translate-x-1"
             aria-hidden="true"
           />
         </div>
@@ -864,7 +864,7 @@ export default function Articles() {
         }
       />
 
-      <Section tone="navy" labelledBy="articles-index-heading">
+      <Section labelledBy="articles-index-heading">
         <SectionHeading
           id="articles-index-heading"
           eyebrow="The archive"
@@ -895,11 +895,11 @@ export default function Articles() {
         </div>
 
         {filteredArticles.length === 0 ? (
-          <div className="bg-studio-card px-6 py-16 text-center text-ink">
+          <div className="bg-card px-6 py-16 text-center text-foreground">
             <p className="font-display text-2xl font-bold">
               Nothing published in {selectedCategory} yet.
             </p>
-            <p className="mt-3 text-ink-muted">
+            <p className="mt-3 text-muted-foreground">
               Try another topic, or browse everything.
             </p>
             <Button className="mt-7" variant="outline" onClick={() => handleCategoryChange(ALL)}>
@@ -940,7 +940,7 @@ export default function Articles() {
         </div>
       </Section>
 
-      <Section labelledBy="articles-cta-heading">
+      <Section tone="band" compact labelledBy="articles-cta-heading">
         <div className="mx-auto max-w-3xl text-center">
           <SectionTitle id="articles-cta-heading">
             Working on something the writing doesn&apos;t cover?

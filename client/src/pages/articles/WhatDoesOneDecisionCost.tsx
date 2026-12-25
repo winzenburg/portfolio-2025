@@ -76,7 +76,7 @@ export default function WhatDoesOneDecisionCost() {
           </div>
 
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight text-balance">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight text-balance">
               {ARTICLE_TITLE}
             </h1>
 
@@ -93,7 +93,7 @@ export default function WhatDoesOneDecisionCost() {
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               That&apos;s because the unit is wrong. Seats and invoices measure what you bought. The number that decides whether an AI workflow earns its keep is smaller and more specific: what does one decision cost, and what is that decision worth?
             </p>
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6 text-balance">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6 text-balance">
               Pick the Right Unit
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
@@ -102,7 +102,7 @@ export default function WhatDoesOneDecisionCost() {
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               Most AI workflows make the same kind of decision thousands of times a month, which is exactly why the per-decision view is useful. A cost that looks trivial once becomes a budget line at volume, and a small edge in value adds up the same way.
             </p>
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6 text-balance">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6 text-balance">
               What Goes Into One Decision
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
@@ -135,7 +135,7 @@ export default function WhatDoesOneDecisionCost() {
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               It&apos;s an easy trap. Teams negotiate hard on model pricing and then put a person behind every output, forever, because nobody defined what would let them stop.
             </p>
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6 text-balance">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6 text-balance">
               What One Decision Is Worth
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
@@ -149,7 +149,7 @@ export default function WhatDoesOneDecisionCost() {
                 Procurement sets the price of a model call. Design sets the price of a decision.
               </p>
             </blockquote>
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6 text-balance">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6 text-balance">
               Design Sets the Cost
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
@@ -170,7 +170,7 @@ export default function WhatDoesOneDecisionCost() {
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               None of these happen in a contract negotiation. They happen when someone designs the workflow.
             </p>
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6 text-balance">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6 text-balance">
               A Real Number to Anchor It
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
@@ -179,7 +179,7 @@ export default function WhatDoesOneDecisionCost() {
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               Model prices keep falling, which makes this more important, not less. As the model becomes a smaller share of the cost, the gap between a well-designed workflow and a badly designed one gets wider, and it shows up in review time and errors rather than on the API invoice.
             </p>
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6 text-balance">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6 text-balance">
               Where to Start
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
@@ -191,7 +191,7 @@ export default function WhatDoesOneDecisionCost() {
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               My <Link href="/consulting#product-investment-review" className="text-primary underline underline-offset-4 hover:text-primary/80">Product Investment Review</Link> includes this check for every AI feature on your list: what it would cost per user or per task at scale, next to what it&apos;s meant to deliver.
             </p>
-            <h3 className="text-xl font-bold text-foreground mt-12 mb-4">
+            <h3 className="text-xl font-medium text-foreground mt-12 mb-4">
               References
             </h3>
             <ol className="text-muted-foreground text-sm space-y-2 list-decimal pl-6">

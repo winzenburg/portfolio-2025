@@ -1,3 +1,4 @@
+import { Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight, Calendar, Clock } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -55,7 +56,7 @@ export default function OpenSourceVisionArticle() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               What If We Open-Sourced the Entire Product Creation Process?
             </h1>
 
@@ -82,7 +83,7 @@ export default function OpenSourceVisionArticle() {
               So here's my probably-insane idea: What if we made the entire product creation process open source?
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The "Secret Sauce" Problem Nobody Talks About
             </h2>
 
@@ -105,7 +106,7 @@ export default function OpenSourceVisionArticle() {
               Here's what I learned managing 300+ products: The competitive advantage isn't in hoarding your process. It's in executing faster and learning quicker than everyone else.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What Open Source Product Creation Actually Looks Like
             </h2>
 
@@ -117,7 +118,7 @@ export default function OpenSourceVisionArticle() {
               Here's how I'm thinking about it:
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Modular Agent Library
             </h3>
 
@@ -175,7 +176,7 @@ export default function OpenSourceVisionArticle() {
               </div>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Shared Validation Frameworks
             </h3>
 
@@ -212,7 +213,7 @@ export default function OpenSourceVisionArticle() {
               The best part? As teams use these frameworks, they contribute back their learnings. Did the retention framework work for B2B SaaS but fail for consumer apps? That goes into the documentation. Did someone discover a fatal flaw in the moat assessment? Everyone benefits from that insight.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Transparent Case Studies (Including the Disasters)
             </h3>
 
@@ -252,7 +253,7 @@ export default function OpenSourceVisionArticle() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               But Ryan, Won't This Kill My Competitive Advantage?
             </h2>
 
@@ -303,30 +304,30 @@ export default function OpenSourceVisionArticle() {
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">Open Source (The Vision)</div>
                 <ul className="space-y-3 text-sm text-muted-foreground">
                   <li className="flex items-start gap-2">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span>Shared, battle-tested frameworks</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span>Community learns from all failures</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span>Knowledge compounds across ecosystem</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span>Faster iteration through proven patterns</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span>Higher success rates overall</span>
                   </li>
                 </ul>
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               How This Could Actually Work
             </h2>
 
@@ -334,7 +335,7 @@ export default function OpenSourceVisionArticle() {
               Okay, enough theory. Here's how I think we could make this real:
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Phase 1: Document Everything
             </h3>
 
@@ -346,7 +347,7 @@ export default function OpenSourceVisionArticle() {
               No marketing spin. No hiding the ugly parts. Just: "Here's what we built, here's how it works, here's where it breaks."
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Phase 2: Invite Contributions
             </h3>
 
@@ -358,7 +359,7 @@ export default function OpenSourceVisionArticle() {
               The best contributions get merged into the main system. Everyone benefits.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Phase 3: Scale the Learning
             </h3>
 
@@ -391,7 +392,7 @@ export default function OpenSourceVisionArticle() {
               </ul>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Plot Twist: This Might Already Be Starting
             </h2>
 
@@ -414,7 +415,7 @@ export default function OpenSourceVisionArticle() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               So What's Next?
             </h2>
 
@@ -448,17 +449,17 @@ export default function OpenSourceVisionArticle() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
           </div>
 
           {/* CTA Card */}
           <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-            <h3 className="text-2xl font-bold text-foreground mb-4">Want to See This Open Source Vision Become Reality?</h3>
+            <h3 className="text-2xl font-medium text-foreground mb-4">Want to See This Open Source Vision Become Reality?</h3>
             <p className="text-muted-foreground mb-6">I'm documenting our entire 12-agent product creation system and making it completely open source. It includes the frameworks, agents, and case studies that have helped us ship products faster.</p>
-            <Link href="/contact?intent=consulting" className="inline-flex items-center gap-2 bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+            <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 See early access
                 <ArrowRight className="w-4 h-4" />
             </Link>
