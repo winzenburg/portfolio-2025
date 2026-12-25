@@ -206,14 +206,14 @@ export default function PageHero({
       <section
         aria-labelledby={titleId}
         className={cn(
-          "relative isolate overflow-hidden border-b border-border text-foreground lg:grid lg:grid-cols-[minmax(0,min(42rem,52%))_minmax(0,1fr)]",
+          "relative isolate overflow-hidden border-b border-border text-foreground studio-bleed",
           className,
         )}
       >
         {/* Copy first in the DOM so mobile reads headline → lede → CTA → art.
             Grid placement keeps copy left and art right from lg up. */}
         <div className="relative z-10 lg:col-start-1 lg:row-start-1 lg:min-h-[36rem] lg:w-full">
-          <div className="px-4 py-12 sm:px-8 lg:px-12 lg:py-16 xl:pl-16">
+          <div className="studio-bleed-copy py-12 lg:py-16">
             {eyebrow ? (
               <div className="mb-5 flex flex-wrap items-center gap-3">
                 {showEyebrowRule ? (

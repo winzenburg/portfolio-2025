@@ -580,7 +580,40 @@ article > .container > div:has(> img:only-child) > img {
 }
 .studio-case-copy {
   width: 100%;
-  padding: 1.5rem 1.5rem 3rem;
+  padding-block: 1.5rem 3rem;
+}
+
+/*
+ * Hero with art to the page edge. The copy starts on the same line as the
+ * header and the sections below it, at every width.
+ */
+.studio-bleed {
+  --page: 1280px;
+  container-type: inline-size;
+}
+@media (min-width: 1536px) {
+  .studio-bleed {
+    --page: 1536px;
+  }
+}
+.studio-bleed-copy {
+  padding-inline: 1rem;
+}
+@media (min-width: 640px) {
+  .studio-bleed-copy {
+    padding-inline: 1.5rem;
+  }
+}
+@media (min-width: 1024px) {
+  .studio-bleed {
+    display: grid;
+    grid-template-columns:
+      minmax(0, min(52%, calc(max(0px, (100% - var(--page)) / 2) + 40rem)))
+      minmax(0, 1fr);
+  }
+  .studio-bleed-copy {
+    padding-inline: calc(max(0px, (100cqw - var(--page)) / 2) + 2rem) 3rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

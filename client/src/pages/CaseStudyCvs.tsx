@@ -54,7 +54,7 @@ export default function CaseStudyCvs() {
           />
         </div>
         
-        <div className="studio-case-copy container mx-auto px-6">
+        <div className="studio-case-copy container">
           <div className="max-w-4xl">
             <p className="mb-5 text-xs font-semibold uppercase tracking-[0.1em] text-clay">
               Traditional UX · Research · 2018-2020
