@@ -20,8 +20,7 @@ interface ChipProps extends ComponentProps<"button"> {
 
 /**
  * Quiet filter tag. Selected state is a filled chip plus aria-pressed,
- * so it does not depend on color alone. On a navy band, index.css switches
- * the pairing to cream type and an ink-on-cream selected state.
+ * so it does not depend on color alone.
  */
 export function Chip({
   selected = false,
@@ -35,8 +34,8 @@ export function Chip({
       type={type}
       aria-pressed={selected}
       className={cn(
-        "studio-chip inline-flex min-h-9 items-center gap-1.5 border px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] transition-colors duration-200",
-        "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus",
+        "studio-chip inline-flex min-h-9 items-center gap-1.5 border px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.1em] transition-colors duration-200",
+        "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring",
         className,
       )}
       {...props}
@@ -48,12 +47,12 @@ interface ChipLabelProps extends ComponentProps<"span"> {
   tone?: ChipTone;
 }
 
-/** Small uppercase category label. Terracotta on paper clears 4.5:1. */
+/** Small uppercase category label.  */
 export function ChipLabel({ className, tone: _tone, ...props }: ChipLabelProps) {
   return (
     <span
       className={cn(
-        "text-[11px] font-semibold uppercase tracking-[0.16em] text-verm-text",
+        "text-xs font-semibold uppercase tracking-[0.1em] text-clay",
         className,
       )}
       {...props}

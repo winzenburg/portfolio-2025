@@ -50,7 +50,7 @@ export default function DualFilterValidationFrameworkArticle() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Solution: A Dual-Filter Validation Framework
             </h1>
             <p className="text-xl text-muted-foreground leading-relaxed">
@@ -79,7 +79,7 @@ export default function DualFilterValidationFrameworkArticle() {
           Durability? That's what actually pays the bills 12 months later.
         </p>
 
-            <div className="bg-primary/5 border-l-4 border-blue-500 px-6 pt-4 pb-5 my-8">
+            <div className="bg-primary/5 border-l-4 border-primary px-6 pt-4 pb-5 my-8">
               <p className="text-lg font-semibold text-primary mb-0">
             "Heat gets you in. Durability makes it a real SaaS business."
               </p>
@@ -97,7 +97,7 @@ export default function DualFilterValidationFrameworkArticle() {
           ones that actually compound into real businesses.
         </p>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
           Filter 1: The Heat Filter (Or: "Do Real Humans Actually Give a Damn?")
         </h2>
 
@@ -125,7 +125,7 @@ export default function DualFilterValidationFrameworkArticle() {
           before you build it levels of want.
         </p>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">
           The Heat Tests I Actually Run
         </h3>
 
@@ -167,8 +167,8 @@ export default function DualFilterValidationFrameworkArticle() {
           products people "loved" but wouldn't pay for. Don't be me.
         </p>
 
-        <div className="bg-muted/50 border-l-4 border-amber-400 px-6 pt-4 pb-5 my-8">
-          <p className="font-semibold text-yellow-900">Real Talk:</p>
+        <div className="bg-muted/50 border-l-4 border-warning-solid px-6 pt-4 pb-5 my-8">
+          <p className="font-semibold text-warning">Real Talk:</p>
           <p className="text-primary">
             If you can't get at least 10 people to prepay $99 for your idea, you probably don't have 
             a business. You have a hobby project that'll drain your savings account.
@@ -184,7 +184,7 @@ export default function DualFilterValidationFrameworkArticle() {
           Six months later, it was dead. Heat isn't everything.
         </p>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
           Filter 2: The Durability Filter (Or: "Will This Still Matter When the Hype Dies?")
         </h2>
 
@@ -205,7 +205,7 @@ export default function DualFilterValidationFrameworkArticle() {
           I score every idea against five criteria. Call it my "Will This Actually Last?" checklist:
         </p>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">
           1. Frequency of the Job (1-5 points)
         </h3>
 
@@ -219,7 +219,7 @@ export default function DualFilterValidationFrameworkArticle() {
           red flag immediately.
         </p>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">
           2. Economic Buyer Has Budget (1-5 points)
         </h3>
 
@@ -232,7 +232,7 @@ export default function DualFilterValidationFrameworkArticle() {
           "Marketing automation" has budget. "Cool AI tool that might be useful" doesn't.
         </p>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">
           3. Problem Exists Independent of Hype (1-5 points)
         </h3>
 
@@ -245,7 +245,7 @@ export default function DualFilterValidationFrameworkArticle() {
           influencers"? Maybe not so much.
         </p>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">
           4. Users Would Be Upset If It Disappeared (1-5 points)
         </h3>
 
@@ -259,7 +259,7 @@ export default function DualFilterValidationFrameworkArticle() {
           budgets tighten.
         </p>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">
           5. Clear Path to Switching Costs (1-5 points)
         </h3>
 
@@ -285,7 +285,7 @@ export default function DualFilterValidationFrameworkArticle() {
               <p className="text-foreground">Quick revenue opportunity, but don't quit your day job.</p>
             </div>
             <div>
-              <p className="font-semibold text-red-300">Under 10 points: Low Durability</p>
+              <p className="font-semibold text-destructive">Under 10 points: Low Durability</p>
               <p className="text-foreground">Kill it now before it kills your bank account.</p>
             </div>
           </div>
@@ -300,7 +300,7 @@ export default function DualFilterValidationFrameworkArticle() {
           Don't be drunk-on-validation me. Sober-and-systematic me is much better at business.
         </p>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
           How to Actually Use This Framework (Without Overthinking It)
         </h2>
 
@@ -338,13 +338,13 @@ export default function DualFilterValidationFrameworkArticle() {
           If the answer is no, question whether it's worth building.
         </p>
 
-        <div className="bg-primary/5 border-l-4 border-blue-500 px-6 pt-4 pb-5 my-8">
+        <div className="bg-primary/5 border-l-4 border-primary px-6 pt-4 pb-5 my-8">
           <p className="text-lg font-semibold text-primary mb-2">
             "Every feature decision should ask: Does this increase switching costs or frequency of use?"
           </p>
         </div>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
           What This Framework Won't Do (Managing Expectations)
         </h2>
 
@@ -381,7 +381,7 @@ export default function DualFilterValidationFrameworkArticle() {
           products that die within a year.
         </p>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
           The Real Test: What I'm Building Now
         </h2>
 
@@ -421,7 +421,7 @@ export default function DualFilterValidationFrameworkArticle() {
           Future me is definitely high-fiving past me for figuring this out.
         </p>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
           The TL;DR (And What to Do Next)
         </h2>
 
@@ -455,14 +455,14 @@ export default function DualFilterValidationFrameworkArticle() {
         </p>
 
         <div className="bg-muted/30 p-8 rounded-lg mt-12">
-          <h3 className="text-xl font-semibold text-foreground mb-4">Ready to validate your next idea?</h3>
+          <h3 className="text-xl font-medium text-foreground mb-4">Ready to validate your next idea?</h3>
           <p className="text-foreground mb-6">
             I've created a detailed validation playbook with all the specific tests, scoring sheets, and 
             frameworks I use. No fluff, just the exact process I follow for every new product idea.
           </p>
           <Link
             href="/contact?playbook=validation-playbook"
-            className="inline-block bg-blue-600 text-primary-foreground px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
+            className="ds-button ds-button--primary ds-button--lg"
           >
             Open the validation playbook
           </Link>

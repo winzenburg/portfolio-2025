@@ -39,12 +39,12 @@ export default function OverviewVideoBand({
         </SectionTitle>
         <div
           className={cn(
-            "mt-6 overflow-hidden rounded-sm border border-ink/15 bg-navy",
+            "mt-6 overflow-hidden rounded-sm border border-border bg-primary",
             compact ? "mt-5" : "mt-8",
           )}
         >
           <video
-            className="aspect-video w-full bg-navy"
+            className="aspect-video w-full bg-primary"
             controls
             playsInline
             preload="metadata"

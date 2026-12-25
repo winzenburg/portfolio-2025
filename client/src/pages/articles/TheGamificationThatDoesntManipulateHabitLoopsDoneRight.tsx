@@ -1,3 +1,4 @@
+import { Caution, No, Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight, Calendar, Clock } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -52,7 +53,7 @@ export default function GameficationThatDoesntManipulate() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Gamification That Doesn't Manipulate: Habit Loops Done Right
             </h1>
 
@@ -83,7 +84,7 @@ export default function GameficationThatDoesntManipulate() {
               Here's what I've learned about creating gamification that users actually love, plus how we use AI to build industry-appropriate mascots that guide without guilt-tripping.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Dark Side of Streaks (And Why I Hate Duolingo's Owl)
             </h2>
 
@@ -114,7 +115,7 @@ export default function GameficationThatDoesntManipulate() {
               Users hit a rough week, break the streak, feel terrible, and delete your app. The guilt that drove engagement becomes the reason they leave.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               The Manipulation Tactics That Need to Die
             </h3>
 
@@ -159,7 +160,7 @@ export default function GameficationThatDoesntManipulate() {
               That's when I learned: <strong className="text-foreground">if your gamification makes people feel bad about themselves, you're doing it wrong</strong>.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Alternative: Positive-Behavior Gamification
             </h2>
 
@@ -193,7 +194,7 @@ export default function GameficationThatDoesntManipulate() {
               </div>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               The Five Principles That Actually Work
             </h3>
 
@@ -277,7 +278,7 @@ export default function GameficationThatDoesntManipulate() {
               Healthcare needs calming, professional vibes. Fintech needs trustworthy, transparent messaging. Personal development can be more playful, but not infantilizing.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Mascots: The Secret Weapon (When Done Right)
             </h2>
 
@@ -300,7 +301,7 @@ export default function GameficationThatDoesntManipulate() {
               </p>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Industry-Fit Examples (With Real Prompts I Use)
             </h3>
 
@@ -318,7 +319,7 @@ export default function GameficationThatDoesntManipulate() {
               <div className="text-foreground font-semibold mb-2">Copy examples:</div>
               <ul className="space-y-2 text-muted-foreground">
                 <li className="flex items-start gap-2">
-                  <span className="text-primary">✓</span>
+                  <span className="text-primary"><Yes /></span>
                   <span>"Take your time. Progress isn't linear."</span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -342,7 +343,7 @@ export default function GameficationThatDoesntManipulate() {
               <div className="text-foreground font-semibold mb-2">Copy examples:</div>
               <ul className="space-y-2 text-muted-foreground">
                 <li className="flex items-start gap-2">
-                  <span className="text-primary">✓</span>
+                  <span className="text-primary"><Yes /></span>
                   <span>"You're on track to meet your savings goal this month."</span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -366,7 +367,7 @@ export default function GameficationThatDoesntManipulate() {
               <div className="text-foreground font-semibold mb-2">Copy examples:</div>
               <ul className="space-y-2 text-muted-foreground">
                 <li className="flex items-start gap-2">
-                  <span className="text-primary">✓</span>
+                  <span className="text-primary"><Yes /></span>
                   <span>"You're building momentum, keep going!"</span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -388,7 +389,7 @@ export default function GameficationThatDoesntManipulate() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               My AI Workflow for Creating Mascots
             </h2>
 
@@ -396,7 +397,7 @@ export default function GameficationThatDoesntManipulate() {
               I've tested both Midjourney and Google AI Studios' Nano Banana for mascot creation. Here's what actually works:
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               The 2-Hour Midjourney Process
             </h3>
 
@@ -433,7 +434,7 @@ export default function GameficationThatDoesntManipulate() {
               Total time: 2-4 hours including iterations. Worth it for a mascot you'll use for years.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               The 30-Minute Nano Banana Alternative
             </h3>
 
@@ -449,7 +450,7 @@ export default function GameficationThatDoesntManipulate() {
               I use Nano Banana for validation tests, Midjourney for production apps.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Real Example: The Tortoise That Changed Everything
             </h3>
 
@@ -474,7 +475,7 @@ export default function GameficationThatDoesntManipulate() {
               That mascot increased onboarding completion by 8%. More importantly, zero negative mentions in reviews. When mascots match industry tone, they become invisible in the best way, users focus on the product, not the character.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               How to Implement This (Without Screwing It Up)
             </h2>
 
@@ -482,7 +483,7 @@ export default function GameficationThatDoesntManipulate() {
               Okay, practical time. Here's how to add positive gamification to your own product:
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 1: Define User Goals (Not App Metrics)
             </h3>
 
@@ -501,7 +502,7 @@ export default function GameficationThatDoesntManipulate() {
               <p className="text-muted-foreground">"Our gamification helps users build sustainable habits by celebrating consistency without creating guilt about lapses."</p>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 2: Choose Mechanics That Fit Your Industry
             </h3>
 
@@ -509,7 +510,7 @@ export default function GameficationThatDoesntManipulate() {
               Not all gamification mechanics work in all contexts. Here's my industry matrix:
             </p>
 
-            <div className="my-8 bg-muted/30 border border-border rounded-lg p-6 overflow-x-auto">
+            <div tabIndex={0} role="region" aria-label="Table, scrolls sideways" className="my-8 bg-muted/30 border border-border rounded-lg p-6 overflow-x-auto">
               <table className="w-full text-sm">
                 <thead>
                   <tr className="border-b border-border">
@@ -522,27 +523,27 @@ export default function GameficationThatDoesntManipulate() {
                 <tbody className="text-muted-foreground">
                   <tr className="border-b border-border">
                     <td className="py-3 font-medium text-foreground">Progress tracking</td>
-                    <td className="py-3">✅ Always</td>
-                    <td className="py-3">✅ Always</td>
-                    <td className="py-3">✅ Always</td>
+                    <td className="py-3"><Yes /> Always</td>
+                    <td className="py-3"><Yes /> Always</td>
+                    <td className="py-3"><Yes /> Always</td>
                   </tr>
                   <tr className="border-b border-border">
                     <td className="py-3 font-medium text-foreground">Badges</td>
-                    <td className="py-3">⚠️ Optional, low-key</td>
-                    <td className="py-3">❌ Avoid</td>
-                    <td className="py-3">✅ Opt-in, playful</td>
+                    <td className="py-3"><Caution /> Optional, low-key</td>
+                    <td className="py-3"><No /> Avoid</td>
+                    <td className="py-3"><Yes /> Opt-in, playful</td>
                   </tr>
                   <tr className="border-b border-border">
                     <td className="py-3 font-medium text-foreground">Streaks</td>
-                    <td className="py-3">❌ Creates anxiety</td>
-                    <td className="py-3">⚠️ Savings goals only</td>
-                    <td className="py-3">✅ Forgiving</td>
+                    <td className="py-3"><No /> Creates anxiety</td>
+                    <td className="py-3"><Caution /> Savings goals only</td>
+                    <td className="py-3"><Yes /> Forgiving</td>
                   </tr>
                   <tr>
                     <td className="py-3 font-medium text-foreground">Mascots</td>
-                    <td className="py-3">✅ Calming</td>
-                    <td className="py-3">✅ Trustworthy</td>
-                    <td className="py-3">✅ Encouraging</td>
+                    <td className="py-3"><Yes /> Calming</td>
+                    <td className="py-3"><Yes /> Trustworthy</td>
+                    <td className="py-3"><Yes /> Encouraging</td>
                   </tr>
                 </tbody>
               </table>
@@ -552,7 +553,7 @@ export default function GameficationThatDoesntManipulate() {
               Don't blindly copy Duolingo's mechanics. Healthcare apps need different approaches than gaming apps.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 3: Create Your Mascot (If It Fits)
             </h3>
 
@@ -576,7 +577,7 @@ export default function GameficationThatDoesntManipulate() {
               Most important: Document usage guidelines. Your mascot should guide, never guilt-trip or obstruct the UI.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 4: Code with Guardrails
             </h3>
 
@@ -594,7 +595,7 @@ export default function GameficationThatDoesntManipulate() {
               The best gamification feels optional, even when it's on.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Results (And Where I'm Still Learning)
             </h2>
 
@@ -656,7 +657,7 @@ export default function GameficationThatDoesntManipulate() {
               I'm still experimenting with dynamic challenges (AI-generated suggestions based on user behavior) and team accountability features. The key is always asking: "Does this help the user achieve their goal, or just boost our metrics?"
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What's Next
             </h2>
 
@@ -714,17 +715,17 @@ export default function GameficationThatDoesntManipulate() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
           </div>
 
           {/* CTA Card */}
           <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-            <h3 className="text-2xl font-bold text-foreground mb-4">Want to Build Better Product Experiences?</h3>
+            <h3 className="text-2xl font-medium text-foreground mb-4">Want to Build Better Product Experiences?</h3>
             <p className="text-muted-foreground mb-6">I send frameworks like this by email. The notes cover methods for products people keep using, without manipulation.</p>
-            <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+            <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 Open the framework library
             </Link>
           </div>

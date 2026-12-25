@@ -52,7 +52,7 @@ export default function PersonalizationWithPrivacyArticle() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Personalization with Privacy: Adaptive UX with Consent
             </h1>
           </div>
@@ -311,7 +311,7 @@ export default function PersonalizationWithPrivacyArticle() {
         Key insight: We use activity data (what they did in our app) not identity data (who they are outside it).
       </p>
 
-      <div className="bg-primary/5 border-l-4 border-blue-400 px-6 pt-4 pb-5 my-8">
+      <div className="bg-primary/5 border-l-4 border-primary px-6 pt-4 pb-5 my-8">
         <h4 className="font-semibold text-primary mb-2">Privacy-First Data Collection</h4>
         <div className="grid grid-cols-2 gap-4 text-sm">
           <div>
@@ -402,7 +402,7 @@ export default function PersonalizationWithPrivacyArticle() {
         We added consent flags to user profiles:
       </p>
 
-      <pre className="bg-muted/50 p-4 rounded-lg overflow-x-auto">
+      <pre tabIndex={0} className="bg-muted/50 p-4 rounded-lg overflow-x-auto">
         <code>{`-- Add consent tracking
 ALTER TABLE profiles ADD COLUMN consent_for_personalization BOOLEAN DEFAULT FALSE;
 ALTER TABLE profiles ADD COLUMN consent_updated_at TIMESTAMPTZ;`}</code>
@@ -416,7 +416,7 @@ ALTER TABLE profiles ADD COLUMN consent_updated_at TIMESTAMPTZ;`}</code>
         Every personalization check starts with consent verification:
       </p>
 
-      <pre className="bg-muted/50 p-4 rounded-lg overflow-x-auto">
+      <pre tabIndex={0} className="bg-muted/50 p-4 rounded-lg overflow-x-auto">
         <code>{`async function getPersonalizedContent(userId: string) {
   const profile = await getProfile(userId);
 
@@ -441,7 +441,7 @@ ALTER TABLE profiles ADD COLUMN consent_updated_at TIMESTAMPTZ;`}</code>
         The consent interface is crystal clear:
       </p>
 
-      <pre className="bg-muted/50 p-4 rounded-lg overflow-x-auto">
+      <pre tabIndex={0} className="bg-muted/50 p-4 rounded-lg overflow-x-auto">
         <code>{`<Toggle
   label="Personalized content"
   description="We'll suggest habits, articles, and challenges based on your activity patterns. You can turn this off anytime."
@@ -482,12 +482,12 @@ ALTER TABLE profiles ADD COLUMN consent_updated_at TIMESTAMPTZ;`}</code>
         Here's what happened after we rebuilt our personalization approach:
       </p>
 
-      <div className="bg-muted/50 border-l-4 border-green-400 px-6 pt-4 pb-5 my-8">
-        <h4 className="font-semibold text-green-900 mb-2"> Before vs. After Implementation</h4>
+      <div className="bg-muted/50 border-l-4 border-success-solid px-6 pt-4 pb-5 my-8">
+        <h4 className="font-semibold text-success mb-2"> Before vs. After Implementation</h4>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div>
-            <h5 className="font-semibold text-red-200 mb-3">Before (Surveillance Model)</h5>
-            <ul className="text-sm text-red-300 space-y-1">
+            <h5 className="font-semibold text-destructive mb-3">Before (Surveillance Model)</h5>
+            <ul className="text-sm text-destructive space-y-1">
               <li>• 40% opt-in rate (industry average)</li>
               <li>• Multiple "creepy" reviews</li>
               <li>• Users deleting accounts faster</li>
@@ -496,7 +496,7 @@ ALTER TABLE profiles ADD COLUMN consent_updated_at TIMESTAMPTZ;`}</code>
           </div>
           <div>
             <h5 className="font-semibold text-foreground mb-3">After (Privacy-First)</h5>
-            <ul className="text-sm text-green-300 space-y-1">
+            <ul className="text-sm text-success space-y-1">
               <li>• 72% opt-in rate</li>
               <li>• Zero creepiness complaints</li>
               <li>• 15% higher 30-day retention</li>

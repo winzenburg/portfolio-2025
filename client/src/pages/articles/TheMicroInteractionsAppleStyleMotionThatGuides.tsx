@@ -52,7 +52,7 @@ export default function MicroInteractionsArticle() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Micro-Interactions: Apple-Style Motion That Guides
             </h1>
           </div>
@@ -64,14 +64,14 @@ export default function MicroInteractionsArticle() {
           I spent two years reverse-engineering why Apple's animations feel so good. It's not magic, it's a systematic approach to motion that guides without annoying. Here's the playbook.
         </p>
 
-        <div className="bg-primary/5 border-l-4 border-blue-500 px-6 pt-4 pb-5 mb-8">
+        <div className="bg-primary/5 border-l-4 border-primary px-6 pt-4 pb-5 mb-8">
           <p className="text-primary font-medium mb-2">The TL;DR</p>
           <p className="text-foreground">
             Most animations either feel stiff (no motion) or overwhelming (too much motion). Apple found the sweet spot: subtle, purposeful micro-interactions that feel invisible but guide users perfectly. I'll show you exactly how to design and implement them.
           </p>
         </div>
 
-        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-2xl font-medium text-foreground mt-12 mb-6">
           The Day I Realized My Animations Were Terrible
         </h2>
 
@@ -106,7 +106,7 @@ export default function MicroInteractionsArticle() {
           </p>
         </div>
 
-        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-2xl font-medium text-foreground mt-12 mb-6">
           Why Most Animations Fail (The Three Deadly Sins)
         </h2>
 
@@ -114,7 +114,7 @@ export default function MicroInteractionsArticle() {
           After auditing hundreds of interfaces, I've found that bad animations usually commit one of three sins:
         </p>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           Sin #1: Animation for Animation's Sake
         </h3>
 
@@ -130,7 +130,7 @@ export default function MicroInteractionsArticle() {
           Real talk: If you can't explain why an animation exists in one sentence, delete it.
         </p>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           Sin #2: Overly Long Durations
         </h3>
 
@@ -148,7 +148,7 @@ export default function MicroInteractionsArticle() {
           </p>
         </div>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           Sin #3: No Reduced-Motion Fallback
         </h3>
 
@@ -164,7 +164,7 @@ export default function MicroInteractionsArticle() {
           Now every animation we ship has a `prefers-reduced-motion` fallback. Non-negotiable.
         </p>
 
-        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-2xl font-medium text-foreground mt-12 mb-6">
           Apple's Secret: The Five Motion Principles
         </h2>
 
@@ -172,7 +172,7 @@ export default function MicroInteractionsArticle() {
           After reverse-engineering hundreds of Apple animations (yes, I'm that nerdy), I found they follow five consistent principles:
         </p>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           Principle 1: Subtlety First
         </h3>
 
@@ -185,7 +185,7 @@ export default function MicroInteractionsArticle() {
         </p>
 
         <div className="bg-muted/50 p-6 rounded-lg my-8">
-          <p className="font-semibold text-green-900 mb-2"></p>
+          <p className="font-semibold text-success mb-2"></p>
           <div className="space-y-2">
             <p className="text-primary"><strong>Apple scale transforms:</strong> 1 → 1.02 to 1.15</p>
             <p className="text-primary"><strong>Most other apps:</strong> 1 → 1.2 to 1.5</p>
@@ -193,7 +193,7 @@ export default function MicroInteractionsArticle() {
           </div>
         </div>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           Principle 2: Short Durations (150-250ms Rule)
         </h3>
 
@@ -209,7 +209,7 @@ export default function MicroInteractionsArticle() {
           Anything longer and users start tapping impatiently. The animation stops being feedback and starts being an obstacle.
         </p>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           Principle 3: Refined Easing (Ease-In-Out is King)
         </h3>
 
@@ -226,7 +226,7 @@ export default function MicroInteractionsArticle() {
           <p>transition: transform 200ms cubic-bezier(0.4, 0, 0.2, 1);</p>
         </div>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           Principle 4: Motion with Purpose
         </h3>
 
@@ -245,7 +245,7 @@ export default function MicroInteractionsArticle() {
           If your animation doesn't answer one of these, question whether you need it.
         </p>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           Principle 5: Accessibility First
         </h3>
 
@@ -257,7 +257,7 @@ export default function MicroInteractionsArticle() {
           It's about building for everyone, beyond checking a compliance box. When we implemented proper reduced-motion fallbacks, our accessibility score met WCAG 2.2 AA.
         </p>
 
-        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-2xl font-medium text-foreground mt-12 mb-6">
           The Practical Playbook: Six Micro-Interactions That Actually Work
         </h2>
 
@@ -265,7 +265,7 @@ export default function MicroInteractionsArticle() {
           Enough theory. Here are the six micro-interactions we use everywhere, with the exact specs that work:
         </p>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           1. Button Hover (The Foundation)
         </h3>
 
@@ -284,7 +284,7 @@ export default function MicroInteractionsArticle() {
         </p>
 
         <div className="bg-muted/50 p-4 rounded-lg font-mono text-sm my-6">
-          <pre>{`.btn-primary {
+          <pre tabIndex={0}>{`.btn-primary {
   transition: transform 200ms cubic-bezier(0.4, 0, 0.2, 1),
               box-shadow 200ms cubic-bezier(0.4, 0, 0.2, 1);
 }
@@ -299,7 +299,7 @@ export default function MicroInteractionsArticle() {
 }`}</pre>
         </div>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           2. Form Validation (Success State)
         </h3>
 
@@ -308,7 +308,7 @@ export default function MicroInteractionsArticle() {
         </p>
 
         <div className="bg-muted/50 p-6 rounded-lg my-6">
-          <p className="font-semibold text-green-900 mb-3">The Specs:</p>
+          <p className="font-semibold text-success mb-3">The Specs:</p>
           <ul className="space-y-1 text-primary">
             <li><strong>Trigger:</strong> User completes required field correctly</li>
             <li><strong>Purpose:</strong> Reduce anxiety, confirm success</li>
@@ -317,7 +317,7 @@ export default function MicroInteractionsArticle() {
           </ul>
         </div>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           3. Form Validation (Error State)
         </h3>
 
@@ -330,8 +330,8 @@ export default function MicroInteractionsArticle() {
         </p>
 
         <div className="bg-destructive/20 p-6 rounded-lg my-6">
-          <p className="font-semibold text-red-900 mb-3">The Specs:</p>
-          <ul className="space-y-1 text-red-300">
+          <p className="font-semibold text-destructive mb-3">The Specs:</p>
+          <ul className="space-y-1 text-destructive">
             <li><strong>Trigger:</strong> Form submitted with invalid field</li>
             <li><strong>Purpose:</strong> Draw attention without harsh judgment</li>
             <li><strong>Motion:</strong> Gentle shake (±10px), 300ms, border→red</li>
@@ -339,7 +339,7 @@ export default function MicroInteractionsArticle() {
           </ul>
         </div>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           4. Toast Notifications (The Attention-Getter)
         </h3>
 
@@ -351,7 +351,7 @@ export default function MicroInteractionsArticle() {
           Our solution: slide in from the top (gentle translateY), auto-dismiss after 4 seconds, fade out smoothly. Users notice them but aren't interrupted by them.
         </p>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           5. Modal Open (The Spatial Connection)
         </h3>
 
@@ -363,7 +363,7 @@ export default function MicroInteractionsArticle() {
           It's a tiny detail, but it helps users understand the connection between their action and the result.
         </p>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           6. Progress Indicators (The Patience-Maker)
         </h3>
 
@@ -375,12 +375,12 @@ export default function MicroInteractionsArticle() {
           Key insight: use `ease-in` for progress bars (starts slow, speeds up). It matches users' expectation that complex operations take time to get going.
         </p>
 
-        <div className="bg-purple-50 p-6 rounded-lg my-8">
-          <p className="font-semibold text-purple-900 mb-2"></p>
+        <div className="bg-clay-tint p-6 rounded-lg my-8">
+          <p className="font-semibold text-clay mb-2"></p>
           <div className="grid grid-cols-2 gap-4">
             <div>
-              <p className="font-medium text-purple-900 mb-2">Before (Arbitrary Animations)</p>
-              <ul className="text-sm text-purple-800 space-y-1">
+              <p className="font-medium text-clay mb-2">Before (Arbitrary Animations)</p>
+              <ul className="text-sm text-clay space-y-1">
                 <li>• Buttons rotate 360° on click</li>
                 <li>• Modals bounce in over 800ms</li>
                 <li>• Every hover scales to 1.3x</li>
@@ -388,8 +388,8 @@ export default function MicroInteractionsArticle() {
               </ul>
             </div>
             <div>
-              <p className="font-medium text-purple-900 mb-2">After (Apple-Style Motion)</p>
-              <ul className="text-sm text-purple-800 space-y-1">
+              <p className="font-medium text-clay mb-2">After (Apple-Style Motion)</p>
+              <ul className="text-sm text-clay space-y-1">
                 <li>• Subtle scale (1→1.02) with shadow</li>
                 <li>• Quick modal appearance (250ms)</li>
                 <li>• Purposeful, gentle feedback</li>
@@ -399,7 +399,7 @@ export default function MicroInteractionsArticle() {
           </div>
         </div>
 
-        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-2xl font-medium text-foreground mt-12 mb-6">
           How to Implement This (The Step-by-Step)
         </h2>
 
@@ -407,7 +407,7 @@ export default function MicroInteractionsArticle() {
           Alright, here's how to actually implement Apple-style micro-interactions in your product:
         </p>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           Step 1: Audit Your Current Animations
         </h3>
 
@@ -426,7 +426,7 @@ export default function MicroInteractionsArticle() {
           Be ruthless. I deleted 60% of our animations in the first audit. The remaining 40% worked much better.
         </p>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           Step 2: Define Animation Tokens
         </h3>
 
@@ -435,7 +435,7 @@ export default function MicroInteractionsArticle() {
         </p>
 
         <div className="bg-muted/50 p-4 rounded-lg font-mono text-sm my-6">
-          <pre>{`:root {
+          <pre tabIndex={0}>{`:root {
   --duration-fast: 150ms;
   --duration-normal: 200ms;
   --duration-slow: 250ms;
@@ -443,7 +443,7 @@ export default function MicroInteractionsArticle() {
 }`}</pre>
         </div>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           Step 3: Create the Micro-Interaction Spec
         </h3>
 
@@ -463,7 +463,7 @@ export default function MicroInteractionsArticle() {
           This spec becomes your team's reference. No more guessing about animation details.
         </p>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           Step 4: Implement with Reduced-Motion Fallbacks
         </h3>
 
@@ -472,7 +472,7 @@ export default function MicroInteractionsArticle() {
         </p>
 
         <div className="bg-muted/50 p-4 rounded-lg font-mono text-sm my-6">
-          <pre>{`.element {
+          <pre tabIndex={0}>{`.element {
   transition: transform var(--duration-normal) var(--ease-standard);
 }
 
@@ -483,7 +483,7 @@ export default function MicroInteractionsArticle() {
 }`}</pre>
         </div>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           Step 5: Test Everything
         </h3>
 
@@ -499,7 +499,7 @@ export default function MicroInteractionsArticle() {
           <li>• Screen readers: Ensure animations don't interfere</li>
         </ul>
 
-        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-2xl font-medium text-foreground mt-12 mb-6">
           The Results (And Why This Actually Matters)
         </h2>
 
@@ -508,7 +508,7 @@ export default function MicroInteractionsArticle() {
         </p>
 
         <div className="bg-muted/50 p-6 rounded-lg my-8">
-          <p className="font-semibold text-green-900 mb-2"></p>
+          <p className="font-semibold text-success mb-2"></p>
           <div className="space-y-2">
             <p className="text-primary"><strong>User feedback mentioning "smooth" or "polished":</strong> 23% (vs 5% before)</p>
             <p className="text-primary"><strong>Complaints about "too many animations":</strong> 0% (vs 8% before)</p>
@@ -525,7 +525,7 @@ export default function MicroInteractionsArticle() {
           More importantly: zero accessibility complaints. When you build motion right from the start, it works for everyone.
         </p>
 
-        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-2xl font-medium text-foreground mt-12 mb-6">
           The Honest Trade-Offs
         </h2>
 
@@ -533,7 +533,7 @@ export default function MicroInteractionsArticle() {
           Let me be straight about the downsides:
         </p>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           It Takes Time
         </h3>
 
@@ -545,7 +545,7 @@ export default function MicroInteractionsArticle() {
           Is it worth it? For consumer products, yes. For internal tools? Maybe not.
         </p>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           Not Every Brand Should Feel Like Apple
         </h3>
 
@@ -557,7 +557,7 @@ export default function MicroInteractionsArticle() {
           The principles still apply (purpose, subtlety, accessibility), but the execution can be different.
         </p>
 
-        <h3 className="text-xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-8 mb-4">
           Some Users Prefer No Animation
         </h3>
 
@@ -569,7 +569,7 @@ export default function MicroInteractionsArticle() {
           Know your audience. When in doubt, make animations subtle enough to feel invisible.
         </p>
 
-        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-2xl font-medium text-foreground mt-12 mb-6">
           What's Next: The Future of Micro-Interactions
         </h2>
 
@@ -588,14 +588,14 @@ export default function MicroInteractionsArticle() {
           But all the fancy tech in the world won't help if you don't nail the fundamentals first.
         </p>
 
-        <div className="bg-primary/5 border-l-4 border-blue-500 px-6 pt-4 pb-5 my-8">
+        <div className="bg-primary/5 border-l-4 border-primary px-6 pt-4 pb-5 my-8">
           <p className="text-primary font-medium mb-2">The Bottom Line</p>
           <p className="text-foreground">
             Great micro-interactions are invisible. They guide users through your interface without drawing attention to themselves. Master subtle, purposeful motion before trying anything fancy.
           </p>
         </div>
 
-        <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-2xl font-medium text-foreground mt-12 mb-6">
           Your Next Steps
         </h2>
 
@@ -626,17 +626,17 @@ export default function MicroInteractionsArticle() {
 
         {/* CTA Section */}
         <div className="bg-muted/30 rounded-lg p-8 mt-12">
-          <h3 className="text-xl font-semibold text-foreground mb-4">
+          <h3 className="text-xl font-medium text-foreground mb-4">
             Want the Complete Implementation Guide?
           </h3>
           <p className="text-foreground mb-6">
             I've created a detailed micro-interactions spec template with code examples, animation tokens, and accessibility checklists. Everything you need to implement Apple-style motion in your product.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
-            <Link href="/contact?playbook=micro-interactions" className="inline-block bg-blue-600 text-primary-foreground px-6 py-3 rounded-lg font-medium hover:bg-blue-700 transition-colors text-center">
+            <Link href="/contact?playbook=micro-interactions" className="ds-button ds-button--primary ds-button--lg">
                 Open the playbook
             </Link>
-            <button className="border border-border text-foreground px-6 py-3 rounded-lg font-medium hover:bg-muted/30 transition-colors">
+            <button className="ds-button ds-button--secondary ds-button--lg">
               View Live Examples
             </button>
           </div>

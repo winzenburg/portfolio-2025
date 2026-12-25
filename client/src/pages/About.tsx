@@ -293,20 +293,20 @@ export default function About() {
               <div
                 key={capability.name}
                 className={cn(
-                  "rounded-sm border border-ink/15 p-8 text-ink md:row-span-4 md:grid md:grid-rows-subgrid md:p-10",
+                  "rounded-sm border border-border p-8 text-foreground md:row-span-4 md:grid md:grid-rows-subgrid md:p-10",
                   tileBackground(index),
                 )}
               >
                 <div className="mb-6">
-                  <span className="font-display text-sm tracking-[0.18em] text-verm-text">
+                  <span className="font-display text-sm tracking-[0.18em] text-clay">
                     {capability.index}
                   </span>
                 </div>
-                <h3 className="mb-3 text-xl font-bold leading-snug">
+                <h3 className="mb-3 text-xl font-medium leading-snug">
                   {capability.name}
                 </h3>
                 <p className="mb-6 leading-relaxed">{capability.summary}</p>
-                <ul className="space-y-2.5 border-t-2 border-ink/20 pt-5">
+                <ul className="space-y-2.5 border-t-2 border-border pt-5">
                   {capability.points.map((point) => (
                     <li
                       key={point}
@@ -332,7 +332,7 @@ export default function About() {
           <div className="lg:col-span-4">
             <Eyebrow className="mb-4">Background</Eyebrow>
             <SectionTitle id="background-heading">The short version</SectionTitle>
-            <figure className="mt-8 overflow-hidden rounded-sm border border-ink/15 bg-studio-card">
+            <figure className="ds-card ds-card--default mt-8 overflow-hidden">
               <img
                 src={HEADSHOT_SRC}
                 alt={HEADSHOT_ALT}
@@ -342,7 +342,7 @@ export default function About() {
                 loading="lazy"
                 decoding="async"
               />
-              <figcaption className="border-t border-ink/10 px-4 py-3 text-sm text-muted-foreground">
+              <figcaption className="border-t border-border px-4 py-3 text-sm text-muted-foreground">
                 {person.legalName}
               </figcaption>
             </figure>
@@ -382,11 +382,11 @@ export default function About() {
               key={`${role.years}-${role.title}`}
               className="grid gap-2 border-b border-border/60 py-6 md:grid-cols-[11rem_minmax(0,1fr)] md:gap-8 md:py-7"
             >
-              <p className="text-sm font-semibold uppercase tracking-[0.14em] text-verm-text">
+              <p className="text-sm font-semibold uppercase tracking-[0.1em] text-clay">
                 {role.years}
               </p>
               <div>
-                <h3 className="text-lg font-semibold leading-snug text-foreground md:text-xl">
+                <h3 className="text-lg font-medium leading-snug text-foreground md:text-xl">
                   {role.title}
                 </h3>
                 <p className="mt-2 leading-relaxed text-muted-foreground">
@@ -399,7 +399,7 @@ export default function About() {
       </Section>
 
       {/* Products I founded */}
-      <Section tone="navy" labelledBy="ventures-heading">
+      <Section labelledBy="ventures-heading">
         <SectionHeading
           id="ventures-heading"
           eyebrow="Products I built and run"
@@ -409,23 +409,23 @@ export default function About() {
         <div className="grid gap-6 md:grid-cols-3">
           {ventures.map((venture, index) => (
             <Reveal key={venture.name} delay={index * 90} className="h-full">
-              <article className="group relative flex h-full flex-col rounded-sm border border-ink/10 bg-studio-card p-7 text-ink md:p-8">
+              <article className="ds-card ds-card--default group relative flex h-full flex-col p-7 md:p-8">
                 <div className="mb-6 flex items-center justify-between">
-                  <span className="font-display text-2xl font-bold text-verm-text">
+                  <span className="font-display text-2xl font-bold text-clay">
                     {String(index + 1).padStart(2, "0")}
                   </span>
-                  <span className="inline-flex items-center gap-1.5 text-xs font-bold text-ink">
+                  <span className="inline-flex items-center gap-1.5 text-xs font-bold text-foreground">
                     <span
                       aria-hidden="true"
-                      className="h-1.5 w-1.5 rounded-full bg-verm-text"
+                      className="h-1.5 w-1.5 rounded-full bg-clay"
                     />
                     {venture.status} · {venture.started}
                   </span>
                 </div>
-                <p className="mb-2 text-xs uppercase tracking-[0.16em] text-muted-foreground">
+                <p className="mb-2 text-xs uppercase tracking-[0.1em] text-muted-foreground">
                   {venture.category}
                 </p>
-                <h3 className="mb-1 text-xl font-semibold text-foreground">
+                <h3 className="mb-1 text-xl font-medium text-foreground">
                   {venture.name}
                 </h3>
                 <p className="mb-4 text-sm text-muted-foreground">{venture.role}</p>
@@ -493,7 +493,7 @@ export default function About() {
                   >
                     {String(index + 1).padStart(2, "0")}
                   </span>
-                  <h3 className="text-lg font-semibold leading-snug text-foreground transition-colors group-hover:text-primary md:text-xl">
+                  <h3 className="text-lg font-medium leading-snug text-foreground transition-colors group-hover:text-primary md:text-xl">
                     {article.title}
                   </h3>
                   <p className="col-start-2 text-sm leading-relaxed text-muted-foreground md:col-start-3">
@@ -520,7 +520,7 @@ export default function About() {
         />
         <div className="grid gap-10 lg:grid-cols-3 lg:gap-12">
           <div>
-            <h3 className="mb-5 text-xs uppercase tracking-[0.16em] text-muted-foreground">
+            <h3 className="mb-5 text-xs uppercase tracking-[0.1em] text-muted-foreground">
               Topics
             </h3>
             <ul className="flex flex-wrap gap-2 border-t border-border/60 pt-4">
@@ -536,7 +536,7 @@ export default function About() {
           </div>
 
           <div>
-            <h3 className="mb-5 text-xs uppercase tracking-[0.16em] text-muted-foreground">
+            <h3 className="mb-5 text-xs uppercase tracking-[0.1em] text-muted-foreground">
               Verified profiles
             </h3>
             <ul className="divide-y divide-border/60 border-t border-border/60">
@@ -577,7 +577,7 @@ export default function About() {
           </div>
 
           <div>
-            <h3 className="mb-5 text-xs uppercase tracking-[0.16em] text-muted-foreground">
+            <h3 className="mb-5 text-xs uppercase tracking-[0.1em] text-muted-foreground">
               Machine-readable files
             </h3>
             <ul className="divide-y divide-border/60 border-t border-border/60">
@@ -601,7 +601,7 @@ export default function About() {
       </Section>
 
       {/* CTA */}
-      <Section labelledBy="about-cta-heading">
+      <Section tone="band" compact labelledBy="about-cta-heading">
         <div className="mx-auto max-w-3xl text-center">
           <SectionTitle id="about-cta-heading" className="md:text-4xl">
             Product decision you need to pressure-test?

@@ -1,3 +1,4 @@
+import { No, Yes } from "@/components/Mark";
 import ResponsiveNav from "@/components/ResponsiveNav";
 import { Link } from "wouter";
 import { ArrowLeft, ArrowRight } from "lucide-react";
@@ -50,7 +51,7 @@ export default function DocsAsSystemOfRecord() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               Docs as the System of Record: Making Decisions Traceable and Reusable
             </h1>
 
@@ -76,7 +77,7 @@ export default function DocsAsSystemOfRecord() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What "System of Record" Actually Means
             </h2>
 
@@ -111,7 +112,7 @@ export default function DocsAsSystemOfRecord() {
               </ul>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Why Docs Work as a Record
             </h2>
 
@@ -129,19 +130,19 @@ export default function DocsAsSystemOfRecord() {
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">Docs Succeed When...</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Human-readable (context is preserved)</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Portable (easy to share and access)</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Easy to link (creates knowledge graph)</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Easy to diff and review (changes visible)</span>
                   </div>
                 </div>
@@ -150,19 +151,19 @@ export default function DocsAsSystemOfRecord() {
                 <div className="text-destructive font-semibold mb-4 uppercase text-sm tracking-wider">Docs Fail When...</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Naming is inconsistent</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Location is inconsistent</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Documents don't link to each other</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">No clear ownership or update cadence</span>
                   </div>
                 </div>
@@ -175,12 +176,12 @@ export default function DocsAsSystemOfRecord() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Conventions That Make It Real
             </h2>
 
@@ -188,7 +189,7 @@ export default function DocsAsSystemOfRecord() {
               After years of iteration across multiple teams and products, I've settled on three conventions that make docs-as-record work: consistent naming, consistent location, and cross-linking. Each is simple in concept but requires discipline in practice.
             </p>
 
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               1. Consistent Naming
             </h3>
 
@@ -223,7 +224,7 @@ export default function DocsAsSystemOfRecord() {
               Prefixes make search and discovery possible. When someone asks "do we have a checklist for X?", you can search for "CHECKLIST X" and find it immediately. When you're reviewing past decisions, you can filter to DECISION-* documents and see them all.
             </p>
 
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               2. Consistent Location
             </h3>
 
@@ -235,7 +236,7 @@ export default function DocsAsSystemOfRecord() {
               I typically use a folder structure that mirrors the workflow: discovery → validation → build → ops. Each folder has predictable types of documents. When someone needs a validation artifact, they know to look in the validation folder. When they need an operational checklist, they know to look in ops.
             </p>
 
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               3. Cross-linking
             </h3>
 
@@ -254,7 +255,7 @@ export default function DocsAsSystemOfRecord() {
               Cross-linking requires discipline but pays off enormously. When you're reviewing a past decision, you can see what evidence supported it. When you're updating a checklist, you can see which results documents were produced by following it. The documentation becomes navigable rather than just searchable.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Document Checklist
             </h2>
 
@@ -300,7 +301,7 @@ export default function DocsAsSystemOfRecord() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Limitations and Trade-offs
             </h2>
 
@@ -340,9 +341,9 @@ export default function DocsAsSystemOfRecord() {
             </div>
 
             <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-              <h3 className="text-2xl font-bold text-foreground mb-4">Decisions that get lost between teams</h3>
+              <h3 className="text-2xl font-medium text-foreground mb-4">Decisions that get lost between teams</h3>
               <p className="text-muted-foreground mb-6">If your teams keep re-making decisions because nobody can find the last one, I can help you set up a record people use. Thirty minutes, no deck.</p>
-              <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+              <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 Talk through your product bet
               </Link>
             </div>

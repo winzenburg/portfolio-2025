@@ -1,11 +1,9 @@
-/** Shared surface classes. Hairline rules, no offset shadows. */
-export const studioCard =
-  "rounded-sm border border-ink/15 bg-studio-card text-ink";
+/** Shared surfaces: Kinetic UI's card, with the site's padding set per use. */
+export const studioCard = "ds-card ds-card--default";
 
-export const studioCardInteractive =
-  "rounded-sm border border-ink/15 bg-studio-card text-ink transition-colors duration-200 hover:border-ink/40";
+export const studioCardInteractive = "ds-card ds-card--interactive";
 
-/** Index kept so call sites stay stable. Tiles no longer take a bright fill. */
+/** Index kept so call sites stay stable. Tiles share one surface. */
 export function tileBackground(_index: number): string {
-  return "bg-studio-card";
+  return "bg-card";
 }

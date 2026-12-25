@@ -1,4 +1,5 @@
 import React from 'react';
+import CaseStudyTop from "@/components/CaseStudyTop";
 import { Link } from 'wouter';
 import HeroImage from "@/components/HeroImage";
 import PageSeo from "@/components/PageSeo";
@@ -64,14 +65,14 @@ function SampleWhatHappenedToday() {
 
   return (
     <aside
-      className="mb-10 overflow-hidden rounded-lg border border-border/50 bg-studio-card text-foreground"
+      className="ds-card ds-card--default mb-10 overflow-hidden border-border/50"
       aria-label="Sample What Happened Today dashboard. Illustrative figures only."
     >
       <div className="flex items-center justify-between gap-3 border-b border-border/60 bg-muted px-5 py-3">
-        <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+        <p className="text-xs font-semibold uppercase tracking-[0.1em] text-muted-foreground">
           What Happened Today
         </p>
-        <p className="rounded-sm border border-verm-text/30 bg-paper px-2.5 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-verm-text">
+        <p className="rounded-sm border border-clay/30 bg-background px-2.5 py-1 text-xs font-semibold uppercase tracking-[0.1em] text-clay">
           Sample data
         </p>
       </div>
@@ -82,7 +83,7 @@ function SampleWhatHappenedToday() {
         </p>
         <dl className="mt-6 grid grid-cols-3 gap-4 text-center sm:gap-6">
           <div>
-            <dt className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+            <dt className="text-xs font-semibold uppercase tracking-[0.1em] text-muted-foreground">
               Screened
             </dt>
             <dd className="mt-2 text-3xl font-semibold tracking-tight text-foreground">
@@ -90,18 +91,18 @@ function SampleWhatHappenedToday() {
             </dd>
           </div>
           <div>
-            <dt className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+            <dt className="text-xs font-semibold uppercase tracking-[0.1em] text-muted-foreground">
               Executed
             </dt>
-            <dd className="mt-2 text-3xl font-semibold tracking-tight text-emerald-700">
+            <dd className="mt-2 text-3xl font-semibold tracking-tight text-success">
               {executed}
             </dd>
           </div>
           <div>
-            <dt className="text-[11px] font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+            <dt className="text-xs font-semibold uppercase tracking-[0.1em] text-muted-foreground">
               Blocked
             </dt>
-            <dd className="mt-2 text-3xl font-semibold tracking-tight text-amber-700">
+            <dd className="mt-2 text-3xl font-semibold tracking-tight text-warning">
               {blocked}
             </dd>
           </div>
@@ -128,42 +129,27 @@ const CaseStudyWinzinvest: React.FC = () => {
         jsonLd={caseStudyJsonLd}
       />
 
-      {/* Back Link */}
-      <div className="fixed top-6 left-6 z-50">
-        <Link href="/work" className="flex items-center gap-2 rounded-full border border-ink/15 bg-paper px-4 py-2 text-ink shadow-sm transition-colors duration-200 hover:border-ink/35 hover:bg-studio-card">
-            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-            </svg>
-            <span className="text-sm font-medium">Back to Work</span>
-        </Link>
-      </div>
+      <CaseStudyTop />
 
       {/* Hero */}
-      <section
-        className="studio-case-hero studio-case-hero--framed relative min-h-[65vh] flex items-center justify-center overflow-hidden"
-        style={{ "--case-hero-matte": "#fbf6ea" } as React.CSSProperties}
-      >
-        <div className="absolute inset-0">
+      <section className="studio-case-hero studio-case-hero--framed">
+        <div className="studio-case-art">
           <HeroImage
             src="/images/winzinvest-hero-2026.webp"
             alt="Winzinvest homepage"
             sizes="100vw"
-            className="h-full w-full object-contain"
+            className="h-full w-full"
           />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-b from-background/20 via-background/60 to-background" />
-        <div className="relative z-10 max-w-4xl mx-auto px-6 text-center pt-20">
-          <div className="inline-block px-4 py-2 bg-primary/15 border border-primary/20 rounded-full mb-6">
-            <span className="text-primary text-sm font-medium tracking-wider">Founder · Fintech · 2024 – Present</span>
-          </div>
+        <div className="studio-case-copy max-w-4xl mx-auto px-6 text-center">
+          <p className="mb-5 text-xs font-semibold uppercase tracking-[0.1em] text-clay">Founder · Fintech · 2024 – Present</p>
 
-          <h1 className="font-serif text-6xl md:text-7xl font-bold mb-4 tracking-tight">
+          <h1 className="mb-6 text-balance font-display text-4xl md:text-6xl">
             Winzinvest
           </h1>
           <p className="text-muted-foreground text-sm uppercase tracking-widest mb-4 font-medium">
             Execution Controls for RIAs and Family Offices
           </p>
-          <div className="w-12 h-px bg-primary mx-auto mb-8" />
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed mb-12">
             Every order across every client account must clear the same rules-based framework before it reaches Interactive Brokers. AI assisted product development and GTM. Trading and investment decisions stay rules-based; there is no AI in that path.
           </p>
@@ -173,10 +159,10 @@ const CaseStudyWinzinvest: React.FC = () => {
 
           {/* Key Metrics */}
           <div className="grid grid-cols-1 gap-4 max-w-sm mx-auto mb-8">
-            <div className="bg-muted backdrop-blur-sm border border-border rounded-lg p-5">
-              <div className="text-3xl font-bold text-primary mb-1">17</div>
+            <div className="rounded-lg border border-border bg-card p-5">
+              <div className="font-display text-3xl font-medium text-foreground mb-1">17</div>
               <div className="text-sm font-semibold text-foreground uppercase tracking-wider">Risk Gates</div>
-              <div className="text-sm text-foreground/70 mt-1">On every order</div>
+              <div className="text-sm text-muted-foreground mt-1">On every order</div>
             </div>
           </div>
 
@@ -184,7 +170,7 @@ const CaseStudyWinzinvest: React.FC = () => {
             href="https://winzinvest.com"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-6 py-3 bg-primary hover:bg-primary/90 text-primary-foreground font-semibold rounded-lg transition-colors"
+            className="ds-button ds-button--primary ds-button--lg"
           >
             View Live Platform
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -209,7 +195,7 @@ const CaseStudyWinzinvest: React.FC = () => {
 
         {/* The Challenge */}
         <section className="mb-16">
-          <h2 className="font-serif text-4xl font-bold mb-6">The Challenge</h2>
+          <h2 className="font-display text-4xl font-medium mb-6">The Challenge</h2>
           <div className="prose prose-lg max-w-none">
             <p className="text-muted-foreground leading-relaxed mb-4">
               For RIAs and family offices, managing options rolls, stop adjustments, regime shifts, and covered call writes across dozens of accounts is operationally brutal. Handling it manually leads to inconsistency, missed trades, and unintended exposure.
@@ -225,10 +211,10 @@ const CaseStudyWinzinvest: React.FC = () => {
 
         {/* The Solution */}
         <section className="mb-16">
-          <h2 className="font-serif text-4xl font-bold mb-6">The Solution</h2>
+          <h2 className="font-display text-4xl font-medium mb-6">The Solution</h2>
 
-          <div className="bg-gradient-to-r from-cyan-500/10 to-blue-500/10 border border-cyan-600/30 rounded-lg p-6 mb-8">
-            <h3 className="text-xl font-bold mb-3 text-primary">What Winzinvest is</h3>
+          <div className="bg-note-tint border border-note-line rounded-lg p-6 mb-8">
+            <h3 className="text-xl font-medium mb-3 text-primary">What Winzinvest is</h3>
             <p className="text-muted-foreground leading-relaxed">
               A B2B SaaS execution engine that sits between the advisor's strategy and Interactive Brokers. It automates the repeatable mechanics of rules-based trading while enforcing a rigorous, 17-gate risk framework. Every order must clear all 17 checks before reaching the broker.
             </p>
@@ -251,7 +237,7 @@ const CaseStudyWinzinvest: React.FC = () => {
 
         {/* Dashboard */}
         <section className="mb-16">
-          <h2 className="font-serif text-4xl font-bold mb-6">The Dashboard</h2>
+          <h2 className="font-display text-4xl font-medium mb-6">The Dashboard</h2>
           <p className="text-muted-foreground leading-relaxed mb-8">
             The dashboard is the operational nerve center. It surfaces risk state at a glance: leverage, execution regime, gate status, and active macro events. The screen shows risk state first and leaves vanity metrics out.
           </p>
@@ -266,9 +252,9 @@ const CaseStudyWinzinvest: React.FC = () => {
 
         {/* Product Breakthrough */}
         <section className="mb-16">
-          <div className="border border-cyan-600/40 rounded-xl p-8 bg-gradient-to-br from-cyan-900/10 to-blue-900/10">
+          <div className="border border-note-line rounded-lg p-8 bg-note-tint">
             <div className="text-primary text-sm font-semibold uppercase tracking-widest mb-3">Product Breakthrough</div>
-            <h2 className="font-serif text-3xl font-bold mb-4">Execution Controls, Not Trading Signals</h2>
+            <h2 className="font-display text-3xl font-medium mb-4">Execution Controls, Not Trading Signals</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
               The early positioning was "better trading signals." It didn't land. The real pain point for wealth managers isn't finding trade ideas; it's the mechanical execution and compliance tracking of those ideas across multiple client accounts.
             </p>
@@ -280,7 +266,7 @@ const CaseStudyWinzinvest: React.FC = () => {
 
         {/* What Happened Today */}
         <section className="mb-16">
-          <h2 className="font-serif text-4xl font-bold mb-6">Transparent Execution Logic</h2>
+          <h2 className="font-display text-4xl font-medium mb-6">Transparent Execution Logic</h2>
           <p className="text-muted-foreground leading-relaxed mb-8">
             The "What Happened Today" module is one of the most important design decisions in the product. It shows what was blocked and exactly which risk gate triggered the block, alongside what executed. Advisors can hand this to a compliance officer and it explains itself. That's rare in trading software.
           </p>
@@ -289,7 +275,7 @@ const CaseStudyWinzinvest: React.FC = () => {
 
         {/* Signals */}
         <section className="mb-16">
-          <h2 className="font-serif text-4xl font-bold mb-6">Trading Signals</h2>
+          <h2 className="font-display text-4xl font-medium mb-6">Trading Signals</h2>
           <p className="text-muted-foreground leading-relaxed mb-8">
             The Signals view surfaces daily trade candidates with conviction scores, entry/stop/target levels, and risk-to-reward ratios. Manual-tier subscribers use this as a decision framework; automation-tier subscribers have it executed directly. The same signal powers both tiers.
           </p>
@@ -308,7 +294,7 @@ const CaseStudyWinzinvest: React.FC = () => {
 
         {/* System Architecture */}
         <section className="mb-16">
-          <h2 className="font-serif text-4xl font-bold mb-6">System Architecture</h2>
+          <h2 className="font-display text-4xl font-medium mb-6">System Architecture</h2>
           <p className="text-muted-foreground leading-relaxed mb-8">
             The platform is built on a core principle: risk controls are designed to block, not to enable. Every order passes through four stages before execution, and the system logs each stage whether the order fires or not.
           </p>
@@ -321,7 +307,7 @@ const CaseStudyWinzinvest: React.FC = () => {
               { n: '04', title: 'Session Monitoring', desc: 'Positions are tracked continuously, managing exit targets, failed-setup exits, and auto-rolling options at 7 DTE' },
             ].map((s) => (
               <div key={s.n} className="flex gap-5 bg-muted border border-border rounded-lg p-5">
-                <div className="text-2xl font-bold text-primary/80 font-serif w-8 shrink-0">{s.n}</div>
+                <div className="text-2xl font-bold text-primary/80 font-display w-8 shrink-0">{s.n}</div>
                 <div>
                   <div className="font-semibold text-foreground mb-1">{s.title}</div>
                   <div className="text-muted-foreground text-sm leading-relaxed">{s.desc}</div>
@@ -339,14 +325,14 @@ const CaseStudyWinzinvest: React.FC = () => {
 
         {/* Firm Command Center */}
         <section className="mb-16">
-          <h2 className="font-serif text-4xl font-bold mb-6">Firm Command Center</h2>
+          <h2 className="font-display text-4xl font-medium mb-6">Firm Command Center</h2>
           <p className="text-muted-foreground leading-relaxed mb-8">
             Phase 3 of the product introduces multi-account oversight. Advisors get firm-wide status, a sleeve registry, and a governance queue that surfaces items requiring compliance attention. The authenticated workspace keeps the firm's context persistent across all views, so context never gets lost when switching between accounts.
           </p>
         </section>
 
         <section className="mb-16">
-          <h2 className="font-serif text-4xl font-bold mb-6">Platform overview</h2>
+          <h2 className="font-display text-4xl font-medium mb-6">Platform overview</h2>
 
           <div className="grid gap-4 mb-8">
             <div className="rounded-lg overflow-hidden border border-border/50">
@@ -358,7 +344,7 @@ const CaseStudyWinzinvest: React.FC = () => {
 
         {/* Technical Stack */}
         <section className="mb-16">
-          <h2 className="font-serif text-4xl font-bold mb-6">Technical Stack</h2>
+          <h2 className="font-display text-4xl font-medium mb-6">Technical Stack</h2>
           <div className="grid md:grid-cols-2 gap-5">
             <div className="bg-muted border border-border rounded-lg p-6">
               <h4 className="text-sm font-bold text-primary uppercase tracking-wider mb-4">Frontend</h4>
@@ -395,21 +381,21 @@ const CaseStudyWinzinvest: React.FC = () => {
 
         {/* What This Demonstrates */}
         <section className="mb-16">
-          <h2 className="font-serif text-4xl font-bold mb-6">What This Demonstrates</h2>
+          <h2 className="font-display text-4xl font-medium mb-6">What This Demonstrates</h2>
           <div className="space-y-5">
-            <div className="bg-muted border border-cyan-700/30 rounded-lg p-6">
+            <div className="bg-muted border border-note-line rounded-lg p-6">
               <h4 className="font-bold text-foreground mb-2">Mission-critical software design</h4>
               <p className="text-muted-foreground text-sm leading-relaxed">
                 Winzinvest operates where accuracy and risk management are non-negotiable. Every interface decision was made with real capital consequences in mind: information hierarchy, transparent logic, calm visual language, and zero tolerance for ambiguity in execution state.
               </p>
             </div>
-            <div className="bg-muted border border-cyan-700/30 rounded-lg p-6">
+            <div className="bg-muted border border-note-line rounded-lg p-6">
               <h4 className="font-bold text-foreground mb-2">Systems thinking beyond the UI</h4>
               <p className="text-muted-foreground text-sm leading-relaxed">
                 The product required architecting fault-tolerant execution pipelines, beyond just screens. The 17-gate validation system, hard stops at the broker level, and session monitoring are all engineering decisions with direct UX consequences.
               </p>
             </div>
-            <div className="bg-muted border border-cyan-700/30 rounded-lg p-6">
+            <div className="bg-muted border border-note-line rounded-lg p-6">
               <h4 className="font-bold text-foreground mb-2">B2B SaaS in a regulated space</h4>
               <p className="text-muted-foreground text-sm leading-relaxed">
                 Building for RIAs means understanding compliance requirements, custodian relationships, and fiduciary obligations. The product integrates with existing legacy infrastructure (IBKR), never touches client funds, and produces auditable logs that hold up to regulatory scrutiny.
@@ -419,7 +405,7 @@ const CaseStudyWinzinvest: React.FC = () => {
         </section>
 
         <section className="mb-16">
-          <h2 className="font-serif text-4xl font-bold mb-6">Where the customer costs are</h2>
+          <h2 className="font-display text-4xl font-medium mb-6">Where the customer costs are</h2>
           <div className="prose prose-lg max-w-none">
             <p className="text-muted-foreground leading-relaxed mb-4">
               The product can be built quickly now. Getting an advisor to choose it is the part that stays slow. In{" "}
@@ -467,7 +453,7 @@ const CaseStudyWinzinvest: React.FC = () => {
               </svg>
             </a>
           </div>
-          <Link href="/contact?intent=consulting" className="inline-flex items-center gap-2 px-6 py-3 bg-muted hover:bg-white/15 border border-border text-foreground font-semibold rounded-lg transition-colors">
+          <Link href="/contact?intent=consulting" className="ds-button ds-button--secondary ds-button--lg">
               Let's Talk
           </Link>
         </section>

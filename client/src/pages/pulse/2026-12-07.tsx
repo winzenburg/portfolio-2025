@@ -28,10 +28,10 @@ function VideoLink({ href, title }: { href: string; title: string }) {
 function HeatBadge({ level }: { level: "HIGH" | "MEDIUM" | "EMERGING" }) {
   const styles =
     level === "HIGH"
-      ? "text-red-700 bg-red-50 border-red-200"
+      ? "text-destructive bg-destructive-tint border-destructive-line"
       : level === "MEDIUM"
-        ? "text-blue-700 bg-blue-50 border-blue-200"
-        : "text-amber-700 bg-amber-50 border-amber-200";
+        ? "text-primary bg-note-tint border-note-line"
+        : "text-warning bg-warning-tint border-warning-line";
 
   return (
     <span
@@ -135,7 +135,7 @@ export default function Pulse20261207() {
             <p className="text-sm font-medium tracking-widest text-primary uppercase mb-4">
               Signal Over Noise
             </p>
-            <h1 className="text-3xl md:text-4xl font-bold text-foreground leading-tight mb-5">
+            <h1 className="text-3xl md:text-4xl font-medium text-foreground leading-tight mb-5">
               Week of December 7, 2026
             </h1>
             <figure className="mb-8">
@@ -184,7 +184,7 @@ export default function Pulse20261207() {
             <div className="rounded-lg border border-border/50 bg-muted/40 px-6 py-5 mb-6 not-prose">
               <div className="flex items-center gap-3 mb-3">
                 <HeatBadge level="HIGH" />
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   Voice agents: the stack is commoditizing, the sales motion is not
                 </h3>
               </div>
@@ -218,7 +218,7 @@ export default function Pulse20261207() {
             <div className="rounded-lg border border-border/50 bg-muted/40 px-6 py-5 mb-6 not-prose">
               <div className="flex items-center gap-3 mb-3">
                 <HeatBadge level="HIGH" />
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   Software margin is collapsing; distribution and proprietary workflow are the moat
                 </h3>
               </div>
@@ -252,7 +252,7 @@ export default function Pulse20261207() {
             <div className="rounded-lg border border-border/50 bg-muted/40 px-6 py-5 mb-6 not-prose">
               <div className="flex items-center gap-3 mb-3">
                 <HeatBadge level="HIGH" />
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   The agent org chart: three founders, shared memory, human gates
                 </h3>
               </div>
@@ -282,7 +282,7 @@ export default function Pulse20261207() {
             <div className="rounded-lg border border-border/50 bg-muted/40 px-6 py-5 mb-6 not-prose">
               <div className="flex items-center gap-3 mb-3">
                 <HeatBadge level="MEDIUM" />
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   Intent is the interface: design for agents and the humans supervising them
                 </h3>
               </div>
@@ -316,7 +316,7 @@ export default function Pulse20261207() {
             <div className="rounded-lg border border-border/50 bg-muted/40 px-6 py-5 mb-6 not-prose">
               <div className="flex items-center gap-3 mb-3">
                 <HeatBadge level="EMERGING" />
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   Cheap judgment, expensive trust
                 </h3>
               </div>
@@ -349,7 +349,7 @@ export default function Pulse20261207() {
             </div>
 
             <div className="my-10 border-t border-border pt-10 not-prose">
-              <h2 className="text-xl font-bold text-foreground mb-2">
+              <h2 className="text-xl font-medium text-foreground mb-2">
                 Breakout videos: Worth the hour
               </h2>
               <ol className="space-y-5">
@@ -375,7 +375,7 @@ export default function Pulse20261207() {
             </div>
 
             <div className="my-10 border-t border-border pt-10 not-prose">
-              <h2 className="text-xl font-bold text-foreground mb-2">
+              <h2 className="text-xl font-medium text-foreground mb-2">
                 Curated watchlist: Three to queue
               </h2>
               <ol className="space-y-5">

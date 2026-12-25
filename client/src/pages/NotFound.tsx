@@ -53,36 +53,36 @@ export default function NotFound() {
         aside={
           <p
             aria-hidden="true"
-            className="font-display text-[7.5rem] leading-none tracking-[-0.05em] text-ink sm:text-[9rem] lg:text-right"
+            className="font-display text-[7.5rem] leading-none tracking-[-0.05em] text-foreground sm:text-[9rem] lg:text-right"
           >
             404
           </p>
         }
       />
 
-      <Section tone="navy" compact labelledBy="not-found-links-heading">
+      <Section tone="muted" compact labelledBy="not-found-links-heading">
         <SectionHeading
           id="not-found-links-heading"
           eyebrow="Try one of these"
           title="Where you were probably headed"
         />
-        <ul className="border-t border-band/25">
+        <ul className="border-t border-border">
           {DESTINATIONS.map((destination) => (
-            <li key={destination.href} className="border-b border-band/25">
+            <li key={destination.href} className="border-b border-border">
               <Link
                 href={destination.href}
-                className="group flex items-baseline gap-6 py-6 text-band transition-colors duration-200 hover:text-white"
+                className="group flex items-baseline gap-6 py-6 text-foreground transition-colors duration-200"
               >
                 <span className="min-w-0 flex-1 md:flex md:items-baseline md:gap-10">
-                  <span className="block font-display text-2xl tracking-[-0.02em] text-band group-hover:text-white md:w-48 md:shrink-0">
+                  <span className="block font-display text-2xl tracking-[-0.02em] text-foreground group-hover:text-primary md:w-48 md:shrink-0">
                     {destination.label}
                   </span>
-                  <span className="mt-1 block text-sm leading-relaxed text-band-muted group-hover:text-white md:mt-0">
+                  <span className="mt-1 block text-sm leading-relaxed text-muted-foreground md:mt-0">
                     {destination.note}
                   </span>
                 </span>
                 <ArrowRight
-                  className="h-4 w-4 shrink-0 text-band-muted"
+                  className="h-4 w-4 shrink-0 text-muted-foreground"
                   aria-hidden="true"
                 />
               </Link>

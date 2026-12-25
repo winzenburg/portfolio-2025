@@ -105,7 +105,7 @@ const INSTALL_STEPS = [
     body: (
       <>
         Run the competency pack&apos;s install script for Cursor (
-        <code className="whitespace-nowrap rounded bg-slate-950/60 px-1.5 py-0.5 text-cyan-300">
+        <code className="whitespace-nowrap rounded bg-muted px-1.5 py-0.5 text-primary">
           ./install.sh cursor
         </code>
         ) or Grok Build.
@@ -117,7 +117,7 @@ const INSTALL_STEPS = [
     body: (
       <>
         For skill selection in every Cursor project, run{" "}
-        <code className="whitespace-nowrap rounded bg-slate-950/60 px-1.5 py-0.5 text-cyan-300">
+        <code className="whitespace-nowrap rounded bg-muted px-1.5 py-0.5 text-primary">
           ./install.sh cursor-global
         </code>{" "}
         and paste the user rule into{" "}
@@ -133,12 +133,12 @@ const INSTALL_STEPS = [
     body: (
       <>
         Double Diamond{" "}
-        <code className="rounded bg-slate-950/60 px-1.5 py-0.5 text-cyan-300">
+        <code className="rounded bg-muted px-1.5 py-0.5 text-primary">
           .skill
         </code>{" "}
         files load as individual agent skills. Grok web accepts the
         self-contained markdown in the competency pack&apos;s{" "}
-        <code className="rounded bg-slate-950/60 px-1.5 py-0.5 text-cyan-300">
+        <code className="rounded bg-muted px-1.5 py-0.5 text-primary">
           grok-web/
         </code>{" "}
         folder.
@@ -536,7 +536,7 @@ const PHASES: Phase[] = [
 
 function FormatChip({ format }: { format: string }) {
   return (
-    <span className="inline-flex h-9 w-12 shrink-0 items-center justify-center rounded-md border border-border/60 bg-background/60 text-[0.65rem] font-semibold tracking-[0.12em] text-muted-foreground">
+    <span className="inline-flex h-9 w-12 shrink-0 items-center justify-center rounded-md border border-border/60 bg-background/60 text-xs font-semibold tracking-[0.12em] text-muted-foreground">
       {format}
     </span>
   );
@@ -569,14 +569,14 @@ function PhaseBlock({ phase, index }: { phase: Phase; index: number }) {
                 className={`h-px w-10 ${accent.rule}`}
               />
               <span
-                className={`rounded-full border px-2.5 py-0.5 text-[0.65rem] font-medium uppercase tracking-[0.16em] ${accent.border} ${accent.bg} ${accent.text}`}
+                className={`rounded-full border px-2.5 py-0.5 text-xs font-medium uppercase tracking-[0.1em] ${accent.border} ${accent.bg} ${accent.text}`}
               >
                 {phase.mode}
               </span>
             </div>
             <h3
               id={headingId}
-              className="mb-3 text-3xl font-bold tracking-tight text-foreground"
+              className="mb-3 text-3xl font-medium tracking-tight text-foreground"
             >
               {phase.name}
             </h3>
@@ -586,7 +586,7 @@ function PhaseBlock({ phase, index }: { phase: Phase; index: number }) {
         </div>
 
         <div className="lg:col-span-8">
-          <h4 className="mb-6 text-xs uppercase tracking-[0.16em] text-muted-foreground">
+          <h4 className="mb-6 text-xs uppercase tracking-[0.1em] text-muted-foreground">
             Double Diamond method areas
           </h4>
           <div className="divide-y divide-border/60 border-y border-border/60">
@@ -621,13 +621,13 @@ function PhaseBlock({ phase, index }: { phase: Phase; index: number }) {
             ))}
           </div>
 
-          <h4 className="mb-4 mt-10 text-xs uppercase tracking-[0.16em] text-muted-foreground">
+          <h4 className="mb-4 mt-10 text-xs uppercase tracking-[0.1em] text-muted-foreground">
             Competency skills that pair with {phase.name}
           </h4>
           <ul className="grid gap-x-8 gap-y-3 md:grid-cols-2">
             {phase.competency.map((skill) => (
               <li key={skill.name} className="text-sm leading-relaxed">
-                <code className="rounded bg-slate-950/60 px-1.5 py-0.5 text-cyan-300">
+                <code className="rounded bg-muted px-1.5 py-0.5 text-primary">
                   {skill.name}
                 </code>
                 <span className="text-muted-foreground"> {skill.summary}</span>
@@ -718,7 +718,7 @@ export default function Resources() {
           </div>
 
           <div className="lg:col-span-6 lg:col-start-7">
-            <h3 className="mb-6 text-xs uppercase tracking-[0.16em] text-muted-foreground">
+            <h3 className="mb-6 text-xs uppercase tracking-[0.1em] text-muted-foreground">
               How the router chains them
             </h3>
             <ol className="relative">
@@ -730,7 +730,7 @@ export default function Resources() {
                       className="absolute left-[0.6875rem] top-7 bottom-0 w-px bg-border/60"
                     />
                   ) : null}
-                  <span className="relative z-10 mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-primary/40 bg-background text-[0.65rem] font-semibold text-primary">
+                  <span className="relative z-10 mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-primary/40 bg-background text-xs font-semibold text-primary">
                     {index + 1}
                   </span>
                   <div>
@@ -742,9 +742,9 @@ export default function Resources() {
                 </li>
               ))}
             </ol>
-            <p className="mt-2 rounded-xl border border-primary/30 bg-primary/10 p-5 text-sm leading-relaxed text-foreground">
+            <p className="mt-2 rounded-lg border border-primary/30 bg-primary/10 p-5 text-sm leading-relaxed text-foreground">
               Unsure where to start? Use{" "}
-              <code className="rounded bg-slate-950/60 px-1.5 py-0.5 text-cyan-300">
+              <code className="rounded bg-muted px-1.5 py-0.5 text-primary">
                 competency-router
               </code>
               . It classifies the request, picks a playbook, applies phase exit
@@ -769,14 +769,14 @@ export default function Resources() {
           <a
             href={resourceHref(fullPack.filename)}
             download
-            className="group mb-14 block rounded-2xl border border-primary/30 bg-gradient-to-br from-cyan-950/50 via-slate-900/40 to-slate-900/20 p-8 transition-colors hover:border-primary/60 md:p-10"
+            className="group mb-14 block rounded-lg border border-primary/30 bg-note-tint p-8 transition-colors hover:border-primary/60 md:p-10"
           >
             <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
               <div className="lg:col-span-7">
                 <p className="mb-4 text-xs font-medium uppercase tracking-[0.2em] text-primary">
                   Recommended
                 </p>
-                <h3 className="mb-4 text-2xl font-bold text-foreground md:text-3xl">
+                <h3 className="mb-4 text-2xl font-medium text-foreground md:text-3xl">
                   {fullPack.title}
                 </h3>
                 <p className="mb-8 max-w-xl leading-relaxed text-muted-foreground">
@@ -788,7 +788,7 @@ export default function Resources() {
                 </span>
               </div>
               <div className="lg:col-span-5">
-                <p className="mb-4 text-xs uppercase tracking-[0.16em] text-muted-foreground">
+                <p className="mb-4 text-xs uppercase tracking-[0.1em] text-muted-foreground">
                   What&apos;s inside
                 </p>
                 <ul className="divide-y divide-border/60 border-t border-border/60">
@@ -798,7 +798,7 @@ export default function Resources() {
                       className="flex items-baseline justify-between gap-4 py-2.5 text-sm text-muted-foreground"
                     >
                       <span>{item.title}</span>
-                      <span className="shrink-0 text-[0.65rem] font-semibold tracking-[0.12em] text-muted-foreground">
+                      <span className="shrink-0 text-xs font-semibold tracking-[0.12em] text-muted-foreground">
                         {item.format}
                       </span>
                     </li>
@@ -809,7 +809,7 @@ export default function Resources() {
           </a>
         </Reveal>
 
-        <h3 className="mb-5 text-xs uppercase tracking-[0.16em] text-muted-foreground">
+        <h3 className="mb-5 text-xs uppercase tracking-[0.1em] text-muted-foreground">
           Individual files
         </h3>
         <ul className="divide-y divide-border/60 border-y border-border/60">
@@ -818,7 +818,7 @@ export default function Resources() {
               <a
                 href={resourceHref(item.filename)}
                 download
-                className="group grid grid-cols-[3rem_1fr_1.25rem] items-start gap-x-5 gap-y-2 py-6 transition-colors hover:bg-white/5 md:grid-cols-[3rem_minmax(0,18rem)_1fr_1.25rem] md:items-center md:gap-x-8"
+                className="group grid grid-cols-[3rem_1fr_1.25rem] items-start gap-x-5 gap-y-2 py-6 transition-colors hover:bg-muted md:grid-cols-[3rem_minmax(0,18rem)_1fr_1.25rem] md:items-center md:gap-x-8"
               >
                 <FormatChip format={item.format} />
                 <div className="min-w-0">
@@ -826,7 +826,7 @@ export default function Resources() {
                     {item.title}
                   </h4>
                   {item.skillCount ? (
-                    <p className="mt-1 text-xs uppercase tracking-[0.14em] text-muted-foreground">
+                    <p className="mt-1 text-xs uppercase tracking-[0.1em] text-muted-foreground">
                       {item.skillCount} skills
                     </p>
                   ) : null}
@@ -875,7 +875,7 @@ export default function Resources() {
 
       {/* Install */}
       <Section labelledBy="install-heading">
-        <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
+        <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-4">
             <Eyebrow className="mb-4">How to install</Eyebrow>
             <SectionTitle id="install-heading">
@@ -887,17 +887,17 @@ export default function Resources() {
             </p>
           </div>
           <div className="lg:col-span-7 lg:col-start-6">
-            <ol className="divide-y divide-border/60 overflow-hidden rounded-xl border border-border/60 bg-background/40">
+            <ol className="divide-y divide-border/60 overflow-hidden rounded-lg border border-border/60 bg-background/40">
               {INSTALL_STEPS.map((step, index) => (
                 <li key={step.title} className="flex gap-5 p-6 md:p-7">
                   <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-primary/40 bg-background text-xs font-semibold text-primary">
                     {index + 1}
                   </span>
-                  <div>
-                    <h3 className="mb-2 font-semibold text-foreground">
+                  <div className="min-w-0">
+                    <h3 className="mb-2 font-medium text-foreground">
                       {step.title}
                     </h3>
-                    <p className="leading-relaxed text-muted-foreground">{step.body}</p>
+                    <p className="[overflow-wrap:anywhere] leading-relaxed text-muted-foreground">{step.body}</p>
                   </div>
                 </li>
               ))}

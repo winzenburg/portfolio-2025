@@ -1,3 +1,4 @@
+import { No, Yes } from "@/components/Mark";
 import ResponsiveNav from "@/components/ResponsiveNav";
 import { Link } from "wouter";
 import { ArrowLeft, ArrowRight } from "lucide-react";
@@ -50,7 +51,7 @@ export default function AITechStack() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The AI-Powered Design Tech Stack: My Exact Workflow
             </h1>
 
@@ -65,7 +66,7 @@ export default function AITechStack() {
               So here it is. My complete tech stack, laid out with brutal honesty about what works, what doesn't, and where the actual value lives. I'm not going to tell you about every tool that exists, there are dozens of AI-powered design tools launching every month. I'm going to tell you about the specific tools I use every day to ship production-quality work at a pace that would have seemed impossible three years ago.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Philosophy Behind the Stack
             </h2>
 
@@ -92,7 +93,7 @@ export default function AITechStack() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Design Phase: Where Strategy Meets Speed
             </h2>
 
@@ -100,7 +101,7 @@ export default function AITechStack() {
               The design phase is where everything starts, and it's where I've seen the most dramatic transformation in workflow over the past two years. Traditional design workflows assumed that quality required time, that good design meant iterating slowly through multiple rounds of feedback and refinement. AI hasn't eliminated the need for quality or iteration, but it's fundamentally changed the speed at which you can generate options and explore variations.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-10 mb-4">
               Figma: The Strategic Foundation
             </h3>
 
@@ -116,7 +117,7 @@ export default function AITechStack() {
               The work I do in Figma creates the framework that AI tools then execute against. I design the architecture. AI fills in the implementation. This division of labor is what makes the whole system work, Figma for strategy, AI for execution.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-10 mb-4">
               V0: The Design Generation Engine
             </h3>
 
@@ -139,7 +140,7 @@ export default function AITechStack() {
               This isn't about replacing design skills. I still need to know what makes a good data table, what interactions users expect, what accessibility requirements matter. But V0 handles the mechanical work of translating those requirements into a working implementation. It's like having a senior designer who can instantly produce pixel-perfect mockups from your specifications.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Development Phase: Where AI Becomes a Multiplier
             </h2>
 
@@ -147,7 +148,7 @@ export default function AITechStack() {
               The development phase is where AI has the most dramatic impact on productivity. Not because it replaces developers, it doesn't, but because it removes almost all of the friction between thinking about what you want to build and having working code in front of you.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-10 mb-4">
               Cursor: The One I'd Keep
             </h3>
 
@@ -169,7 +170,7 @@ export default function AITechStack() {
                 <div className="text-3xl font-bold text-primary mb-2">3-5 min</div>
                 <div className="text-muted-foreground text-sm font-semibold">With Cursor</div>
               </div>
-              <div className="bg-muted/50 border border-cyan-900/50 rounded-lg p-6 text-center">
+              <div className="bg-muted/50 border border-note-line rounded-lg p-6 text-center">
                 <div className="text-3xl font-bold text-primary mb-2">Faster</div>
                 <div className="text-muted-foreground text-sm">Per component</div>
               </div>
@@ -183,7 +184,7 @@ export default function AITechStack() {
               I spend two to three minutes reviewing the generated code and another one to two minutes making refinements, adjusting edge cases, tweaking the API to match specific requirements, ensuring the implementation matches my mental model. Total time from idea to production-ready component: five minutes. The quality stayed high.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-10 mb-4">
               GitHub Copilot: The Silent Partner
             </h3>
 
@@ -199,7 +200,7 @@ export default function AITechStack() {
               The real value of Copilot is that it reduces context switching, even more than the time it saves (and reducing typing by forty to fifty percent is significant on its own). When I'm implementing a complex feature, I can stay focused on the strategic logic while Copilot handles the mechanical implementation details. I don't need to stop and think about the exact syntax for a TypeScript generic or the proper way to structure a test case. Copilot handles that automatically, keeping me in flow.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Testing & Quality: Automation That Actually Works
             </h2>
 
@@ -207,7 +208,7 @@ export default function AITechStack() {
               Testing is where most design systems fail to maintain quality over time. Manual testing doesn't scale. Teams start with good intentions about comprehensive test coverage, but as the component library grows and timelines compress, testing becomes the thing that gets skipped. AI doesn't make testing optional, it makes comprehensive testing feasible.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-10 mb-4">
               Playwright: Testing at Scale
             </h3>
 
@@ -223,7 +224,7 @@ export default function AITechStack() {
               More importantly, the tests stay current. When I update a component, I can regenerate the tests to match the new implementation. The barrier to maintaining comprehensive test coverage essentially disappears. This isn't theoretical, I've used this approach on production design systems serving millions of users, and the test coverage has caught real bugs that would have made it to production in a traditional workflow.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-10 mb-4">
               Axe DevTools: Accessibility Without Compromise
             </h3>
 
@@ -239,7 +240,7 @@ export default function AITechStack() {
               The result is that every component ships with full WCAG 2.2 AA compliance, not as an afterthought but as an automatic part of the development workflow. Accessibility stops being a separate phase that happens after implementation and becomes a built-in quality gate that's enforced automatically.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Documentation: The Problem Nobody Solved Until AI
             </h2>
 
@@ -247,7 +248,7 @@ export default function AITechStack() {
               Documentation is where most design systems die. Teams create comprehensive documentation during the build phase, then watch it slowly become outdated as the system evolves. The documentation becomes a liability, misleading teams about how components actually work, rather than an asset. AI finally makes dynamic, automatically-updated documentation feasible.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-10 mb-4">
               Storybook: Living Component Documentation
             </h3>
 
@@ -259,7 +260,7 @@ export default function AITechStack() {
               When I create a component in Cursor, it automatically generates Storybook stories that cover all props, variants, and states. The stories include usage examples, accessibility guidelines, and code snippets that teams can copy directly into their projects. When the component changes, the stories update automatically. Documentation stays current because it's generated from the source of truth, the component code itself.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-10 mb-4">
               Mintlify: The Documentation Layer That Gets Used
             </h3>
 
@@ -271,7 +272,7 @@ export default function AITechStack() {
               This is the difference between documentation that exists and documentation that gets used. Traditional documentation requires designers to navigate complex information architectures, scan through pages looking for relevant information, and piece together examples from multiple sources. Mintlify lets them ask "how do I build a data table with sorting" and get an immediate, specific answer with working code examples. The adoption impact is measurable, documentation that actually gets referenced instead of ignored.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Deployment & Infrastructure: Speed as a Feature
             </h2>
 
@@ -279,7 +280,7 @@ export default function AITechStack() {
               Fast deployment cycles aren't a nice-to-have, they're essential to making AI-powered workflows effective. When you can generate new components in minutes, waiting hours or days for deployment becomes the bottleneck. The infrastructure needs to move at the same speed as the development workflow.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-10 mb-4">
               Vercel: Deployment Without Friction
             </h3>
 
@@ -291,7 +292,7 @@ export default function AITechStack() {
               This speed matters because it enables rapid iteration. I can generate a component, deploy it, test it in production conditions, gather feedback, and iterate, all within an hour. The deployment infrastructure never becomes the constraint on iteration speed.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-10 mb-4">
               GitHub Actions: The Quality Enforcement Layer
             </h3>
 
@@ -303,7 +304,7 @@ export default function AITechStack() {
               This automation is what makes the quality standards enforceable at scale. Issues get caught before they reach production, not after. The CI/CD pipeline becomes the quality gate that ensures every component meets standards regardless of how quickly it was generated. Fast development speed doesn't mean compromised quality, it means quality checks happen automatically and continuously rather than manually at the end.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Complete Picture
             </h2>
 
@@ -340,7 +341,7 @@ export default function AITechStack() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The ROI Nobody Talks About
             </h2>
 
@@ -358,19 +359,19 @@ export default function AITechStack() {
                 <div className="text-destructive font-semibold mb-4 uppercase text-sm tracking-wider">Traditional Approach</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground"><strong>Timeline:</strong> 12 months</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground"><strong>Cost:</strong> $800K-$1.2M (labor)</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground"><strong>Tools:</strong> ~$500/month</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground"><strong>Team size:</strong> 4-6 people</span>
                   </div>
                 </div>
@@ -379,19 +380,19 @@ export default function AITechStack() {
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">AI-Augmented Approach</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground"><strong>Timeline:</strong> 4 weeks</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground"><strong>Cost:</strong> Comparable quality, in less time</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground"><strong>Tools:</strong> ~$112/month</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground"><strong>Team size:</strong> 1-2 people</span>
                   </div>
                 </div>
@@ -439,7 +440,7 @@ export default function AITechStack() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Implementation Reality
             </h2>
 
@@ -490,7 +491,7 @@ export default function AITechStack() {
               Days nine and ten handle deployment and launch. Deploy your design system to Vercel, configure preview environments so teams can review changes before they go live, set up analytics to track component usage, and launch to your broader team. Total onboarding time from zero to full productivity: two weeks.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What Success Actually Requires
             </h2>
 
@@ -522,7 +523,7 @@ export default function AITechStack() {
               But understand where humans remain essential. Design system architecture still requires human judgment about which components should exist and how they should relate. Component API design needs someone who understands both technical constraints and user needs. Quality standards require human definition of what "good" actually means. Business priorities need someone who can balance competing demands and make strategic tradeoffs. Team collaboration and stakeholder management remain fundamentally human activities where AI provides limited value.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Questions Everyone Asks
             </h2>
 
@@ -554,12 +555,12 @@ export default function AITechStack() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Competitive Reality Nobody Wants to Acknowledge
             </h2>
 
@@ -577,19 +578,19 @@ export default function AITechStack() {
                 <div className="text-destructive font-semibold mb-4 uppercase text-sm tracking-wider">Traditional Workflows</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Spend months on design systems</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Struggle with test coverage</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Fix accessibility post-launch</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Can't iterate quickly enough</span>
                   </div>
                 </div>
@@ -598,19 +599,19 @@ export default function AITechStack() {
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">AI-Augmented Workflows</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Build design systems in weeks</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Maintain thorough test coverage</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Ship with full accessibility compliance</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Iterate based on real usage</span>
                   </div>
                 </div>
@@ -633,9 +634,9 @@ export default function AITechStack() {
             </p>
 
             <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-              <h3 className="text-2xl font-bold text-foreground mb-4">Tools for an AI-augmented design team</h3>
+              <h3 className="text-2xl font-medium text-foreground mb-4">Tools for an AI-augmented design team</h3>
               <p className="text-muted-foreground mb-6">If your team is about to fund an AI feature and nobody has agreed on the job it does for the user, that is where I start. Thirty minutes, no deck.</p>
-              <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+              <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                   Talk through your product bet
               </Link>
             </div>

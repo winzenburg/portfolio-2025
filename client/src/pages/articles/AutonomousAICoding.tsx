@@ -1,3 +1,4 @@
+import { No, Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -50,7 +51,7 @@ export default function AutonomousAICoding() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               Autonomous AI Coding: Building Features Overnight
             </h1>
 
@@ -81,7 +82,7 @@ export default function AutonomousAICoding() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Problem: Coding Is Still the Bottleneck
             </h2>
 
@@ -118,7 +119,7 @@ export default function AutonomousAICoding() {
               The math is brutal. I could validate five product ideas in a week, but I could only implement one. The implementation bottleneck wasn't lack of coding speed, it was the serial nature of human attention. I can't code on three features simultaneously. But autonomous agents can.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               How Autonomous Coding Actually Works
             </h2>
 
@@ -134,7 +135,7 @@ export default function AutonomousAICoding() {
               Autonomous agents follow the same loop. But with one critical difference: each iteration gets a fresh context window. No context pollution from previous stories. No accumulated errors. No fatigue. Each story is independent.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               The Four-Phase Autonomous Workflow
             </h3>
 
@@ -174,7 +175,7 @@ export default function AutonomousAICoding() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Real Example: Admin Dashboard Feature
             </h2>
 
@@ -182,7 +183,7 @@ export default function AutonomousAICoding() {
               Let me walk you through a real build I did last month. The feature: an admin dashboard with member engagement tracking, content analytics, group performance metrics, and export functionality. Estimated manual coding time: 12 hours.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               The PRD (45 minutes to write)
             </h3>
 
@@ -218,23 +219,23 @@ export default function AutonomousAICoding() {
             <div className="my-8 bg-muted/30 border border-border rounded-lg p-6">
               <ul className="space-y-3 text-muted-foreground text-sm">
                 <li className="flex items-start gap-3">
-                  <span className="text-primary mt-1">✓</span>
+                  <span className="text-primary mt-1"><Yes /></span>
                   <span>Chart component renders using Chart.js library</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-primary mt-1">✓</span>
+                  <span className="text-primary mt-1"><Yes /></span>
                   <span>Component accepts data prop in format: Array&lt;{'{'}date: string, value: number{'}'}&gt;</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-primary mt-1">✓</span>
+                  <span className="text-primary mt-1"><Yes /></span>
                   <span>X-axis shows dates formatted as "MMM DD"</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-primary mt-1">✓</span>
+                  <span className="text-primary mt-1"><Yes /></span>
                   <span>Y-axis auto-scales based on data range</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-primary mt-1">✓</span>
+                  <span className="text-primary mt-1"><Yes /></span>
                   <span>Hover tooltip shows exact date and value</span>
                 </li>
               </ul>
@@ -244,7 +245,7 @@ export default function AutonomousAICoding() {
               Notice the specificity. Not "add a chart." Each criterion is verifiable and unambiguous. This level of detail is critical for autonomous success.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               The Run (7.5 hours, overnight)
             </h3>
 
@@ -277,7 +278,7 @@ export default function AutonomousAICoding() {
               Completed: Tuesday, 5:30 AM. Result: 13/13 stories complete, all acceptance criteria passing, 847 lines of code added across 22 files. Cost: $42 in API usage.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Testing & Fixes (20 minutes)
             </h3>
 
@@ -288,15 +289,15 @@ export default function AutonomousAICoding() {
             <div className="my-8 bg-destructive/10 border border-destructive/30 rounded-lg p-6">
               <ul className="space-y-3 text-muted-foreground text-sm">
                 <li className="flex items-start gap-3">
-                  <span className="text-destructive">✗</span>
+                  <span className="text-destructive"><No /></span>
                   <span>Loading spinner missing on export button</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-destructive">✗</span>
+                  <span className="text-destructive"><No /></span>
                   <span>Empty state message unclear when no data</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-destructive">✗</span>
+                  <span className="text-destructive"><No /></span>
                   <span>Mobile layout broken on screens smaller than 375px</span>
                 </li>
               </ul>
@@ -329,15 +330,15 @@ export default function AutonomousAICoding() {
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">Autonomous Approach</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground"><strong className="text-foreground">Time:</strong> 65 minutes active (PRD + testing)</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground"><strong className="text-foreground">Cost:</strong> $42 in API usage</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground"><strong className="text-foreground">Attention:</strong> ~10% active time</span>
                   </div>
                 </div>
@@ -356,7 +357,7 @@ export default function AutonomousAICoding() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               When Autonomous Coding Works (and When It Doesn't)
             </h2>
 
@@ -364,8 +365,8 @@ export default function AutonomousAICoding() {
               After running dozens of autonomous builds, I've identified clear patterns for success and failure.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
-              ✅ Use Autonomous Mode When:
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
+              <Yes /> Use Autonomous Mode When:
             </h3>
 
             <div className="my-8 bg-muted/30 border border-border rounded-lg p-6">
@@ -408,35 +409,35 @@ export default function AutonomousAICoding() {
               </ul>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
-              ❌ Don't Use Autonomous Mode When:
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
+              <No /> Don't Use Autonomous Mode When:
             </h3>
 
             <div className="my-8 bg-destructive/10 border border-destructive/30 rounded-lg p-6">
               <ul className="space-y-4 text-muted-foreground">
                 <li className="flex items-start gap-3">
-                  <span className="text-destructive mt-1">✗</span>
+                  <span className="text-destructive mt-1"><No /></span>
                   <div>
                     <strong className="text-foreground">Requirements are exploratory</strong>
                     <p className="text-muted-foreground text-sm mt-1">You're still figuring out what to build. Use interactive mode to explore and prototype.</p>
                   </div>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-destructive mt-1">✗</span>
+                  <span className="text-destructive mt-1"><No /></span>
                   <div>
                     <strong className="text-foreground">High-risk changes</strong>
                     <p className="text-muted-foreground text-sm mt-1">Authentication, payments, security-critical code. Keep humans in the loop for these.</p>
                   </div>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-destructive mt-1">✗</span>
+                  <span className="text-destructive mt-1"><No /></span>
                   <div>
                     <strong className="text-foreground">Novel architecture required</strong>
                     <p className="text-muted-foreground text-sm mt-1">The feature requires inventing new patterns. Agents guess poorly without examples.</p>
                   </div>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-destructive mt-1">✗</span>
+                  <span className="text-destructive mt-1"><No /></span>
                   <div>
                     <strong className="text-foreground">Unfamiliar codebase</strong>
                     <p className="text-muted-foreground text-sm mt-1">First time working with the code? Learn it interactively before going autonomous.</p>
@@ -445,7 +446,7 @@ export default function AutonomousAICoding() {
               </ul>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Key to Success: PRD Quality
             </h2>
 
@@ -460,35 +461,35 @@ export default function AutonomousAICoding() {
             {/* Good vs Bad Criteria */}
             <div className="my-12 grid md:grid-cols-2 gap-6">
               <div className="bg-destructive/10 border border-destructive/30 rounded-lg p-6">
-                <div className="text-destructive font-semibold mb-4">❌ Bad Acceptance Criteria</div>
+                <div className="text-destructive font-semibold mb-4"><No /> Bad Acceptance Criteria</div>
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-start gap-3">
-                    <span className="text-destructive mt-1">✗</span>
+                    <span className="text-destructive mt-1"><No /></span>
                     <span className="text-muted-foreground">"Add priority filtering" (too vague)</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-destructive mt-1">✗</span>
+                    <span className="text-destructive mt-1"><No /></span>
                     <span className="text-muted-foreground">"Make it look good" (subjective)</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-destructive mt-1">✗</span>
+                    <span className="text-destructive mt-1"><No /></span>
                     <span className="text-muted-foreground">"Implement the design" (requires external reference)</span>
                   </li>
                 </ul>
               </div>
               <div className="bg-primary/5 border border-primary/20 rounded-lg p-6">
-                <div className="text-primary font-semibold mb-4">✓ Good Acceptance Criteria</div>
+                <div className="text-primary font-semibold mb-4"><Yes /> Good Acceptance Criteria</div>
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span className="text-muted-foreground">"Dropdown has exactly 5 options: All, High, Medium, Low, None"</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span className="text-muted-foreground">"Card component uses design system Card with shadow-sm and p-4"</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span className="text-muted-foreground">"Layout matches AccountSettings page structure (see src/pages/AccountSettings.tsx)"</span>
                   </li>
                 </ul>
@@ -499,7 +500,7 @@ export default function AutonomousAICoding() {
               The pattern: objective, verifiable, specific. If a human developer could look at the code and definitively say "yes, this criterion is met," then it's good enough for an autonomous agent.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Lessons From the Trenches
             </h2>
 
@@ -547,7 +548,7 @@ export default function AutonomousAICoding() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Competitive Advantage
             </h2>
 
@@ -566,7 +567,7 @@ export default function AutonomousAICoding() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Getting Started: Your First Autonomous Build
             </h2>
 
@@ -584,9 +585,9 @@ export default function AutonomousAICoding() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
@@ -612,9 +613,9 @@ export default function AutonomousAICoding() {
 
           {/* CTA Card */}
           <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-            <h3 className="text-2xl font-bold text-foreground mb-4">Agents on your delivery team</h3>
+            <h3 className="text-2xl font-medium text-foreground mb-4">Agents on your delivery team</h3>
             <p className="text-muted-foreground mb-6">If your team is about to fund an AI feature and nobody has agreed on the job it does for the user, that is where I start. Thirty minutes, no deck.</p>
-            <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+            <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 Talk through your product bet
             </Link>
           </div>

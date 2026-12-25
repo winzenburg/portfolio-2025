@@ -1,0 +1,326 @@
+/* Copied from Kinetic UI by scripts/sync-kinetic-ui.mjs. Do not edit by hand.
+ * Kinetic UI Essential tokens, trimmed to the ones this site reads. */
+:root {
+  --ds-color-base-white: #ffffff;
+  --ds-color-base-black: #000000;
+  --ds-color-bg-dark: #1a202c;
+  --ds-color-bg-surface-dark: #1f2937;
+  --ds-color-bg-muted: #f3f4f6;
+  --ds-color-bg-elevated: #ffffff;
+  --ds-color-fg-dark: #d1d5db;
+  --ds-color-fg-muted-dark: #abb2bd;
+  --ds-color-border-light: #d1d5db;
+  --ds-color-border-input-light: #6b7280;
+  --ds-color-border-input-dark: #d1d5db;
+  --ds-color-border-dark: #4b5563;
+  --ds-color-border-strong-light: #9ca3af;
+  --ds-color-border-strong-dark: #6b7280;
+  --ds-color-brand-primary-dark: #60a5fa;
+  --ds-color-brand-accent-dark: #d1d5db;
+  --ds-color-brand-on-primary-light: #ffffff;
+  --ds-color-brand-on-primary-dark: #0a0e14;
+  --ds-color-status-success-dark: #34d399;
+  --ds-color-status-success-bg: #d1fae5;
+  --ds-color-status-success-fg: #047857;
+  --ds-color-status-warning-dark: #fbbf24;
+  --ds-color-status-warning-bg: #fef3c7;
+  --ds-color-status-warning-fg: #78350f;
+  --ds-color-status-danger-dark: #f87171;
+  --ds-color-status-info-dark: #22d3ee;
+  --ds-color-status-error-bg: #fee2e2;
+  --ds-color-status-error-fg: #b91c1c;
+  --ds-color-status-on-warning-light: #0a0e14;
+  --ds-color-status-on-warning-dark: #0a0e14;
+  --ds-color-status-on-danger-light: #ffffff;
+  --ds-color-status-on-danger-dark: #0a0e14;
+  --ds-color-status-on-info-light: #0a0e14;
+  --ds-color-status-on-info-dark: #0a0e14;
+  --ds-color-focus: #2563eb;
+  --ds-space-1: 0.25rem;
+  --ds-space-2: 0.5rem;
+  --ds-space-3: 0.75rem;
+  --ds-space-4: 1rem;
+  --ds-space-5: 1.25rem;
+  --ds-space-6: 1.5rem;
+  --ds-space-8: 2rem;
+  --ds-space-10: 2.5rem;
+  --ds-space-12: 3rem;
+  --ds-space-16: 4rem;
+  --ds-space-0-5: 0.125rem;
+  --ds-size-px: 0.0625rem;
+  --ds-size-touch-min: 2.75rem;
+  --ds-border-width-thin: 1px;
+  --ds-border-width-thick: 2px;
+  --ds-border-width-focus: 3px;
+  --ds-radius-sm: 0.25rem;
+  --ds-radius-md: 0.375rem;
+  --ds-radius-lg: 0.5rem;
+  --ds-radius-xl: 0.75rem;
+  --ds-radius-full: 9999px;
+  --ds-shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.03);
+  --ds-shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --ds-shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --ds-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --ds-shadow-focus-glow: 0 0 0 4px rgba(37, 99, 235, 0.08), 0 4px 12px rgba(0, 0, 0, 0.04), inset 0 1px 2px rgba(255, 255, 255, 0.1);
+  --ds-shadow-focus-glow-strong: 0 0 0 4px rgba(37, 99, 235, 0.12), 0 4px 12px rgba(0, 0, 0, 0.06);
+  --ds-shadow-error-glow: 0 0 0 4px rgba(239, 68, 68, 0.1);
+  --ds-font-family-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  --ds-font-size-xs: 0.75rem;
+  --ds-font-size-sm: 0.875rem;
+  --ds-font-size-md: 1rem;
+  --ds-font-size-lg: 1.1875rem;
+  --ds-font-size-xl: clamp(1.3125rem, 1.2rem + 0.5625vw, 1.4375rem);
+  --ds-font-size-2xl: clamp(1.5rem, 1.35rem + 0.75vw, 1.75rem);
+  --ds-font-size-3xl: clamp(1.75rem, 1.5rem + 1.25vw, 2.125rem);
+  --ds-font-size-4xl: clamp(2rem, 1.6rem + 2vw, 2.5625rem);
+  --ds-font-weight-normal: 400;
+  --ds-font-weight-medium: 500;
+  --ds-font-weight-semibold: 600;
+  --ds-font-line-tight: 1.2;
+  --ds-font-line-normal: 1.4;
+  --ds-font-line-loose: 1.6;
+  --ds-font-line-base: 1.4;
+  --ds-motion-duration-100: 100ms;
+  --ds-motion-duration-400: 400ms;
+  --ds-motion-duration-instant: 0ms;
+  --ds-motion-duration-fast: 200ms;
+  --ds-motion-duration-ui: 240ms;
+  --ds-motion-duration-normal: 300ms;
+  --ds-motion-ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ds-motion-ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ds-motion-ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ds-motion-ease-spring-2: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ds-color-brand-on-primary: var(--ds-color-brand-on-primary-light);
+  --ds-color-border-input: var(--ds-color-border-input-light);
+  --ds-color-status-on-warning: var(--ds-color-status-on-warning-light);
+  --ds-color-status-on-danger: var(--ds-color-status-on-danger-light);
+  --ds-color-status-on-info: var(--ds-color-status-on-info-light);
+}
+
+:root {
+  --ds-semantic-color-background-muted: #f3f4f6;
+  --ds-semantic-color-background-elevated: #ffffff;
+  --ds-semantic-reading-weight-shift: 0;
+  --ds-semantic-reading-tracking-shift: 0em;
+}
+
+[data-theme="dark"] {
+  --ds-color-bg: var(--ds-color-bg-dark);
+  --ds-color-bg-surface: var(--ds-color-bg-surface-dark);
+  --ds-color-fg: var(--ds-color-fg-dark);
+  --ds-color-fg-muted: var(--ds-color-fg-muted-dark);
+  --ds-color-brand-primary: var(--ds-color-brand-primary-dark);
+  --ds-color-brand-accent: var(--ds-color-brand-accent-dark);
+  --ds-color-status-success: var(--ds-color-status-success-dark);
+  --ds-color-status-warning: var(--ds-color-status-warning-dark);
+  --ds-color-status-danger: var(--ds-color-status-danger-dark);
+  --ds-color-status-info: var(--ds-color-status-info-dark);
+  --ds-color-brand-on-primary: var(--ds-color-brand-on-primary-dark);
+  --ds-color-border-input: var(--ds-color-border-input-dark);
+  --ds-color-status-on-warning: var(--ds-color-status-on-warning-dark);
+  --ds-color-status-on-danger: var(--ds-color-status-on-danger-dark);
+  --ds-color-status-on-info: var(--ds-color-status-on-info-dark);
+  --ds-color-bg-muted: var(--ds-semantic-color-background-muted);
+  --ds-color-bg-elevated: var(--ds-semantic-color-background-elevated);
+}
+
+[data-theme="dark"] {
+  --ds-semantic-color-background-muted: #1f2937;
+  --ds-semantic-color-background-elevated: #1f2937;
+  --ds-semantic-reading-weight-shift: 50;
+  --ds-semantic-reading-tracking-shift: 0.01em;
+}
+
+:where([data-theme="dark"]) {
+  font-weight: calc(var(--ds-font-weight-normal) + var(--ds-semantic-reading-weight-shift));
+  letter-spacing: var(--ds-semantic-reading-tracking-shift);
+}
+
+:where([data-theme="dark"]) :where([data-theme="light"]) {
+  font-weight: var(--ds-font-weight-normal);
+  letter-spacing: normal;
+}
+
+:root,
+.essential-scope {
+  --ds-color-error: var(--ds-color-status-danger);
+  --ds-font-weight-regular: var(--ds-font-weight-normal);
+  --ds-motion-ease-spring: var(--ds-motion-ease-spring-2);
+  --ds-color-border: var(--ds-color-border-light);
+  --ds-color-border-strong: var(--ds-color-border-strong-light);
+}
+
+[data-theme="dark"] {
+  --ds-color-border: var(--ds-color-border-dark);
+  --ds-color-border-strong: var(--ds-color-border-strong-dark);
+}
+
+:where([data-direction]) {
+  --ds-tone-radius: 1;
+  --ds-tone-density: 1;
+  --ds-tone-tempo: 1;
+  --ds-density-control: var(--ds-sig-density-comfortable-control);
+  --ds-density-control-sm: var(--ds-sig-density-comfortable-control-sm);
+  --ds-density-control-lg: var(--ds-sig-density-comfortable-control-lg);
+  --ds-density-pad-x: var(--ds-sig-density-comfortable-pad-x);
+  --ds-density-gap: var(--ds-sig-density-comfortable-gap);
+}
+
+@media (pointer: coarse) {
+:where([data-direction]):not([data-density]) {
+  --ds-density-control: var(--ds-sig-density-touch-control);
+  --ds-density-control-sm: var(--ds-sig-density-touch-control-sm);
+  --ds-density-control-lg: var(--ds-sig-density-touch-control-lg);
+  --ds-density-pad-x: var(--ds-sig-density-touch-pad-x);
+  --ds-density-gap: var(--ds-sig-density-touch-gap);
+}
+}
+
+[data-direction], [data-direction] [data-preset], [data-direction] [data-density], [data-direction] [data-type-scale], [data-direction] [data-theme] {
+  --ds-radius-sm: calc(var(--ds-sig-radius-sm) * var(--ds-tone-radius));
+  --ds-radius-md: calc(var(--ds-sig-radius-md) * var(--ds-tone-radius));
+  --ds-radius-lg: calc(var(--ds-sig-radius-lg) * var(--ds-tone-radius));
+  --ds-radius-xl: calc(var(--ds-sig-radius-xl) * var(--ds-tone-radius));
+  --ds-radius-control: min(calc(var(--ds-sig-radius-control) * var(--ds-tone-radius)), 9999px);
+  --ds-control-height: calc(var(--ds-density-control) * var(--ds-tone-density));
+  --ds-control-height-sm: calc(var(--ds-density-control-sm, calc(var(--ds-density-control) - 8px)) * var(--ds-tone-density));
+  --ds-control-height-lg: calc(var(--ds-density-control-lg, calc(var(--ds-density-control) + 8px)) * var(--ds-tone-density));
+  --ds-control-pad-x: calc(var(--ds-density-pad-x) * var(--ds-tone-density));
+  --ds-control-gap: var(--ds-density-gap);
+  --ds-motion-micro: calc(var(--ds-sig-motion-duration-micro) * var(--ds-tone-tempo));
+  --ds-motion-short: calc(var(--ds-sig-motion-duration-short) * var(--ds-tone-tempo));
+  --ds-motion-medium: calc(var(--ds-sig-motion-duration-medium) * var(--ds-tone-tempo));
+  --ds-ease-standard: var(--ds-sig-motion-ease-standard);
+  --ds-ease-enter: var(--ds-sig-motion-ease-enter);
+  --ds-ease-exit: var(--ds-sig-motion-ease-exit);
+  --ds-press-scale: var(--ds-sig-motion-press-scale);
+  --ds-font-family-sans: var(--ds-sig-typography-font-family-sans);
+  --ds-motion-duration-fast: var(--ds-motion-short);
+  --ds-motion-duration-ui: var(--ds-motion-medium);
+  --ds-motion-duration-normal: var(--ds-motion-medium);
+  --ds-motion-ease-standard: var(--ds-ease-standard);
+  --ds-motion-ease-out: var(--ds-ease-enter);
+  --ds-motion-ease-in: var(--ds-ease-exit);
+  --ds-elevation-1-surface: color-mix(in srgb, var(--ds-color-brand-primary) var(--ds-sig-elevation-1-tint), var(--ds-sig-elevation-1-surface));
+  --ds-elevation-1-shadow: var(--ds-sig-elevation-1-shadow);
+  --ds-elevation-2-shadow: var(--ds-sig-elevation-2-shadow);
+  --ds-elevation-3-surface: color-mix(in srgb, var(--ds-color-brand-primary) var(--ds-sig-elevation-3-tint), var(--ds-sig-elevation-3-surface));
+  --ds-elevation-3-shadow: var(--ds-sig-elevation-3-shadow);
+  --ds-shadow-xs: var(--ds-elevation-1-shadow);
+  --ds-shadow-sm: var(--ds-elevation-1-shadow);
+  --ds-shadow-md: var(--ds-elevation-2-shadow);
+  --ds-shadow-lg: var(--ds-elevation-3-shadow);
+  --ds-color-bg-elevated: var(--ds-elevation-3-surface);
+  --ds-state-disabled-opacity: var(--ds-sig-state-disabled);
+  --ds-focus-width: var(--ds-sig-focus-width);
+  --ds-focus-offset: var(--ds-sig-focus-offset);
+  --ds-focus-color: var(--ds-color-brand-primary);
+  --ds-transition-state: background-color var(--ds-motion-short) var(--ds-ease-standard), border-color var(--ds-motion-short) var(--ds-ease-standard), color var(--ds-motion-short) var(--ds-ease-standard), box-shadow var(--ds-motion-medium) var(--ds-ease-standard), transform var(--ds-motion-short) var(--ds-ease-standard), opacity var(--ds-motion-short) var(--ds-ease-standard);
+  --ds-text-body-family: var(--ds-sig-typography-font-family-sans);
+  --ds-text-body-weight: calc(var(--ds-sig-typography-font-weight-body) + var(--ds-sig-reading-weight-shift, 0));
+  --ds-text-body-tracking: calc(var(--ds-sig-typography-font-tracking-body) + var(--ds-sig-reading-tracking-shift, 0em));
+  --ds-text-label-family: var(--ds-sig-typography-font-family-sans);
+  --ds-text-label-weight: var(--ds-sig-typography-font-weight-label);
+  --ds-text-label-tracking: var(--ds-sig-typography-font-tracking-label);
+}
+
+:where([data-direction][data-theme="dark"], [data-direction] [data-theme="dark"]) {
+  --ds-font-weight-normal: var(--ds-text-body-weight);
+  font-weight: var(--ds-text-body-weight);
+  letter-spacing: var(--ds-text-body-tracking);
+}
+
+:where([data-direction][data-theme="dark"], [data-direction] [data-theme="dark"]) :where([data-theme="light"]) {
+  --ds-font-weight-normal: 400;
+  font-weight: 400;
+  letter-spacing: normal;
+}
+
+[data-direction="essential"] {
+  --ds-sig-typography-font-family-display: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --ds-sig-typography-font-family-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --ds-sig-typography-font-weight-body: 400;
+  --ds-sig-typography-font-weight-label: 500;
+  --ds-sig-typography-font-tracking-body: 0em;
+  --ds-sig-typography-font-tracking-label: 0em;
+  --ds-sig-radius-sm: 4px;
+  --ds-sig-radius-md: 6px;
+  --ds-sig-radius-lg: 10px;
+  --ds-sig-radius-xl: 14px;
+  --ds-sig-radius-control: 6px;
+  --ds-sig-density-comfortable-control: 44px;
+  --ds-sig-density-comfortable-control-sm: 32px;
+  --ds-sig-density-comfortable-control-lg: 48px;
+  --ds-sig-density-comfortable-pad-x: 14px;
+  --ds-sig-density-comfortable-gap: 8px;
+  --ds-sig-density-touch-control: 48px;
+  --ds-sig-density-touch-control-sm: 40px;
+  --ds-sig-density-touch-control-lg: 56px;
+  --ds-sig-density-touch-pad-x: 16px;
+  --ds-sig-density-touch-gap: 10px;
+  --ds-sig-focus-width: 2px;
+  --ds-sig-focus-offset: 2px;
+  --ds-sig-motion-duration-micro: 100ms;
+  --ds-sig-motion-duration-short: 150ms;
+  --ds-sig-motion-duration-medium: 220ms;
+  --ds-sig-motion-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ds-sig-motion-ease-enter: cubic-bezier(0, 0, 0.2, 1);
+  --ds-sig-motion-ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --ds-sig-motion-press-scale: 0.98;
+  --ds-sig-state-disabled: 0.45;
+}
+
+[data-direction="essential"][data-theme="light"] {
+  --ds-sig-elevation-1-surface: #fcfcfa;
+  --ds-sig-elevation-1-shadow: 0 0 0 1px rgb(26 27 30 / 0.06), 0 1px 2px rgb(26 27 30 / 0.05);
+  --ds-sig-elevation-1-tint: 0%;
+  --ds-sig-elevation-2-shadow: 0 0 0 1px rgb(26 27 30 / 0.06), 0 2px 6px -1px rgb(26 27 30 / 0.08);
+  --ds-sig-elevation-3-surface: #fdfdfb;
+  --ds-sig-elevation-3-shadow: 0 0 0 1px rgb(26 27 30 / 0.07), 0 8px 20px -6px rgb(26 27 30 / 0.16);
+  --ds-sig-elevation-3-tint: 0%;
+  --ds-sig-reading-weight-shift: 0;
+  --ds-sig-reading-tracking-shift: 0em;
+  --ds-color-bg: #f5f5f3;
+  --ds-color-bg-surface: var(--ds-elevation-1-surface);
+  --ds-color-bg-sunken: #eeeeeb;
+  --ds-color-fg: #1a1b1e;
+  --ds-color-fg-muted: #5a5d63;
+  --ds-color-border: #e2e2df;
+  --ds-color-border-strong: #c8c9c5;
+  --ds-color-border-input: #85878c;
+  --ds-semantic-color-background-elevated: var(--ds-elevation-3-surface);
+}
+
+[data-direction="essential"][data-theme="dark"] {
+  --ds-sig-elevation-1-surface: #26272a;
+  --ds-sig-elevation-1-shadow: 0 0 0 1px rgb(255 255 255 / 0.05);
+  --ds-sig-elevation-1-tint: 0%;
+  --ds-sig-elevation-2-shadow: 0 0 0 1px rgb(255 255 255 / 0.06), 0 4px 10px -4px rgb(0 0 0 / 0.5);
+  --ds-sig-elevation-3-surface: #313235;
+  --ds-sig-elevation-3-shadow: 0 0 0 1px rgb(255 255 255 / 0.07), 0 8px 20px -6px rgb(0 0 0 / 0.55);
+  --ds-sig-elevation-3-tint: 0%;
+  --ds-sig-reading-weight-shift: 50;
+  --ds-sig-reading-tracking-shift: 0.01em;
+  --ds-color-bg: #202123;
+  --ds-color-bg-surface: var(--ds-elevation-1-surface);
+  --ds-color-bg-sunken: #1d1e1f;
+  --ds-color-fg: #d8d7d3;
+  --ds-color-fg-muted: #b2b3b7;
+  --ds-color-border: #37383c;
+  --ds-color-border-strong: #48494e;
+  --ds-color-border-input: #83858b;
+  --ds-semantic-color-background-elevated: var(--ds-elevation-3-surface);
+}
+
+[data-direction="essential"][data-preset], [data-direction="essential"] [data-preset] {
+  --ds-tone-radius: 1;
+  --ds-tone-density: 1;
+  --ds-tone-tempo: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+[data-direction], [data-direction] [data-preset], [data-direction] [data-density], [data-direction] [data-type-scale], [data-direction] [data-theme] {
+  --ds-press-scale: 1;
+  --ds-motion-medium: var(--ds-motion-micro);
+}
+}

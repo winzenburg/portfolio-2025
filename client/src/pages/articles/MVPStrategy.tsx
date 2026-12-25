@@ -27,7 +27,7 @@ export default function MVPStrategy() {
       <article className="pt-10 pb-16 md:pt-14">
         <div className="container mx-auto px-6 max-w-4xl">
           {/* Back Button */}
-          <Link href="/articles" className="inline-flex items-center gap-2 text-blue-600 hover:text-primary transition-colors mb-8">
+          <Link href="/articles" className="inline-flex items-center gap-2 text-primary hover:text-primary transition-colors mb-8">
               <ArrowLeft className="w-4 h-4" />
               Back to Articles
           </Link>
@@ -51,7 +51,7 @@ export default function MVPStrategy() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The MVP Strategy: Launching Products That Sell Themselves
             </h1>
 
@@ -67,13 +67,13 @@ export default function MVPStrategy() {
             </p>
 
             {/* Pull Quote */}
-            <div className="my-12 pl-6 border-l-4 border-blue-500">
-              <p className="text-2xl text-blue-600 font-semibold italic leading-relaxed">
+            <div className="my-12 pl-6 border-l-4 border-primary">
+              <p className="text-2xl text-primary font-semibold italic leading-relaxed">
                 "Ship the minimum that creates genuine value. Make it so good people can't help but share it."
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Clarity Problem
             </h2>
 
@@ -95,7 +95,7 @@ export default function MVPStrategy() {
               <p className="text-muted-foreground mt-4 text-sm">Clear. Specific. Quantified.</p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Feature Trap
             </h2>
 
@@ -108,8 +108,8 @@ export default function MVPStrategy() {
             </p>
 
             {/* Pull Quote */}
-            <div className="my-10 pl-6 border-l-4 border-blue-500">
-              <p className="text-xl text-blue-600 font-semibold italic leading-relaxed">
+            <div className="my-10 pl-6 border-l-4 border-primary">
+              <p className="text-xl text-primary font-semibold italic leading-relaxed">
                 "Don't build 10 mediocre features. Build 1 exceptional feature."
               </p>
             </div>
@@ -127,7 +127,7 @@ export default function MVPStrategy() {
               <p className="text-muted-foreground">Feature bloat. Every additional feature delays launch and dilutes value. Ship the minimum, learn from users, then iterate.</p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Friction Problem
             </h2>
 
@@ -141,16 +141,16 @@ export default function MVPStrategy() {
 
             {/* Time Metrics */}
             <div className="my-10 grid md:grid-cols-3 gap-6">
-              <div className="bg-gradient-to-br from-blue-900/30 to-cyan-900/30 border border-border rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-2">&lt; 2 min</div>
+              <div className="bg-note-tint border border-border rounded-lg p-6 text-center">
+                <div className="text-3xl font-bold text-primary mb-2">&lt; 2 min</div>
                 <div className="text-muted-foreground text-sm font-semibold">Onboarding time</div>
               </div>
-              <div className="bg-gradient-to-br from-blue-900/30 to-cyan-900/30 border border-border rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-2">&lt; 5 min</div>
+              <div className="bg-note-tint border border-border rounded-lg p-6 text-center">
+                <div className="text-3xl font-bold text-primary mb-2">&lt; 5 min</div>
                 <div className="text-muted-foreground text-sm font-semibold">Time to value</div>
               </div>
-              <div className="bg-gradient-to-br from-blue-900/30 to-cyan-900/30 border border-border rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-2">Zero</div>
+              <div className="bg-note-tint border border-border rounded-lg p-6 text-center">
+                <div className="text-3xl font-bold text-primary mb-2">Zero</div>
                 <div className="text-muted-foreground text-sm font-semibold">Learning curve</div>
               </div>
             </div>
@@ -167,7 +167,7 @@ export default function MVPStrategy() {
               The validation test I use: can a new user get value in five minutes without reading any documentation, watching tutorials, or asking for help? If the answer is no, there's still too much friction. Simplify the flow. Make the next step obvious. Guide users to value as fast as possible.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Learning From Real Users
             </h2>
 
@@ -184,8 +184,8 @@ export default function MVPStrategy() {
             </p>
 
             {/* Pull Quote */}
-            <div className="my-10 pl-6 border-l-4 border-blue-500">
-              <p className="text-xl text-blue-600 font-semibold italic leading-relaxed">
+            <div className="my-10 pl-6 border-l-4 border-primary">
+              <p className="text-xl text-primary font-semibold italic leading-relaxed">
                 "Measure everything. Iterate based on data, not opinions."
               </p>
             </div>
@@ -194,7 +194,7 @@ export default function MVPStrategy() {
               One product I worked on had built-in feedback from launch. Within two weeks, we discovered users were abandoning the flow at a specific step we thought was straightforward. The analytics showed it clearly. User interviews explained why. We fixed it in three days. That single insight, captured because we had the right feedback mechanisms, saved what could have been months of poor conversion rates.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Building Virality Into the Product
             </h2>
 
@@ -211,9 +211,9 @@ export default function MVPStrategy() {
             </p>
 
             {/* Growth Stats */}
-            <div className="my-10 bg-gradient-to-br from-blue-900/20 to-cyan-900/20 border border-border rounded-lg p-8">
+            <div className="my-10 bg-note-tint border border-border rounded-lg p-8">
               <div className="text-center">
-                <div className="text-sm font-semibold text-blue-600 uppercase tracking-wider mb-2">The Data Shows</div>
+                <div className="text-sm font-semibold text-primary uppercase tracking-wider mb-2">The Data Shows</div>
                 <div className="text-4xl font-bold text-foreground mb-2">3-5x Faster</div>
                 <div className="text-muted-foreground">Products with built-in sharing grow faster than those without</div>
               </div>
@@ -223,7 +223,7 @@ export default function MVPStrategy() {
               Referral incentives accelerate this further, but they need to feel like genuine benefits, not bribes. Give both the referrer and the referred user something valuable, whether that's extended features, bonus credits, or exclusive access. And make the referral process itself valuable by building collaborative features. When multiple people get more value by using the product together, every user becomes a natural advocate for bringing others in.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Power of Wow Moments
             </h2>
 
@@ -243,7 +243,7 @@ export default function MVPStrategy() {
               The psychological trigger is straightforward: surprise and delight drives organic advocacy. When users experience something impressive, their natural reaction is to share it. Design your MVP to create these moments deliberately, and the product starts selling itself.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Why Community Matters From Day One
             </h2>
 
@@ -259,7 +259,7 @@ export default function MVPStrategy() {
               One MVP I advised added a simple "showcase" feature where users could share their results publicly. It took one engineer three days to build. Within a month, users were browsing the showcase to find inspiration, commenting on each other's work, and forming connections. Retention increased 40% for users who engaged with the showcase versus those who didn't. That small community feature became the foundation for product-led growth.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               How to Actually Launch
             </h2>
 
@@ -273,19 +273,19 @@ export default function MVPStrategy() {
 
             {/* Launch Timeline */}
             <div className="space-y-4 mb-10">
-              <div className="bg-muted/50 border-l-4 border-blue-500 p-4">
+              <div className="bg-muted/50 border-l-4 border-primary p-4">
                 <h4 className="text-foreground font-semibold mb-2">Week 1: Private Beta</h4>
                 <p className="text-muted-foreground">Launch to 50-100 users. Focus on core feature validation and early feedback.</p>
               </div>
-              <div className="bg-muted/50 border-l-4 border-blue-500 p-4">
+              <div className="bg-muted/50 border-l-4 border-primary p-4">
                 <h4 className="text-foreground font-semibold mb-2">Week 2: Iterate Fast</h4>
                 <p className="text-muted-foreground">Gather feedback, fix critical issues, refine user experience based on real usage.</p>
               </div>
-              <div className="bg-muted/50 border-l-4 border-blue-500 p-4">
+              <div className="bg-muted/50 border-l-4 border-primary p-4">
                 <h4 className="text-foreground font-semibold mb-2">Week 3: Expand</h4>
                 <p className="text-muted-foreground">Grow to 500-1000 users. Monitor performance and scale infrastructure.</p>
               </div>
-              <div className="bg-muted/50 border-l-4 border-blue-500 p-4">
+              <div className="bg-muted/50 border-l-4 border-primary p-4">
                 <h4 className="text-foreground font-semibold mb-2">Week 4: Public Launch</h4>
                 <p className="text-muted-foreground">Go public with refined product. Activate marketing and growth channels.</p>
               </div>
@@ -300,8 +300,8 @@ export default function MVPStrategy() {
             </p>
 
             {/* Pull Quote */}
-            <div className="my-12 pl-6 border-l-4 border-blue-500">
-              <p className="text-2xl text-blue-600 font-semibold italic leading-relaxed">
+            <div className="my-12 pl-6 border-l-4 border-primary">
+              <p className="text-2xl text-primary font-semibold italic leading-relaxed">
                 "Perfect is the enemy of shipped. Launch imperfect, iterate based on real usage."
               </p>
             </div>
@@ -310,7 +310,7 @@ export default function MVPStrategy() {
               One team I worked with followed this exact cadence. Week one beta revealed that their onboarding was confusing, something they never would have discovered internally. They fixed it in week two. By week three, conversion was solid. Week four launch was smooth because they'd already validated everything that mattered. They reached ten thousand users in the first month post-launch.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Mistakes I'd Avoid Next Time
             </h2>
 
@@ -360,16 +360,16 @@ export default function MVPStrategy() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
             {/* CTA Box */}
-            <div className="bg-gradient-to-r from-blue-900/30 to-cyan-900/30 border border-border rounded-lg p-8 my-12 text-center">
-              <h3 className="text-2xl font-bold text-foreground mb-4">Scoping a first release</h3>
+            <div className="bg-note-tint border border-border rounded-lg p-8 my-12 text-center">
+              <h3 className="text-2xl font-medium text-foreground mb-4">Scoping a first release</h3>
               <p className="text-muted-foreground mb-6">I wrote this from my own ventures. Inside a larger company the test is the same. Before the build starts, you want to know the idea holds up with real users. If a bet like that is about to be funded, I can help you test it.</p>
-              <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+              <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                   Talk through your product bet
               </Link>
             </div>
@@ -384,7 +384,7 @@ export default function MVPStrategy() {
           {/* Next Article */}
           <div className="mt-16 pt-8 border-t border-border">
             <p className="text-muted-foreground mb-4">What's Next?</p>
-            <Link href="/articles/monetization-strategy" className="inline-flex items-center gap-2 text-blue-600 hover:text-primary transition-colors text-lg font-semibold">
+            <Link href="/articles/monetization-strategy" className="inline-flex items-center gap-2 text-primary hover:text-primary transition-colors text-lg font-semibold">
                 Read Next: Monetization Strategy - How to Generate Revenue from Day One
                 <ArrowRight className="w-5 h-5" />
             </Link>

@@ -9,9 +9,9 @@
  * Exits non-zero on any violation, so it can gate CI once the deferred
  * surfaces are converted.
  *
- * Bleed heroes put the illustration edge to edge and the headline on a solid
- * navy panel (cream on #112234). Re-check those pairings if the band or paper
- * tokens change.
+ * Colors come from client/src/kinetic/brand-winzenburg.css. Run
+ * `pnpm check-contrast` after changing one.
+ * A11Y_SCHEME=dark checks the dark look.
  */
 import { chromium } from "playwright";
 import { createRequire } from "node:module";
@@ -41,7 +41,7 @@ const browser = await chromium.launch();
 let failures = 0;
 
 for (const width of widths) {
-  const ctx = await browser.newContext({ viewport: { width, height: 900 } });
+  const ctx = await browser.newContext({ viewport: { width, height: 900 }, colorScheme: process.env.A11Y_SCHEME ?? "light" });
   const page = await ctx.newPage();
   for (const slug of pages) {
     await page.goto(`${BASE}/${slug}`, { waitUntil: "networkidle" });

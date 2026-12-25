@@ -1,3 +1,4 @@
+import { Caution, No, Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight, Calendar, Clock, Tag } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -50,7 +51,7 @@ export default function SecurityBugGateArticle() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Security and Bug Gate: Two-Tier Code Review for AI
             </h1>
           </div>
@@ -75,7 +76,7 @@ export default function SecurityBugGateArticle() {
           </div>
         </div>
         
-        <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+        <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
           The Security & Bug Gate: Two-Tier Code Review for AI
         </h1>
         
@@ -119,9 +120,9 @@ export default function SecurityBugGateArticle() {
           <code>AND status = 'active'</code> clause away from a major data leak.
         </p>
 
-        <div className="bg-destructive/20 border-l-4 border-red-400 p-4 my-8">
-          <p className="text-red-200 font-medium mb-2"></p>
-          <p className="text-red-200">
+        <div className="bg-destructive/20 border-l-4 border-destructive-solid p-4 my-8">
+          <p className="text-destructive font-medium mb-2"></p>
+          <p className="text-destructive">
             "AI is optimized for helpfulness and plausibility, not correctness or security. It'll generate code that 
             seems right, compiles, and passes surface-level tests, but fails confidently in ways that are hard to spot."
           </p>
@@ -189,7 +190,7 @@ export default function SecurityBugGateArticle() {
         </p>
 
         <div className="bg-primary/5 border border-primary/20 rounded-lg p-6 my-8">
-          <h3 className="text-lg font-semibold text-primary mb-4">Quick Security & Logic Check Template</h3>
+          <h3 className="text-lg font-medium text-primary mb-4">Quick Security & Logic Check Template</h3>
           <div className="text-foreground space-y-4 font-mono text-sm">
             <div>
               <strong>Feature</strong>: [Brief description]<br />
@@ -198,31 +199,31 @@ export default function SecurityBugGateArticle() {
             
             <div>
               <strong>1. Auth & Permissions</strong><br />
-              - ✅ Verified: User identity (auth.uid or session)<br />
-              - ✅ Verified: Organization membership (if multi-tenant)<br />
-              - ✅ Verified: Role-based access (if applicable)
+              - <Yes /> Verified: User identity (auth.uid or session)<br />
+              - <Yes /> Verified: Organization membership (if multi-tenant)<br />
+              - <Yes /> Verified: Role-based access (if applicable)
             </div>
             
             <div>
               <strong>2. Data Scoping & RLS</strong><br />
-              - ✅ All queries scoped by organization_id<br />
-              - ✅ RLS enabled on relevant tables
+              - <Yes /> All queries scoped by organization_id<br />
+              - <Yes /> RLS enabled on relevant tables
             </div>
             
             <div>
               <strong>3. Input Validation</strong><br />
-              - ✅ Required fields validated<br />
-              - ✅ Type checking and size limits
+              - <Yes /> Required fields validated<br />
+              - <Yes /> Type checking and size limits
             </div>
             
             <div>
               <strong>4. Error Handling & Secrets</strong><br />
-              - ✅ Try/catch blocks where needed<br />
-              - ✅ No secrets in code
+              - <Yes /> Try/catch blocks where needed<br />
+              - <Yes /> No secrets in code
             </div>
             
             <div>
-              <strong>Verdict</strong>: ✅ Safe to commit | ⚠️ Fix issues first
+              <strong>Verdict</strong>: <Yes /> Safe to commit | <Caution /> Fix issues first
             </div>
           </div>
         </div>
@@ -231,7 +232,7 @@ export default function SecurityBugGateArticle() {
           Last week, this simple checklist caught a classic AI mistake. Claude generated this seemingly innocent API route:
         </p>
 
-        <div className="bg-gray-900 text-green-700 p-4 rounded-lg my-6 font-mono text-sm">
+        <div className="bg-muted text-success p-4 rounded-lg my-6 font-mono text-sm">
           <div className="text-destructive mb-2">// AI-generated code (BEFORE review)</div>
           <div>export async function POST(request: Request) &#123;</div>
           <div>  const &#123; projectId, name &#125; = await request.json();</div>
@@ -250,17 +251,17 @@ export default function SecurityBugGateArticle() {
         </p>
 
         <ol>
-          <li>❌ <strong>Auth & Permissions</strong>: No verification of user identity. Anyone can create tasks for any project.</li>
-          <li>❌ <strong>Data Scoping</strong>: No check that the project belongs to the user's organization.</li>
-          <li>❌ <strong>Input Validation</strong>: No validation of name length or required fields.</li>
+          <li><No /> <strong>Auth & Permissions</strong>: No verification of user identity. Anyone can create tasks for any project.</li>
+          <li><No /> <strong>Data Scoping</strong>: No check that the project belongs to the user's organization.</li>
+          <li><No /> <strong>Input Validation</strong>: No validation of name length or required fields.</li>
         </ol>
 
         <p>
           <strong>Time to spot and fix</strong>: 8 minutes. <strong>Potential data leak prevented</strong>: Priceless.
         </p>
 
-        <div className="bg-gray-900 text-green-700 p-4 rounded-lg my-6 font-mono text-sm">
-          <div className="text-green-700 mb-2">// After Security & Bug Gate review</div>
+        <div className="bg-muted text-success p-4 rounded-lg my-6 font-mono text-sm">
+          <div className="text-success mb-2">// After Security & Bug Gate review</div>
           <div>export async function POST(request: Request) &#123;</div>
           <div>  const session = await getServerSession();</div>
           <div>  if (!session?.user) &#123;</div>
@@ -312,16 +313,16 @@ export default function SecurityBugGateArticle() {
           that keep experienced developers awake at night.
         </p>
 
-        <div className="bg-muted/50 border-l-4 border-green-400 px-6 pt-4 pb-5 my-8">
+        <div className="bg-muted/50 border-l-4 border-success-solid px-6 pt-4 pb-5 my-8">
           <div className="text-sm font-medium text-primary mb-4"></div>
           <div className="grid grid-cols-2 gap-4">
             <div>
               <div className="text-2xl font-bold text-foreground">31</div>
-              <div className="text-sm text-green-300">Critical issues caught in 3 months</div>
+              <div className="text-sm text-success">Critical issues caught in 3 months</div>
             </div>
             <div>
               <div className="text-2xl font-bold text-foreground">0</div>
-              <div className="text-sm text-green-300">Security incidents in production</div>
+              <div className="text-sm text-success">Security incidents in production</div>
             </div>
           </div>
         </div>
@@ -348,13 +349,13 @@ export default function SecurityBugGateArticle() {
           and passed all our basic tests. But the pre-production gate caught some nasty issues:
         </p>
 
-        <div className="bg-destructive/20 border border-red-700/50 rounded-lg p-4 my-8">
-          <h4 className="font-semibold text-red-300 mb-2">Issues Found:</h4>
-          <ul className="text-red-200 space-y-2 text-sm">
-            <li>⚠️ Cancel subscription endpoint didn't verify user is org owner (any member could cancel)</li>
-            <li>⚠️ RLS policy allowed any org member to read subscription data (should be owner/admin only)</li>
-            <li>⚠️ Race condition if two subscription events arrived simultaneously (no locking)</li>
-            <li>⚠️ No handling for Stripe event duplicates (could lead to double-charges)</li>
+        <div className="bg-destructive/20 border border-destructive-line rounded-lg p-4 my-8">
+          <h4 className="font-semibold text-destructive mb-2">Issues Found:</h4>
+          <ul className="text-destructive space-y-2 text-sm">
+            <li><Caution /> Cancel subscription endpoint didn't verify user is org owner (any member could cancel)</li>
+            <li><Caution /> RLS policy allowed any org member to read subscription data (should be owner/admin only)</li>
+            <li><Caution /> Race condition if two subscription events arrived simultaneously (no locking)</li>
+            <li><Caution /> No handling for Stripe event duplicates (could lead to double-charges)</li>
           </ul>
         </div>
 
@@ -412,8 +413,8 @@ export default function SecurityBugGateArticle() {
               <li>2 hardcoded API keys</li>
             </ul>
           </div>
-          <div className="bg-purple-900/20 border border-purple-700/50 p-4 rounded-lg">
-            <h4 className="font-semibold text-purple-300">Pre-Production Gate</h4>
+          <div className="bg-clay-tint border border-clay-line p-4 rounded-lg">
+            <h4 className="font-semibold text-clay">Pre-Production Gate</h4>
             <ul className="text-foreground text-sm mt-2 space-y-1">
               <li>5 RLS policy leaks</li>
               <li>3 race conditions</li>
@@ -490,7 +491,7 @@ export default function SecurityBugGateArticle() {
           <li><strong>Integration testing</strong>: Automated tests that verify the security properties we care about</li>
         </ul>
 
-        <div className="bg-primary/5 border-l-4 border-blue-400 px-6 pt-4 pb-5 my-8">
+        <div className="bg-primary/5 border-l-4 border-primary px-6 pt-4 pb-5 my-8">
           <p className="text-foreground font-medium">
             "AI can ship features fast, but it can also ship vulnerabilities. The Security & Bug Gate 
             is our quality firewall, and the reason I sleep better at night."
@@ -517,12 +518,12 @@ export default function SecurityBugGateArticle() {
 
       {/* CTA Section */}
       <div className="bg-primary rounded-lg p-8 mt-16 text-primary-foreground">
-        <h2 className="text-2xl font-bold mb-4">Want the Complete Security & Bug Gate Templates?</h2>
+        <h2 className="text-2xl font-medium mb-4">Want the Complete Security & Bug Gate Templates?</h2>
         <p className="mb-6 text-primary-foreground/90">
           Get both the everyday prompt and pre-production gate checklists, plus examples of common issues 
           to watch for in AI-generated code.
         </p>
-        <Link href="/contact?playbook=security-bug-gate" className="inline-block bg-background text-foreground px-6 py-3 rounded-lg font-semibold hover:bg-background/90 transition-colors">
+        <Link href="/contact?playbook=security-bug-gate" className="ds-button ds-button--primary ds-button--lg">
             Open the templates
         </Link>
       </div>

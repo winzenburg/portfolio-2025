@@ -1,3 +1,4 @@
+import { Caution, No, Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -45,7 +46,7 @@ export default function CompoundIntelligence() {
           </div>
 
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               Compound Intelligence: How Documentation Makes Codebases Learn
             </h1>
 
@@ -74,7 +75,7 @@ export default function CompoundIntelligence() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Problem: Every Agent Starts from Zero
             </h2>
 
@@ -113,19 +114,19 @@ export default function CompoundIntelligence() {
               <div className="text-destructive font-semibold mb-4">Missing Knowledge (Lost Every Build):</div>
               <ul className="space-y-3 text-muted-foreground text-sm">
                 <li className="flex items-start gap-3">
-                  <span className="text-destructive mt-1">✗</span>
+                  <span className="text-destructive mt-1"><No /></span>
                   <span>"We tried async validation but it caused race conditions with rapid typing"</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-destructive mt-1">✗</span>
+                  <span className="text-destructive mt-1"><No /></span>
                   <span>"Form state must reset on route changes or users see stale data"</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-destructive mt-1">✗</span>
+                  <span className="text-destructive mt-1"><No /></span>
                   <span>"Database queries need .select() to avoid loading entire user object (performance issue)"</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-destructive mt-1">✗</span>
+                  <span className="text-destructive mt-1"><No /></span>
                   <span>"Don't use absolute imports in this module, breaks the build for unclear reasons"</span>
                 </li>
               </ul>
@@ -135,7 +136,7 @@ export default function CompoundIntelligence() {
               This tribal knowledge exists only in human memory and scattered Slack messages. Every new developer, human or AI, rediscovers these lessons the hard way. Every agent makes the same mistakes until they're caught in code review.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Solution: AI Context Files
             </h2>
 
@@ -148,7 +149,7 @@ export default function CompoundIntelligence() {
             </p>
 
             <div className="my-10 bg-muted/50 border border-border rounded-lg p-8">
-              <pre className="text-sm text-muted-foreground overflow-x-auto">
+              <pre tabIndex={0} className="text-sm text-muted-foreground overflow-x-auto">
 {`# AI Context: User Authentication Module
 
 ## Architecture Decisions
@@ -208,7 +209,7 @@ export default function CompoundIntelligence() {
               Notice the structure: architecture decisions, working patterns, known pitfalls, and recent learnings. Each section tells future agents (and developers) what to do AND what not to do.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               How Compound Intelligence Actually Works
             </h2>
 
@@ -219,7 +220,7 @@ export default function CompoundIntelligence() {
             <div className="my-10 bg-primary/5 border border-primary/20 rounded-lg p-8">
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-10 h-10 rounded-full bg-primary/20 border border-cyan-500 flex items-center justify-center text-primary font-bold">
+                  <div className="flex-shrink-0 w-10 h-10 rounded-full bg-primary/20 border border-primary flex items-center justify-center text-primary font-bold">
                     1
                   </div>
                   <div>
@@ -229,7 +230,7 @@ export default function CompoundIntelligence() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-10 h-10 rounded-full bg-primary/20 border border-cyan-500 flex items-center justify-center text-primary font-bold">
+                  <div className="flex-shrink-0 w-10 h-10 rounded-full bg-primary/20 border border-primary flex items-center justify-center text-primary font-bold">
                     2
                   </div>
                   <div>
@@ -239,7 +240,7 @@ export default function CompoundIntelligence() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-10 h-10 rounded-full bg-primary/20 border border-cyan-500 flex items-center justify-center text-primary font-bold">
+                  <div className="flex-shrink-0 w-10 h-10 rounded-full bg-primary/20 border border-primary flex items-center justify-center text-primary font-bold">
                     3
                   </div>
                   <div>
@@ -249,7 +250,7 @@ export default function CompoundIntelligence() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-10 h-10 rounded-full bg-primary/20 border border-cyan-500 flex items-center justify-center text-primary font-bold">
+                  <div className="flex-shrink-0 w-10 h-10 rounded-full bg-primary/20 border border-primary flex items-center justify-center text-primary font-bold">
                     4
                   </div>
                   <div>
@@ -264,7 +265,7 @@ export default function CompoundIntelligence() {
               This creates a flywheel: better context → better builds → better learnings → even better context. Intelligence compounds.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Real Example: Form Validation Evolution
             </h2>
 
@@ -277,31 +278,31 @@ export default function CompoundIntelligence() {
                 <div className="bg-muted/50 border border-destructive/30 rounded p-4">
                   <div className="text-destructive font-semibold mb-2">Build 1: No Context File (Naive Implementation)</div>
                   <p className="text-muted-foreground text-sm mb-3">Agent implemented form validation with onChange validation. Users complained about aggressive error messages while typing.</p>
-                  <div className="text-destructive text-xs">❌ Poor UX, required rework</div>
+                  <div className="text-destructive text-xs"><No /> Poor UX, required rework</div>
                 </div>
 
-                <div className="bg-muted/50 border border-yellow-900/30 rounded p-4">
-                  <div className="text-amber-700 font-semibold mb-2">Build 2: Basic Context Added</div>
+                <div className="bg-muted/50 border border-warning-line rounded p-4">
+                  <div className="text-warning font-semibold mb-2">Build 2: Basic Context Added</div>
                   <p className="text-muted-foreground text-sm mb-2">Agent read context: "Validate on blur, not onChange". Implemented correctly.</p>
                   <p className="text-muted-foreground text-sm mb-3">Agent discovered: Async email validation caused race conditions.</p>
                   <p className="text-muted-foreground text-sm mb-2">Agent documented: "Don't use debounced async validation, race conditions on rapid typing. Use onBlur validation only."</p>
-                  <div className="text-amber-700 text-xs">⚠ Good UX, but performance issue discovered</div>
+                  <div className="text-warning text-xs"><Caution /> Good UX, but performance issue discovered</div>
                 </div>
 
-                <div className="bg-muted/50 border border-cyan-900/30 rounded p-4">
+                <div className="bg-muted/50 border border-note-line rounded p-4">
                   <div className="text-primary font-semibold mb-2">Build 3: Compound Intelligence Working</div>
                   <p className="text-muted-foreground text-sm mb-2">Agent read updated context: validation pattern + async pitfall.</p>
                   <p className="text-muted-foreground text-sm mb-3">Implemented form correctly on first try. No UX issues. No race conditions.</p>
                   <p className="text-muted-foreground text-sm mb-2">Agent discovered: Form state persists across route changes if not cleared.</p>
                   <p className="text-muted-foreground text-sm mb-3">Agent documented: "Always implement cleanup in useEffect. Users navigating back see stale data otherwise."</p>
-                  <div className="text-primary text-xs">✓ Perfect implementation + new learning documented</div>
+                  <div className="text-primary text-xs"><Yes /> Perfect implementation + new learning documented</div>
                 </div>
 
-                <div className="bg-muted/50 border border-green-300 rounded p-4">
-                  <div className="text-green-700 font-semibold mb-2">Build 4: Full Context Advantage</div>
+                <div className="bg-muted/50 border border-success-line rounded p-4">
+                  <div className="text-success font-semibold mb-2">Build 4: Full Context Advantage</div>
                   <p className="text-muted-foreground text-sm mb-3">Agent read all three previous learnings. Implemented form with perfect UX, no race conditions, proper cleanup, first try.</p>
                   <p className="text-muted-foreground text-sm">Time to implement: shorter than Build 1. No rework required.</p>
-                  <div className="text-green-700 text-xs">✓ Flawless execution, powered by compound intelligence</div>
+                  <div className="text-success text-xs"><Yes /> Flawless execution, powered by compound intelligence</div>
                 </div>
               </div>
             </div>
@@ -316,7 +317,7 @@ export default function CompoundIntelligence() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Where to Place Context Files
             </h2>
 
@@ -325,7 +326,7 @@ export default function CompoundIntelligence() {
             </p>
 
             <div className="my-8 bg-muted/30 border border-border rounded-lg p-6">
-              <pre className="text-sm text-muted-foreground overflow-x-auto">
+              <pre tabIndex={0} className="text-sm text-muted-foreground overflow-x-auto">
 {`project-root/
 ├── .ai/
 │   ├── context.md          # Global project context
@@ -352,7 +353,7 @@ export default function CompoundIntelligence() {
               This structure keeps context relevant and discoverable. When an agent works on authentication, it reads global + auth-specific context. When working on forms, it reads global + forms context.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What to Document (and What to Skip)
             </h2>
 
@@ -362,7 +363,7 @@ export default function CompoundIntelligence() {
 
             <div className="my-12 grid md:grid-cols-2 gap-6">
               <div className="bg-primary/5 border border-primary/20 rounded-lg p-6">
-                <div className="text-primary font-semibold mb-4">✓ Document These</div>
+                <div className="text-primary font-semibold mb-4"><Yes /> Document These</div>
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-start gap-3">
                     <span className="text-primary mt-1">→</span>
@@ -391,26 +392,26 @@ export default function CompoundIntelligence() {
                 </ul>
               </div>
               <div className="bg-destructive/10 border border-destructive/30 rounded-lg p-6">
-                <div className="text-destructive font-semibold mb-4">✗ Skip These</div>
+                <div className="text-destructive font-semibold mb-4"><No /> Skip These</div>
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-start gap-3">
-                    <span className="text-destructive mt-1">✗</span>
+                    <span className="text-destructive mt-1"><No /></span>
                     <span className="text-muted-foreground">What the code does (code itself shows this)</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-destructive mt-1">✗</span>
+                    <span className="text-destructive mt-1"><No /></span>
                     <span className="text-muted-foreground">Basic usage examples (put in README)</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-destructive mt-1">✗</span>
+                    <span className="text-destructive mt-1"><No /></span>
                     <span className="text-muted-foreground">Setup instructions (belongs in docs/)</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-destructive mt-1">✗</span>
+                    <span className="text-destructive mt-1"><No /></span>
                     <span className="text-muted-foreground">Generic best practices (agents know these)</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-destructive mt-1">✗</span>
+                    <span className="text-destructive mt-1"><No /></span>
                     <span className="text-muted-foreground">Changelog entries (use git history)</span>
                   </li>
                 </ul>
@@ -421,7 +422,7 @@ export default function CompoundIntelligence() {
               Focus on project-specific knowledge that's hard to discover from code alone. Lessons learned the hard way. Decisions that seem arbitrary but have important reasons.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Teaching Agents to Document Learnings
             </h2>
 
@@ -451,7 +452,7 @@ export default function CompoundIntelligence() {
               Making documentation part of acceptance criteria ensures it happens automatically. Agents treat it as a required deliverable, not an afterthought.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Compound Effect: Metrics After 3 Months
             </h2>
 
@@ -481,7 +482,7 @@ export default function CompoundIntelligence() {
               More importantly, the quality trend improved over time. Builds 20-30 were measurably better than Builds 1-10. The codebase got smarter as agents documented learnings.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Human Benefits: Documentation That Actually Helps
             </h2>
 
@@ -518,7 +519,7 @@ export default function CompoundIntelligence() {
               </ul>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Getting Started: The Minimal Viable Context
             </h2>
 
@@ -581,9 +582,9 @@ export default function CompoundIntelligence() {
             </div>
 
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
@@ -612,9 +613,9 @@ export default function CompoundIntelligence() {
           </div>
 
           <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-            <h3 className="text-2xl font-bold text-foreground mb-4">Agents that learn from earlier builds</h3>
+            <h3 className="text-2xl font-medium text-foreground mb-4">Agents that learn from earlier builds</h3>
             <p className="text-muted-foreground mb-6">If your team is about to fund an AI feature and nobody has agreed on the job it does for the user, that is where I start. Thirty minutes, no deck.</p>
-            <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+            <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 Talk through your product bet
             </Link>
           </div>
