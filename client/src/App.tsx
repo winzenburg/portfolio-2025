@@ -164,6 +164,7 @@ const MapTheWorkBeforeYouAutomate = lazy(
 const TheProductGotCheapTheCustomerDidnt = lazy(
   () => import("./pages/articles/TheProductGotCheapTheCustomerDidnt"),
 );
+const WhyAiBuiltProductsDrift = lazy(() => import("./pages/articles/WhyAiBuiltProductsDrift"));
 const AskForTheWorstMonth = lazy(() => import("./pages/articles/AskForTheWorstMonth"));
 const AutonomyIsEarned = lazy(() => import("./pages/articles/AutonomyIsEarned"));
 const WhatDoesOneDecisionCost = lazy(() => import("./pages/articles/WhatDoesOneDecisionCost"));
@@ -461,6 +462,9 @@ function Router() {
         </Route>
         <Route path="/articles/the-product-got-cheap-the-customer-didnt">
           {() => <LazyRoute component={TheProductGotCheapTheCustomerDidnt} />}
+        </Route>
+        <Route path="/articles/why-ai-built-products-drift">
+          {() => <LazyRoute component={WhyAiBuiltProductsDrift} />}
         </Route>
         <Route path="/articles/ask-for-the-worst-month">
           {() => <LazyRoute component={AskForTheWorstMonth} />}
