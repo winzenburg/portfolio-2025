@@ -20,11 +20,12 @@ export default function WhatDoesOneDecisionCost() {
     <div className="min-h-screen bg-background">
       <ResponsiveNav currentPage="articles" />
 
+      {/* Literal strings here: generate-indexable-html.mjs reads these tags from source and can't resolve constants. */}
       <Helmet>
-        <title>{`${ARTICLE_TITLE} | Ryan Winzenburg`}</title>
-        <meta name="description" content={ARTICLE_DESCRIPTION} />
-        <meta property="og:title" content={ARTICLE_TITLE} />
-        <meta property="og:description" content={ARTICLE_DESCRIPTION} />
+        <title>What Does One Decision Cost? | Ryan Winzenburg</title>
+        <meta name="description" content="AI spend shows up as seats and API invoices. The number that decides whether a workflow pays is the cost of one decision against its value, and design sets it." />
+        <meta property="og:title" content="What Does One Decision Cost?" />
+        <meta property="og:description" content="AI spend shows up as seats and API invoices. The number that decides whether a workflow pays is the cost of one decision against its value, and design sets it." />
         <meta property="og:url" content="https://winzenburg.com/articles/what-does-one-decision-cost" />
         <meta property="og:image" content="https://winzenburg.com/images/articles/what-does-one-decision-cost-hero.webp" />
         <meta property="og:image:alt" content={HERO_ALT} />

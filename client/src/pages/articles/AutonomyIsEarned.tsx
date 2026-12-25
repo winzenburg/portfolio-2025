@@ -20,11 +20,12 @@ export default function AutonomyIsEarned() {
     <div className="min-h-screen bg-background">
       <ResponsiveNav currentPage="articles" />
 
+      {/* Literal strings here: generate-indexable-html.mjs reads these tags from source and can't resolve constants. */}
       <Helmet>
-        <title>{`${ARTICLE_TITLE} | Ryan Winzenburg`}</title>
-        <meta name="description" content={ARTICLE_DESCRIPTION} />
-        <meta property="og:title" content={ARTICLE_TITLE} />
-        <meta property="og:description" content={ARTICLE_DESCRIPTION} />
+        <title>Autonomy Is Earned | Ryan Winzenburg</title>
+        <meta name="description" content="The real decision about an AI agent isn't whether to use it. It's how much it may do alone today, and what evidence moves it up to the next rung." />
+        <meta property="og:title" content="Autonomy Is Earned" />
+        <meta property="og:description" content="The real decision about an AI agent isn't whether to use it. It's how much it may do alone today, and what evidence moves it up to the next rung." />
         <meta property="og:url" content="https://winzenburg.com/articles/autonomy-is-earned" />
         <meta property="og:image" content="https://winzenburg.com/images/articles/autonomy-is-earned-hero.webp" />
         <meta property="og:image:alt" content={HERO_ALT} />
