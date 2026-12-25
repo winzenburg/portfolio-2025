@@ -27,6 +27,10 @@ export function DesignSystemSetupBand({ id, placement }: { id?: string; placemen
             the same{"\u00a0"}parts.
           </p>
           <p className="mt-4 text-pretty leading-relaxed text-muted-foreground">
+            Foundpath, Casimir Systems / Casimir Intelligence, and Winzinvest
+            are built with Kinetic{"\u00a0"}UI.
+          </p>
+          <p className="mt-4 text-pretty leading-relaxed text-muted-foreground">
             It starts with one week and a working proof. The setup takes four
             weeks. It&apos;s ready in React today, and can be built in Angular,
             Vue or web components for your{"\u00a0"}stack.

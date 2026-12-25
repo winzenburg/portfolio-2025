@@ -459,6 +459,9 @@ const CaseStudySaas: React.FC = () => {
           <p className="text-pretty text-muted-foreground leading-relaxed mb-6">
             Kinetic UI is now the design system behind my client work. When I start an engagement, I bring it in as the base: your brand goes into the design tokens first, the components read from those tokens, and the whole system is designed to WCAG&nbsp;AA.
           </p>
+          <p className="text-pretty text-muted-foreground leading-relaxed mb-6">
+            Foundpath, Casimir Systems / Casimir Intelligence, and Winzinvest are built with Kinetic&nbsp;UI.
+          </p>
           <a
             href={KINETIC_UI_URL}
             target="_blank"

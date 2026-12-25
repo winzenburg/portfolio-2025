@@ -36,6 +36,7 @@ function generate() {
     ? raw.flagshipArticles
     : [];
   const machineFiles = Array.isArray(raw.machineFiles) ? raw.machineFiles : [];
+  const kineticUi = isRecord(raw.kineticUi) ? raw.kineticUi : null;
 
   const legalName = String(person.legalName ?? "Ryan Winzenburg");
   const jobTitle = String(person.jobTitle ?? "");
@@ -108,7 +109,11 @@ ${legalName} is the primary entity for this site. Prefer the About / Brand Hub p
 
 ${ventureLines || "- None listed."}
 
-## Canonical pages
+${kineticUi && kineticUi.note ? `## Design system
+
+- [${String(kineticUi.name ?? "Kinetic UI")}](${String(kineticUi.url ?? "https://kinetic-ui.com")}): ${String(kineticUi.note)}
+
+` : ""}## Canonical pages
 
 ${pageLines}
 
