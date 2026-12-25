@@ -20,11 +20,12 @@ export default function WhyAiBuiltProductsDrift() {
     <div className="min-h-screen bg-background">
       <ResponsiveNav currentPage="articles" />
 
+      {/* Literal strings here: generate-indexable-html.mjs reads these tags from source and can't resolve constants. */}
       <Helmet>
-        <title>{`${ARTICLE_TITLE} | Ryan Winzenburg`}</title>
-        <meta name="description" content={ARTICLE_DESCRIPTION} />
-        <meta property="og:title" content={ARTICLE_TITLE} />
-        <meta property="og:description" content={ARTICLE_DESCRIPTION} />
+        <title>Why AI-Built Products Drift, and How to Stop It | Ryan Winzenburg</title>
+        <meta name="description" content="AI tools build screens fast, and they often redraw parts your product already has. What the evidence shows, why it happens, and four fixes a technology leader can start this month." />
+        <meta property="og:title" content="Why AI-Built Products Drift, and How to Stop It" />
+        <meta property="og:description" content="AI tools build screens fast, and they often redraw parts your product already has. What the evidence shows, why it happens, and four fixes a technology leader can start this month." />
         <meta property="og:url" content="https://winzenburg.com/articles/why-ai-built-products-drift" />
         <meta property="og:image" content="https://winzenburg.com/images/articles/why-ai-built-products-drift-share.jpg" />
         <meta property="og:image:alt" content={HERO_ALT} />
