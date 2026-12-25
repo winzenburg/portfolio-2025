@@ -3,6 +3,11 @@
   command = "pnpm install && pnpm exec playwright install chromium && pnpm run build:web"
   functions = "netlify/functions"
 
+# Shows the "Client login" link in pull request previews only. The live site shows it once
+# VITE_CLIENT_PORTAL_URL is set for Production in Netlify, after portal sign-in works.
+[context.deploy-preview.environment]
+  VITE_CLIENT_PORTAL_URL = "https://clients.winzenburg.com"
+
 [build.processing]
   [build.processing.html]
     pretty_urls = true

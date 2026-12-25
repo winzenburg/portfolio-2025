@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import { ArrowUpRight } from "lucide-react";
 import { brandFacts } from "@/lib/brandFacts";
+import { CLIENT_PORTAL_LABEL, CLIENT_PORTAL_URL } from "@/lib/client-portal";
 
 const { person, organization } = brandFacts;
 
@@ -45,6 +46,9 @@ const COLUMNS: FooterColumn[] = [
     links: [
       { label: "About", href: "/about" },
       { label: "Contact", href: "/contact" },
+      ...(CLIENT_PORTAL_URL
+        ? [{ label: CLIENT_PORTAL_LABEL, href: CLIENT_PORTAL_URL, external: true }]
+        : []),
       { label: "Privacy", href: "/privacy" },
       { label: "Illustrations", href: "/gallery" },
     ],
@@ -162,12 +166,21 @@ export default function SiteFooter() {
                 <ul className="space-y-2.5">
                   {column.links.map((link) => (
                     <li key={link.href}>
-                      <Link
-                        href={link.href}
-                        className="text-sm text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-sm"
-                      >
-                        {link.label}
-                      </Link>
+                      {link.external ? (
+                        <a
+                          href={link.href}
+                          className="text-sm text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-sm"
+                        >
+                          {link.label}
+                        </a>
+                      ) : (
+                        <Link
+                          href={link.href}
+                          className="text-sm text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-sm"
+                        >
+                          {link.label}
+                        </Link>
+                      )}
                     </li>
                   ))}
                 </ul>
