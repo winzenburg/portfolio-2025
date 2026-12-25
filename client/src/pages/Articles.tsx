@@ -55,6 +55,17 @@ interface Article {
 
 const articles: Article[] = [
   {
+    id: "61",
+    title: "Why AI-Built Products Drift, and How to Stop It",
+    excerpt: "AI tools build screens fast, and they often redraw parts your product already has. Here's what the evidence shows, why it happens, and four fixes you can start this month.",
+    date: "January 11, 2027",
+    readTime: "7 min read",
+    slug: "why-ai-built-products-drift",
+    category: "Design Systems",
+    heroImage: "/images/articles/why-ai-built-products-drift-hero.webp",
+    heroAlt: "A figure on a hill holds a flag with an orange circle and two blue stripes. Below, small robots paint a row of five houses, each copying the house before it. The first house matches the flag. By the fifth, the circle has become a blue triangle and the stripes have turned green and slanted."
+  },
+  {
     id: "60",
     title: "Ask for the Worst Month",
     excerpt: "Most AI numbers that reach a budget meeting are projections, annualized weeks or install counts. Before you fund the next AI bet, turn each number back into what actually happened.",

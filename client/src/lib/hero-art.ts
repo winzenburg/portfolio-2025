@@ -98,6 +98,7 @@ const HEROES: Record<string, HeroSpec> = {
   "/images/articles/maker-vs-manager-hero.webp": { width: 2880, height: 1615, focus: "55% 55%" },
   "/images/articles/map-the-work-before-you-automate-it-hero.webp": { width: 2880, height: 1620, focus: "45% 55%" },
   "/images/articles/the-product-got-cheap-the-customer-didnt-hero.webp": { width: 2880, height: 1620, focus: "50% 50%" },
+  "/images/articles/why-ai-built-products-drift-hero.webp": { width: 2880, height: 1615, focus: "50% 60%" },
   "/images/articles/ask-for-the-worst-month-hero.webp": { width: 2880, height: 1615, focus: "55% 60%" },
   "/images/articles/autonomy-is-earned-hero.webp": { width: 2880, height: 1615, focus: "45% 55%" },
   "/images/articles/what-does-one-decision-cost-hero.webp": { width: 2880, height: 1620, focus: "55% 50%" },
