@@ -184,7 +184,7 @@ export default function Home() {
     <SiteLayout currentPage="home">
       <PageSeo
         title="Ryan Winzenburg | Product and AI Partner for Enterprise B2B"
-        description="Product and AI strategy for enterprise B2B product leaders, from 25 years in product and UX. Start with a Product Investment Review: five business days, $7,500 fixed, a ranked plan for the changes most likely to pay back."
+        description="Product and AI strategy for enterprise B2B leaders, from 25 years in product and UX. Start with a five-day Product Investment Review and a ranked plan."
         path="/"
         ogImage="/images/home-hero-map.webp"
         ogType="website"
