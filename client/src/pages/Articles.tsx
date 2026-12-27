@@ -55,6 +55,17 @@ interface Article {
 
 const articles: Article[] = [
   {
+    id: "61",
+    title: "A Website Is a Living Product, Not a Brochure",
+    excerpt: "How I run six web properties as one designer: RARRA as the decision spine, Kinetic UI as the shared system, and PostHog plus Search Console feeding a weekly AI-assisted loop.",
+    date: "December 27, 2026",
+    readTime: "7 min read",
+    slug: "a-website-is-a-living-product",
+    category: "AI Workflow",
+    heroImage: "/images/articles/a-website-is-a-living-product-hero.webp",
+    heroAlt: "Six figures in long coats stand at six cobalt-blue instrument consoles spaced around a closed cream loop path, each console marked by a small red flag, under a teal sky with a pale yellow sun."
+  },
+  {
     id: "60",
     title: "Ask for the Worst Month",
     excerpt: "Most AI numbers that reach a budget meeting are projections, annualized weeks or install counts. Before you fund the next AI bet, turn each number back into what actually happened.",
