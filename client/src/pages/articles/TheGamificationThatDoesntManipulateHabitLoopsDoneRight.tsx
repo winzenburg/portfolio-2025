@@ -12,17 +12,17 @@ export default function GameficationThatDoesntManipulate() {
     <div className="min-h-screen bg-background">
       <ResponsiveNav currentPage="articles" />
       <Helmet>
-        <title>Gamification That Doesn&#39;t Manipulate: Designing Habit Loops with Industry-Appropriate Mascots | Ryan Winzenburg</title>
-        <meta name="description" content="Gamification is often manipulative. Here&#39;s how to make it helpful, respectful, and tailored to your industry." />
-        <meta property="og:title" content="Gamification That Doesn&#39;t Manipulate: Designing Habit Loops with Industry-Appropriate Mascots" />
-        <meta property="og:description" content="Gamification is often manipulative. Here&#39;s how to make it helpful, respectful, and tailored to your industry." />
+        <title>Gamification Done Right: Habit Loops Without Manipulation</title>
+        <meta name="description" content="Most gamification manipulates users into streaks and guilt. How to design habit loops people actually like, with mascots that guide without guilt trips." />
+        <meta property="og:title" content="Gamification Done Right: Habit Loops Without Manipulation" />
+        <meta property="og:description" content="Most gamification manipulates users into streaks and guilt. How to design habit loops people actually like, with mascots that guide without guilt trips." />
         <meta property="og:url" content="https://winzenburg.com/articles/gamification-done-right" />
         <meta property="og:image" content="https://winzenburg.com/images/articles/gamification-hero.webp" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:image" content="https://winzenburg.com/images/articles/gamification-hero.webp" />
         <meta property="og:type" content="article" />
         <link rel="canonical" href="https://winzenburg.com/articles/gamification-done-right" />
-        <script type="application/ld+json">{JSON.stringify({"@context":"https://schema.org","@type":"Article","headline":"Gamification That Doesn't Manipulate: Designing Habit Loops with Industry-Appropriate Mascots","description":"Gamification is often manipulative. Here's how to make it helpful, respectful, and tailored to your industry.","author":{"@type":"Person","name":"Ryan Winzenburg","url":"https://winzenburg.com"},"datePublished":"2024-12-07","url":"https://winzenburg.com/articles/gamification-done-right","image":"https://winzenburg.com/images/articles/gamification-hero.webp","mainEntityOfPage":{"@type":"WebPage","@id":"https://winzenburg.com/articles/gamification-done-right"},"publisher":{"@id":"https://winzenburg.com/#organization"}})}</script>
+        <script type="application/ld+json">{JSON.stringify({"@context":"https://schema.org","@type":"Article","headline":"Gamification That Doesn't Manipulate: Designing Habit Loops with Industry-Appropriate Mascots","description":"Most gamification manipulates users into streaks and guilt. How to design habit loops people actually like, with mascots that guide without guilt trips.","author":{"@type":"Person","name":"Ryan Winzenburg","url":"https://winzenburg.com"},"datePublished":"2024-12-07","url":"https://winzenburg.com/articles/gamification-done-right","image":"https://winzenburg.com/images/articles/gamification-hero.webp","mainEntityOfPage":{"@type":"WebPage","@id":"https://winzenburg.com/articles/gamification-done-right"},"publisher":{"@id":"https://winzenburg.com/#organization"}})}</script>
       </Helmet>
 
       {/* Article Header */}

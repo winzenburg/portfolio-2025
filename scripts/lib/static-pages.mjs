@@ -27,7 +27,7 @@ export const STATIC_PAGES = [
     path: "/",
     title: "Ryan Winzenburg | Product and AI Partner for Enterprise B2B",
     description:
-      "Product and AI strategy for enterprise B2B product leaders, from 25 years in product and UX. Start with a Product Investment Review: five business days, $7,500 fixed, a ranked plan for the changes most likely to pay back.",
+      "Product and AI strategy for enterprise B2B leaders, from 25 years in product and UX. Start with a five-day Product Investment Review and a ranked plan.",
     ogImage: "/images/about-hero.webp",
     ogType: "website",
     changefreq: "weekly",
@@ -36,9 +36,9 @@ export const STATIC_PAGES = [
   },
   {
     path: "/work",
-    title: "Case Studies | Product Validation and Product Strategy, Enterprise B2B | Ryan Winzenburg",
+    title: "Product Strategy Case Studies: Aetna, Comcast, Pitney Bowes",
     description:
-      "Case studies in enterprise B2B product strategy: Product Validation, design systems, and product operating model across Fortune 50 and recent founder engagements.",
+      "Product strategy case studies from CVS Health / Aetna, Comcast and Pitney Bowes. Each one pairs the decision I led with what changed afterward.",
     ogImage: "/images/work-hero.webp",
     changefreq: "monthly",
     priority: "0.9",

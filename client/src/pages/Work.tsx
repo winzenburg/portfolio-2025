@@ -459,8 +459,8 @@ export default function Work() {
   return (
     <SiteLayout currentPage="work">
       <PageSeo
-        title="Case Studies | Product Validation and Product Strategy, Enterprise B2B | Ryan Winzenburg"
-        description="Case studies in enterprise B2B product strategy: Product Validation, design systems, and product operating model across Fortune 50 and recent founder engagements."
+        title="Product Strategy Case Studies: Aetna, Comcast, Pitney Bowes"
+        description="Product strategy case studies from CVS Health / Aetna, Comcast and Pitney Bowes. Each one pairs the decision I led with what changed afterward."
         path="/work"
         ogImage="/images/work-hero.webp"
       />

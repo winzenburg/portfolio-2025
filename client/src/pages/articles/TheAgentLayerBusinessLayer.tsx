@@ -14,15 +14,15 @@ export default function TheAgentLayerBusinessLayer() {
       <ResponsiveNav currentPage="articles" />
 
       <Helmet>
-        <title>The Agent Layer Is Becoming the Business Layer | Ryan Winzenburg</title>
+        <title>Agent Layer and Business Layer: Agent Design Is Org Design</title>
         <meta
           name="description"
-          content="Agents are taking on coordination work that used to live in handoffs and job descriptions, so agent design is org design."
+          content="Agents are absorbing coordination work that lived in handoffs and job descriptions. Why agent design is org design, and why bounded agents beat broad ones."
         />
-        <meta property="og:title" content="The Agent Layer Is Becoming the Business Layer" />
+        <meta property="og:title" content="Agent Layer and Business Layer: Agent Design Is Org Design" />
         <meta
           property="og:description"
-          content="Agents are taking on coordination work that used to live in handoffs and job descriptions, so agent design is org design."
+          content="Agents are absorbing coordination work that lived in handoffs and job descriptions. Why agent design is org design, and why bounded agents beat broad ones."
         />
         <meta property="og:url" content="https://winzenburg.com/articles/the-agent-layer-is-becoming-the-business-layer" />
         <meta property="og:image" content="https://winzenburg.com/images/articles/the-agent-layer-is-becoming-the-business-layer-hero.webp" />
@@ -33,7 +33,7 @@ export default function TheAgentLayerBusinessLayer() {
           "@context": "https://schema.org",
           "@type": "Article",
           headline: "The Agent Layer Is Becoming the Business Layer",
-          description: "Agents are taking on coordination work that used to live in handoffs and job descriptions, so agent design is org design.",
+          description: "Agents are absorbing coordination work that lived in handoffs and job descriptions. Why agent design is org design, and why bounded agents beat broad ones.",
           author: { "@type": "Person", name: "Ryan Winzenburg", url: "https://winzenburg.com" },
           datePublished: "2026-08-11",
           url: "https://winzenburg.com/articles/the-agent-layer-is-becoming-the-business-layer",
