@@ -2,6 +2,7 @@ import { Label } from "@/components/ui/label";
 import { Input } from "@/components/ui/input";
 import { useId, useState, type FormEvent } from "react";
 import { Link } from "wouter";
+import { trackNewsletterSignup } from "@/lib/analytics";
 import { Button } from "@/components/ui/button";
 import { SignupHoneypot, TurnstileWidget } from "@/components/SignupBotFields";
 import { useSignupGuard } from "@/lib/signupGuard";
@@ -76,6 +77,7 @@ export function WeeklyPulseSignupForm() {
       }
 
       setStatus("success");
+      trackNewsletterSignup();
     } catch (error) {
       setStatus("error");
       setErrorMessage(
