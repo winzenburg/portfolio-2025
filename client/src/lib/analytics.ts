@@ -2,6 +2,22 @@ import posthog from "./posthog";
 import { getPageType, getArticleSlug, getCaseStudySlug } from "./posthog";
 import type { ContactIntent, RateSheet } from "./contact-intent";
 
+/**
+ * A click can reach two trackers: a button's own onClick and the site-wide
+ * listener in main.tsx. Both run for the same click within milliseconds, so
+ * the second report of the same event and target is dropped.
+ */
+const DEDUPE_WINDOW_MS = 1000;
+const lastSent = new Map<string, number>();
+
+export function isDuplicateClick(event: string, target: string | undefined): boolean {
+  const key = `${event}|${target ?? ""}`;
+  const now = Date.now();
+  const last = lastSent.get(key);
+  lastSent.set(key, now);
+  return last !== undefined && now - last < DEDUPE_WINDOW_MS;
+}
+
 function baseProperties() {
   const pathname = window.location.pathname;
   return {
@@ -19,6 +35,7 @@ export function trackCTAClick(
   destination?: string,
   meta?: { placement?: string; service?: string },
 ) {
+  if (isDuplicateClick("cta_click", destination)) return;
   posthog.capture("cta_click", {
     ...baseProperties(),
     cta_text: ctaText,
@@ -49,6 +66,7 @@ export function trackCaseStudyClick(slug: string, title: string) {
 
 /** Track navigation link clicks */
 export function trackNavClick(label: string, href: string) {
+  if (isDuplicateClick("nav_click", href)) return;
   posthog.capture("nav_click", {
     ...baseProperties(),
     nav_label: label,
@@ -79,6 +97,7 @@ export function trackNewsletterSignup() {
 
 /** Track external link clicks (LinkedIn, live project sites, GitHub) */
 export function trackExternalLink(url: string, platform: string) {
+  if (isDuplicateClick("external_link_click", url)) return;
   posthog.capture("external_link_click", {
     ...baseProperties(),
     destination_url: url,
@@ -108,6 +127,23 @@ export function trackPlaybookRequest(playbookId: string, sourceArticleSlug: stri
     ...baseProperties(),
     playbook_id: playbookId,
     source_article_slug: sourceArticleSlug,
+  });
+}
+
+/**
+ * A call actually booked in the Calendly pop-up. Sends where the click came
+ * from, never the invitee's name, email or answers.
+ */
+export function trackCallBooked(meta: {
+  ctaText?: string;
+  placement?: string;
+  service?: string;
+}): void {
+  posthog.capture("call_booked", {
+    ...baseProperties(),
+    ...(meta.ctaText ? { cta_text: meta.ctaText } : {}),
+    ...(meta.placement ? { placement: meta.placement } : {}),
+    ...(meta.service ? { service: meta.service } : {}),
   });
 }
 

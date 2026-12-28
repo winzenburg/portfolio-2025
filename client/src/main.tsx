@@ -3,6 +3,7 @@ import App from "./App";
 import "./index.css";
 import { initPostHog } from "./lib/posthog";
 import { trackCTAClick, trackNavClick, trackExternalLink } from "./lib/analytics";
+import { installCalendlyPopup } from "./lib/calendly";
 import {
   clearChunkReloadGuard,
   tryReloadOnceForChunkError,
@@ -33,42 +34,57 @@ const CTA_PHRASES = [
   "Send Message",
 ];
 
+installCalendlyPopup();
+
 document.addEventListener("click", (e) => {
   const target = e.target as HTMLElement;
   const anchor = target.closest("a") as HTMLAnchorElement | null;
   const button = target.closest("button") as HTMLButtonElement | null;
-  const text =
-    target.textContent?.trim() ??
-    anchor?.textContent?.trim() ??
-    button?.textContent?.trim() ??
-    "";
+  // Read the whole link or button, not the icon or span that was hit.
+  const text = (
+    anchor?.textContent ??
+    button?.textContent ??
+    target.textContent ??
+    ""
+  ).trim();
 
-  // CTA tracking, text-based + href-based
+  const navAnchor = target.closest("nav a, header a") as HTMLAnchorElement | null;
+
+  // CTA tracking: known CTA wording anywhere, or a contact/schedule link outside
+  // the nav (nav links are counted as nav_click below, not twice).
   const isCtaText =
     CTA_PHRASES.some((phrase) => text.includes(phrase)) ||
-    anchor?.href?.includes("contact") ||
-    anchor?.href?.includes("schedule");
+    (!navAnchor &&
+      (anchor?.href?.includes("/contact") || anchor?.href?.includes("schedule")));
 
   if (isCtaText) {
     trackCTAClick(text, anchor?.href);
   }
 
   // Nav link tracking
-  const navAnchor = target.closest("nav a, header a") as HTMLAnchorElement | null;
   if (navAnchor) {
     trackNavClick(navAnchor.textContent?.trim() ?? "", navAnchor.href);
   }
 
-  // External link tracking, catch any link opening in a new tab
+  // External link tracking, catch any link opening in a new tab. Links that
+  // already report themselves (Calendly, LinkedIn, live sites) are dropped by
+  // the dedupe in analytics.ts.
   if (anchor?.target === "_blank" && anchor.href) {
     const url = anchor.href;
     let platform = "unknown";
-    if (url.includes("linkedin.com")) platform = "linkedin";
+    if (url.includes("calendly.com")) platform = "calendly";
+    else if (url.includes("linkedin.com")) platform = "linkedin";
     else if (url.includes("github.com")) platform = "github";
     else if (url.includes("cultivate")) platform = "cultivate";
     else if (url.includes("kinlet")) platform = "kinlet";
     else if (url.includes("kinetic-ui.com")) platform = "kinetic-ui";
-    else platform = new URL(url).hostname;
+    else {
+      try {
+        platform = new URL(url).hostname;
+      } catch {
+        platform = "unknown";
+      }
+    }
 
     trackExternalLink(url, platform);
   }
