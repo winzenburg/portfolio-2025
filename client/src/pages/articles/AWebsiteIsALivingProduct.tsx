@@ -151,7 +151,7 @@ export default function AWebsiteIsALivingProduct() {
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
-              For SEO, Google Search Console is synced into PostHog, so queries, impressions, clicks, and positions sit in the same dashboards as on-site behavior. Seeing "this page got 150 impressions and no clicks" next to what visitors do after they land is what makes a diagnosis possible.
+              For SEO, Google Search Console is synced into PostHog, so queries, impressions, clicks, and positions sit in the same dashboards as on-site behavior. Seeing "this page showed up on page one and got zero clicks" next to what visitors do after they land is what makes a diagnosis possible.
             </p>
 
             <div tabIndex={0} role="region" aria-label="RARRA instrumentation table, scrolls sideways" className="not-prose overflow-x-auto my-8 rounded-lg border border-border">
@@ -242,15 +242,15 @@ export default function AWebsiteIsALivingProduct() {
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
-              <strong className="text-foreground">Winzinvest (www.winzinvest.com).</strong> Search Console showed 3,748 impressions in 30 days, up from 2,325 the prior 30 days, but only 12 clicks across 48 pages. The query "ria trading software" alone drew 150 impressions and 0 clicks, and several solution and article pages sat on page one or two. Google is showing these pages. Searchers aren't choosing them. That's a snippet and click-through problem, and the fix is titles and meta descriptions that match what the searcher typed. A redesign wouldn't touch it.
+              <strong className="text-foreground">Winzinvest (www.winzinvest.com).</strong> Search Console impressions climbed more than 60% over the prior 30 days, yet overall click-through rate stayed under 0.4%. A core commercial query ("ria trading software") drew steady impressions with a 0% click-through rate, and several solution and article pages sat on page one or two. Google is showing these pages. Searchers aren't choosing them. That's a snippet and click-through problem, and the fix is titles and meta descriptions that match what the searcher typed. A redesign wouldn't touch it.
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
-              <strong className="text-foreground">winzenburg.com.</strong> Human traffic climbed from 26 to 78 weekly visitors, 290 over 30 days. LinkedIn and kinetic-ui.com were the top outside referrers. At the same time, several pages ranked on page one with no clicks, in positions 5.8 to 8.9: <code className="text-primary">/work/</code>, <code className="text-primary">/articles/micro-interactions/</code>, <code className="text-primary">/gallery/</code>, and <code className="text-primary">/articles/gamification-done-right/</code>. So there are two moves. Tighten the titles and meta descriptions on those page-one pages, and keep building the cross-property links that are already sending people over.
+              <strong className="text-foreground">winzenburg.com.</strong> Weekly human traffic tripled over the 30-day window, with LinkedIn and kinetic-ui.com as the top outside referrers. At the same time, several pages sat in the lower half of page one with a 0% click-through rate: <code className="text-primary">/work/</code>, <code className="text-primary">/articles/micro-interactions/</code>, <code className="text-primary">/gallery/</code>, and <code className="text-primary">/articles/gamification-done-right/</code>. So there are two moves. Tighten the titles and meta descriptions on those page-one pages, and keep building the cross-property links that are already sending people over.
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
-              <strong className="text-foreground">Foundpath (foundpath.app).</strong> 169 visitors over 30 days, with solid engagement once they arrived: 15 CTA clicks, 5 free starts, and 4 checkouts started. Search Console showed only 28 impressions since October 22. The page is doing its job for the people who reach it. The constraint is getting found at all, which is a distribution problem. Rewriting the page or its metadata would spend effort where the data shows no leak.
+              <strong className="text-foreground">Foundpath (foundpath.app).</strong> Engagement was strong once visitors landed: nearly 9% clicked the primary CTA, a third of those started for free, and most of those free starts went on to initiate checkout. Meanwhile, organic search impressions were barely registering in Search Console. The page is doing its job for the people who reach it. The constraint is getting found at all, which is a distribution problem. Rewriting the page or its metadata would spend effort where the data shows no leak.
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
