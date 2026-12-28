@@ -227,9 +227,9 @@ export default function AWebsiteIsALivingProduct() {
             </p>
 
             <ul className="list-disc pl-6 space-y-3 text-muted-foreground leading-relaxed mb-6">
-              <li><strong className="text-foreground">CSP headers.</strong> The client portal's Content Security Policy blocked PostHog until I added <code className="text-primary">https://us.i.posthog.com</code> and <code className="text-primary">https://us-assets.i.posthog.com</code> to <code className="text-primary">script-src</code> and <code className="text-primary">connect-src</code>. Session Replay may also need <code className="text-primary">worker-src blob:</code>, because <code className="text-primary">default-src 'none'</code> blocks blob workers.</li>
+              <li><strong className="text-foreground">Security headers.</strong> A site with a strict security policy blocks analytics until you allow it on purpose, so plan that change with the tracking rather than after it.</li>
               <li><strong className="text-foreground">Preview traffic.</strong> The client portal and labs.winzinvest.com send events only from their live hostnames, so localhost and Netlify or Vercel preview deploys stay out of the data.</li>
-              <li><strong className="text-foreground">Private content.</strong> The client portal masks every input and all text in Session Replay, since those pages hold client material. A build check, <code className="text-primary">check-live.mjs</code>, fails the live build if it contains any private lines or a secret key.</li>
+              <li><strong className="text-foreground">Private content.</strong> The client portal masks every input and all text in Session Replay, since those pages hold client material. The live build also fails if it would ship anything private.</li>
               <li><strong className="text-foreground">Brand isolation.</strong> On labs.winzinvest.com, the build verification checks that the parent brand's name doesn't appear in the built output, so the analytics code compares hostnames label by label to avoid writing that string into the bundle.</li>
             </ul>
 
