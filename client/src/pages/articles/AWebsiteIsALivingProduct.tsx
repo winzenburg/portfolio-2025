@@ -71,7 +71,7 @@ export default function AWebsiteIsALivingProduct() {
           <div className="flex items-center gap-4 text-sm text-muted-foreground mb-6">
             <span>December 27, 2026</span>
             <span>•</span>
-            <span>7 min read</span>
+            <span>9 min read</span>
           </div>
 
           <div className="mb-12">
@@ -123,6 +123,50 @@ export default function AWebsiteIsALivingProduct() {
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
+              The five stages hold across very different kinds of site, but what each stage means changes with the business behind it. I run three kinds. Foundpath and Winzinvest are products people log into. Camp Luxe, my short-term rental business, is a booking site where nobody logs in. winzenburg.com and kinetic-ui.com are services sites, where the goal is a conversation that turns into paid work. Reading RARRA the same way on all three would send me after the wrong numbers.
+            </p>
+
+            <div className="not-prose my-10 grid md:grid-cols-3 gap-6">
+              <div className="bg-muted border border-border rounded-lg p-6">
+                <div className="text-clay text-sm font-medium mb-2">Products people log into</div>
+                <div className="text-foreground font-semibold mb-4">Foundpath, Winzinvest</div>
+                <ul className="space-y-3 text-sm text-muted-foreground leading-relaxed">
+                  <li><strong className="text-foreground">Retention:</strong> DAU/MAU, cohort curves, churn</li>
+                  <li><strong className="text-foreground">Activation:</strong> the first "aha" event, like a finished assessment</li>
+                  <li><strong className="text-foreground">Referral:</strong> invites and shared results</li>
+                  <li><strong className="text-foreground">Revenue:</strong> paid plans, upgrades, net revenue retention</li>
+                  <li><strong className="text-foreground">Acquisition:</strong> qualified signups by channel</li>
+                </ul>
+              </div>
+              <div className="bg-muted border border-border rounded-lg p-6">
+                <div className="text-clay text-sm font-medium mb-2">A booking site</div>
+                <div className="text-foreground font-semibold mb-4">Camp Luxe</div>
+                <ul className="space-y-3 text-sm text-muted-foreground leading-relaxed">
+                  <li><strong className="text-foreground">Retention:</strong> guests who come back for another stay</li>
+                  <li><strong className="text-foreground">Activation:</strong> a visitor who checks dates for a property</li>
+                  <li><strong className="text-foreground">Referral:</strong> reviews and guests who send friends</li>
+                  <li><strong className="text-foreground">Revenue:</strong> direct bookings that skip the platform fee</li>
+                  <li><strong className="text-foreground">Acquisition:</strong> travelers searching the right town and dates</li>
+                </ul>
+              </div>
+              <div className="bg-muted border border-border rounded-lg p-6">
+                <div className="text-clay text-sm font-medium mb-2">A services site</div>
+                <div className="text-foreground font-semibold mb-4">winzenburg.com, kinetic-ui.com</div>
+                <ul className="space-y-3 text-sm text-muted-foreground leading-relaxed">
+                  <li><strong className="text-foreground">Retention:</strong> readers who come back and newsletter subscribers who keep opening</li>
+                  <li><strong className="text-foreground">Activation:</strong> a second article read, or a visit to an offer page</li>
+                  <li><strong className="text-foreground">Referral:</strong> articles shared and newsletters forwarded</li>
+                  <li><strong className="text-foreground">Revenue:</strong> booked calls that turn into paid work, and first projects that lead to a second</li>
+                  <li><strong className="text-foreground">Acquisition:</strong> visitors from the roles and companies I work with</li>
+                </ul>
+              </div>
+            </div>
+
+            <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
+              The booking site is the useful middle case. There's no login, so DAU/MAU means nothing there, but a returning guest is retention in the plainest sense, and a booking made directly instead of through a platform is revenue the business keeps. The stage stays the same. The measure is chosen for the business.
+            </p>
+
+            <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               On a website, I tag every proposed change to the stage it should move. A new hero image with no stage attached is a taste decision. A rewritten title on a page that already ranks on page one but gets no clicks is an acquisition change with a clear measure. A clearer first step after signup is activation. Tagging forces the question I want answered before any work starts: which stage is the binding constraint on this site right now?
             </p>
 
@@ -131,7 +175,7 @@ export default function AWebsiteIsALivingProduct() {
             </h2>
 
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
-              Running six properties alone only works if the interface layer is shared. Mine is Kinetic UI, my own design system: 178 React components, shared semantic tokens, and a rule that components use semantic tokens rather than raw color values.
+              Running six properties alone only works if the interface layer is shared. Mine is <a href="https://kinetic-ui.com" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4">Kinetic UI</a>, my own design system: 178 React components, shared semantic tokens, and a rule that components use semantic tokens rather than raw color values.
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
@@ -154,9 +198,13 @@ export default function AWebsiteIsALivingProduct() {
               For SEO, Google Search Console is synced into PostHog, so queries, impressions, clicks, and positions sit in the same dashboards as on-site behavior. Seeing "this page showed up on page one and got zero clicks" next to what visitors do after they land is what makes a diagnosis possible.
             </p>
 
+            <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
+              For the products people log into, this is how each stage maps to PostHog and what it takes to measure it:
+            </p>
+
             <div tabIndex={0} role="region" aria-label="RARRA instrumentation table, scrolls sideways" className="not-prose overflow-x-auto my-8 rounded-lg border border-border">
               <table className="min-w-full bg-muted">
-                <caption className="sr-only">RARRA stages mapped to PostHog instrumentation</caption>
+                <caption className="sr-only">RARRA stages mapped to PostHog instrumentation for products people log into</caption>
                 <thead className="bg-muted/30">
                   <tr>
                   <th scope="col" className="px-4 py-3 text-left text-xs font-medium text-muted-foreground uppercase tracking-wider">Stage</th>
@@ -223,6 +271,10 @@ export default function AWebsiteIsALivingProduct() {
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
+              The services sites need less wiring and one thing PostHog can't see. Offer page visits, scroll depth on pricing and clicks on the booking link are custom events, and together they show intent long before anyone books. The rest happens offline. A call, a proposal and a signature don't fire events, so I ask every new contact how they found me and keep a simple record of which source led to which paid work. At my volume, that record says more than any dashboard.
+            </p>
+
+            <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               Shipping the tracking across Netlify and Vercel turned up a few catches worth planning for:
             </p>
 
@@ -258,6 +310,10 @@ export default function AWebsiteIsALivingProduct() {
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
+              All three answers landed on acquisition, which looks odd for a framework that puts acquisition last. It's the order working as intended. RARRA asks you to check for the leak before you buy more traffic. Where I could read the later stages, as on Foundpath, the funnel held once people arrived. So the binding constraint really was getting found, and the fixes went there on purpose instead of by habit.
+            </p>
+
+            <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               I also chose not to run A/B tests. At these traffic levels, a test would take a long time to separate a real difference from noise, and a result read too early would be worse than no result. Session Replay and direct snippet fixes give me more to act on for less effort. I'll use experiments when a site has the traffic to support them.
             </p>
 
@@ -275,6 +331,24 @@ export default function AWebsiteIsALivingProduct() {
 
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               AI saves the drafting time. Deciding which constraint to fix, and whether the fix is right, stays with me, and the following Monday's check shows whether the change moved anything.
+            </p>
+
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6 text-balance">
+              What revenue means on a services site
+            </h2>
+
+            <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
+              On a product, net revenue retention tells you whether customers stay and grow. A services site has its own version, and it's the number I care most about on winzenburg.com. Someone reads an article, subscribes to the newsletter, and keeps opening it. At some point they book a call. The first paid step is a short, fixed engagement, the Product Investment Review. Some of those turn into Product Validation, and some of those into a monthly Embedded Product and AI Lead role. How many first engagements lead to a second is my retention and my expansion in one number.
+            </p>
+
+            <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
+              That changes what I fix. A page that brings in lots of readers who never come back is an acquisition win and a retention problem. A page that sends a few of the right people to the services page is worth more than a page that tops the traffic chart.
+            </p>
+
+            <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
+              If you'd like this loop on your own site or product, the{" "}
+              <Link href="/services" className="text-primary underline underline-offset-4">Product Investment Review</Link>
+              {" "}is where I'd start: five business days to find the stage that's holding your growth back and what to change first.
             </p>
           </div>
 
