@@ -168,6 +168,7 @@ const AskForTheWorstMonth = lazy(() => import("./pages/articles/AskForTheWorstMo
 const AutonomyIsEarned = lazy(() => import("./pages/articles/AutonomyIsEarned"));
 const WhatDoesOneDecisionCost = lazy(() => import("./pages/articles/WhatDoesOneDecisionCost"));
 const AWebsiteIsALivingProduct = lazy(() => import("./pages/articles/AWebsiteIsALivingProduct"));
+const Pulse20261228 = lazy(() => import("./pages/pulse/2026-12-28"));
 const Pulse20261221 = lazy(() => import("./pages/pulse/2026-12-21"));
 const Pulse20261214 = lazy(() => import("./pages/pulse/2026-12-14"));
 const Pulse20261207 = lazy(() => import("./pages/pulse/2026-12-07"));
@@ -474,6 +475,9 @@ function Router() {
         </Route>
         <Route path="/articles/a-website-is-a-living-product">
           {() => <LazyRoute component={AWebsiteIsALivingProduct} />}
+        </Route>
+        <Route path="/pulse/2026-12-28">
+          {() => <LazyRoute component={Pulse20261228} />}
         </Route>
         <Route path="/pulse/2026-12-21">
           {() => <LazyRoute component={Pulse20261221} />}
