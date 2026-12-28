@@ -249,6 +249,16 @@ export const STATIC_PAGES = [
     priority: "0.6",
   },
   {
+    path: "/pulse/2026-12-28",
+    title: "Signal Over Noise: Week of December 28, 2026 | Ryan Winzenburg",
+    description:
+      "The bottleneck moved from building to proving.",
+    ogImage: "/images/pulse/2026-12-28-hero.jpg",
+    ogType: "article",
+    changefreq: "yearly",
+    priority: "0.5",
+  },
+  {
     path: "/pulse/2026-12-21",
     title: "Signal Over Noise: Week of December 21, 2026 | Ryan Winzenburg",
     description:

@@ -551,6 +551,12 @@ export default function Pulse20261221() {
                 All past issues
               </Link>
             </div>
+            <Link
+              href="/pulse/2026-12-28"
+              className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-muted-foreground transition-colors"
+            >
+              Next issue →
+            </Link>
           </nav>
         </div>
       </article>
