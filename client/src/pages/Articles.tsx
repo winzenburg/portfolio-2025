@@ -59,7 +59,7 @@ const articles: Article[] = [
     title: "A Website Is a Living Product, Not a Brochure",
     excerpt: "How I run six web properties as one designer: RARRA as the decision spine, Kinetic UI as the shared system, and PostHog plus Search Console feeding a weekly AI-assisted loop.",
     date: "December 27, 2026",
-    readTime: "7 min read",
+    readTime: "9 min read",
     slug: "a-website-is-a-living-product",
     category: "AI Workflow",
     heroImage: "/images/articles/a-website-is-a-living-product-hero.webp",
