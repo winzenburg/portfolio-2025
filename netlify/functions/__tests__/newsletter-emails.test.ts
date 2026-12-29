@@ -1,4 +1,7 @@
+import { spawnSync } from "node:child_process";
 import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { weeklyIssue } from "../../../scripts/lib/newsletter-emails.mjs";
 import { handler } from "../subscribe-weekly-scan";
@@ -61,8 +64,12 @@ describe("welcome email", () => {
     // Resend only fills its own unsubscribe tag in broadcasts.
     expect(`${email.html}${email.text}`).not.toContain("{{");
     expect(email.text).toContain("https://winzenburg.com/unsubscribe");
-    expect(email.html).toContain(ADDRESS);
-    expect(email.text).toContain(ADDRESS);
+    expect(email.html).toContain(
+      "<br>Ryan Winzenburg<br>" + ADDRESS + '<br><a class="e-link" href="https://winzenburg.com/unsubscribe"',
+    );
+    expect(email.text).toContain(
+      "\nRyan Winzenburg\n" + ADDRESS + "\nUnsubscribe: https://winzenburg.com/unsubscribe",
+    );
   });
 
   it("doesn't welcome someone who is already on the list", async () => {
@@ -99,5 +106,76 @@ describe("weekly issue", () => {
     expect(html).toContain("Speed &lt;");
     expect(() => weeklyIssue({ ...issue, watch: [] })).toThrow(/missing: watch/);
     expect(() => weeklyIssue({ ...issue, date: "Jan 4" })).toThrow(/date/);
+  });
+});
+
+describe("mailing address", () => {
+  const issue = JSON.parse(
+    fs.readFileSync("emails/issues/2026-12-28.json", "utf8")
+  );
+  let dir: string;
+
+  beforeEach(() => {
+    dir = fs.mkdtempSync(path.join(os.tmpdir(), "newsletter-"));
+  });
+  afterEach(() => {
+    fs.rmSync(dir, { recursive: true, force: true });
+  });
+
+  function articleDryRun(address: string) {
+    const htmlPath = path.join(dir, "article.html");
+    const result = spawnSync(
+      process.execPath,
+      ["scripts/notify-subscribers.js", "--dry-run", "--html", htmlPath],
+      {
+        encoding: "utf8",
+        env: { PATH: process.env.PATH ?? "", NEWSLETTER_ADDRESS: address },
+      }
+    );
+    return {
+      result,
+      html: fs.existsSync(htmlPath) ? fs.readFileSync(htmlPath, "utf8") : "",
+    };
+  }
+
+  it("puts the sender and address directly above the unsubscribe link in every broadcast", () => {
+    const weekly = weeklyIssue(issue, { address: ADDRESS });
+    const article = articleDryRun(ADDRESS);
+    expect(article.result.status).toBe(0);
+    for (const email of [
+      weekly,
+      { html: article.html, text: article.result.stdout },
+    ]) {
+      expect(email.html).toContain(
+        "<br>Ryan Winzenburg<br>" +
+          ADDRESS +
+          '<br><a class="e-link" href="{{{RESEND_UNSUBSCRIBE_URL}}}"'
+      );
+      expect(email.text).toContain(
+        "\nRyan Winzenburg\n" +
+          ADDRESS +
+          "\nUnsubscribe: {{{RESEND_UNSUBSCRIBE_URL}}}"
+      );
+    }
+  });
+
+  it("escapes the address in HTML", () => {
+    const { html } = weeklyIssue(issue, { address: "1 <Main> & Co" });
+    expect(html).toContain("1 &lt;Main&gt; &amp; Co");
+  });
+
+  it("leaves the sender block out when there is no address", () => {
+    const { html, text } = weeklyIssue(issue);
+    expect(html).not.toContain("<br>Ryan Winzenburg<br>");
+    expect(text).not.toContain("\nRyan Winzenburg\n");
+    expect(html).not.toContain("undefined");
+    expect(text).not.toContain("undefined");
+  });
+
+  it("stops the article notification when the address is missing", () => {
+    const { result, html } = articleDryRun("");
+    expect(result.status).toBe(1);
+    expect(result.stderr).toContain("Set NEWSLETTER_ADDRESS first");
+    expect(html).toBe("");
   });
 });

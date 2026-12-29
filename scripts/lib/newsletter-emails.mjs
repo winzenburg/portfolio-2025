@@ -8,6 +8,7 @@ import {
   card,
   escapeHtml,
   eyebrow,
+  footerAddressText,
   heading,
   image,
   layout,
@@ -25,10 +26,8 @@ const REASON =
 /** Resend fills this in, but only for broadcasts. */
 const BROADCAST_UNSUBSCRIBE = "{{{RESEND_UNSUBSCRIBE_URL}}}";
 
-// The mailing address US rules ask for in commercial email. This repo is
-// public, so callers pass it in from the NEWSLETTER_ADDRESS setting.
 const footerText = (address, unsubscribeUrl) =>
-  [REASON, address, `Unsubscribe: ${unsubscribeUrl}`]
+  [REASON, footerAddressText(address), `Unsubscribe: ${unsubscribeUrl}`]
     .filter(Boolean)
     .join("\n");
 
