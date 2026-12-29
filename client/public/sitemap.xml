@@ -181,6 +181,12 @@
 
   <!-- Articles (generated from Articles.tsx) -->
   <url>
+    <loc>https://winzenburg.com/articles/why-ai-built-products-drift/</loc>
+    <lastmod>2027-01-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://winzenburg.com/articles/a-website-is-a-living-product/</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>

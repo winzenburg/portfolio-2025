@@ -55,6 +55,17 @@ interface Article {
 
 const articles: Article[] = [
   {
+    id: "62",
+    title: "Why AI-Built Products Drift, and How to Stop It",
+    excerpt: "AI tools build screens fast, and they often redraw parts your product already has. Here's what the evidence shows, why it happens, and four fixes you can start this month.",
+    date: "January 11, 2027",
+    readTime: "7 min read",
+    slug: "why-ai-built-products-drift",
+    category: "Design Systems",
+    heroImage: "/images/articles/why-ai-built-products-drift-hero.webp",
+    heroAlt: "A figure on a hill holds a flag with an orange circle and two blue stripes. Below, small robots paint a row of five houses, each copying the house before it. The first house matches the flag. By the fifth, the circle has become a blue triangle and the stripes have turned green and slanted."
+  },
+  {
     id: "61",
     title: "A Website Is a Living Product, Not a Brochure",
     excerpt: "How I run six web properties as one designer: RARRA as the decision spine, Kinetic UI as the shared system, and PostHog plus Search Console feeding a weekly AI-assisted loop.",
