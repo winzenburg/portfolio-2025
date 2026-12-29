@@ -45,7 +45,7 @@ export default function WhyAiBuiltProductsDrift() {
             jobTitle: "Product and AI Partner",
             url: "https://winzenburg.com",
           },
-          datePublished: "2027-01-11",
+          datePublished: "2026-12-28",
           url: "https://winzenburg.com/articles/why-ai-built-products-drift",
           image: "https://winzenburg.com/images/articles/why-ai-built-products-drift-hero.webp",
           mainEntityOfPage: { "@type": "WebPage", "@id": "https://winzenburg.com/articles/why-ai-built-products-drift" },
@@ -70,7 +70,7 @@ export default function WhyAiBuiltProductsDrift() {
           </div>
 
           <div className="flex items-center gap-4 text-sm text-muted-foreground mb-6">
-            <span>January 11, 2027</span>
+            <span>December 28, 2026</span>
             <span>•</span>
             <span>7 min read</span>
           </div>
@@ -130,7 +130,7 @@ export default function WhyAiBuiltProductsDrift() {
               <strong className="text-foreground">The product matters, not only the model.</strong> The best model in that test scored 85 out of 100 for reuse, and the lowest reported score was 67. The products spread even wider, from 87 down to 63. Each product had only three or four tasks, so treat that as a hint. It&apos;s a useful one, though. Buying a better model may not fix this if your codebase is hard to read.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
-              <strong className="text-foreground">It happens slowly.</strong> Last month, a design engineer <a href="https://hackernoon.com/what-100-merged-changes-reveal-about-design-system-drift" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4 hover:text-primary/80">replayed the last 100 merged changes</a> in a popular open-source product and checked every finding by hand. Four changes added a hand-built part where one already existed. Nine typed in a raw color, size or layer value that the system already had a name for. Those changes weren&apos;t labeled as AI-written, and the author builds a tool in this space. I still find the number believable, because it explains why nobody notices. Most changes are fine. The rest pile up.
+              <strong className="text-foreground">It happens slowly.</strong> In early December, a design engineer <a href="https://hackernoon.com/what-100-merged-changes-reveal-about-design-system-drift" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4 hover:text-primary/80">replayed the last 100 merged changes</a> in a popular open-source product and checked every finding by hand. Four changes added a hand-built part where one already existed. Nine typed in a raw color, size or layer value that the system already had a name for. Those changes weren&apos;t labeled as AI-written, and the author builds a tool in this space. I still find the number believable, because it explains why nobody notices. Most changes are fine. The rest pile up.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               <strong className="text-foreground">Copying is up across software in general.</strong> <a href="https://gitclear.com/the_ai_code_quality_maintainability_gap" target="_blank" rel="noopener noreferrer" className="text-primary underline underline-offset-4 hover:text-primary/80">GitClear</a>, which sells code analytics, looked at 623 million code changes from 2023 to 2026. Duplicated blocks rose 81%. The share of changed lines that came from tidying up existing code fell from 21% in 2022 to 3.8% in 2026. That lines up with the rise of AI coding tools. It doesn&apos;t prove they caused it.

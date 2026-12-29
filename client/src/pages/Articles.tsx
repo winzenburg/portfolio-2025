@@ -58,7 +58,7 @@ const articles: Article[] = [
     id: "62",
     title: "Why AI-Built Products Drift, and How to Stop It",
     excerpt: "AI tools build screens fast, and they often redraw parts your product already has. Here's what the evidence shows, why it happens, and four fixes you can start this month.",
-    date: "January 11, 2027",
+    date: "December 28, 2026",
     readTime: "7 min read",
     slug: "why-ai-built-products-drift",
     category: "Design Systems",
