@@ -24,12 +24,15 @@ function sentEmails(): Record<string, unknown>[] {
     .map(([, init]) => JSON.parse(String((init as RequestInit).body)) as Record<string, unknown>);
 }
 
+const ADDRESS = "123 Example St, Denver, CO 80202";
+
 describe("welcome email", () => {
   beforeEach(() => {
     vi.useFakeTimers();
     vi.setSystemTime(new Date("2026-12-29T18:00:00Z"));
     vi.stubGlobal("fetch", fetchMock);
     process.env.RESEND_API_KEY = "test-key";
+    process.env.NEWSLETTER_ADDRESS = ADDRESS;
     resetRateLimits();
     fetchMock.mockReset().mockImplementation(async () => new Response("{}", { status: 200 }));
   });
@@ -38,6 +41,7 @@ describe("welcome email", () => {
     vi.useRealTimers();
     vi.unstubAllGlobals();
     delete process.env.RESEND_API_KEY;
+    delete process.env.NEWSLETTER_ADDRESS;
   });
 
   it("sends a new subscriber the site's own welcome email, once", async () => {
@@ -57,6 +61,8 @@ describe("welcome email", () => {
     // Resend only fills its own unsubscribe tag in broadcasts.
     expect(`${email.html}${email.text}`).not.toContain("{{");
     expect(email.text).toContain("https://winzenburg.com/unsubscribe");
+    expect(email.html).toContain(ADDRESS);
+    expect(email.text).toContain(ADDRESS);
   });
 
   it("doesn't welcome someone who is already on the list", async () => {
@@ -78,11 +84,12 @@ describe("weekly issue", () => {
   const issue = JSON.parse(fs.readFileSync("emails/issues/2026-12-28.json", "utf8"));
 
   it("fills in the subject, the site link and Resend's unsubscribe tag", () => {
-    const { subject, html, text } = weeklyIssue(issue);
+    const { subject, html, text } = weeklyIssue(issue, { address: ADDRESS });
     expect(subject).toBe("Signal Over Noise: Week of December 28, 2026");
     for (const body of [html, text]) {
       expect(body).toContain("https://winzenburg.com/pulse/2026-12-28");
       expect(body).toContain("{{{RESEND_UNSUBSCRIBE_URL}}}");
+      expect(body).toContain(ADDRESS);
       expect(body).not.toContain("undefined");
     }
   });

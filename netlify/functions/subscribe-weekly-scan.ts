@@ -135,7 +135,11 @@ async function handle(event: GuardEvent): Promise<GuardResponse> {
   // Someone already on the list has had their welcome. If the send fails, log it
   // and still return success, because the contact is subscribed.
   if (isNewContact) {
-    const { subject, html, text } = welcomeEmail();
+    const address = process.env.NEWSLETTER_ADDRESS?.trim();
+    if (!address) {
+      console.warn("NEWSLETTER_ADDRESS is not set, so the welcome has no mailing address");
+    }
+    const { subject, html, text } = welcomeEmail({ address });
     try {
       const welcomeRes = await fetch(`${RESEND_API_BASE}/emails`, {
         method: "POST",
