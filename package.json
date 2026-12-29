@@ -30,6 +30,7 @@
     "check-a11y": "node scripts/a11y-check.mjs",
     "check-contrast": "node scripts/check-brand-contrast.mjs",
     "sync-kinetic-ui": "node scripts/sync-kinetic-ui.mjs",
+    "build-weekly-issue": "node scripts/build-weekly-issue.mjs",
     "notify-subscribers": "node scripts/notify-subscribers.js",
     "optimize-images": "node scripts/optimize-images.mjs",
     "rewrite-article": "node scripts/rewrite-article-to-brand-voice.js",

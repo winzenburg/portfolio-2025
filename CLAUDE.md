@@ -221,6 +221,7 @@ The site runs on **Kinetic UI**, Ryan's design system. Colors, type, corners and
 | `client/src/kinetic/brand-winzenburg.css` | This site's value for every role. Change colors here, then run `pnpm check-contrast`. |
 | `client/src/index.css` | Gives the roles their Tailwind names. |
 | `scripts/lib/email-kit.mjs` | The same light values, written out for emails. |
+| `scripts/lib/newsletter-emails.mjs` | The welcome email, sent by the sign-up form, and the weekly issue, built with `pnpm build-weekly-issue`. |
 
 This repo is public, so only Kinetic UI's free parts belong in it.
 
