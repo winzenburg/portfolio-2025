@@ -6,8 +6,12 @@ import {
   type GuardEvent,
   type GuardResponse,
 } from "./lib/signup-guard";
+import { welcomeEmail } from "../../scripts/lib/newsletter-emails.mjs";
 
 const RESEND_API_BASE = "https://api.resend.com";
+
+/** The welcome email says a reply comes to Ryan. */
+const REPLY_TO = "ryan@winzenburg.com";
 
 type NetlifyFunctionHandler = (event: GuardEvent) => Promise<GuardResponse>;
 
@@ -107,6 +111,7 @@ async function handle(event: GuardEvent): Promise<GuardResponse> {
     body: JSON.stringify(contactPayload),
   });
 
+  const isNewContact = contactRes.ok;
   if (!contactRes.ok) {
     const errBody: unknown = await contactRes.json().catch(() => ({}));
 
@@ -124,16 +129,10 @@ async function handle(event: GuardEvent): Promise<GuardResponse> {
     }
   }
 
-  // Attempt to send the welcome email via the published template.
-  // Tries the renamed alias first; falls back to the legacy alias in case
-  // the Resend template rename hasn't fully propagated yet.
-  // If the send fails for any reason, we log and return success — the contact
-  // is already subscribed.
-  const welcomeTemplates = [
-    "weekly-ai-founder-pulse-welcome",
-    "weekly-ai-native-scan-welcome",
-  ];
-  for (const template of welcomeTemplates) {
+  // Someone already on the list has had their welcome. If the send fails, log it
+  // and still return success, because the contact is subscribed.
+  if (isNewContact) {
+    const { subject, html, text } = welcomeEmail();
     try {
       const welcomeRes = await fetch(`${RESEND_API_BASE}/emails`, {
         method: "POST",
@@ -144,28 +143,18 @@ async function handle(event: GuardEvent): Promise<GuardResponse> {
         body: JSON.stringify({
           from: fromAddress,
           to: [email],
-          template,
+          reply_to: REPLY_TO,
+          subject,
+          html,
+          text,
         }),
       });
-
-      if (welcomeRes.ok) {
-        break;
-      }
-
-      const welcomeErr: unknown = await welcomeRes.json().catch(() => ({}));
-      if (template === welcomeTemplates[welcomeTemplates.length - 1]) {
-        console.warn(
-          "Welcome email not sent (template may still be draft):",
-          welcomeRes.status,
-          welcomeErr,
-        );
-      } else {
-        console.warn(
-          `Welcome template "${template}" failed (${welcomeRes.status}), trying fallback.`,
-        );
+      if (!welcomeRes.ok) {
+        const welcomeErr: unknown = await welcomeRes.json().catch(() => ({}));
+        console.warn("Welcome email not sent:", welcomeRes.status, welcomeErr);
       }
     } catch (err) {
-      console.warn(`Welcome email request failed for template "${template}":`, err);
+      console.warn("Welcome email request failed:", err);
     }
   }
 
