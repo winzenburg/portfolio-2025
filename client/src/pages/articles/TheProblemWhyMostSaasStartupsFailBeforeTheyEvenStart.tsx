@@ -1,3 +1,4 @@
+import { No, Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight, Calendar, Clock, AlertTriangle, BarChart3, Target } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -56,7 +57,7 @@ export default function SaaSStartupFailures() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Problem: Why Most SaaS Startups Fail Before They Even Start
             </h1>
 
@@ -79,7 +80,7 @@ export default function SaaSStartupFailures() {
               I'll break down the five failure modes that kill most startups before they ship, and the frameworks that actually work.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Build Trap (Or: How I Wasted $50K Learning This Lesson)
             </h2>
 
@@ -133,7 +134,7 @@ export default function SaaSStartupFailures() {
               But here's where it gets interesting. Even when founders do this validation right, they still fail. Why?
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Durability Problem (The Mistake That Costs Millions)
             </h2>
 
@@ -193,7 +194,7 @@ export default function SaaSStartupFailures() {
               The brutal truth? Most validation frameworks stop at demand validation. But you need both heat <em>and</em> stickiness to build a real business.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Portfolio Problem (Don't Bet the Farm on One Idea)
             </h2>
 
@@ -216,7 +217,7 @@ export default function SaaSStartupFailures() {
             {/* Single Bet vs Portfolio Comparison */}
             <div className="my-10 grid md:grid-cols-2 gap-6">
               <div className="bg-muted/30 border border-destructive/30 rounded-lg p-6">
-                <div className="text-destructive font-semibold mb-4 uppercase text-sm tracking-wider">❌ Single Bet</div>
+                <div className="text-destructive font-semibold mb-4 uppercase text-sm tracking-wider"><No /> Single Bet</div>
                 <ul className="space-y-3 text-muted-foreground text-sm">
                   <li className="flex items-start gap-2">
                     <span className="text-destructive mt-1">•</span>
@@ -237,7 +238,7 @@ export default function SaaSStartupFailures() {
                 </ul>
               </div>
               <div className="bg-primary/8 border border-primary/20 rounded-lg p-6">
-                <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">✅ Portfolio</div>
+                <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider"><Yes /> Portfolio</div>
                 <ul className="space-y-3 text-muted-foreground text-sm">
                   <li className="flex items-start gap-2">
                     <span className="text-primary mt-1">•</span>
@@ -259,7 +260,7 @@ export default function SaaSStartupFailures() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Documentation Problem (Why Knowledge Dies)
             </h2>
 
@@ -302,7 +303,7 @@ export default function SaaSStartupFailures() {
               Think of it as your product creation OS. Everything documented, everything repeatable, everything searchable. Knowledge compounds instead of disappearing.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The AI Problem (Powerful Tools, Broken Workflows)
             </h2>
 
@@ -329,7 +330,7 @@ export default function SaaSStartupFailures() {
               Integrate AI into the validation system with clear handoffs, citation requirements, and human verification gates. AI multiplies the work you can check. It does not replace the thinking.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Two-Filter Framework That Actually Works
             </h2>
 
@@ -392,7 +393,7 @@ export default function SaaSStartupFailures() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What This Means for You
             </h2>
 
@@ -431,7 +432,7 @@ export default function SaaSStartupFailures() {
               </ul>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Hard Truth About Trade-Offs
             </h2>
 
@@ -487,17 +488,17 @@ export default function SaaSStartupFailures() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
           </div>
 
           {/* CTA Card */}
           <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-            <h3 className="text-2xl font-bold text-foreground mb-4">Ready to Build Something That Lasts?</h3>
+            <h3 className="text-2xl font-medium text-foreground mb-4">Ready to Build Something That Lasts?</h3>
             <p className="text-muted-foreground mb-6">The complete validation framework includes templates, checklists, and AI-powered tools for checking desirability and durability before a build.</p>
-            <Link href="/contact?playbook=complete-framework" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+            <Link href="/contact?playbook=complete-framework" className="ds-button ds-button--primary ds-button--lg">
                 Open the complete framework
             </Link>
           </div>

@@ -27,10 +27,10 @@ function VideoLink({ href, title }: { href: string; title: string }) {
 function HeatBadge({ level }: { level: "HIGH" | "MEDIUM" | "EMERGING" }) {
   const styles =
     level === "HIGH"
-      ? "text-red-700 bg-red-50 border-red-200"
+      ? "text-destructive bg-destructive-tint border-destructive-line"
       : level === "MEDIUM"
-        ? "text-blue-700 bg-blue-50 border-blue-200"
-        : "text-amber-700 bg-amber-50 border-amber-200";
+        ? "text-primary bg-note-tint border-note-line"
+        : "text-warning bg-warning-tint border-warning-line";
 
   return (
     <span
@@ -131,7 +131,7 @@ export default function Pulse20261012() {
             <p className="text-sm font-medium tracking-widest text-primary uppercase mb-4">
               Signal Over Noise
             </p>
-            <h1 className="text-3xl md:text-4xl font-bold text-foreground leading-tight mb-5">
+            <h1 className="text-3xl md:text-4xl font-medium text-foreground leading-tight mb-5">
               Week of October 12, 2026
             </h1>
             <div className="rounded-lg border border-border/60 bg-muted/60 px-5 py-4">
@@ -176,7 +176,7 @@ export default function Pulse20261012() {
             <div className="rounded-lg border border-border/50 bg-muted/40 px-6 py-5 mb-6 not-prose">
               <div className="flex items-center gap-3 mb-3">
                 <HeatBadge level="HIGH" />
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   Agentic AI left the demo and entered the org chart
                 </h3>
               </div>
@@ -214,7 +214,7 @@ export default function Pulse20261012() {
             <div className="rounded-lg border border-border/50 bg-muted/40 px-6 py-5 mb-6 not-prose">
               <div className="flex items-center gap-3 mb-3">
                 <HeatBadge level="HIGH" />
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   The internet is going to agents: discovery is now a
                   machine-readable contract
                 </h3>
@@ -253,7 +253,7 @@ export default function Pulse20261012() {
             <div className="rounded-lg border border-border/50 bg-muted/40 px-6 py-5 mb-6 not-prose">
               <div className="flex items-center gap-3 mb-3">
                 <HeatBadge level="HIGH" />
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   The solo operator is the fastest-growing business model on the
                   internet
                 </h3>
@@ -295,7 +295,7 @@ export default function Pulse20261012() {
             <div className="rounded-lg border border-border/50 bg-muted/40 px-6 py-5 mb-6 not-prose">
               <div className="flex items-center gap-3 mb-3">
                 <HeatBadge level="MEDIUM" />
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   Accountability is the real gate on autonomy
                 </h3>
               </div>
@@ -333,7 +333,7 @@ export default function Pulse20261012() {
             <div className="rounded-lg border border-border/50 bg-muted/40 px-6 py-5 mb-6 not-prose">
               <div className="flex items-center gap-3 mb-3">
                 <HeatBadge level="HIGH" />
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   AI-native product development: context is the product, and the
                   operating model is a lab
                 </h3>
@@ -377,7 +377,7 @@ export default function Pulse20261012() {
             <div className="rounded-lg border border-border/50 bg-muted/40 px-6 py-5 mb-6 not-prose">
               <div className="flex items-center gap-3 mb-3">
                 <HeatBadge level="MEDIUM" />
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   Inference economics as the new cost curve
                 </h3>
               </div>
@@ -401,7 +401,7 @@ export default function Pulse20261012() {
             <div className="rounded-lg border border-border/50 bg-muted/40 px-6 py-5 mb-10 not-prose">
               <div className="flex items-center gap-3 mb-3">
                 <HeatBadge level="EMERGING" />
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   Autonomous science and labs that run themselves
                 </h3>
               </div>
@@ -424,7 +424,7 @@ export default function Pulse20261012() {
             </div>
 
             <div className="my-10 border-t border-border pt-10 not-prose">
-              <h2 className="text-xl font-bold text-foreground mb-5">
+              <h2 className="text-xl font-medium text-foreground mb-5">
                 Curated watchlist
               </h2>
               <ol className="space-y-5">

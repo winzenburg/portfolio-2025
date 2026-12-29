@@ -19,32 +19,32 @@ interface PhaseAccent {
  */
 export const PHASE_ACCENT: Record<PhaseName, PhaseAccent> = {
   Discover: {
-    svg: "text-cyan-700",
-    text: "text-cyan-700",
-    border: "border-cyan-300",
-    bg: "bg-cyan-50",
-    rule: "bg-cyan-600",
+    svg: "text-primary",
+    text: "text-primary",
+    border: "border-note-line",
+    bg: "bg-note-tint",
+    rule: "bg-primary",
   },
   Define: {
-    svg: "text-blue-700",
-    text: "text-blue-700",
-    border: "border-blue-300",
-    bg: "bg-blue-50",
-    rule: "bg-blue-600",
+    svg: "text-primary",
+    text: "text-primary",
+    border: "border-note-line",
+    bg: "bg-note-tint",
+    rule: "bg-primary",
   },
   Develop: {
-    svg: "text-violet-700",
-    text: "text-violet-700",
-    border: "border-violet-300",
-    bg: "bg-violet-50",
-    rule: "bg-violet-600",
+    svg: "text-clay",
+    text: "text-clay",
+    border: "border-clay-line",
+    bg: "bg-clay-tint",
+    rule: "bg-clay-mark",
   },
   Deliver: {
-    svg: "text-emerald-700",
-    text: "text-emerald-700",
-    border: "border-emerald-300",
-    bg: "bg-emerald-50",
-    rule: "bg-emerald-600",
+    svg: "text-success",
+    text: "text-success",
+    border: "border-success-line",
+    bg: "bg-success-tint",
+    rule: "bg-success-solid",
   },
 };
 
@@ -96,7 +96,7 @@ export default function DoubleDiamondDiagram({
   return (
     <figure className={cn("m-0", className)}>
       {/* Panel: bg-card gives a very slight warm separation from the page bg */}
-      <div className="rounded-2xl border border-border bg-card p-5 md:p-7">
+      <div className="ds-card ds-card--default p-5 md:p-7">
         <svg
           viewBox="0 0 560 310"
           role="img"

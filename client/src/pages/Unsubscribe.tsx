@@ -1,3 +1,5 @@
+import { Label } from "@/components/ui/label";
+import { Input } from "@/components/ui/input";
 import { useState } from "react";
 import { Link, useSearch } from "wouter";
 import { Check } from "lucide-react";
@@ -8,9 +10,6 @@ import SiteLayout from "@/components/SiteLayout";
 import { Section } from "@/components/Section";
 
 type UnsubscribeStatus = "idle" | "loading" | "success" | "error";
-
-const FIELD_CLASS =
-  "w-full rounded-lg border border-border bg-muted/60 px-4 py-3 text-foreground placeholder:text-muted-foreground outline-none transition-colors focus-visible:border-primary focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:opacity-50";
 
 export default function Unsubscribe() {
   const searchString = useSearch();
@@ -70,10 +69,10 @@ export default function Unsubscribe() {
 
       <Section tone="muted" compact labelledBy="unsubscribe-form-heading">
         <div className="mx-auto max-w-xl">
-          <div className="rounded-xl border border-border/60 bg-background/40 p-7 md:p-8">
+          <div className="rounded-lg border border-border/60 bg-background/40 p-7 md:p-8">
             <h2
               id="unsubscribe-form-heading"
-              className="text-xl font-semibold text-foreground"
+              className="text-xl font-medium text-foreground"
             >
               Remove an address from the list
             </h2>
@@ -81,14 +80,14 @@ export default function Unsubscribe() {
             {/* Always mounted so the confirmation is announced when it appears. */}
             <div aria-live="polite">
               {status === "success" ? (
-                <div className="mt-6 rounded-lg border border-emerald-500/40 bg-emerald-500/10 p-6">
-                  <span className="mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-emerald-500/20">
+                <div className="mt-6 rounded-lg border border-success-line bg-success-tint p-6">
+                  <span className="mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-success-tint">
                     <Check
-                      className="h-6 w-6 text-emerald-300"
+                      className="h-6 w-6 text-success"
                       aria-hidden="true"
                     />
                   </span>
-                  <h3 className="text-lg font-semibold text-foreground">
+                  <h3 className="text-lg font-medium text-foreground">
                     You&apos;ve been unsubscribed
                   </h3>
                   <p className="mt-2 leading-relaxed text-muted-foreground">
@@ -107,13 +106,13 @@ export default function Unsubscribe() {
             {status === "success" ? null : (
               <form onSubmit={handleSubmit} className="mt-6 space-y-4">
                 <div>
-                  <label
+                  <Label
                     htmlFor="unsubscribe-email"
-                    className="mb-2 block text-sm font-medium text-muted-foreground"
+                    className="mb-2 block"
                   >
                     Email address
-                  </label>
-                  <input
+                  </Label>
+                  <Input
                     id="unsubscribe-email"
                     name="email"
                     type="email"
@@ -124,7 +123,6 @@ export default function Unsubscribe() {
                     autoComplete="email"
                     disabled={status === "loading"}
                     aria-describedby="unsubscribe-email-note"
-                    className={FIELD_CLASS}
                   />
                   <p
                     id="unsubscribe-email-note"
@@ -146,7 +144,7 @@ export default function Unsubscribe() {
 
                 <div role="alert">
                   {status === "error" ? (
-                    <p className="rounded-lg border border-red-500/40 bg-red-500/10 px-4 py-3 text-sm text-red-200">
+                    <p className="rounded-lg border border-destructive-line bg-destructive-tint px-4 py-3 text-sm text-destructive">
                       {errorMessage}
                     </p>
                   ) : null}

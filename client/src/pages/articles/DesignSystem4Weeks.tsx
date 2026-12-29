@@ -1,3 +1,4 @@
+import { No, Yes } from "@/components/Mark";
 import ResponsiveNav from "@/components/ResponsiveNav";
 import { Link } from "wouter";
 import { ArrowLeft, ArrowRight } from "lucide-react";
@@ -50,7 +51,7 @@ export default function DesignSystem4Weeks() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               How I Built an Enterprise Design System in 4 Weeks
             </h1>
 
@@ -84,7 +85,7 @@ export default function DesignSystem4Weeks() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Traditional Timeline (12+ Months)
             </h2>
 
@@ -93,22 +94,22 @@ export default function DesignSystem4Weeks() {
             </p>
 
             <div className="space-y-4 mb-8">
-              <div className="bg-muted/50 border-l-4 border-red-500 p-4">
+              <div className="bg-muted/50 border-l-4 border-destructive-solid p-4">
                 <h4 className="text-foreground font-semibold mb-2">Phase 1: Planning & Research (2-3 months)</h4>
                 <p className="text-muted-foreground">Stakeholder interviews across teams, component inventory across products, competitive analysis, design token strategy, governance model definition</p>
               </div>
 
-              <div className="bg-muted/50 border-l-4 border-red-500 p-4">
+              <div className="bg-muted/50 border-l-4 border-destructive-solid p-4">
                 <h4 className="text-foreground font-semibold mb-2">Phase 2: Design (3-4 months)</h4>
                 <p className="text-muted-foreground">Component design and documentation, design token system creation, accessibility guidelines, usage guidelines and examples</p>
               </div>
 
-              <div className="bg-muted/50 border-l-4 border-red-500 p-4">
+              <div className="bg-muted/50 border-l-4 border-destructive-solid p-4">
                 <h4 className="text-foreground font-semibold mb-2">Phase 3: Development (4-6 months)</h4>
                 <p className="text-muted-foreground">Component development, testing and accessibility compliance, integration with existing systems, bug fixes and refinements</p>
               </div>
 
-              <div className="bg-muted/50 border-l-4 border-red-500 p-4">
+              <div className="bg-muted/50 border-l-4 border-destructive-solid p-4">
                 <h4 className="text-foreground font-semibold mb-2">Phase 4: Documentation & Rollout (2-3 months)</h4>
                 <p className="text-muted-foreground">Comprehensive documentation, training materials, adoption strategy, ongoing maintenance planning</p>
               </div>
@@ -134,7 +135,7 @@ export default function DesignSystem4Weeks() {
               That was the old way.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The AI-Augmented Approach (4 Weeks)
             </h2>
 
@@ -142,7 +143,7 @@ export default function DesignSystem4Weeks() {
               Here's how AI transformed each phase:
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-10 mb-4">
               Week 1: Research & Planning
             </h3>
 
@@ -209,7 +210,7 @@ export default function DesignSystem4Weeks() {
               </div>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-10 mb-4">
               Week 2: Design
             </h3>
 
@@ -254,7 +255,7 @@ export default function DesignSystem4Weeks() {
               </div>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-10 mb-4">
               Week 3: Development
             </h3>
 
@@ -314,7 +315,7 @@ export default function DesignSystem4Weeks() {
                 <div className="text-3xl font-bold text-primary mb-2">3-5 min</div>
                 <div className="text-muted-foreground text-sm font-semibold">With AI + review</div>
               </div>
-              <div className="bg-muted/50 border border-cyan-900/50 rounded-lg p-6 text-center">
+              <div className="bg-muted/50 border border-note-line rounded-lg p-6 text-center">
                 <div className="text-3xl font-bold text-primary mb-2">Faster</div>
                 <div className="text-muted-foreground text-sm">Than writing each one by hand</div>
               </div>
@@ -328,11 +329,11 @@ export default function DesignSystem4Weeks() {
               The speed increase was dramatic, going from thirty to forty-five minutes per component down to three to five minutes including AI generation and human review. But what surprised me most was the quality. With comprehensive test coverage automatically generated and accessibility baked in from the start, the final components were more reliable than what I'd typically ship after manual development.
             </p>
 
-            <div className="bg-gradient-to-r from-cyan-900/20 via-blue-900/20 to-purple-900/20 border border-primary/20 rounded-lg p-6 my-8">
+            <div className="bg-note-tint border border-primary/20 rounded-lg p-6 my-8">
               <p className="text-primary font-semibold text-center">Seven days produced 48 production-ready components with thorough test coverage, WCAG 2.2 AA accessibility, full TypeScript typing across every component, and complete Storybook documentation. Not a minimum viable product. Enterprise-ready code.</p>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-10 mb-4">
               Week 4: Documentation & Governance
             </h3>
 
@@ -401,15 +402,15 @@ export default function DesignSystem4Weeks() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Results: Speed Without Compromise
             </h2>
 
             {/* Section Divider */}
             <div className="my-12 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
             {/* Results Metrics Grid */}
@@ -494,7 +495,7 @@ export default function DesignSystem4Weeks() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What Actually Makes This Work
             </h2>
 
@@ -512,27 +513,27 @@ export default function DesignSystem4Weeks() {
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">Where AI Excels</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Repetitive component generation</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Pattern recognition and application</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Documentation creation</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Automated testing</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Token validation</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Code generation from specs</span>
                   </div>
                 </div>
@@ -541,27 +542,27 @@ export default function DesignSystem4Weeks() {
                 <div className="text-foreground font-semibold mb-4 uppercase text-sm tracking-wider">Where Humans Excel</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-blue-600">→</span>
+                    <span className="text-primary">→</span>
                     <span className="text-muted-foreground">Strategic component architecture</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-blue-600">→</span>
+                    <span className="text-primary">→</span>
                     <span className="text-muted-foreground">Design system strategy</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-blue-600">→</span>
+                    <span className="text-primary">→</span>
                     <span className="text-muted-foreground">Quality standards</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-blue-600">→</span>
+                    <span className="text-primary">→</span>
                     <span className="text-muted-foreground">Stakeholder alignment</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-blue-600">→</span>
+                    <span className="text-primary">→</span>
                     <span className="text-muted-foreground">Exception handling</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-blue-600">→</span>
+                    <span className="text-primary">→</span>
                     <span className="text-muted-foreground">Business context</span>
                   </div>
                 </div>
@@ -587,7 +588,7 @@ export default function DesignSystem4Weeks() {
               The division of labor is clear: AI handles mechanical execution at machine speed, humans own strategic decisions and quality standards. When you get this balance right, you achieve both speed and quality instead of trading one for the other.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What We Learned Under Pressure
             </h2>
 
@@ -647,7 +648,7 @@ export default function DesignSystem4Weeks() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Implementation Framework
             </h2>
 
@@ -699,12 +700,12 @@ export default function DesignSystem4Weeks() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Strategic Advantage
             </h2>
 
@@ -734,19 +735,19 @@ export default function DesignSystem4Weeks() {
                 <div className="text-destructive font-semibold mb-4 uppercase text-sm tracking-wider">Traditional Approach</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">12-18 month build time</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Obsolete before launch</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Can't adapt to product changes</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">High opportunity cost</span>
                   </div>
                 </div>
@@ -755,19 +756,19 @@ export default function DesignSystem4Weeks() {
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">AI-Augmented Approach</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Ship in 4 weeks</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Iterate based on real usage</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Stay ahead of product evolution</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">11 months faster to value</span>
                   </div>
                 </div>
@@ -781,7 +782,7 @@ export default function DesignSystem4Weeks() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Future of Design Systems
             </h2>
 
@@ -803,19 +804,19 @@ export default function DesignSystem4Weeks() {
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">Companies That Succeed</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Build in weeks, not months</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Maintain through automation</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Iterate based on real usage data</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Scale without proportional resources</span>
                   </div>
                 </div>
@@ -824,19 +825,19 @@ export default function DesignSystem4Weeks() {
                 <div className="text-destructive font-semibold mb-4 uppercase text-sm tracking-wider">Companies That Fall Behind</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Months on obsolete-at-launch systems</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Burn resources on manual maintenance</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Struggle to keep pace with products</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Growing competitive disadvantage</span>
                   </div>
                 </div>
@@ -852,9 +853,9 @@ export default function DesignSystem4Weeks() {
             </p>
 
             <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-              <h3 className="text-2xl font-bold text-foreground mb-4">A design system about to get funded</h3>
+              <h3 className="text-2xl font-medium text-foreground mb-4">A design system about to get funded</h3>
               <p className="text-muted-foreground mb-6">Before a design system gets a year of budget, it helps to know what it has to prove and who will adopt it. I can help you work that out. Thirty minutes, no deck.</p>
-              <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+              <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                   Talk through your product bet
               </Link>
             </div>

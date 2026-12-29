@@ -1,3 +1,5 @@
+import { Label } from "@/components/ui/label";
+import { Input } from "@/components/ui/input";
 import { useMemo, useState } from "react";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
@@ -147,26 +149,25 @@ export default function Gallery() {
 
         <div className="flex flex-col gap-6 border-y border-border/60 py-6 lg:flex-row lg:items-end lg:justify-between">
           <div className="lg:w-80">
-            <label
+            <Label
               htmlFor="gallery-search"
-              className="mb-2 block text-xs uppercase tracking-[0.16em] text-muted-foreground"
+              className="mb-2 block"
             >
               Search by name
-            </label>
-            <input
+            </Label>
+            <Input
               id="gallery-search"
               type="search"
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               placeholder="Design systems, MVP, architecture…"
-              className="w-full rounded-lg border border-border bg-muted/60 px-4 py-2.5 text-sm text-foreground placeholder:text-muted-foreground outline-none transition-colors focus-visible:border-primary focus-visible:ring-[3px] focus-visible:ring-ring/50"
             />
           </div>
 
           <div>
             <p
               id="gallery-filter-label"
-              className="mb-2 text-xs uppercase tracking-[0.16em] text-muted-foreground"
+              className="mb-2 text-xs uppercase tracking-[0.1em] text-muted-foreground"
             >
               Category
             </p>
@@ -203,7 +204,7 @@ export default function Gallery() {
             {filteredIllustrations.map((illustration, index) => (
               <li key={illustration.file}>
                 <Reveal delay={Math.min(index, 5) * 70} className="h-full">
-                  <figure className="group flex h-full flex-col overflow-hidden rounded-xl border border-border/60 bg-background/40 transition-colors hover:border-primary/50 hover:bg-background/70">
+                  <figure className="group flex h-full flex-col overflow-hidden rounded-lg border border-border/60 bg-background/40 transition-colors hover:border-primary/50 hover:bg-background/70">
                     <div className="aspect-[4/3] overflow-hidden bg-muted">
                       <img
                         src={`/images/gallery/${illustration.file}`}
@@ -213,7 +214,7 @@ export default function Gallery() {
                       />
                     </div>
                     <figcaption className="flex flex-1 flex-col gap-1 border-t border-border/60 p-5">
-                      <span className="text-xs uppercase tracking-[0.16em] text-muted-foreground">
+                      <span className="text-xs uppercase tracking-[0.1em] text-muted-foreground">
                         {illustration.category}
                       </span>
                       <span className="font-semibold leading-snug text-foreground">
@@ -226,8 +227,8 @@ export default function Gallery() {
             ))}
           </ul>
         ) : (
-          <div className="mt-10 rounded-xl border border-border/60 bg-background/40 p-10 text-center">
-            <h3 className="text-lg font-semibold text-foreground">
+          <div className="mt-10 rounded-lg border border-border/60 bg-background/40 p-10 text-center">
+            <h3 className="text-lg font-medium text-foreground">
               Nothing matches that yet
             </h3>
             <p className="mx-auto mt-2 max-w-md leading-relaxed text-muted-foreground">

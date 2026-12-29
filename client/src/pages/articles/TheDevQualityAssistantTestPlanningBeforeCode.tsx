@@ -52,7 +52,7 @@ export default function DevQualityAssistant() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Dev Quality Assistant: Test Planning Before Code Touches the Repo
             </h1>
 
@@ -110,7 +110,7 @@ export default function DevQualityAssistant() {
               Here's what I'll show you: exactly how we use the Dev Quality Assistant to pre-plan tests, why it's become non-negotiable in our build process, and how you can steal our approach for your own workflow.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Problem: Test-After-Build (And Why It's Expensive)
             </h2>
 
@@ -118,7 +118,7 @@ export default function DevQualityAssistant() {
               Let me paint you a picture of how this usually goes wrong.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               The Typical Pattern (You've Been Here)
             </h3>
 
@@ -142,7 +142,7 @@ export default function DevQualityAssistant() {
               The reality: next time never comes because there's always a new feature to ship.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Why This Pattern Fails Every Single Time
             </h3>
 
@@ -172,7 +172,7 @@ export default function DevQualityAssistant() {
               <strong className="text-foreground">Manual Testing Doesn't Scale</strong>: Every new feature adds to the manual test matrix. Eventually, QA becomes a bottleneck and teams start cutting corners. I've been there, it's not pretty.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Solution: Dev Quality Plan as a Pre-Code Gate
             </h2>
 
@@ -196,7 +196,7 @@ export default function DevQualityAssistant() {
               The dev quality plan sits between spec and code. It's the bridge that translates "what we're building" into "how we know it's correct."
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               What Goes in the Plan (The Four Required Sections)
             </h3>
 
@@ -253,7 +253,7 @@ export default function DevQualityAssistant() {
             {/* Example Table */}
             <div className="my-8 bg-muted/30 border border-border rounded-lg p-6">
               <h5 className="text-foreground font-semibold mb-4">Real Example: "Archive Project" Feature</h5>
-              <div className="overflow-x-auto">
+              <div tabIndex={0} role="region" aria-label="Table, scrolls sideways" className="overflow-x-auto">
                 <table className="w-full text-sm">
                   <thead>
                     <tr className="border-b border-border">
@@ -348,7 +348,7 @@ export default function DevQualityAssistant() {
               <li>Communicate to users (status page, email)</li>
             </ul>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Enforcement Mechanism (Making It Actually Happen)
             </h2>
 
@@ -361,7 +361,7 @@ export default function DevQualityAssistant() {
             </p>
 
             <div className="my-8 bg-muted border border-border rounded-lg p-6">
-              <pre className="text-primary text-sm">
+              <pre tabIndex={0} className="text-primary text-sm">
 {`MANDATORY BUILD OUTPUTS:
 - Before implementation: DEV-QUALITY-<feature-slug>.md must exist
 - Before merging: All tests from the plan must pass
@@ -377,7 +377,7 @@ export default function DevQualityAssistant() {
               And honestly? This was the key. Without enforcement, it's just another best practice that gets ignored when deadlines loom.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Real-World Example: Building a Multi-Tenant Invite System
             </h2>
 
@@ -389,7 +389,7 @@ export default function DevQualityAssistant() {
               <strong className="text-foreground">Context</strong>: We needed to add the ability for organization owners to invite new members via email. Sounds simple, right? (Famous last words...)
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 1: Feature Snapshot
             </h3>
 
@@ -408,7 +408,7 @@ export default function DevQualityAssistant() {
               <p className="text-muted-foreground"><strong className="text-foreground">Owners</strong>: @engineeringArchitect, @implementer, @testEngineer</p>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 2: Automated Test Suggestions
             </h3>
 
@@ -447,7 +447,7 @@ export default function DevQualityAssistant() {
               </div>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               The Result
             </h3>
 
@@ -482,7 +482,7 @@ export default function DevQualityAssistant() {
               Those are the kind of numbers that make you a believer.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               How to Implement This (Without Overthinking It)
             </h2>
 
@@ -490,7 +490,7 @@ export default function DevQualityAssistant() {
               Here's your practical roadmap for adding the Dev Quality Assistant to your workflow:
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               1. Create the Template
             </h3>
 
@@ -508,7 +508,7 @@ export default function DevQualityAssistant() {
               Don't overthink this. A simple Markdown template is fine.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               2. Make It a Hard Gate
             </h3>
 
@@ -529,7 +529,7 @@ export default function DevQualityAssistant() {
               The key: someone is accountable for completing the plan before code starts.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               3. Assign Ownership
             </h3>
 
@@ -547,7 +547,7 @@ export default function DevQualityAssistant() {
               We use a mix depending on complexity, but someone's always on the hook.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               4. Use the Plan as a Living Checklist
             </h3>
 
@@ -565,7 +565,7 @@ export default function DevQualityAssistant() {
               The plan becomes their roadmap to shipping with confidence.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               5. Update the Plan as You Learn
             </h3>
 
@@ -577,7 +577,7 @@ export default function DevQualityAssistant() {
               The goal is a <em className="text-primary">living</em> plan that guides quality decisions, updated when the work teaches you something.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Real-World Results (The Numbers)
             </h2>
 
@@ -587,16 +587,16 @@ export default function DevQualityAssistant() {
 
             {/* Results Grid */}
             <div className="my-10 grid md:grid-cols-3 gap-6">
-              <div className="bg-gradient-to-br from-blue-900/20 to-cyan-900/20 border border-border rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-2">18</div>
+              <div className="bg-note-tint border border-border rounded-lg p-6 text-center">
+                <div className="text-3xl font-bold text-primary mb-2">18</div>
                 <div className="text-muted-foreground text-sm">dev quality plans created</div>
               </div>
-              <div className="bg-gradient-to-br from-cyan-900/20 to-green-900/20 border border-primary/20 rounded-lg p-6 text-center">
+              <div className="bg-note-tint border border-primary/20 rounded-lg p-6 text-center">
                 <div className="text-3xl font-bold text-primary mb-2">27</div>
                 <div className="text-muted-foreground text-sm">edge cases caught during planning</div>
               </div>
-              <div className="bg-gradient-to-br from-purple-900/20 to-blue-900/20 border border-purple-700/50 rounded-lg p-6 text-center">
-                <div className="text-3xl font-bold text-purple-700 mb-2">0</div>
+              <div className="bg-clay-tint border border-clay-line rounded-lg p-6 text-center">
+                <div className="text-3xl font-bold text-clay mb-2">0</div>
                 <div className="text-muted-foreground text-sm">features shipped without test coverage</div>
               </div>
             </div>
@@ -614,7 +614,7 @@ export default function DevQualityAssistant() {
               <strong className="text-foreground">Net result</strong>: ~10-12 hours saved per feature, plus higher quality and way fewer 3am "production is down" Slack messages.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Trade-Offs and Limitations (Being Honest)
             </h2>
 
@@ -638,7 +638,7 @@ export default function DevQualityAssistant() {
               <strong className="text-foreground">Doesn't Catch Everything</strong>: The plan only covers what you think to test. Novel bugs or edge cases you didn't anticipate still slip through. You still need exploratory testing and user feedback.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               When to Skip It
             </h3>
 
@@ -656,7 +656,7 @@ export default function DevQualityAssistant() {
               But anything touching user data, payments, or core workflows gets the full treatment.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What's Next for Us
             </h2>
 
@@ -673,7 +673,7 @@ export default function DevQualityAssistant() {
               <li><strong className="text-foreground">Quality scores</strong>: Numeric scoring for test completeness, lint compliance, deployment readiness</li>
             </ul>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Your Turn
             </h2>
 
@@ -702,21 +702,21 @@ export default function DevQualityAssistant() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
           </div>
 
           {/* CTA Card */}
           <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-            <h3 className="text-2xl font-bold text-foreground mb-4">Ready to Ship with Confidence?</h3>
+            <h3 className="text-2xl font-medium text-foreground mb-4">Ready to Ship with Confidence?</h3>
             <p className="text-muted-foreground mb-6">The Dev Quality Assistant template and implementation guide are available, along with weekly notes on AI-powered development.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+              <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                   Open the template
               </Link>
-              <Link href="/subscribe" className="inline-block border border-border hover:border-border text-muted-foreground hover:text-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+              <Link href="/subscribe" className="ds-button ds-button--secondary ds-button--lg">
                   Subscribe for updates
               </Link>
             </div>

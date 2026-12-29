@@ -1,3 +1,4 @@
+import { No, Yes } from "@/components/Mark";
 import { ArrowLeft } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -65,7 +66,7 @@ export default function AIIsntAFeature() {
           </div>
 
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               AI Is a Workflow Problem.
             </h1>
 
@@ -84,7 +85,7 @@ export default function AIIsntAFeature() {
               The easy gains from bigger models are largely behind us. The bigger story now is about what happens when AI moves out of the demo and into the actual work.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Two things are happening at once
             </h2>
 
@@ -105,15 +106,15 @@ export default function AIIsntAFeature() {
                 <div className="text-destructive font-semibold mb-4 uppercase text-sm tracking-wider">Bolt-on AI</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">15-25% faster on individual tasks</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Same handoffs, silos, and friction</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Process stays structurally unchanged</span>
                   </div>
                 </div>
@@ -122,15 +123,15 @@ export default function AIIsntAFeature() {
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">AI-native redesign</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">AI as the operating model, not an add-on</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Entire steps, sometimes entire roles, eliminated</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Structural change, not incremental speed</span>
                   </div>
                 </div>
@@ -141,7 +142,7 @@ export default function AIIsntAFeature() {
               Adding AI to an old process makes the process faster. Redesigning the process around AI can eliminate entire steps, and sometimes entire roles.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The real bottleneck in product and UX work
             </h2>
 
@@ -167,7 +168,7 @@ export default function AIIsntAFeature() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Where the redesign actually happens
             </h2>
 
@@ -176,7 +177,7 @@ export default function AIIsntAFeature() {
             </p>
 
             <div className="my-8 bg-muted border border-primary/20 rounded-lg p-6">
-              <h3 className="text-lg font-semibold text-primary mb-4">Three places workflow redesign pays off</h3>
+              <h3 className="text-lg font-medium text-primary mb-4">Three places workflow redesign pays off</h3>
               <div className="space-y-6">
                 <div>
                   <div className="text-foreground font-semibold mb-2">Discovery and research synthesis</div>
@@ -199,7 +200,7 @@ export default function AIIsntAFeature() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Don't start with tools. Start with bottlenecks.
             </h2>
 
@@ -215,7 +216,7 @@ export default function AIIsntAFeature() {
               AI pays off in the connective tissue between the work: transcription, documentation, synthesis, and translation between disciplines. Creative, judgment-intensive work still requires humans. That is where hours disappear, and where redesigning the workflow pays off.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Who owns the redesign?
             </h2>
 
@@ -239,7 +240,7 @@ export default function AIIsntAFeature() {
               This also means that design ops and product ops are in a different position than they were two years ago. The role used to be about creating consistency and reducing friction at the margins. Now it's about something bigger: figuring out which parts of the organization's product process are ready to be rebuilt, and building the case for doing it. That's a strategic seat, if they choose to take it.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The standard for execution just went up
             </h2>
 
@@ -256,7 +257,7 @@ export default function AIIsntAFeature() {
             </p>
 
             <div className="my-8 bg-muted border border-primary/20 rounded-lg p-6">
-              <h3 className="text-lg font-semibold text-primary mb-4">Questions to ask about one workflow</h3>
+              <h3 className="text-lg font-medium text-primary mb-4">Questions to ask about one workflow</h3>
               <div className="space-y-3">
                 <div className="flex items-start gap-3 text-muted-foreground">
                   <span className="text-primary mt-1 text-lg leading-none">→</span>
@@ -295,7 +296,7 @@ export default function AIIsntAFeature() {
               If you're about to fund an AI rollout and nobody has decided which workflow it should change, that's the decision I help product leaders and COOs work through. The <Link href="/consulting#product-investment-review" className="text-primary underline underline-offset-4 hover:text-primary/80">Product Investment Review</Link> gives you a keep, fix or stop call in five business days.
             </p>
 
-            <h3 className="text-xl font-bold text-foreground mt-12 mb-4">
+            <h3 className="text-xl font-medium text-foreground mt-12 mb-4">
               References
             </h3>
 

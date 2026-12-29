@@ -1,3 +1,4 @@
+import { Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight, Calendar, Clock } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -52,7 +53,7 @@ export default function GlifCreativeBatchingArticle() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               Faster Creatives: How I Use Glif to Batch-Generate Validation Assets
             </h1>
 
@@ -90,7 +91,7 @@ export default function GlifCreativeBatchingArticle() {
               The breakthrough came when I separated quantity from quality, drafts from finals. Use AI to explore 50 directions quickly, then use human judgment (and better tools) to perfect the 3-5 that actually matter.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Creative Bottleneck That's Killing Your Validation Velocity
             </h2>
 
@@ -153,7 +154,7 @@ export default function GlifCreativeBatchingArticle() {
               I've been there. Spending entire weekends in Canva, emerging bleary-eyed with a folder full of mediocre assets that I wasn't even excited to test. There had to be a better way.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Plot Twist: Separate Quantity from Quality
             </h2>
 
@@ -169,7 +170,7 @@ export default function GlifCreativeBatchingArticle() {
               That's exactly what Glif enables. Think of it as the "rough sketch" phase that every designer uses, but automated and at scale.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               The New Creative Workflow
             </h3>
 
@@ -196,7 +197,7 @@ export default function GlifCreativeBatchingArticle() {
               Total time: 2 hours instead of 15. Same quality finals, but you've tested way more directions to find them.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Real Example: Habit Tracker Validation Creatives
             </h2>
 
@@ -208,7 +209,7 @@ export default function GlifCreativeBatchingArticle() {
               <strong className="text-foreground">Context:</strong> I'd validated demand (scored 32/40, Opportunity 8.5/10) and was ready to launch validation tests. I needed creatives, fast.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Requirements
             </h3>
 
@@ -239,7 +240,7 @@ export default function GlifCreativeBatchingArticle() {
               From my brand system: soft sage green (#6B7AA1), warm cream (#E8DCC4), calming and non-judgmental tone. Think "thoughtful therapist, not life coach."
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Glif Workflows
             </h3>
 
@@ -296,30 +297,30 @@ export default function GlifCreativeBatchingArticle() {
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">Glif Way</div>
                 <ul className="space-y-2 text-sm">
                   <li className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Run 3 workflows (15 min total)</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Review 65 concepts (20 min)</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Polish top 18 (60 min)</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">~2 hours total</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">18 total assets</span>
                   </li>
                 </ul>
               </div>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               The Results
             </h3>
 
@@ -359,7 +360,7 @@ export default function GlifCreativeBatchingArticle() {
               Total time: 2 hours for 18 polished assets vs. what would've been 15-20 hours manually.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               How to Build Your Glif Creative Workflow
             </h2>
 
@@ -367,7 +368,7 @@ export default function GlifCreativeBatchingArticle() {
               Ready to implement this? Here's your step-by-step setup guide.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 1: Start with Glif Templates
             </h3>
 
@@ -379,7 +380,7 @@ export default function GlifCreativeBatchingArticle() {
               I started with an "Ad Creative Generator" template, then modified the prompts to match my voice and brand system. Total setup time: 20 minutes.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 2: Make It Modular and Variable-Driven
             </h3>
 
@@ -400,7 +401,7 @@ export default function GlifCreativeBatchingArticle() {
               Now the same workflow works for habit trackers, productivity apps, fitness tools, just change the variables.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 3: Document Everything
             </h3>
 
@@ -441,7 +442,7 @@ export default function GlifCreativeBatchingArticle() {
               Six months later, when I'm validating a similar idea, I can re-run the exact workflow or iterate on what worked.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Beyond Ads: Other Glif Use Cases
             </h2>
 
@@ -482,7 +483,7 @@ export default function GlifCreativeBatchingArticle() {
               The pattern is always the same: use AI for rapid exploration, human judgment for curation, and focused effort for polish.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Honest Limitations
             </h2>
 
@@ -516,7 +517,7 @@ export default function GlifCreativeBatchingArticle() {
               But here's what it nails: removing the creative bottleneck from validation. If you're a solo founder who needs to test multiple ideas with visual assets, it changes how fast you can test.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Real-World Results (6 Months In)
             </h2>
 
@@ -530,15 +531,15 @@ export default function GlifCreativeBatchingArticle() {
                 <div className="text-foreground font-semibold mb-4 uppercase text-sm tracking-wider">Efficiency Gains</div>
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground"><strong className="text-foreground">Creative generation time:</strong> 2 hours (was 15-20 hours)</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground"><strong className="text-foreground">Assets per validation:</strong> 15-20 (was 5-10)</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground"><strong className="text-foreground">Parallel validations:</strong> Can run 3-4 simultaneously</span>
                   </li>
                 </ul>
@@ -547,15 +548,15 @@ export default function GlifCreativeBatchingArticle() {
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">Quality Improvements</div>
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground"><strong className="text-foreground">Variants tested:</strong> 10-20 ad concepts (was 3-5)</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground"><strong className="text-foreground">Better performance:</strong> More directions tested = higher hit rate</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground"><strong className="text-foreground">Faster iteration:</strong> Regenerate in minutes if performance is poor</span>
                   </li>
                 </ul>
@@ -576,7 +577,7 @@ export default function GlifCreativeBatchingArticle() {
               More importantly, creative work is no longer the reason I delay validation. I can go from "interesting idea" to "testing with real users" in days, not weeks.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What This Actually Changes
             </h2>
 
@@ -607,7 +608,7 @@ export default function GlifCreativeBatchingArticle() {
               That's the real value of batch generation: the ability to explore the full creative space instead of stopping at the first "good enough" concept, beyond raw speed.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Your Next Steps
             </h2>
 
@@ -668,17 +669,17 @@ export default function GlifCreativeBatchingArticle() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
           </div>
 
           {/* CTA Card */}
           <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-            <h3 className="text-2xl font-bold text-foreground mb-4">Batch-generating validation assets</h3>
+            <h3 className="text-2xl font-medium text-foreground mb-4">Batch-generating validation assets</h3>
             <p className="text-muted-foreground mb-6">The Glif workflow templates and setup guide are available if you want to batch-generate validation assets.</p>
-            <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors inline-flex items-center gap-2">
+            <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 Open the Glif workflow templates
                 <ArrowRight className="w-4 h-4" />
             </Link>

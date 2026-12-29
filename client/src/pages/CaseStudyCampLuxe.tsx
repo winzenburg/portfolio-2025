@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import CaseStudyTop from "@/components/CaseStudyTop";
 import { Link } from "wouter";
 import HeroImage from "@/components/HeroImage";
 import PageSeo from "@/components/PageSeo";
@@ -43,7 +44,7 @@ const caseStudyJsonLd: Record<string, unknown>[] = [
   },
 ];
 
-const linkClass = "text-amber-700 underline-offset-4 hover:underline";
+const linkClass = "text-warning underline-offset-4 hover:underline";
 const paragraphClass = "mb-4 leading-relaxed text-muted-foreground";
 const listClass = "mb-4 space-y-3 pl-6 leading-relaxed text-muted-foreground";
 const leadClass = "text-foreground";
@@ -79,7 +80,7 @@ function ExternalLink({ href, children }: { href: string; children: ReactNode })
 function CaseSection({ title, children }: { title: string; children: ReactNode }) {
   return (
     <section className="mb-14">
-      <h2 className="mb-6 font-serif text-4xl font-bold">{title}</h2>
+      <h2 className="mb-6 font-display text-4xl font-medium">{title}</h2>
       <div className="prose prose-lg max-w-none">{children}</div>
     </section>
   );
@@ -87,8 +88,8 @@ function CaseSection({ title, children }: { title: string; children: ReactNode }
 
 function OfferList({ title, items }: { title: string; items: ReactNode[] }) {
   return (
-    <div className="rounded-lg border border-amber-700/40 bg-muted p-6">
-      <h3 className="mb-4 font-serif text-2xl font-bold">{title}</h3>
+    <div className="rounded-lg border border-warning-line bg-muted p-6">
+      <h3 className="mb-4 font-display text-2xl font-medium">{title}</h3>
       <ul className="list-disc space-y-3 pl-5 leading-relaxed text-muted-foreground">
         {items.map((item, index) => (
           <li key={index}>{item}</li>
@@ -109,7 +110,7 @@ interface ShotProps {
 
 function Shot({ file, width, height, alt, caption, className }: ShotProps) {
   return (
-    <figure className={`overflow-hidden rounded-lg border border-amber-700/40 ${className ?? ""}`}>
+    <figure className={`overflow-hidden rounded-lg border border-warning-line ${className ?? ""}`}>
       <img
         loading="lazy"
         decoding="async"
@@ -150,50 +151,28 @@ export default function CaseStudyCampLuxe() {
         jsonLd={caseStudyJsonLd}
       />
 
-      <div className="fixed top-6 left-6 z-50">
-        <Link
-          href="/work"
-          className="flex items-center gap-2 rounded-full border border-ink/15 bg-paper px-4 py-2 text-ink shadow-sm transition-colors duration-200 hover:border-ink/35 hover:bg-studio-card"
-        >
-          <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={2}
-              d="M10 19l-7-7m0 0l7-7m-7 7h18"
-            />
-          </svg>
-          <span className="text-sm font-medium">Back to Work</span>
-        </Link>
-      </div>
+      <CaseStudyTop />
 
-      <section
-        className="studio-case-hero studio-case-hero--framed relative flex min-h-[70vh] items-center justify-center overflow-hidden"
-        style={{ "--case-hero-matte": "#fbf6ea" } as React.CSSProperties}
-      >
-        <div className="absolute inset-0">
+      <section className="studio-case-hero studio-case-hero--framed">
+        <div className="studio-case-art">
           <HeroImage
             src="/images/camp-luxe-for-hosts-hero-2026.webp"
             alt="Camp Luxe for hosts homepage hero with the headline More bookings that don't pay Airbnb 15%"
             sizes="100vw"
-            className="h-full w-full object-contain"
+            className="h-full w-full"
           />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-b from-background/20 via-background/60 to-background" />
-        <div className="relative z-10 mx-auto max-w-4xl px-6 pb-16 pt-24 text-center">
-          <div className="mb-6 inline-block rounded-full border border-amber-500/30 bg-amber-500/15 px-4 py-2">
-            <span className="text-sm font-medium tracking-wider text-amber-700">
+        <div className="studio-case-copy mx-auto max-w-4xl px-6 text-center">
+          <p className="mb-5 text-xs font-semibold uppercase tracking-[0.1em] text-clay">
               FOUNDER WORK · HOSPITALITY · DECEMBER 2026
-            </span>
-          </div>
+            </p>
 
-          <h1 className="mb-4 font-serif text-5xl font-bold tracking-tight md:text-7xl">
+          <h1 className="mb-6 text-balance font-display text-4xl md:text-6xl">
             Camp Luxe
           </h1>
           <p className="mx-auto mb-3 max-w-2xl text-sm font-medium uppercase tracking-widest text-muted-foreground">
             A direct booking business for property managers
           </p>
-          <div className="mx-auto mb-8 h-px w-12 bg-amber-600" />
           <p className="mx-auto mb-10 max-w-2xl text-xl leading-relaxed text-muted-foreground">
             Camp Luxe helps property managers and hosts build a direct booking
             channel they own and pay less in platform fees. The owner&apos;s
@@ -205,7 +184,7 @@ export default function CaseStudyCampLuxe() {
               href={CAMP_LUXE_HOSTS_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-lg bg-amber-600 px-6 py-3 font-semibold text-black transition-colors hover:bg-amber-500"
+              className="ds-button ds-button--primary ds-button--lg"
             >
               View Camp Luxe for hosts
               <ExternalIcon />
@@ -214,7 +193,7 @@ export default function CaseStudyCampLuxe() {
               href={CAMP_LUXE_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-lg border border-border bg-muted px-6 py-3 font-semibold text-foreground transition-colors hover:bg-white/15"
+              className="ds-button ds-button--secondary ds-button--lg"
             >
               View the proof of concept
               <ExternalIcon />
@@ -244,7 +223,7 @@ export default function CaseStudyCampLuxe() {
         </CaseSection>
 
         <section className="mb-14" aria-labelledby="camp-luxe-offer-heading">
-          <h2 id="camp-luxe-offer-heading" className="mb-4 font-serif text-4xl font-bold">
+          <h2 id="camp-luxe-offer-heading" className="mb-4 font-display text-4xl font-medium">
             What property managers get
           </h2>
           <p className={paragraphClass}>
@@ -412,8 +391,8 @@ export default function CaseStudyCampLuxe() {
           </ul>
         </CaseSection>
 
-        <section className="rounded-xl border border-amber-600/40 bg-gradient-to-br from-amber-900/10 to-orange-900/10 p-8 md:p-10">
-          <h2 className="mb-4 font-serif text-3xl font-bold">
+        <section className="rounded-lg border border-warning-line bg-warning-tint p-8 md:p-10">
+          <h2 className="mb-4 font-display text-3xl font-medium">
             Have a product problem hiding behind a growth problem?
           </h2>
           <p className="mb-6 leading-relaxed text-muted-foreground">
@@ -431,7 +410,7 @@ export default function CaseStudyCampLuxe() {
                   placement: "case-study-camp-luxe",
                 })
               }
-              className="inline-flex items-center justify-center gap-2 rounded-lg bg-amber-600 px-6 py-3 font-semibold text-black transition-colors hover:bg-amber-500"
+              className="ds-button ds-button--primary ds-button--lg"
             >
               Book a strategy call
             </a>

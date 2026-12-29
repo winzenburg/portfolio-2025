@@ -88,7 +88,7 @@ export default function PulseTextIssue() {
             <ArrowLeft className="w-4 h-4" aria-hidden="true" />
             Back to Pulse archive
           </Link>
-          <h1 className="text-3xl md:text-4xl font-bold mb-4">{title}</h1>
+          <h1 className="text-3xl md:text-4xl font-medium mb-4">{title}</h1>
           <p className="text-lg text-muted-foreground mb-10">{issue.centralSignal}</p>
           <div className="space-y-4 text-foreground leading-relaxed">
             {blocks.map((block, i) => {
@@ -96,7 +96,7 @@ export default function PulseTextIssue() {
               const isHeading =
                 clean.length < 90 && !clean.includes("\n") && clean === clean.toUpperCase() && /[A-Z]/.test(clean);
               return isHeading ? (
-                <h2 key={i} className="text-sm font-bold tracking-wider text-muted-foreground pt-6">
+                <h2 key={i} className="text-sm font-medium tracking-wider text-muted-foreground pt-6">
                   {clean}
                 </h2>
               ) : (

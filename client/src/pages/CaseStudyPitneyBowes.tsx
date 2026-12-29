@@ -1,3 +1,4 @@
+import CaseStudyTop from "@/components/CaseStudyTop";
 import { Link } from "wouter";
 import PageSeo from "@/components/PageSeo";
 import { CALENDLY_URL, trackCalendlyClick } from "@/lib/calendly";
@@ -50,29 +51,14 @@ export default function CaseStudyPitneyBowes() {
         jsonLd={caseStudyJsonLd}
       />
 
-      <div className="fixed top-6 left-6 z-50">
-        <Link
-          href="/work"
-          className="flex items-center gap-2 rounded-full border border-ink/15 bg-paper px-4 py-2 text-ink shadow-sm transition-colors duration-200 hover:border-ink/35 hover:bg-studio-card"
-        >
-          <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={2}
-              d="M10 19l-7-7m0 0l7-7m-7 7h18"
-            />
-          </svg>
-          <span className="text-sm font-medium">Back to Work</span>
-        </Link>
-      </div>
+      <CaseStudyTop />
 
-      <section className="border-b border-border/40 bg-paper pt-28 pb-16">
+      <section className="border-b border-border/40 bg-background pt-8 pb-16">
         <div className="container mx-auto max-w-3xl px-6">
-          <p className="text-sm font-semibold uppercase tracking-[0.16em] text-muted-foreground">
+          <p className="text-sm font-semibold uppercase tracking-[0.1em] text-muted-foreground">
             Enterprise · Design systems · 2012 to 2015
           </p>
-          <h1 className="mt-4 font-serif text-4xl font-bold tracking-tight md:text-5xl">
+          <h1 className="mt-4 font-display text-4xl font-medium tracking-tight md:text-5xl">
             Pitney Bowes: each new initiative ships faster and stays consistent
           </h1>
           <p className="mt-6 text-xl leading-relaxed text-muted-foreground">
@@ -108,21 +94,21 @@ export default function CaseStudyPitneyBowes() {
       <section className="py-20">
         <div className="container mx-auto max-w-3xl px-6 space-y-10">
           <div>
-            <h2 className="font-serif text-3xl font-bold">Result</h2>
+            <h2 className="font-display text-3xl font-medium">Result</h2>
             <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
               A design system rolled out across 300+ products cut development
               time by roughly 50%.
             </p>
           </div>
           <div>
-            <h2 className="font-serif text-3xl font-bold">Decision</h2>
+            <h2 className="font-display text-3xl font-medium">Decision</h2>
             <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
               Lead a shared design system so teams stopped rebuilding the same
               screens and re-arguing the same decisions.
             </p>
           </div>
           <div>
-            <h2 className="font-serif text-3xl font-bold">How</h2>
+            <h2 className="font-display text-3xl font-medium">How</h2>
             <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
               As Principal User Experience Strategist at Pitney Bowes Software
               from 2012 to 2015, I led the design system rollout across 300+
@@ -135,7 +121,7 @@ export default function CaseStudyPitneyBowes() {
 
       <section className="border-t border-border/40 bg-muted/30 py-16">
         <div className="container mx-auto max-w-3xl px-6">
-          <h2 className="font-serif text-2xl font-bold">
+          <h2 className="font-display text-2xl font-medium">
             Need the next initiative to ship faster and stay consistent?
           </h2>
           <p className="mt-4 leading-relaxed text-muted-foreground">

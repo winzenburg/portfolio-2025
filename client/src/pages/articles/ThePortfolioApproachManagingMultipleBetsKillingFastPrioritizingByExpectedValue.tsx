@@ -1,3 +1,4 @@
+import { No, Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight, DollarSign, Shield, Target, TrendingUp, Users } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -54,7 +55,7 @@ export default function PortfolioApproachArticle() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Portfolio Approach: Managing Multiple Bets, Killing Fast, Prioritizing by Expected Value
             </h1>
             <p className="text-xl text-muted-foreground leading-relaxed">
@@ -86,7 +87,7 @@ export default function PortfolioApproachArticle() {
           managing a portfolio of bets.</strong> I just happened to be managing it terribly.
         </p>
 
-        <div className="bg-primary/5 border-l-4 border-blue-500 px-6 pt-4 pb-5 my-8">
+        <div className="bg-primary/5 border-l-4 border-primary px-6 pt-4 pb-5 my-8">
           <p className="text-primary italic text-lg">
             "You're not building one product. You're managing a portfolio of bets. The question is: 
             are you managing it like Warren Buffett or like a guy at a casino?"
@@ -120,11 +121,11 @@ export default function PortfolioApproachArticle() {
           <div className="grid grid-cols-2 gap-4">
             <div>
               <div className="text-2xl font-bold text-foreground">5x</div>
-              <div className="text-sm text-green-300">More ideas validated per quarter</div>
+              <div className="text-sm text-success">More ideas validated per quarter</div>
             </div>
             <div>
               <div className="text-2xl font-bold text-foreground">$180K</div>
-              <div className="text-sm text-green-300">Current MRR from portfolio approach</div>
+              <div className="text-sm text-success">Current MRR from portfolio approach</div>
             </div>
           </div>
         </Card>
@@ -143,7 +144,7 @@ export default function PortfolioApproachArticle() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 my-8">
           <Card className="p-4">
-            <DollarSign className="w-8 h-8 text-green-300 mb-3" />
+            <DollarSign className="w-8 h-8 text-success mb-3" />
             <h4 className="font-semibold mb-2">Expected Value (0-10)</h4>
             <p className="text-sm text-muted-foreground">
               Probability of success × potential MRR impact
@@ -159,7 +160,7 @@ export default function PortfolioApproachArticle() {
           </Card>
           
           <Card className="p-4">
-            <TrendingUp className="w-8 h-8 text-purple-600 mb-3" />
+            <TrendingUp className="w-8 h-8 text-clay mb-3" />
             <h4 className="font-semibold mb-2">Durability (0-8)</h4>
             <p className="text-sm text-muted-foreground">
               Will this still matter in 12-36 months?
@@ -167,7 +168,7 @@ export default function PortfolioApproachArticle() {
           </Card>
           
           <Card className="p-4">
-            <Shield className="w-8 h-8 text-orange-600 mb-3" />
+            <Shield className="w-8 h-8 text-warning mb-3" />
             <h4 className="font-semibold mb-2">Moat (0-8)</h4>
             <p className="text-sm text-muted-foreground">
               Potential for sustainable competitive advantage
@@ -175,7 +176,7 @@ export default function PortfolioApproachArticle() {
           </Card>
           
           <Card className="p-4">
-            <ArrowRight className="w-8 h-8 text-red-300 mb-3" />
+            <ArrowRight className="w-8 h-8 text-destructive mb-3" />
             <h4 className="font-semibold mb-2">Expansion (0-6)</h4>
             <p className="text-sm text-muted-foreground">
               Revenue growth per customer over time
@@ -201,7 +202,7 @@ export default function PortfolioApproachArticle() {
         </p>
 
         <div className="bg-muted/50 border border-border rounded-lg p-6 my-8">
-          <h4 className="font-semibold text-yellow-900 mb-2">Real Example: The Great AI Tool Showdown</h4>
+          <h4 className="font-semibold text-warning mb-2">Real Example: The Great AI Tool Showdown</h4>
           <p className="text-primary mb-3">
             Last month, I had three AI tool ideas competing for resources:
           </p>
@@ -250,8 +251,8 @@ export default function PortfolioApproachArticle() {
         <Card className="p-6 my-8 bg-primary/5 border-primary/20">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div>
-              <h5 className="font-medium text-red-200 mb-2">❌ Old Approach</h5>
-              <ul className="text-sm text-red-300 space-y-1">
+              <h5 className="font-medium text-destructive mb-2"><No /> Old Approach</h5>
+              <ul className="text-sm text-destructive space-y-1">
                 <li>Build what feels exciting</li>
                 <li>Equal resources to all ideas</li>
                 <li>Emotional attachment to features</li>
@@ -259,8 +260,8 @@ export default function PortfolioApproachArticle() {
               </ul>
             </div>
             <div>
-              <h5 className="font-medium text-foreground mb-2">✅ Portfolio Approach</h5>
-              <ul className="text-sm text-green-300 space-y-1">
+              <h5 className="font-medium text-foreground mb-2"><Yes /> Portfolio Approach</h5>
+              <ul className="text-sm text-success space-y-1">
                 <li>Build what scores highest</li>
                 <li>Resources follow expected value</li>
                 <li>Data-driven decision making</li>
@@ -300,9 +301,9 @@ export default function PortfolioApproachArticle() {
           The math was clear. The emotional attachment was real. I killed the interview tool.
         </p>
 
-        <div className="bg-destructive/20 border-l-4 border-red-500 px-6 pt-4 pb-5 my-8">
-          <p className="font-semibold text-red-900 mb-2">Killing Ideas: The Two-Week Rule</p>
-          <p className="text-red-300">
+        <div className="bg-destructive/20 border-l-4 border-destructive-solid px-6 pt-4 pb-5 my-8">
+          <p className="font-semibold text-destructive mb-2">Killing Ideas: The Two-Week Rule</p>
+          <p className="text-destructive">
             If an idea's score drops below 20 points, I give myself exactly two weeks to either 
             find a way to improve the score or kill it entirely. No exceptions. No "just one more 
             pivot" attempts.
@@ -370,13 +371,13 @@ export default function PortfolioApproachArticle() {
           I do this review on the last Friday of every month. Takes about 2 hours. Worth every minute.
         </p>
 
-        <Card className="p-6 my-8 bg-purple-50 border-purple-200">
-          <h4 className="font-semibold text-purple-900 mb-3">🎯 Free Portfolio Scoring Template</h4>
-          <p className="text-purple-800 mb-4">
+        <Card className="p-6 my-8 bg-clay-tint border-clay-line">
+          <h4 className="font-semibold text-clay mb-3">Free Portfolio Scoring Template</h4>
+          <p className="text-clay mb-4">
             Want the exact spreadsheet I use? I've cleaned up my scoring template and made it 
             available for free. Includes the formulas, scoring rubrics, and example calculations.
           </p>
-          <Link href="/contact?playbook=portfolio-template" className="inline-block bg-purple-600 text-foreground px-4 py-2 rounded hover:bg-purple-700 transition-colors">
+          <Link href="/contact?playbook=portfolio-template" className="ds-button ds-button--primary ds-button--lg">
               Open the portfolio template
           </Link>
         </Card>
@@ -418,17 +419,17 @@ export default function PortfolioApproachArticle() {
         <div className="space-y-4 my-8">
           <Card className="p-4 border-border bg-muted/50">
             <div className="flex justify-between items-start mb-2">
-              <h4 className="font-semibold text-green-900">AI-Powered PRD Generator</h4>
-              <Badge variant="outline" className="bg-green-50 text-primary">35 points</Badge>
+              <h4 className="font-semibold text-success">AI-Powered PRD Generator</h4>
+              <Badge variant="success">35 points</Badge>
             </div>
             <p className="text-sm text-foreground mb-2">Status: Active development (50% of resources)</p>
-            <p className="text-sm text-green-300">Current MRR: $18K | Target: $50K by Q2</p>
+            <p className="text-sm text-success">Current MRR: $18K | Target: $50K by Q2</p>
           </Card>
 
           <Card className="p-4 border-primary/20 bg-primary/5">
             <div className="flex justify-between items-start mb-2">
               <h4 className="font-semibold text-primary">Competitive Analysis Automation</h4>
-              <Badge variant="outline" className="bg-primary/8 text-primary">28 points</Badge>
+              <Badge variant="primary">28 points</Badge>
             </div>
             <p className="text-sm text-foreground mb-2">Status: Validation phase (30% of resources)</p>
             <p className="text-sm text-primary">Target launch: Q2 2025</p>
@@ -436,11 +437,11 @@ export default function PortfolioApproachArticle() {
 
           <Card className="p-4 border-border bg-muted/50">
             <div className="flex justify-between items-start mb-2">
-              <h4 className="font-semibold text-yellow-900">User Research Synthesizer</h4>
-              <Badge variant="outline" className="bg-yellow-100 text-primary">24 points</Badge>
+              <h4 className="font-semibold text-warning">User Research Synthesizer</h4>
+              <Badge variant="warning">24 points</Badge>
             </div>
             <p className="text-sm text-foreground mb-2">Status: Early exploration (20% of resources)</p>
-            <p className="text-sm text-yellow-300">Decision point: End of Q1</p>
+            <p className="text-sm text-warning">Decision point: End of Q1</p>
           </Card>
         </div>
 
@@ -502,15 +503,15 @@ export default function PortfolioApproachArticle() {
         </p>
 
         {/* Call to Action */}
-        <Card className="p-8 my-12 bg-gradient-to-r from-blue-50 to-purple-50 border-primary/20">
+        <Card className="p-8 my-12 bg-note-tint border-primary/20">
           <div className="text-center">
-            <h3 className="text-2xl font-bold mb-4">Ready to Build Your Product Portfolio?</h3>
+            <h3 className="text-2xl font-medium mb-4">Ready to Build Your Product Portfolio?</h3>
             <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">
               The portfolio scoring template, example calculations, and monthly review 
               process are available.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-              <Link href="/contact?playbook=portfolio-template" className="inline-block bg-blue-600 text-primary-foreground px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors">
+              <Link href="/contact?playbook=portfolio-template" className="ds-button ds-button--primary ds-button--lg">
                   Open the free template
               </Link>
               <button className="text-primary hover:text-primary transition-colors">

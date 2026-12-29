@@ -1,3 +1,4 @@
+import { No, Yes } from "@/components/Mark";
 import ResponsiveNav from "@/components/ResponsiveNav";
 import { Link } from "wouter";
 import { ArrowLeft, ArrowRight } from "lucide-react";
@@ -50,7 +51,7 @@ export default function RocksNotTasks() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               Rocks, Not Tasks: How to Commit to 1-3 Weekly Outcomes
             </h1>
 
@@ -76,7 +77,7 @@ export default function RocksNotTasks() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What a Rock Actually Is
             </h2>
 
@@ -94,19 +95,19 @@ export default function RocksNotTasks() {
                 <div className="text-destructive font-semibold mb-4 uppercase text-sm tracking-wider">Not a Rock</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">"Work on onboarding"</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">"Fix bugs"</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">"Improve performance"</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">"Research competitors"</span>
                   </div>
                 </div>
@@ -115,26 +116,26 @@ export default function RocksNotTasks() {
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">A Rock</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">"Ship single-step onboarding with one CTA + empty state"</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">"Fix 3 bugs blocking primary action + add regression tests"</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">"Reduce page load from 2.8s → 1.8s on top 3 routes"</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">"Document 5 competitor pricing models with feature comparison"</span>
                   </div>
                 </div>
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The "Done Looks Like" Rule
             </h2>
 
@@ -165,7 +166,7 @@ export default function RocksNotTasks() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Why Only 1-3 Rocks?
             </h2>
 
@@ -216,7 +217,7 @@ export default function RocksNotTasks() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               How to Pick Rocks
             </h2>
 
@@ -258,12 +259,12 @@ export default function RocksNotTasks() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Most Common Mistake: Scope Creep Disguised as a Rock
             </h2>
 
@@ -281,15 +282,15 @@ export default function RocksNotTasks() {
                 <div className="text-destructive font-semibold mb-4 uppercase text-sm tracking-wider">Fake Rocks (Multi-week projects)</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">"Refactor onboarding"</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">"Launch the new pipeline"</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">"Rebuild the dashboard"</span>
                   </div>
                 </div>
@@ -298,22 +299,22 @@ export default function RocksNotTasks() {
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">Real Rocks (One-week outcomes)</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">"Extract onboarding step component + add one test"</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">"Ship Step 1 with in-progress status + retry button"</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">"Add one new card state, wire to real data"</span>
                   </div>
                 </div>
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Writing Rocks in 5 Minutes
             </h2>
 
@@ -337,7 +338,7 @@ export default function RocksNotTasks() {
               After filling out the template, run two sanity checks: Can we ship this in a week with the time we have? And if we finish only this Rock, would it still be a good week? If the answer to either question is no, you need to adjust.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Trade-offs
             </h2>
 
@@ -381,9 +382,9 @@ export default function RocksNotTasks() {
             </div>
 
             <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-              <h3 className="text-2xl font-bold text-foreground mb-4">Weekly plans that never finish</h3>
+              <h3 className="text-2xl font-medium text-foreground mb-4">Weekly plans that never finish</h3>
               <p className="text-muted-foreground mb-6">If your product org plans good outcomes and keeps missing them, I can look at how decisions turn into weekly work. Thirty minutes, no deck.</p>
-              <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+              <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 Talk through your product bet
               </Link>
             </div>

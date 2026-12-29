@@ -289,21 +289,21 @@ export default function Services() {
             <SectionTitle id="review-heading" className="text-balance">
               Know which three changes will pay back next{"\u00a0"}quarter.
             </SectionTitle>
-            <p className="mt-6 text-pretty text-lg leading-relaxed text-ink-muted">
+            <p className="mt-6 text-pretty text-lg leading-relaxed text-muted-foreground">
               In five business days I rank your competing priorities by the
               growth or savings each one should deliver. You get the evidence
               behind each ranking, what to stop so the winners get the budget,
               and a 90-day plan for the top{"\u00a0"}three.
             </p>
-            <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
+            <p className="mt-4 text-xs font-semibold uppercase tracking-[0.1em] text-foreground">
               $7,500 fixed · 5 business days · half at kickoff, half at the
               readout
             </p>
-            <p className="mt-6 text-pretty leading-relaxed text-ink-muted">
+            <p className="mt-6 text-pretty leading-relaxed text-muted-foreground">
               Five business days from kickoff. Before that, we book your
               stakeholder interviews and gather the docs I{"\u00a0"}need.
             </p>
-            <p className="mt-3 text-pretty leading-relaxed text-ink-muted">
+            <p className="mt-3 text-pretty leading-relaxed text-muted-foreground">
               One fixed fee for the decision and the plan, not for the hours it
               takes to get{"\u00a0"}there.
             </p>
@@ -325,22 +325,22 @@ export default function Services() {
               </Button>
             </div>
           </div>
-          <div className="rounded-sm border border-ink/15 bg-studio-card p-8 text-ink md:p-10">
-            <h3 className="text-[11px] font-semibold uppercase tracking-[0.16em] text-ink-muted">
+          <div className="ds-card ds-card--default p-8 md:p-10">
+            <h3 className="text-xs font-medium uppercase tracking-[0.1em] text-muted-foreground">
               How a Review runs
             </h3>
             <ol className="mt-6 space-y-6">
               {REVIEW_STEPS.map((step, index) => (
                 <li key={step.name} className="grid grid-cols-[2.5rem_1fr] gap-x-2">
                   <span
-                    className="font-display text-sm tracking-[0.18em] text-verm-text"
+                    className="font-display text-sm tracking-[0.18em] text-clay"
                     aria-hidden="true"
                   >
                     0{index + 1}
                   </span>
                   <div>
-                    <p className="font-semibold text-ink">{step.name}</p>
-                    <p className="mt-1 text-pretty leading-relaxed text-ink-muted">
+                    <p className="font-semibold text-foreground">{step.name}</p>
+                    <p className="mt-1 text-pretty leading-relaxed text-muted-foreground">
                       {step.body}
                     </p>
                   </div>
@@ -358,7 +358,7 @@ export default function Services() {
             <SectionTitle id="offer-heading">
               Three ways to work together
             </SectionTitle>
-            <p className="mt-6 text-pretty text-lg leading-relaxed text-ink-muted">
+            <p className="mt-6 text-pretty text-lg leading-relaxed text-muted-foreground">
               Most teams come in for one outcome, growth or savings. You can
               start at any step and stop after any{"\u00a0"}step.
             </p>
@@ -368,7 +368,7 @@ export default function Services() {
               <div
                 key={offer.name}
                 id={offer.anchor}
-                className="relative scroll-mt-24 rounded-sm border border-ink/15 bg-studio-card p-8 text-ink md:p-10"
+                className="ds-card ds-card--default relative scroll-mt-24 p-8 md:p-10"
               >
                 {offer.legacyAnchors?.map((legacyId) => (
                   <div
@@ -378,55 +378,55 @@ export default function Services() {
                     aria-hidden="true"
                   />
                 ))}
-                <p className="font-display text-sm tracking-[0.18em] text-verm-text">
+                <p className="font-display text-sm tracking-[0.18em] text-clay">
                   0{index + 1}
                 </p>
-                <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink-muted">
+                <p className="mt-4 text-xs font-semibold uppercase tracking-[0.1em] text-muted-foreground">
                   {offer.label}
                 </p>
-                <h3 className="mt-2 text-3xl font-medium leading-snug text-ink">
+                <h3 className="mt-2 text-3xl font-medium leading-snug text-foreground">
                   {offer.name}
                 </h3>
-                <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
+                <p className="mt-4 text-xs font-semibold uppercase tracking-[0.1em] text-foreground">
                   {offer.meta}
                 </p>
                 <dl className="mt-6 space-y-4">
                   <div>
-                    <dt className="text-sm font-semibold text-ink">Outcome</dt>
-                    <dd className="mt-1 leading-relaxed text-ink-muted">
+                    <dt className="text-sm font-semibold text-foreground">Outcome</dt>
+                    <dd className="mt-1 leading-relaxed text-muted-foreground">
                       {offer.outcome}
                     </dd>
                   </div>
                   <div>
-                    <dt className="text-sm font-semibold text-ink">
+                    <dt className="text-sm font-semibold text-foreground">
                       Who it is for
                     </dt>
-                    <dd className="mt-1 leading-relaxed text-ink-muted">
+                    <dd className="mt-1 leading-relaxed text-muted-foreground">
                       {offer.whoFor}
                     </dd>
                   </div>
                   <div>
-                    <dt className="text-sm font-semibold text-ink">
+                    <dt className="text-sm font-semibold text-foreground">
                       What you walk away with
                     </dt>
-                    <dd className="mt-1 leading-relaxed text-ink-muted">
+                    <dd className="mt-1 leading-relaxed text-muted-foreground">
                       {offer.whatYouWalkAwayWith}
                     </dd>
                   </div>
                   {offer.notIncluded ? (
                     <div>
-                      <dt className="text-sm font-semibold text-ink">
+                      <dt className="text-sm font-semibold text-foreground">
                         Not included
                       </dt>
-                      <dd className="mt-1 leading-relaxed text-ink-muted">
+                      <dd className="mt-1 leading-relaxed text-muted-foreground">
                         {offer.notIncluded}
                       </dd>
                     </div>
                   ) : null}
                   {offer.nextStep ? (
                     <div>
-                      <dt className="text-sm font-semibold text-ink">Next step</dt>
-                      <dd className="mt-1 leading-relaxed text-ink-muted">
+                      <dt className="text-sm font-semibold text-foreground">Next step</dt>
+                      <dd className="mt-1 leading-relaxed text-muted-foreground">
                         {offer.nextStep}
                       </dd>
                     </div>
@@ -450,7 +450,7 @@ export default function Services() {
                   </Button>
                   <Link
                     href={formHref}
-                    className="text-sm text-ink-muted underline decoration-ink/25 underline-offset-4 transition-colors hover:text-ink hover:decoration-ink/50"
+                    className="text-sm text-muted-foreground underline decoration-border-strong underline-offset-4 transition-colors hover:text-foreground hover:decoration-border-strong"
                   >
                     Or send a note
                   </Link>
@@ -477,45 +477,45 @@ export default function Services() {
               id={scope.id}
               className={
                 scope.id
-                  ? "scroll-mt-24 rounded-sm border border-ink/15 bg-studio-card p-8 text-ink md:p-10"
-                  : "rounded-sm border border-ink/15 bg-studio-card p-8 text-ink md:p-10"
+                  ? "ds-card ds-card--default scroll-mt-24 p-8 md:p-10"
+                  : "ds-card ds-card--default p-8 md:p-10"
               }
             >
-              <h3 className="text-2xl font-medium leading-snug text-ink">
+              <h3 className="text-2xl font-medium leading-snug text-foreground">
                 {scope.heading}
               </h3>
-              <p className="mt-4 leading-relaxed text-ink-muted">{scope.body}</p>
+              <p className="mt-4 leading-relaxed text-muted-foreground">{scope.body}</p>
               <dl className="mt-6 space-y-4">
                 <div>
-                  <dt className="text-sm font-semibold text-ink">Outcome</dt>
-                  <dd className="mt-1 leading-relaxed text-ink-muted">
+                  <dt className="text-sm font-semibold text-foreground">Outcome</dt>
+                  <dd className="mt-1 leading-relaxed text-muted-foreground">
                     {scope.outcome}
                   </dd>
                 </div>
                 <div>
-                  <dt className="text-sm font-semibold text-ink">
+                  <dt className="text-sm font-semibold text-foreground">
                     Who it is for
                   </dt>
-                  <dd className="mt-1 leading-relaxed text-ink-muted">
+                  <dd className="mt-1 leading-relaxed text-muted-foreground">
                     {scope.whoFor}
                   </dd>
                 </div>
                 <div>
-                  <dt className="text-sm font-semibold text-ink">
+                  <dt className="text-sm font-semibold text-foreground">
                     What you walk away with
                   </dt>
-                  <dd className="mt-1 leading-relaxed text-ink-muted">
+                  <dd className="mt-1 leading-relaxed text-muted-foreground">
                     {scope.whatYouWalkAwayWith}
                   </dd>
                 </div>
                 {scope.proof ? (
                   <div>
-                    <dt className="text-sm font-semibold text-ink">Proof</dt>
-                    <dd className="mt-1 leading-relaxed text-ink-muted">
+                    <dt className="text-sm font-semibold text-foreground">Proof</dt>
+                    <dd className="mt-1 leading-relaxed text-muted-foreground">
                       {scope.proofHref ? (
                         <Link
                           href={scope.proofHref}
-                          className="text-cobalt underline decoration-ink/25 underline-offset-4 transition-colors hover:text-ink hover:decoration-ink/50"
+                          className="text-primary underline decoration-border-strong underline-offset-4 transition-colors hover:text-foreground hover:decoration-border-strong"
                         >
                           {scope.proof}
                         </Link>
@@ -526,14 +526,14 @@ export default function Services() {
                   </div>
                 ) : null}
                 <div>
-                  <dt className="text-sm font-semibold text-ink">Next step</dt>
-                  <dd className="mt-1 leading-relaxed text-ink-muted">
+                  <dt className="text-sm font-semibold text-foreground">Next step</dt>
+                  <dd className="mt-1 leading-relaxed text-muted-foreground">
                     {scope.nextStepHref ? (
                       <a
                         href={scope.nextStepHref}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-cobalt underline decoration-ink/25 underline-offset-4 transition-colors hover:text-ink hover:decoration-ink/50"
+                        className="text-primary underline decoration-border-strong underline-offset-4 transition-colors hover:text-foreground hover:decoration-border-strong"
                       >
                         {scope.nextStep}
                         <span className="sr-only"> (opens in a new tab)</span>
@@ -575,7 +575,7 @@ export default function Services() {
       >
         <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-12">
           <div>
-            <div className="mb-8 overflow-hidden rounded-sm border border-ink/15">
+            <div className="mb-8 overflow-hidden rounded-sm border border-border">
               <img
                 src="/images/home-hero-climb.webp"
                 alt="Illustration of a roped climber testing the first section of a tall wall while the team holds the rope below."
@@ -588,13 +588,13 @@ export default function Services() {
             <SectionTitle id="featured-validation-heading" className="text-balance">
               See what a Validation brief looks{"\u00a0"}like.
             </SectionTitle>
-            <p className="mt-6 text-pretty text-lg leading-relaxed text-ink-muted">
+            <p className="mt-6 text-pretty text-lg leading-relaxed text-muted-foreground">
               In four weeks I prototype one product idea and test it with your
               customers or your staff. You get the evidence, a first-release
               scope sized to it, a scorecard you keep, and a clear call: build
               it, change it, or{"\u00a0"}stop.
             </p>
-            <p className="mt-4 text-[11px] font-semibold uppercase tracking-[0.16em] text-ink">
+            <p className="mt-4 text-xs font-semibold uppercase tracking-[0.1em] text-foreground">
               4 weeks · From $24,000, fixed fee set in your proposal
             </p>
             <div className="mt-8">
@@ -614,7 +614,7 @@ export default function Services() {
                 </a>
               </Button>
             </div>
-            <ul className="mt-6 space-y-2 text-sm leading-relaxed text-ink-muted">
+            <ul className="mt-6 space-y-2 text-sm leading-relaxed text-muted-foreground">
               <li>
                 We&apos;ll confirm access to customers together before kickoff.
               </li>
@@ -629,7 +629,7 @@ export default function Services() {
       </Section>
 
       {/* 6. Outcomes from client work */}
-      <Section tone="navy" labelledBy="work-heading">
+      <Section labelledBy="work-heading">
         <SectionHeading
           id="work-heading"
           eyebrow="Selected outcomes"
@@ -651,16 +651,16 @@ export default function Services() {
           {SELECTED_OUTCOMES.map((item, index) => {
             const cardBody = (
               <>
-                <p className="text-[13px] font-bold uppercase tracking-[0.14em] text-verm-text">
+                <p className="text-xs font-bold uppercase tracking-[0.1em] text-clay">
                   {item.meta}
                 </p>
-                <h3 className="mt-3 text-xl font-bold text-ink">{item.name}</h3>
-                <p className="mt-3 leading-relaxed text-ink-muted">{item.body}</p>
-                <p className="mt-4 flex-1 text-sm leading-relaxed text-ink-muted">
+                <h3 className="mt-3 text-xl font-medium text-foreground">{item.name}</h3>
+                <p className="mt-3 leading-relaxed text-muted-foreground">{item.body}</p>
+                <p className="mt-4 flex-1 text-sm leading-relaxed text-muted-foreground">
                   {item.result}
                 </p>
                 {item.href ? (
-                  <span className="mt-6 inline-flex items-center gap-2 border-t-2 border-ink/15 pt-5 text-sm font-bold text-cobalt">
+                  <span className="mt-6 inline-flex items-center gap-2 border-t-2 border-border pt-5 text-sm font-bold text-primary">
                     Read the case study
                     <ArrowRight
                       className="h-4 w-4 motion-safe:transition-transform motion-safe:group-hover:translate-x-1"
@@ -676,12 +676,12 @@ export default function Services() {
                 {item.href ? (
                   <Link
                     href={item.href}
-                    className="group flex h-full flex-col rounded-sm border border-ink/10 bg-studio-card p-7 text-ink md:p-8"
+                    className="ds-card ds-card--default group flex h-full flex-col p-7 md:p-8"
                   >
                     {cardBody}
                   </Link>
                 ) : (
-                  <article className="flex h-full flex-col rounded-sm border border-ink/10 bg-studio-card p-7 text-ink md:p-8">
+                  <article className="ds-card ds-card--default flex h-full flex-col p-7 md:p-8">
                     {cardBody}
                   </article>
                 )}
@@ -772,13 +772,13 @@ export default function Services() {
       </Section>
 
       {/* 9. Final invitation */}
-      <Section tone="navy" compact labelledBy="consulting-cta-heading">
+      <Section tone="band" compact labelledBy="consulting-cta-heading">
         <div className="grid gap-8 lg:grid-cols-12 lg:items-center lg:gap-16">
           <div className="lg:col-span-7">
             <SectionTitle id="consulting-cta-heading">
               Bring me the outcome you need from your product this{"\u00a0"}year.
             </SectionTitle>
-            <p className="mt-5 max-w-2xl leading-relaxed text-band-muted">
+            <p className="mt-5 max-w-2xl leading-relaxed text-muted-foreground">
               Thirty minutes, no deck. Tell me whether the target is growth or
               savings and what&apos;s in the way. I&apos;ll tell you where
               I&apos;d look first and which engagement fits, if any. If
@@ -806,15 +806,15 @@ export default function Services() {
                 <Link href={formHref}>Or send a note</Link>
               </Button>
             </div>
-            <p className="mt-3 text-sm leading-relaxed text-band-muted lg:text-right">
+            <p className="mt-3 text-sm leading-relaxed text-muted-foreground lg:text-right">
               Calendly is the fastest path. The form comes straight to me if you
               prefer writing first.
             </p>
-            <p className="mt-6 text-sm leading-relaxed text-band-muted lg:text-right">
+            <p className="mt-6 text-sm leading-relaxed text-muted-foreground lg:text-right">
               Prefer email?{" "}
               <a
                 href="mailto:ryan@winzenburg.com"
-                className="text-band underline decoration-band/40 underline-offset-4 hover:text-white"
+                className="text-foreground underline decoration-border-strong underline-offset-4 hover:decoration-foreground"
               >
                 ryan@winzenburg.com
               </a>

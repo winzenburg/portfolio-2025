@@ -93,7 +93,7 @@ export default function SiteFooter() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="mt-20 border-t border-ink/15 bg-paper">
+    <footer className="mt-20 border-t border-border bg-background">
       <div className="container py-14 md:py-18">
         <div className="grid gap-12 lg:grid-cols-12 lg:gap-8">
 
@@ -105,7 +105,7 @@ export default function SiteFooter() {
             >
               <span
                 aria-hidden="true"
-                className="flex h-9 w-9 items-center justify-center border border-line font-display text-xs tracking-[0.12em] text-ink"
+                className="flex h-9 w-9 items-center justify-center border border-input font-display text-xs tracking-[0.12em] text-foreground"
               >
                 RW
               </span>
@@ -160,7 +160,7 @@ export default function SiteFooter() {
           >
             {COLUMNS.map((column) => (
               <div key={column.heading}>
-                <h2 className="mb-4 text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+                <h2 className="mb-4 text-xs font-medium uppercase tracking-[0.1em] text-muted-foreground">
                   {column.heading}
                 </h2>
                 <ul className="space-y-2.5">

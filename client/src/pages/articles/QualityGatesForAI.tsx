@@ -50,7 +50,7 @@ export default function QualityGatesForAI() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               Quality Gates for AI Outputs: Schema, Normalization, and Readable Rendering
             </h1>
 
@@ -76,7 +76,7 @@ export default function QualityGatesForAI() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Three Gates
             </h2>
 
@@ -103,7 +103,7 @@ export default function QualityGatesForAI() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Gate 1: Schema (Validate the Shape)
             </h2>
 
@@ -138,7 +138,7 @@ export default function QualityGatesForAI() {
               When schema validation fails, throwing an error isn't enough. Store the raw output anyway, you'll want it for debugging. Mark the step failed with a recovery path, either retry or import. And surface a helpful error message that tells the user what was missing, instead of a generic "something went wrong."
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Gate 2: Normalization (Make It Consistent)
             </h2>
 
@@ -183,12 +183,12 @@ export default function QualityGatesForAI() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Gate 3: Rendering (Make It Usable)
             </h2>
 
@@ -234,7 +234,7 @@ export default function QualityGatesForAI() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The AI Output Contract
             </h2>
 
@@ -256,7 +256,7 @@ export default function QualityGatesForAI() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Trade-offs
             </h2>
 
@@ -296,9 +296,9 @@ export default function QualityGatesForAI() {
             </div>
 
             <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-              <h3 className="text-2xl font-bold text-foreground mb-4">AI output that breaks in the UI</h3>
+              <h3 className="text-2xl font-medium text-foreground mb-4">AI output that breaks in the UI</h3>
               <p className="text-muted-foreground mb-6">If an AI feature works in the demo and breaks in production, I can help you decide which checks belong between the model and the screen. Thirty minutes, no deck.</p>
-              <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+              <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 Talk through your product bet
               </Link>
             </div>

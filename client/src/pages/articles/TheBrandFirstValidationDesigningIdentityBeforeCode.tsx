@@ -1,3 +1,4 @@
+import { No, Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight, Calendar, Clock } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -52,7 +53,7 @@ export default function BrandFirstValidationArticle() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Brand-First Validation: Designing Identity Before Code
             </h1>
           </div>
@@ -76,7 +77,7 @@ export default function BrandFirstValidationArticle() {
           </div>
         </div>
         
-        <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+        <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
           The Brand First Validation: Designing Identity Before Code
         </h1>
         
@@ -84,10 +85,10 @@ export default function BrandFirstValidationArticle() {
           Most teams bolt branding on at the end. I make it a pre-build artifact that informs every UI decision. That one change cut a lot of rework.
         </p>
 
-        <div className="w-full h-64 bg-gradient-to-r from-blue-50 to-purple-50 rounded-lg flex items-center justify-center mb-8">
+        <div className="w-full h-64 bg-note-tint rounded-lg flex items-center justify-center mb-8">
           <div className="text-center">
-            <div className="w-16 h-16 bg-blue-200 rounded-full mx-auto mb-4 flex items-center justify-center">
-              <span className="text-2xl">🎨</span>
+            <div className="w-16 h-16 bg-note-tint rounded-full mx-auto mb-4 flex items-center justify-center">
+              <span className="text-2xl"></span>
             </div>
             <p className="text-muted-foreground">Brand System Blueprint</p>
           </div>
@@ -112,7 +113,7 @@ export default function BrandFirstValidationArticle() {
           So I flipped the script. Now, the brand system blueprint is a mandatory gate between validation and build. No UI gets designed, no landing page gets shipped, no marketing assets get created until we've completed a competitive brand audit and defined our visual and verbal identity.
         </p>
 
-        <div className="bg-primary/5 border-l-4 border-blue-400 px-6 pt-4 pb-5 my-8">
+        <div className="bg-primary/5 border-l-4 border-primary px-6 pt-4 pb-5 my-8">
           <p className="text-primary font-medium mb-2"></p>
           <p className="text-foreground italic">
             "If you've validated that people want your product, the next question is: How will you stand out in a crowded market? That's where brand comes in."
@@ -123,7 +124,7 @@ export default function BrandFirstValidationArticle() {
           This isn't about making things "pretty." It's about strategic differentiation. If you've validated demand and confirmed long-term viability, the next crucial question is positioning: How will you stand out when everyone else is solving similar problems?
         </p>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
           The Problem: Brand as an Afterthought (And Why I Used to Fail at This)
         </h2>
 
@@ -143,12 +144,12 @@ export default function BrandFirstValidationArticle() {
         The problem: it looked nothing like our product.
         </p>
 
-        <div className="bg-destructive/20 border border-red-700/50 rounded-lg p-6 my-8">
-          <h3 className="text-red-300 font-semibold mb-3"> The Expensive Disconnect</h3>
+        <div className="bg-destructive/20 border border-destructive-line rounded-lg p-6 my-8">
+          <h3 className="text-destructive font-medium mb-3"> The Expensive Disconnect</h3>
           <div className="grid md:grid-cols-2 gap-4 text-sm">
             <div>
-              <h4 className="font-medium text-red-200 mb-2">Brand System</h4>
-              <ul className="text-red-300 space-y-1">
+              <h4 className="font-medium text-destructive mb-2">Brand System</h4>
+              <ul className="text-destructive space-y-1">
                 <li>• Warm, approachable orange palette</li>
                 <li>• Friendly, conversational copy</li>
                 <li>• Rounded corners, soft shadows</li>
@@ -156,8 +157,8 @@ export default function BrandFirstValidationArticle() {
               </ul>
             </div>
             <div>
-              <h4 className="font-medium text-red-200 mb-2">Actual Product</h4>
-              <ul className="text-red-300 space-y-1">
+              <h4 className="font-medium text-destructive mb-2">Actual Product</h4>
+              <ul className="text-destructive space-y-1">
                 <li>• Generic blue buttons everywhere</li>
                 <li>• Formal, feature-focused copy</li>
                 <li>• Sharp edges, standard Material UI</li>
@@ -175,7 +176,7 @@ export default function BrandFirstValidationArticle() {
           The lesson I learned the expensive way: visual debt compounds faster than technical debt because it's user-facing. Every inconsistent interaction erodes trust. Every mismatched color palette makes you look unprofessional. Every voice mismatch between marketing and product confuses your users.
         </p>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">
           Why This Pattern Kills Differentiation
         </h3>
 
@@ -195,7 +196,7 @@ export default function BrandFirstValidationArticle() {
           By the time you're ready to differentiate, those patterns are baked into your codebase. Changing them feels like renovating a house while you're living in it.
         </p>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
           The Solution: Brand System Blueprint as a Validation Gate
         </h2>
 
@@ -204,7 +205,7 @@ export default function BrandFirstValidationArticle() {
         </p>
 
         <div className="bg-muted/30 border rounded-lg p-6 my-8">
-          <h3 className="font-semibold mb-4">My Product Pipeline (Updated)</h3>
+          <h3 className="font-medium mb-4">My Product Pipeline (Updated)</h3>
           <ol className="space-y-2 text-sm">
             <li><strong>1. Heat Filter</strong> → Validate that people urgently want this</li>
             <li><strong>2. Durability Filter</strong> → Ensure it will matter 12-36 months from now</li>
@@ -222,7 +223,7 @@ export default function BrandFirstValidationArticle() {
           The brand system blueprint contains five required sections. I've got a template now (took me three failed projects to get it right), and I don't start any new product without completing it.
         </p>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">
           Section 1: Competitive Brand Audit
         </h3>
 
@@ -253,7 +254,7 @@ export default function BrandFirstValidationArticle() {
           </div>
         </div>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">
           Section 2: Whitespace & Differentiators
         </h3>
 
@@ -284,7 +285,7 @@ export default function BrandFirstValidationArticle() {
           </div>
         </div>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">
           Section 3: Foundational Design System
         </h3>
 
@@ -329,13 +330,13 @@ export default function BrandFirstValidationArticle() {
           </div>
         </div>
 
-        <div className="bg-primary/5 border-l-4 border-blue-400 px-6 pt-4 pb-5 my-8">
+        <div className="bg-primary/5 border-l-4 border-primary px-6 pt-4 pb-5 my-8">
           <p className="text-primary font-medium mb-2"></p>
           <p className="text-foreground font-semibold text-2xl">6 hours</p>
           <p className="text-primary text-sm">Time to complete full brand blueprint vs. 3 months retrofitting later</p>
         </div>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">
           Section 4: Voice & Tone Guidelines
         </h3>
 
@@ -358,25 +359,25 @@ export default function BrandFirstValidationArticle() {
           For the habit tracker:
         </p>
 
-        <div className="bg-purple-50 border border-purple-200 rounded-lg p-6 my-8">
+        <div className="bg-clay-tint border border-clay-line rounded-lg p-6 my-8">
           <div className="text-sm space-y-3">
             <p><strong>Persona:</strong> Experienced therapist who's been in the trenches and gets it</p>
             <p><strong>Tone:</strong> 40% formal, 60% casual; calm and reflective</p>
             <p><strong>Core message:</strong> "Progress, not perfection"</p>
             <div className="grid md:grid-cols-2 gap-4">
               <div>
-                <p className="font-medium text-foreground">✓ Do</p>
-                <p className="text-green-300">"How did today feel?"</p>
+                <p className="font-medium text-foreground"><Yes /> Do</p>
+                <p className="text-success">"How did today feel?"</p>
               </div>
               <div>
-                <p className="font-medium text-red-200">✗ Don't</p>
-                <p className="text-red-300">"Crush your goals!"</p>
+                <p className="font-medium text-destructive"><No /> Don't</p>
+                <p className="text-destructive">"Crush your goals!"</p>
               </div>
             </div>
           </div>
         </div>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-8 mb-4">
+        <h3 className="text-2xl font-medium text-foreground mt-8 mb-4">
           Section 5: Landing Page Concept
         </h3>
 
@@ -404,7 +405,7 @@ export default function BrandFirstValidationArticle() {
           </div>
         </div>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
           The Enforcement Mechanism (Or: How I Force Myself to Actually Do This)
         </h2>
 
@@ -428,7 +429,7 @@ export default function BrandFirstValidationArticle() {
           No exceptions. No "we'll figure out the brand later." No "let's just use blue for now."
         </p>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
           What This Actually Looks Like in Practice
         </h2>
 
@@ -444,7 +445,7 @@ export default function BrandFirstValidationArticle() {
           Old me would've started building immediately. New me forced myself through the brand blueprint first.
         </p>
 
-        <h3 className="text-xl font-semibold text-foreground mt-6 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-6 mb-4">
           Competitive Audit Insights
         </h3>
 
@@ -458,7 +459,7 @@ export default function BrandFirstValidationArticle() {
           <li><strong>Target:</strong> Generic small business owners</li>
         </ul>
 
-        <h3 className="text-xl font-semibold text-foreground mt-6 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-6 mb-4">
           The Whitespace I Found
         </h3>
 
@@ -476,7 +477,7 @@ export default function BrandFirstValidationArticle() {
           <li><strong>Creative visual language:</strong> Colors and imagery that feel at home in a designer's workflow</li>
         </ul>
 
-        <h3 className="text-xl font-semibold text-foreground mt-6 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-6 mb-4">
           Design System Decisions
         </h3>
 
@@ -517,14 +518,14 @@ export default function BrandFirstValidationArticle() {
           That's not accident. That's intentional brand work paying off.
         </p>
 
-        <div className="bg-primary/5 border-l-4 border-blue-400 px-6 pt-4 pb-5 my-8">
+        <div className="bg-primary/5 border-l-4 border-primary px-6 pt-4 pb-5 my-8">
           <p className="text-primary font-medium mb-2"></p>
           <p className="text-foreground italic">
             "Users consistently mentioned that the tool 'feels different' from competitors. That's not accident, that's intentional brand work paying off."
           </p>
         </div>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
           How to Implement This in Your Workflow
         </h2>
 
@@ -532,7 +533,7 @@ export default function BrandFirstValidationArticle() {
           Want to try brand-first validation yourself? Here's the practical roadmap:
         </p>
 
-        <h3 className="text-xl font-semibold text-foreground mt-6 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-6 mb-4">
           Step 1: Create Your Brand Blueprint Template
         </h3>
 
@@ -552,7 +553,7 @@ export default function BrandFirstValidationArticle() {
           I keep mine as a Markdown template that I copy for each new project. You could use Notion, Figma, or whatever works for your workflow. The format matters less than the consistency.
         </p>
 
-        <h3 className="text-xl font-semibold text-foreground mt-6 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-6 mb-4">
           Step 2: Make It a Hard Gate
         </h3>
 
@@ -567,7 +568,7 @@ export default function BrandFirstValidationArticle() {
           <li>Just a personal commitment (honor system works if you're disciplined)</li>
         </ul>
 
-        <h3 className="text-xl font-semibold text-foreground mt-6 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-6 mb-4">
           Step 3: Assign Clear Ownership
         </h3>
 
@@ -586,7 +587,7 @@ export default function BrandFirstValidationArticle() {
           The key is making someone accountable for completing the blueprint before execution starts.
         </p>
 
-        <h3 className="text-xl font-semibold text-foreground mt-6 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-6 mb-4">
           Step 4: Reference It Everywhere
         </h3>
 
@@ -601,7 +602,7 @@ export default function BrandFirstValidationArticle() {
           <li>Marketing campaigns align to the brand persona</li>
         </ul>
 
-        <h3 className="text-xl font-semibold text-foreground mt-6 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-6 mb-4">
           Step 5: Evolve It Based on Learning
         </h3>
 
@@ -620,7 +621,7 @@ export default function BrandFirstValidationArticle() {
           Update the blueprint and propagate changes to all touchpoints. But always maintain one canonical source that everyone references.
         </p>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
           When This Doesn't Make Sense (Be Honest About Trade-offs)
         </h2>
 
@@ -628,7 +629,7 @@ export default function BrandFirstValidationArticle() {
           Look, I'm not going to pretend this approach is perfect for everyone. It adds time and complexity upfront, and sometimes that's not worth it.
         </p>
 
-        <h3 className="text-xl font-semibold text-foreground mt-6 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-6 mb-4">
           Skip the Full Blueprint For:
         </h3>
 
@@ -639,7 +640,7 @@ export default function BrandFirstValidationArticle() {
           <li><strong>Super technical products:</strong> Where users care more about functionality than experience</li>
         </ul>
 
-        <h3 className="text-xl font-semibold text-foreground mt-6 mb-4">
+        <h3 className="text-xl font-medium text-foreground mt-6 mb-4">
           The Real Costs:
         </h3>
 
@@ -663,7 +664,7 @@ export default function BrandFirstValidationArticle() {
           My rule of thumb: If brand could be a meaningful moat in your market, do the blueprint. If you're selling to users who will never see your UI or where functionality is the only thing that matters, skip it.
         </p>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
           The Results: What's Changed Since I Started Doing This
         </h2>
 
@@ -672,7 +673,7 @@ export default function BrandFirstValidationArticle() {
         </p>
 
         <div className="bg-muted/50 border border-border rounded-lg p-6 my-8">
-          <h3 className="text-primary font-semibold mb-4">Measurable Impact</h3>
+          <h3 className="text-primary font-medium mb-4">Measurable Impact</h3>
           <div className="grid md:grid-cols-2 gap-4 text-sm text-foreground">
             <div>
               <p><strong>60% faster execution</strong></p>
@@ -713,7 +714,7 @@ export default function BrandFirstValidationArticle() {
           The brand system blueprint has become one of my most valuable artifacts, right up there with the PRD and technical specs.
         </p>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
           Final Thoughts: Brand as Foundation, Not Decoration
         </h2>
 
@@ -733,7 +734,7 @@ export default function BrandFirstValidationArticle() {
           That's a much more interesting question. And the answer usually leads to products that users remember, recommend, and choose over alternatives.
         </p>
 
-        <div className="bg-primary/5 border-l-4 border-blue-400 px-6 pt-4 pb-5 my-8">
+        <div className="bg-primary/5 border-l-4 border-primary px-6 pt-4 pb-5 my-8">
           <p className="text-primary font-medium mb-2"></p>
           <p className="text-foreground italic">
             "Most teams bolt branding on at the end. I make it a pre-build artifact that informs every UI decision. Your brand can be a moat, not a coat of paint slapped on at the end."
@@ -754,13 +755,13 @@ export default function BrandFirstValidationArticle() {
 
         {/* CTA Section */}
         <div className="bg-muted/30 rounded-lg p-8 mt-12">
-          <h3 className="text-xl font-semibold text-foreground mb-4">
+          <h3 className="text-xl font-medium text-foreground mb-4">
             Want to see the brand blueprint template I use?
           </h3>
           <p className="text-muted-foreground mb-6">
             I've turned this into a step-by-step template that walks you through each section with examples and prompts. It's what I use for every new product.
           </p>
-          <button className="bg-blue-600 text-primary-foreground px-6 py-3 rounded-lg font-medium hover:bg-blue-700 transition-colors">
+          <button className="ds-button ds-button--primary ds-button--lg">
             Open the brand blueprint template
           </button>
         </div>

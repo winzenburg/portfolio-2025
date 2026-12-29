@@ -48,7 +48,7 @@ export default function TechnicalStackModernWebStandards() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Technical Stack: Modern Web Standards for Product Creation Platforms
             </h1>
             <p className="text-xl text-muted-foreground leading-relaxed">
@@ -59,7 +59,7 @@ export default function TechnicalStackModernWebStandards() {
           {/* Article Body */}
           <div className="prose prose-lg max-w-none [&_p]:mb-6 [&_p:last-child]:mb-0 [&_blockquote]:my-8 [&_blockquote:last-child]:mb-0 [&_ul]:my-6 [&_ol]:my-6 [&_ul]:pl-6 [&_ol]:pl-6 [&_ul]:list-disc [&_ol]:list-decimal [&_li]:my-2 [&_li]:marker:text-primary [&_li]:text-foreground" data-article-layout="v2">
       {/* Platform Architecture Visualization */}
-      <div className="my-12 rounded-xl overflow-hidden border border-border/50 bg-muted/50">
+      <div className="my-12 rounded-lg overflow-hidden border border-border/50 bg-muted/50">
         <img loading="lazy"
           src="/images/articles/layercake.webp"
           alt="Platform Architecture Visualization: Layers showing Database, API, and Frontend"
@@ -89,7 +89,7 @@ export default function TechnicalStackModernWebStandards() {
           The difference? One scales with your ambition. The other breaks under its weight.
         </p>
 
-        <h2 className="text-3xl font-bold mt-12 mb-6">Why Your Spreadsheet Strategy Is Sabotaging You</h2>
+        <h2 className="text-3xl font-medium mt-12 mb-6">Why Your Spreadsheet Strategy Is Sabotaging You</h2>
 
         <p>
           Real talk: I used to be the king of validation spreadsheets. Color-coded tabs, fancy formulas, dropdown menus that made me feel like a productivity wizard. The whole nine yards.
@@ -111,13 +111,13 @@ export default function TechnicalStackModernWebStandards() {
           The kicker? I was spending more time managing my validation tools than actually validating.
         </p>
 
-        <div className="bg-primary/5 border-l-4 border-blue-400 px-6 pt-4 pb-5 my-8">
+        <div className="bg-primary/5 border-l-4 border-primary px-6 pt-4 pb-5 my-8">
           <p className="text-primary font-medium mb-0">
             "I was spending more time managing my validation tools than actually validating."
           </p>
         </div>
 
-        <h2 className="text-3xl font-bold mt-12 mb-6">The Platform Mindset Shift</h2>
+        <h2 className="text-3xl font-medium mt-12 mb-6">The Platform Mindset Shift</h2>
 
         <p>
           After my third spreadsheet-induced breakdown, I had a realization: What if I treated my validation framework like a product instead of a process?
@@ -142,13 +142,13 @@ export default function TechnicalStackModernWebStandards() {
           (My wife thinks I'm insane. She might be right. But the results speak for themselves.)
         </p>
 
-        <h2 className="text-3xl font-bold mt-12 mb-6">The Stack That Changed Everything</h2>
+        <h2 className="text-3xl font-medium mt-12 mb-6">The Stack That Changed Everything</h2>
 
         <p>
           Choosing your tech stack is noisy: everyone's got opinions, but not everyone's shipping. After building this platform and using it to validate, and ship, real products, I've landed on what actually works.
         </p>
 
-        <h3 className="text-2xl font-bold mt-8 mb-4">Next.js 15: The Foundation That Doesn't Fight You</h3>
+        <h3 className="text-2xl font-medium mt-8 mb-4">Next.js 15: The Foundation That Doesn't Fight You</h3>
 
         <p>
           Look, I've tried the whole "build from scratch" thing. I've wrestled with Webpack configs at 2 AM. I've debugged server-side rendering issues that made me question my life choices.
@@ -176,7 +176,7 @@ export default function TechnicalStackModernWebStandards() {
           Plus, the built-in metadata management means I don't have to remember to update SEO tags manually. Future me is high-fiving past me for that decision.
         </p>
 
-        <h3 className="text-2xl font-bold mt-8 mb-4">tRPC: Type Safety Without the Drama</h3>
+        <h3 className="text-2xl font-medium mt-8 mb-4">tRPC: Type Safety Without the Drama</h3>
 
         <p>
           I'll be honest: I was skeptical of tRPC at first. Another TypeScript tool promising to solve problems I wasn't sure I had.
@@ -194,7 +194,7 @@ export default function TechnicalStackModernWebStandards() {
           The result? I can iterate on my validation framework without worrying that I've broken something three layers deep in the client code.
         </p>
 
-        <h3 className="text-2xl font-bold mt-8 mb-4">Drizzle + PostgreSQL: The Data Layer That Scales</h3>
+        <h3 className="text-2xl font-medium mt-8 mb-4">Drizzle + PostgreSQL: The Data Layer That Scales</h3>
 
         <p>
           Here's a confession: I used to think ORMs were overkill for validation platforms. "It's just a few tables," I told myself. "Raw SQL is fine."
@@ -216,8 +216,8 @@ export default function TechnicalStackModernWebStandards() {
           <h4 className="text-primary font-semibold mb-2"> Before vs After Data Management</h4>
           <div className="grid md:grid-cols-2 gap-4 text-sm">
             <div>
-              <h5 className="font-semibold text-red-200 mb-2">Before: Spreadsheet Hell</h5>
-              <ul className="text-red-300 space-y-1">
+              <h5 className="font-semibold text-destructive mb-2">Before: Spreadsheet Hell</h5>
+              <ul className="text-destructive space-y-1">
                 <li>• 12 different spreadsheets</li>
                 <li>• Manual data sync</li>
                 <li>• Version control nightmares</li>
@@ -226,7 +226,7 @@ export default function TechnicalStackModernWebStandards() {
             </div>
             <div>
               <h5 className="font-semibold text-foreground mb-2">After: Unified Platform</h5>
-              <ul className="text-green-300 space-y-1">
+              <ul className="text-success space-y-1">
                 <li>• Single source of truth</li>
                 <li>• Automatic data consistency</li>
                 <li>• Built-in version history</li>
@@ -236,7 +236,7 @@ export default function TechnicalStackModernWebStandards() {
           </div>
         </div>
 
-        <h3 className="text-2xl font-bold mt-8 mb-4">Design System: Accessibility First (Because It Matters)</h3>
+        <h3 className="text-2xl font-medium mt-8 mb-4">Design System: Accessibility First (Because It Matters)</h3>
 
         <p>
           I'll admit it: I used to ship interfaces that looked pretty but were terrible for anyone using a keyboard or screen reader. I didn't know better.
@@ -250,7 +250,7 @@ export default function TechnicalStackModernWebStandards() {
           The practical impact? My validation platform works for everyone, beyond people who navigate the way I do. That's good karma, and it's good business too.
         </p>
 
-        <h3 className="text-2xl font-bold mt-8 mb-4">AI Integration: What It Multiplies</h3>
+        <h3 className="text-2xl font-medium mt-8 mb-4">AI Integration: What It Multiplies</h3>
 
         <p>
           I've integrated AI tools throughout the platform to speed up the thinking I still do.
@@ -264,13 +264,13 @@ export default function TechnicalStackModernWebStandards() {
           But, and this is crucial, I've built solid error handling and fallback strategies. AI hallucinates. It makes confident mistakes. The platform handles that gracefully instead of propagating nonsense through my validation data.
         </p>
 
-        <h2 className="text-3xl font-bold mt-12 mb-6">How This Actually Works in Practice</h2>
+        <h2 className="text-3xl font-medium mt-12 mb-6">How This Actually Works in Practice</h2>
 
         <p>
           Theory is nice. Reality is better. Let me show you how this platform transforms the validation process from chaos to clarity.
         </p>
 
-        <h3 className="text-2xl font-bold mt-8 mb-4">The Validation Dashboard: Command Central</h3>
+        <h3 className="text-2xl font-medium mt-8 mb-4">The Validation Dashboard: Command Central</h3>
 
         <p>
           Instead of jumping between twelve tabs, I have one dashboard that shows everything: market size, competitor analysis, user feedback, technical feasibility, and business model validation. All in real-time, all connected.
@@ -280,7 +280,7 @@ export default function TechnicalStackModernWebStandards() {
           When I update market research, the dashboard automatically recalculates opportunity scores. When I add competitor analysis, it updates positioning recommendations. Everything flows together instead of existing in silos.
         </p>
 
-        <div className="my-12 rounded-xl overflow-hidden border border-border/50 bg-muted/50">
+        <div className="my-12 rounded-lg overflow-hidden border border-border/50 bg-muted/50">
           <img loading="lazy"
             src="/images/articles/dashboard-view.webp"
             alt="Unified Validation Dashboard: Market Size, Competitor Analysis, and User Feedback in one view"
@@ -293,7 +293,7 @@ export default function TechnicalStackModernWebStandards() {
           </div>
         </div>
 
-        <h3 className="text-2xl font-bold mt-8 mb-4">AI-Powered Research: Speed Without Sacrifice</h3>
+        <h3 className="text-2xl font-medium mt-8 mb-4">AI-Powered Research: Speed Without Sacrifice</h3>
 
         <p>
           The AI integration is where this platform shines brightest. Here's my typical research workflow now:
@@ -310,13 +310,13 @@ export default function TechnicalStackModernWebStandards() {
           The key insight? I'm not using AI to make decisions for me. I'm using it to generate better questions and synthesize information faster.
         </p>
 
-        <div className="bg-primary/5 border-l-4 border-blue-400 px-6 pt-4 pb-5 my-8">
+        <div className="bg-primary/5 border-l-4 border-primary px-6 pt-4 pb-5 my-8">
           <p className="text-primary font-medium mb-0">
             "I'm not using AI to make decisions for me. I'm using it to generate better questions and synthesize information faster."
           </p>
         </div>
 
-        <h3 className="text-2xl font-bold mt-8 mb-4">From Validation to Production: The Bridge That Actually Works</h3>
+        <h3 className="text-2xl font-medium mt-8 mb-4">From Validation to Production: The Bridge That Actually Works</h3>
 
         <p>
           The best part: when validation succeeds, I don't start over with a new codebase. The platform becomes the foundation for the actual product.
@@ -340,13 +340,13 @@ export default function TechnicalStackModernWebStandards() {
           </ul>
         </div>
 
-        <h2 className="text-3xl font-bold mt-12 mb-6">The Hard Truths Nobody Tells You</h2>
+        <h2 className="text-3xl font-medium mt-12 mb-6">The Hard Truths Nobody Tells You</h2>
 
         <p>
           Look, building a platform instead of using spreadsheets isn't all sunshine and productivity gains. There are real trade-offs, and I'd be lying if I said it was always worth it.
         </p>
 
-        <h3 className="text-2xl font-bold mt-8 mb-4">The Learning Curve Is Real</h3>
+        <h3 className="text-2xl font-medium mt-8 mb-4">The Learning Curve Is Real</h3>
 
         <p>
           I spent three months building this platform instead of validating ideas. That's three months of opportunity cost, three months of not talking to customers, three months of building instead of learning.
@@ -360,7 +360,7 @@ export default function TechnicalStackModernWebStandards() {
           If you're validating your first idea, stick with spreadsheets. If you're validating your fifth, maybe it's time to level up your tooling.
         </p>
 
-        <h3 className="text-2xl font-bold mt-8 mb-4">Maintenance Is Forever</h3>
+        <h3 className="text-2xl font-medium mt-8 mb-4">Maintenance Is Forever</h3>
 
         <p>
           Modern web development means modern problems. Dependencies break, security vulnerabilities appear, and that shiny new framework you chose six months ago just released a breaking change.
@@ -370,7 +370,7 @@ export default function TechnicalStackModernWebStandards() {
           I spend about four hours a month keeping the platform updated and secure. That's four hours I could be spending on validation or building features. It's the price of having custom tooling.
         </p>
 
-        <h3 className="text-2xl font-bold mt-8 mb-4">The Customization Trap</h3>
+        <h3 className="text-2xl font-medium mt-8 mb-4">The Customization Trap</h3>
 
         <p>
           Here's something I didn't expect: success creates its own problems. As I validate more ideas and invite other founders to use the platform, everyone wants customizations.
@@ -386,31 +386,31 @@ export default function TechnicalStackModernWebStandards() {
           Every customization makes the platform more complex and harder to maintain. I've learned to say no more than yes, but it's still a constant balance.
         </p>
 
-        <h2 className="text-3xl font-bold mt-12 mb-6">When Platform Thinking Makes Sense</h2>
+        <h2 className="text-3xl font-medium mt-12 mb-6">When Platform Thinking Makes Sense</h2>
 
         <p>
           After using this approach for eight months and helping twelve other founders implement similar systems, I've identified when the platform approach pays off:
         </p>
 
-        <h3 className="text-2xl font-bold mt-8 mb-4">You're a Serial Validator</h3>
+        <h3 className="text-2xl font-medium mt-8 mb-4">You're a Serial Validator</h3>
 
         <p>
           If you're testing one idea, spreadsheets are fine. If you're testing multiple ideas or planning to validate regularly, the platform approach scales better.
         </p>
 
-        <h3 className="text-2xl font-bold mt-8 mb-4">You Value Technical De-risking</h3>
+        <h3 className="text-2xl font-medium mt-8 mb-4">You Value Technical De-risking</h3>
 
         <p>
           Building your validation platform with production-ready tools means you're not starting from scratch when validation succeeds. If that matters to you, platforms win.
         </p>
 
-        <h3 className="text-2xl font-bold mt-8 mb-4">You Have Technical Skills (or Access to Them)</h3>
+        <h3 className="text-2xl font-medium mt-8 mb-4">You Have Technical Skills (or Access to Them)</h3>
 
         <p>
           This isn't a no-code solution. You need to be comfortable with modern web development or have someone who is. Don't underestimate this requirement.
         </p>
 
-        <h2 className="text-3xl font-bold mt-12 mb-6">The Framework You Can Steal</h2>
+        <h2 className="text-3xl font-medium mt-12 mb-6">The Framework You Can Steal</h2>
 
         <p>
           If you're thinking about building your own validation platform, here's the stack that's worked for me:
@@ -429,37 +429,37 @@ export default function TechnicalStackModernWebStandards() {
           The key insight? Choose boring, proven technologies over shiny new ones. Your validation platform isn't where you want to be an early adopter.
         </p>
 
-        <div className="bg-primary/5 border-l-4 border-blue-400 px-6 pt-4 pb-5 my-8">
+        <div className="bg-primary/5 border-l-4 border-primary px-6 pt-4 pb-5 my-8">
           <p className="text-primary font-medium mb-0">
             "Choose boring, proven technologies over shiny new ones. Your validation platform isn't where you want to be an early adopter."
           </p>
         </div>
 
-        <h2 className="text-3xl font-bold mt-12 mb-6">What I'd Do Differently</h2>
+        <h2 className="text-3xl font-medium mt-12 mb-6">What I'd Do Differently</h2>
 
         <p>
           Eight months in, here's what I'd change if I built this again:
         </p>
 
-        <h3 className="text-2xl font-bold mt-8 mb-4">Start Smaller</h3>
+        <h3 className="text-2xl font-medium mt-8 mb-4">Start Smaller</h3>
 
         <p>
           I built everything at once, dashboard, AI integration, full authentication system, the works. That was overkill. Start with a simple data layer and build up from there.
         </p>
 
-        <h3 className="text-2xl font-bold mt-8 mb-4">Invest More in Observability Earlier</h3>
+        <h3 className="text-2xl font-medium mt-8 mb-4">Invest More in Observability Earlier</h3>
 
         <p>
           I treated monitoring as an afterthought. Big mistake. When your validation process depends on a platform, you need to know immediately when something breaks.
         </p>
 
-        <h3 className="text-2xl font-bold mt-8 mb-4">Plan for Team Usage from Day One</h3>
+        <h3 className="text-2xl font-medium mt-8 mb-4">Plan for Team Usage from Day One</h3>
 
         <p>
           I built this as a solo tool and retrofitted team features later. If there's any chance you'll validate ideas with a team, design for that from the beginning.
         </p>
 
-        <h2 className="text-3xl font-bold mt-12 mb-6">The Real Question</h2>
+        <h2 className="text-3xl font-medium mt-12 mb-6">The Real Question</h2>
 
         <p>
           Here's what it comes down to: What's the cost of your current validation approach?
@@ -481,7 +481,7 @@ export default function TechnicalStackModernWebStandards() {
           The trick is knowing which tool fits your ambition.
         </p>
 
-        <div className="bg-primary/5 border-l-4 border-blue-400 px-6 pt-4 pb-5 my-8">
+        <div className="bg-primary/5 border-l-4 border-primary px-6 pt-4 pb-5 my-8">
           <p className="text-primary font-medium mb-0">
             "The goal isn't to build the perfect validation platform. The goal is to validate ideas faster and more effectively, then ship products that succeed."
           </p>

@@ -36,12 +36,12 @@ const heroFacts: Fact[] = [
 
 function barFillClass(tone: "risk" | "warn" | "ok"): string {
   if (tone === "risk") {
-    return "bg-red-500";
+    return "bg-destructive-solid";
   }
   if (tone === "warn") {
-    return "bg-amber-500";
+    return "bg-warning-solid";
   }
-  return "bg-emerald-500";
+  return "bg-success-solid";
 }
 
 
@@ -151,7 +151,7 @@ export default function Assessment() {
               aria-label="Assessment progress"
             >
               <div
-                className="h-full bg-cyan-500 motion-safe:transition-[width] motion-safe:duration-300"
+                className="h-full bg-primary motion-safe:transition-[width] motion-safe:duration-300"
                 style={{ width: `${String(progressPct)}%` }}
               />
             </div>
@@ -177,12 +177,12 @@ export default function Assessment() {
               aria-labelledby={`dimension-${dimension.id}-heading`}
             >
               <div className="flex flex-wrap items-baseline gap-3 border-b-2 border-primary/10 pb-3 mb-2">
-                <span className="text-xs font-bold uppercase tracking-widest text-cyan-400 font-mono">
+                <span className="text-xs font-bold uppercase tracking-widest text-primary font-mono">
                   0{dimensionIndex + 1}
                 </span>
                 <h2
                   id={`dimension-${dimension.id}-heading`}
-                  className="text-2xl font-bold text-foreground"
+                  className="text-2xl font-medium text-foreground"
                 >
                   {dimension.name}
                 </h2>
@@ -234,7 +234,7 @@ export default function Assessment() {
                                   : "border-border bg-muted/60 text-muted-foreground hover:border-primary/60 hover:text-foreground"
                               }`}
                             >
-                              <span className="block font-mono text-[10px] tracking-widest uppercase opacity-60 mb-1">
+                              <span className="block font-mono text-xs tracking-widest uppercase opacity-60 mb-1">
                                 {value}
                               </span>
                               {label}
@@ -268,7 +268,7 @@ export default function Assessment() {
               Start over
             </Button>
             {warning.length > 0 ? (
-              <p className="text-amber-400 text-sm" role="status">
+              <p className="text-warning text-sm" role="status">
                 {warning}
               </p>
             ) : null}
@@ -281,33 +281,33 @@ export default function Assessment() {
               aria-live="polite"
               aria-labelledby="assessment-result-heading"
             >
-              <div className="bg-muted border border-primary/40 rounded-xl p-8 md:p-10 text-foreground mb-10">
+              <div className="bg-muted border border-primary/40 rounded-lg p-8 md:p-10 text-foreground mb-10">
                 <div className="flex flex-col md:flex-row gap-8 items-start">
-                  <p className="text-6xl md:text-7xl font-serif leading-none">
+                  <p className="text-6xl md:text-7xl font-display leading-none">
                     {result.total}
-                    <span className="text-2xl text-cyan-300/70">/{TOTAL_MAX}</span>
+                    <span className="text-2xl text-primary">/{TOTAL_MAX}</span>
                   </p>
                   <div className="flex-1 min-w-0">
-                    <p className="text-xs font-bold uppercase tracking-widest text-cyan-300 font-mono">
+                    <p className="text-xs font-bold uppercase tracking-widest text-primary font-mono">
                       Maturity level: {result.level.name}
                     </p>
                     <h2
                       id="assessment-result-heading"
-                      className="text-3xl font-bold mt-2"
+                      className="text-3xl font-medium mt-2"
                     >
                       {result.level.headline}
                     </h2>
-                    <p className="text-cyan-50/80 mt-3 leading-relaxed">{result.level.body}</p>
+                    <p className="text-primary mt-3 leading-relaxed">{result.level.body}</p>
                   </div>
                 </div>
                 <div className="grid grid-cols-2 md:grid-cols-5 gap-1 mt-8">
                   {MATURITY_LEVELS.map((level) => (
                     <div
                       key={level.name}
-                      className={`flex items-center justify-center text-center px-2 py-2 text-[10px] uppercase tracking-widest font-mono ${
+                      className={`flex items-center justify-center text-center px-2 py-2 text-xs uppercase tracking-widest font-mono ${
                         level.name === result.level.name
-                          ? "bg-background text-cyan-900 font-bold"
-                          : "bg-background/10 text-cyan-100/80"
+                          ? "bg-background text-primary font-bold"
+                          : "bg-background/10 text-primary"
                       }`}
                     >
                       {level.name}
@@ -316,7 +316,7 @@ export default function Assessment() {
                 </div>
               </div>
 
-              <h3 className="text-2xl font-bold text-foreground mb-4">Where your risk sits</h3>
+              <h3 className="text-2xl font-medium text-foreground mb-4">Where your risk sits</h3>
               <div className="mb-10">
                 {result.ranked.map((dimension) => {
                   const pct = (dimension.score / DIMENSION_MAX) * 100;
@@ -340,18 +340,18 @@ export default function Assessment() {
                 })}
               </div>
 
-              <h3 className="text-2xl font-bold text-foreground mb-4">Your three largest risks</h3>
+              <h3 className="text-2xl font-medium text-foreground mb-4">Your three largest risks</h3>
               <div className="mb-10 space-y-4">
                 {result.topRisks.map((risk, index) => (
                   <div
                     key={risk.dimension.id}
                     className={`border-l-2 px-5 py-5 bg-muted/50 ${
-                      index === 0 ? "border-red-500" : "border-primary/60"
+                      index === 0 ? "border-destructive-solid" : "border-primary/60"
                     }`}
                   >
                     <p
-                      className={`text-[10px] font-bold uppercase tracking-widest font-mono mb-2 ${
-                        index === 0 ? "text-red-400" : "text-cyan-400"
+                      className={`text-xs font-bold uppercase tracking-widest font-mono mb-2 ${
+                        index === 0 ? "text-destructive" : "text-primary"
                       }`}
                     >
                       Risk {index + 1} · {risk.dimension.name} · {risk.dimension.score}/{DIMENSION_MAX}
@@ -362,18 +362,18 @@ export default function Assessment() {
                 ))}
               </div>
 
-              <div className="border border-border border-t-4 border-t-cyan-500 rounded-lg p-8 mb-10">
-                <p className="text-[10px] font-bold uppercase tracking-widest text-cyan-400 font-mono">
+              <div className="border border-border border-t-4 border-t-primary rounded-lg p-8 mb-10">
+                <p className="text-xs font-bold uppercase tracking-widest text-primary font-mono">
                   Where I would start
                 </p>
-                <h3 className="text-3xl font-bold text-foreground mt-2">{result.recommendation.name}</h3>
-                <p className="text-xl text-cyan-300 mt-1">{result.recommendation.timing}</p>
+                <h3 className="text-3xl font-medium text-foreground mt-2">{result.recommendation.name}</h3>
+                <p className="text-xl text-primary mt-1">{result.recommendation.timing}</p>
                 <p className="text-muted-foreground leading-relaxed mt-4">{result.recommendation.why}</p>
                 <ul className="mt-4">
                   {result.recommendation.includes.map((item) => (
                     <li
                       key={item}
-                      className="text-muted-foreground py-2 pl-4 border-b border-border/60 last:border-0 relative before:content-['·'] before:absolute before:left-0 before:text-cyan-400"
+                      className="text-muted-foreground py-2 pl-4 border-b border-border/60 last:border-0 relative before:content-['·'] before:absolute before:left-0 before:text-primary"
                     >
                       {item}
                     </li>
@@ -381,15 +381,15 @@ export default function Assessment() {
                 </ul>
               </div>
 
-              <div className="bg-blue-600 rounded-xl p-8 md:p-10 text-white">
-                <h3 className="text-3xl font-bold mb-3">Want a second opinion on this?</h3>
-                <p className="text-blue-50 leading-relaxed max-w-2xl mb-6">
+              <div className="bg-primary rounded-lg p-8 md:p-10 text-primary-foreground">
+                <h3 className="text-3xl font-medium mb-3">Want a second opinion on this?</h3>
+                <p className="text-primary leading-relaxed max-w-2xl mb-6">
                   A 30-minute call, no deck. Tell me what you are trying to ship and what is making it uncertain. I will tell you what I would do first, whether or not you hire me. If your score suggests you do not need help, I will say that too.
                 </p>
                 <Button
                   size="lg"
                   asChild
-                  className="h-12 bg-background px-8 text-base text-blue-700 hover:bg-blue-50"
+                  className="h-12 bg-background px-8 text-base text-primary hover:bg-note-tint"
                 >
                   <a
                     href={CALENDLY_URL}
@@ -401,7 +401,7 @@ export default function Assessment() {
                     <ArrowRight aria-hidden="true" />
                   </a>
                 </Button>
-                <p className="text-blue-50 mt-6 text-sm">
+                <p className="text-primary mt-6 text-sm">
                   Prefer the form?{" "}
                   <Link href={consultingHref} className="underline hover:text-foreground">
                     Send a note

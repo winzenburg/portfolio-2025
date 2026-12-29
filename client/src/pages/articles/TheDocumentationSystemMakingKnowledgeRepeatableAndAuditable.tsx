@@ -1,3 +1,5 @@
+import { No, Yes } from "@/components/Mark";
+import { FileText } from "lucide-react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -52,7 +54,7 @@ export default function TheDocumentationSystemMakingKnowledgeRepeatableAndAudita
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Documentation System: Making Knowledge Repeatable and Auditable
             </h1>
           </div>
@@ -72,7 +74,7 @@ export default function TheDocumentationSystemMakingKnowledgeRepeatableAndAudita
         Brilliant insights are worthless if they disappear the moment someone takes vacation. I spent the next month building a documentation system that makes every decision auditable and every process repeatable. Not because I love documentation (I don't), but because I hate losing months of learning to digital amnesia.
       </p>
 
-      <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">
+      <h2 className="text-2xl font-medium text-foreground mt-12 mb-6">
         The "One Idea, Complete Story" Rule
       </h2>
 
@@ -93,24 +95,24 @@ export default function TheDocumentationSystemMakingKnowledgeRepeatableAndAudita
       </p>
 
       <div className="bg-muted/30 p-6 rounded-lg mb-8">
-        <h3 className="font-semibold mb-4">Discovery Documents:</h3>
+        <h3 className="font-medium mb-4">Discovery Documents:</h3>
         <ul className="space-y-2 text-sm font-mono mb-6">
-          <li>📄 NARRATIVE-enterprise-design-system-startups.md</li>
-          <li>📄 NICHE-INTEL-enterprise-design-system-startups.md</li>
-          <li>📄 PAIN-SIGNALS-enterprise-design-system-startups.md</li>
-          <li>📄 JTBD-enterprise-design-system-startups.md</li>
-          <li>📄 OPPORTUNITY-enterprise-design-system-startups.md</li>
-          <li>📄 REDTEAM-enterprise-design-system-startups.md</li>
+          <li><FileText className="inline-block size-[1.1em] align-[-0.15em]" aria-hidden="true" /> NARRATIVE-enterprise-design-system-startups.md</li>
+          <li><FileText className="inline-block size-[1.1em] align-[-0.15em]" aria-hidden="true" /> NICHE-INTEL-enterprise-design-system-startups.md</li>
+          <li><FileText className="inline-block size-[1.1em] align-[-0.15em]" aria-hidden="true" /> PAIN-SIGNALS-enterprise-design-system-startups.md</li>
+          <li><FileText className="inline-block size-[1.1em] align-[-0.15em]" aria-hidden="true" /> JTBD-enterprise-design-system-startups.md</li>
+          <li><FileText className="inline-block size-[1.1em] align-[-0.15em]" aria-hidden="true" /> OPPORTUNITY-enterprise-design-system-startups.md</li>
+          <li><FileText className="inline-block size-[1.1em] align-[-0.15em]" aria-hidden="true" /> REDTEAM-enterprise-design-system-startups.md</li>
         </ul>
 
-        <h3 className="font-semibold mb-4">Validation Documents:</h3>
+        <h3 className="font-medium mb-4">Validation Documents:</h3>
         <ul className="space-y-2 text-sm font-mono">
-          <li>📄 VALIDATION-PLAN-enterprise-design-system-startups.md</li>
-          <li>📄 LANDING-enterprise-design-system-startups.md</li>
-          <li>📄 DISTRIBUTION-enterprise-design-system-startups.md</li>
-          <li>📄 PRICING-TEST-enterprise-design-system-startups.md</li>
-          <li>📄 CREATIVE-BATCH-enterprise-design-system-startups.md</li>
-          <li>📄 RESULTS-enterprise-design-system-startups.md</li>
+          <li><FileText className="inline-block size-[1.1em] align-[-0.15em]" aria-hidden="true" /> VALIDATION-PLAN-enterprise-design-system-startups.md</li>
+          <li><FileText className="inline-block size-[1.1em] align-[-0.15em]" aria-hidden="true" /> LANDING-enterprise-design-system-startups.md</li>
+          <li><FileText className="inline-block size-[1.1em] align-[-0.15em]" aria-hidden="true" /> DISTRIBUTION-enterprise-design-system-startups.md</li>
+          <li><FileText className="inline-block size-[1.1em] align-[-0.15em]" aria-hidden="true" /> PRICING-TEST-enterprise-design-system-startups.md</li>
+          <li><FileText className="inline-block size-[1.1em] align-[-0.15em]" aria-hidden="true" /> CREATIVE-BATCH-enterprise-design-system-startups.md</li>
+          <li><FileText className="inline-block size-[1.1em] align-[-0.15em]" aria-hidden="true" /> RESULTS-enterprise-design-system-startups.md</li>
         </ul>
       </div>
 
@@ -124,7 +126,7 @@ export default function TheDocumentationSystemMakingKnowledgeRepeatableAndAudita
         </p>
       </div>
 
-      <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">
+      <h2 className="text-2xl font-medium text-foreground mt-12 mb-6">
         The Knowledge Web (Or: How Everything Connects)
       </h2>
 
@@ -140,7 +142,7 @@ export default function TheDocumentationSystemMakingKnowledgeRepeatableAndAudita
         For example, in that design system opportunity doc, I wrote:
       </p>
 
-      <div className="bg-primary/5 border-l-4 border-blue-400 p-4 mb-6">
+      <div className="bg-primary/5 border-l-4 border-primary p-4 mb-6">
         <p className="italic">
           "Based on our [LINK:/docs/discovery/NICHE-INTEL-enterprise-design-system-startups.md] analysis, we identified three key opportunities. However, the [LINK:/docs/discovery/REDTEAM-enterprise-design-system-startups.md] revealed critical flaws in our assumptions..."
         </p>
@@ -155,24 +157,24 @@ export default function TheDocumentationSystemMakingKnowledgeRepeatableAndAudita
       </p>
 
       <div className="my-10 grid md:grid-cols-3 gap-6">
-        <div className="bg-muted/50 border border-cyan-900/50 rounded-lg p-6 text-center">
+        <div className="bg-muted/50 border border-note-line rounded-lg p-6 text-center">
           <div className="text-3xl font-bold text-primary mb-2">3 min</div>
           <div className="text-muted-foreground text-sm">Average time to find past decisions</div>
           <div className="text-muted-foreground text-xs mt-1">down from 45 minutes</div>
         </div>
-        <div className="bg-muted/50 border border-cyan-900/50 rounded-lg p-6 text-center">
+        <div className="bg-muted/50 border border-note-line rounded-lg p-6 text-center">
           <div className="text-3xl font-bold text-primary mb-2">0</div>
           <div className="text-muted-foreground text-sm">Repeated validation mistakes</div>
           <div className="text-muted-foreground text-xs mt-1">last 6 months</div>
         </div>
-        <div className="bg-muted/50 border border-cyan-900/50 rounded-lg p-6 text-center">
+        <div className="bg-muted/50 border border-note-line rounded-lg p-6 text-center">
           <div className="text-3xl font-bold text-primary mb-2">2 days</div>
           <div className="text-muted-foreground text-sm">New team member onboarding</div>
           <div className="text-muted-foreground text-xs mt-1">vs 2 weeks before</div>
         </div>
       </div>
 
-      <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">
+      <h2 className="text-2xl font-medium text-foreground mt-12 mb-6">
         The Real-Time Reality Check
       </h2>
 
@@ -203,7 +205,7 @@ export default function TheDocumentationSystemMakingKnowledgeRepeatableAndAudita
         The magic happens during weekly reviews. Instead of everyone trying to remember what happened, we pull up the Hub and see exactly where things stand. Meetings that used to take an hour now take 15 minutes.
       </p>
 
-      <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">
+      <h2 className="text-2xl font-medium text-foreground mt-12 mb-6">
         The Audit Trail (Because "Trust Me" Isn't a Strategy)
       </h2>
 
@@ -239,19 +241,19 @@ export default function TheDocumentationSystemMakingKnowledgeRepeatableAndAudita
           <div className="text-destructive font-semibold mb-4 uppercase text-sm tracking-wider">The Old Way</div>
           <div className="space-y-3 text-sm">
             <div className="flex items-start gap-2">
-              <span className="text-destructive">✗</span>
+              <span className="text-destructive"><No /></span>
               <span className="text-muted-foreground">"We pivoted to B2B because it felt right"</span>
             </div>
             <div className="flex items-start gap-2">
-              <span className="text-destructive">✗</span>
+              <span className="text-destructive"><No /></span>
               <span className="text-muted-foreground">"Trust me, I did the research"</span>
             </div>
             <div className="flex items-start gap-2">
-              <span className="text-destructive">✗</span>
+              <span className="text-destructive"><No /></span>
               <span className="text-muted-foreground">"I think we tested that approach"</span>
             </div>
             <div className="flex items-start gap-2">
-              <span className="text-destructive">✗</span>
+              <span className="text-destructive"><No /></span>
               <span className="text-muted-foreground">"Someone must have the data somewhere"</span>
             </div>
           </div>
@@ -260,26 +262,26 @@ export default function TheDocumentationSystemMakingKnowledgeRepeatableAndAudita
           <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">The New Way</div>
           <div className="space-y-3 text-sm">
             <div className="flex items-start gap-2">
-              <span className="text-primary">✓</span>
+              <span className="text-primary"><Yes /></span>
               <span className="text-muted-foreground">"We pivoted to B2B based on JTBD analysis showing 67% preference for speed"</span>
             </div>
             <div className="flex items-start gap-2">
-              <span className="text-primary">✓</span>
+              <span className="text-primary"><Yes /></span>
               <span className="text-muted-foreground">"Red team analysis identified 3 critical risks - see REDTEAM-project-name.md"</span>
             </div>
             <div className="flex items-start gap-2">
-              <span className="text-primary">✓</span>
+              <span className="text-primary"><Yes /></span>
               <span className="text-muted-foreground">"Landing page test showed 12% conversion vs. 3% for B2C - RESULTS-project-name.md"</span>
             </div>
             <div className="flex items-start gap-2">
-              <span className="text-primary">✓</span>
+              <span className="text-primary"><Yes /></span>
               <span className="text-muted-foreground">"Complete validation trail available in /docs/validation/"</span>
             </div>
           </div>
         </div>
       </div>
 
-      <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">
+      <h2 className="text-2xl font-medium text-foreground mt-12 mb-6">
         How to Actually Build This (Without Losing Your Mind)
       </h2>
 
@@ -291,7 +293,7 @@ export default function TheDocumentationSystemMakingKnowledgeRepeatableAndAudita
         Here's how to start without overwhelming yourself:
       </p>
 
-      <h3 className="text-lg font-semibold mb-4">
+      <h3 className="text-lg font-medium mb-4">
         Week 1: Pick One Current Project
       </h3>
 
@@ -299,7 +301,7 @@ export default function TheDocumentationSystemMakingKnowledgeRepeatableAndAudita
         Don't try to document everything at once. Pick your most active project and create the full document set for it. Use this as your template for future projects.
       </p>
 
-      <h3 className="text-lg font-semibold mb-4">
+      <h3 className="text-lg font-medium mb-4">
         Week 2: Establish Your Naming Convention
       </h3>
 
@@ -307,7 +309,7 @@ export default function TheDocumentationSystemMakingKnowledgeRepeatableAndAudita
         This matters more than you think. I use `DOCUMENT-TYPE-project-name.md` because it sorts naturally and makes it obvious what each file contains. Find a pattern and stick with it religiously.
       </p>
 
-      <h3 className="text-lg font-semibold mb-4">
+      <h3 className="text-lg font-medium mb-4">
         Week 3: Add Cross-Links
       </h3>
 
@@ -315,7 +317,7 @@ export default function TheDocumentationSystemMakingKnowledgeRepeatableAndAudita
         Go back through your documents and add [LINK] placeholders anywhere you reference other documents. Don't worry about making the links functional yet, just mark where they should go.
       </p>
 
-      <h3 className="text-lg font-semibold mb-4">
+      <h3 className="text-lg font-medium mb-4">
         Week 4: Build Your Hub
       </h3>
 
@@ -327,7 +329,7 @@ export default function TheDocumentationSystemMakingKnowledgeRepeatableAndAudita
         The key is to start small and build habits before adding complexity. I tried to build the perfect system on day one and got so bogged down in features that I stopped documenting altogether.
       </p>
 
-      <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">
+      <h2 className="text-2xl font-medium text-foreground mt-12 mb-6">
         The costs of a documentation system
       </h2>
 
@@ -361,7 +363,7 @@ export default function TheDocumentationSystemMakingKnowledgeRepeatableAndAudita
         </p>
       </div>
 
-      <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">
+      <h2 className="text-2xl font-medium text-foreground mt-12 mb-6">
         What I Wish I'd Known Starting Out
       </h2>
 
@@ -389,7 +391,7 @@ export default function TheDocumentationSystemMakingKnowledgeRepeatableAndAudita
         <strong>Build in review cycles.</strong> Schedule monthly reviews of your documentation system. What's working? What's getting skipped? What needs to change? Systems evolve or they die.
       </p>
 
-      <h2 className="text-2xl font-bold text-foreground mt-12 mb-6">
+      <h2 className="text-2xl font-medium text-foreground mt-12 mb-6">
         The Compound Returns of Institutional Memory
       </h2>
 
@@ -410,13 +412,13 @@ export default function TheDocumentationSystemMakingKnowledgeRepeatableAndAudita
       </p>
 
       <div className="bg-primary/5 p-6 rounded-lg mt-12">
-        <h3 className="text-lg font-semibold mb-4">Ready to Build Your Documentation System?</h3>
+        <h3 className="text-lg font-medium mb-4">Ready to Build Your Documentation System?</h3>
         <p className="mb-4">
           I've created templates for each document type in our system, plus a starter kit for building your own knowledge hub. No more starting from scratch.
         </p>
         <a 
           href="/resources" 
-          className="inline-block bg-blue-600 text-primary-foreground px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
+          className="ds-button ds-button--primary ds-button--lg"
         >
           Browse resources
         </a>

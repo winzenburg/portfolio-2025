@@ -1,3 +1,4 @@
+import { No, Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -45,7 +46,7 @@ export default function WritingPRDsForAI() {
           </div>
 
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               Writing PRDs That AI Agents Can Execute
             </h1>
 
@@ -74,7 +75,7 @@ export default function WritingPRDsForAI() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Atomic User Story Framework
             </h2>
 
@@ -104,7 +105,7 @@ export default function WritingPRDsForAI() {
               </ul>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Story Size: The Goldilocks Problem
             </h3>
 
@@ -114,23 +115,23 @@ export default function WritingPRDsForAI() {
 
             <div className="my-12 grid md:grid-cols-3 gap-6">
               <div className="bg-destructive/10 border border-destructive/30 rounded-lg p-6">
-                <div className="text-destructive font-semibold mb-4">Too Small ❌</div>
+                <div className="text-destructive font-semibold mb-4">Too Small <No /></div>
                 <p className="text-muted-foreground text-sm mb-3">"Add a button to the header"</p>
                 <p className="text-muted-foreground text-xs">Just code this yourself in 2 minutes</p>
               </div>
               <div className="bg-primary/5 border border-primary/20 rounded-lg p-6">
-                <div className="text-primary font-semibold mb-4">Just Right ✓</div>
+                <div className="text-primary font-semibold mb-4">Just Right <Yes /></div>
                 <p className="text-muted-foreground text-sm mb-3">"Add a priority filter dropdown with 5 options that updates URL state"</p>
                 <p className="text-muted-foreground text-xs">Perfect autonomous scope</p>
               </div>
               <div className="bg-destructive/10 border border-destructive/30 rounded-lg p-6">
-                <div className="text-destructive font-semibold mb-4">Too Large ❌</div>
+                <div className="text-destructive font-semibold mb-4">Too Large <No /></div>
                 <p className="text-muted-foreground text-sm mb-3">"Build a complete user dashboard with 12 widgets"</p>
                 <p className="text-muted-foreground text-xs">Break into 12 atomic stories</p>
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Writing Acceptance Criteria That Actually Work
             </h2>
 
@@ -138,56 +139,56 @@ export default function WritingPRDsForAI() {
               Acceptance criteria are the contract between you and the agent. Here's what works:
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Rule 1: Be Specific, Not Subjective
             </h3>
 
             <div className="my-12 grid md:grid-cols-2 gap-6">
               <div className="bg-destructive/10 border border-destructive/30 rounded-lg p-6">
-                <div className="text-destructive font-semibold mb-4">❌ Subjective (Fails)</div>
+                <div className="text-destructive font-semibold mb-4"><No /> Subjective (Fails)</div>
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-start gap-3">
-                    <span className="text-destructive mt-1">✗</span>
+                    <span className="text-destructive mt-1"><No /></span>
                     <span className="text-muted-foreground">"Make it look good"</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-destructive mt-1">✗</span>
+                    <span className="text-destructive mt-1"><No /></span>
                     <span className="text-muted-foreground">"Add nice animations"</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-destructive mt-1">✗</span>
+                    <span className="text-destructive mt-1"><No /></span>
                     <span className="text-muted-foreground">"Make it user-friendly"</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-destructive mt-1">✗</span>
+                    <span className="text-destructive mt-1"><No /></span>
                     <span className="text-muted-foreground">"Improve the layout"</span>
                   </li>
                 </ul>
               </div>
               <div className="bg-primary/5 border border-primary/20 rounded-lg p-6">
-                <div className="text-primary font-semibold mb-4">✓ Specific (Succeeds)</div>
+                <div className="text-primary font-semibold mb-4"><Yes /> Specific (Succeeds)</div>
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span className="text-muted-foreground">"Card uses shadow-lg and rounded-lg classes"</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span className="text-muted-foreground">"Fade-in animation: opacity 0→1 over 200ms"</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span className="text-muted-foreground">"All buttons have min-width of 100px and aria-labels"</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span className="text-muted-foreground">"Layout uses CSS Grid: 2 columns on desktop, 1 on mobile"</span>
                   </li>
                 </ul>
               </div>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Rule 2: Make It Verifiable
             </h3>
 
@@ -198,18 +199,18 @@ export default function WritingPRDsForAI() {
             <div className="my-8 bg-muted/30 border border-border rounded-lg p-6">
               <div className="space-y-4">
                 <div>
-                  <div className="text-destructive font-semibold mb-2">❌ Not Verifiable:</div>
+                  <div className="text-destructive font-semibold mb-2"><No /> Not Verifiable:</div>
                   <p className="text-muted-foreground text-sm">"Dropdown should have reasonable options"</p>
                 </div>
                 <div className="h-px bg-muted"></div>
                 <div>
-                  <div className="text-primary font-semibold mb-2">✓ Verifiable:</div>
+                  <div className="text-primary font-semibold mb-2"><Yes /> Verifiable:</div>
                   <p className="text-muted-foreground text-sm">"Dropdown has exactly 5 options: All, High, Medium, Low, None (in that order)"</p>
                 </div>
               </div>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Rule 3: Reference Existing Patterns
             </h3>
 
@@ -235,7 +236,7 @@ export default function WritingPRDsForAI() {
               </ul>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Complete PRD Template
             </h2>
 
@@ -278,7 +279,7 @@ One paragraph maximum.
               </pre>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Real Example: Analytics Dashboard
             </h2>
 
@@ -298,35 +299,35 @@ One paragraph maximum.
                 <div className="text-foreground font-semibold mb-2">Acceptance Criteria:</div>
                 <ul className="space-y-2 text-muted-foreground text-sm">
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span>Component file created at src/components/analytics/AnalyticsChart.tsx</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span>Uses Chart.js library (already in package.json) with react-chartjs-2 wrapper</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span>Accepts prop: data: Array&lt;{`{date: string, value: number}`}&gt;</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span>X-axis displays dates formatted as "MMM DD" (e.g., "Jan 15")</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span>Y-axis auto-scales based on data range with 10% padding above max value</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span>Line color is cyan-500, fill gradient from cyan-500/20 to transparent</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span>Hover tooltip shows: "Date: [formatted date] | Value: [number with commas]"</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span>Chart height is 300px, width is 100% of container</span>
                   </li>
                 </ul>
@@ -347,7 +348,7 @@ One paragraph maximum.
               Notice the specificity. No ambiguity about colors, sizes, formats, or behavior. The agent implemented this perfectly on the first try.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Common PRD Mistakes That Waste Money
             </h2>
 
@@ -376,7 +377,7 @@ One paragraph maximum.
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The PRD Quality Checklist
             </h2>
 
@@ -423,7 +424,7 @@ One paragraph maximum.
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Time Investment Pays Off
             </h2>
 
@@ -481,9 +482,9 @@ One paragraph maximum.
             </p>
 
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
@@ -508,9 +509,9 @@ One paragraph maximum.
           </div>
 
           <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-            <h3 className="text-2xl font-bold text-foreground mb-4">Specs an agent can build from</h3>
+            <h3 className="text-2xl font-medium text-foreground mb-4">Specs an agent can build from</h3>
             <p className="text-muted-foreground mb-6">If your team is about to fund an AI feature and nobody has agreed on the job it does for the user, that is where I start. Thirty minutes, no deck.</p>
-            <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+            <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 Talk through your product bet
             </Link>
           </div>

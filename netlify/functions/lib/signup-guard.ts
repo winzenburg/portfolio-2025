@@ -123,8 +123,9 @@ export function verifyFormToken(
 // Origin / Referer
 // ---------------------------------------------------------------------------
 
-export function isAllowedHost(hostname: string): boolean {
+export function isAllowedHost(hostname: string, extraHosts: readonly string[] = []): boolean {
   const host = hostname.toLowerCase();
+  if (extraHosts.includes(host)) return true;
   if (host === "winzenburg.com" || host.endsWith(".winzenburg.com")) return true;
   if (host.endsWith(".netlify.app")) return true;
   if (host === "localhost" || host === "127.0.0.1" || host === "[::1]") return true;
@@ -145,18 +146,45 @@ function hostOf(value: string | undefined): string | null {
  * usually send neither Origin nor Referer. If Origin is present it must be
  * allowed; otherwise fall back to Referer; if neither is present, block.
  */
-export function isSameSiteRequest(event: GuardEvent): boolean {
+export function isSameSiteRequest(event: GuardEvent, extraHosts: readonly string[] = []): boolean {
   const origin = getHeader(event, "origin");
   if (origin) {
     const host = hostOf(origin);
-    return host !== null && isAllowedHost(host);
+    return host !== null && isAllowedHost(host, extraHosts);
   }
   const referer = getHeader(event, "referer");
   if (referer) {
     const host = hostOf(referer);
-    return host !== null && isAllowedHost(host);
+    return host !== null && isAllowedHost(host, extraHosts);
   }
   return false;
+}
+
+/**
+ * CORS headers for a signup form on a partner site (e.g. kinetic-ui.com).
+ * Only an exact https origin on one of the listed hosts gets them, so other
+ * sites still can't read the response or send the JSON body cross-site.
+ */
+export function partnerCorsHeaders(
+  event: GuardEvent,
+  partnerHosts: readonly string[],
+): Record<string, string> {
+  const origin = getHeader(event, "origin");
+  if (!origin) return {};
+  let url: URL;
+  try {
+    url = new URL(origin);
+  } catch {
+    return {};
+  }
+  if (url.protocol !== "https:" || !partnerHosts.includes(url.hostname.toLowerCase())) return {};
+  return {
+    "Access-Control-Allow-Origin": url.origin,
+    "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
+    "Access-Control-Allow-Headers": "Content-Type",
+    "Access-Control-Max-Age": "600",
+    Vary: "Origin",
+  };
 }
 
 // ---------------------------------------------------------------------------
@@ -363,12 +391,12 @@ function readBody(event: GuardEvent): Record<string, unknown> | null {
 
 export async function guardSignupRequest(
   event: GuardEvent,
-  options: { now?: number } = {},
+  options: { now?: number; extraHosts?: readonly string[] } = {},
 ): Promise<GuardResult> {
   const now = options.now ?? Date.now();
   const respond = (response: GuardResponse): GuardResult => ({ kind: "respond", response });
 
-  if (!isSameSiteRequest(event)) {
+  if (!isSameSiteRequest(event, options.extraHosts ?? [])) {
     console.info("subscribe guard: blocked cross-site or header-less request");
     return respond(jsonResponse(403, { error: "Please sign up from winzenburg.com." }));
   }

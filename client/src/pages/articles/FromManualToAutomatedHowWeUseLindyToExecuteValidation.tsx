@@ -1,3 +1,4 @@
+import { Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight, Calendar, Clock } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -52,7 +53,7 @@ export default function LinnyAutomationArticle() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               From Manual to Automated: How We Use Lindy to Execute Validation
             </h1>
 
@@ -128,7 +129,7 @@ export default function LinnyAutomationArticle() {
               In this article, I'll show you exactly how we use Lindy AI to automate validation execution, our three standard automations for every idea, how we maintain Cursor as the system of record, and how we optimize for credit efficiency without breaking the bank.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Problem: Validation Execution is a Manual Grind
             </h2>
 
@@ -210,7 +211,7 @@ export default function LinnyAutomationArticle() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Solution: Lindy for Execution, Cursor for Documentation
             </h2>
 
@@ -232,7 +233,7 @@ export default function LinnyAutomationArticle() {
               </p>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               The Core Workflow
             </h3>
 
@@ -265,7 +266,7 @@ export default function LinnyAutomationArticle() {
               The beauty? Your validation plan lives in git (versioned, searchable, permanent). Your execution lives in Lindy (scalable, automated, consistent). Your results flow between both systems automatically.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Three Standard Automations
             </h2>
 
@@ -273,7 +274,7 @@ export default function LinnyAutomationArticle() {
               Every idea gets the same three Lindy automations. These cover 80% of validation execution needs:
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Automation 1: Waitlist Intake → Segmentation → Nurture
             </h3>
 
@@ -352,7 +353,7 @@ export default function LinnyAutomationArticle() {
               <strong className="text-foreground">Credit usage</strong>: ~5-10 credits per signup (intake + segmentation + first email)
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Automation 2: DM Outreach Sequencer → Reply Triage → Call Scheduling
             </h3>
 
@@ -403,7 +404,7 @@ export default function LinnyAutomationArticle() {
               <strong className="text-foreground">Credit usage</strong>: ~3-5 credits per DM (send + reply monitoring)
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Automation 3: Validation Metrics Logger → Daily Summary → Slack Report
             </h3>
 
@@ -440,16 +441,16 @@ export default function LinnyAutomationArticle() {
 
             <div className="my-8 bg-muted/50 border border-border rounded-lg p-6 font-mono text-sm">
               <div className="text-muted-foreground space-y-1">
-                <p>📊 Daily Validation Summary - Habit Tracker (Dec 2, 2025)</p>
+                <p>Daily Validation Summary - Habit Tracker (Dec 2, 2025)</p>
                 <p>Waitlist:</p>
                 <p>• New signups today: 12 (↑ 20% vs. yesterday)</p>
-                <p>• Total signups: 75/100 (75% of threshold ✅)</p>
+                <p>• Total signups: 75/100 (75% of threshold <Yes />)</p>
                 <p>• High intent: 8, Medium: 3, Low: 1</p>
                 <p>DM Outreach:</p>
                 <p>• DMs sent today: 10</p>
-                <p>• Replies received: 4 (40% reply rate 🎉)</p>
+                <p>• Replies received: 4 (40% reply rate )</p>
                 <p>• Calls scheduled: 2</p>
-                <p>🎯 Status: ON TRACK to hit 100 signups in 8 days</p>
+                <p>Status: ON TRACK to hit 100 signups in 8 days</p>
               </div>
             </div>
 
@@ -457,7 +458,7 @@ export default function LinnyAutomationArticle() {
               <strong className="text-foreground">Credit usage</strong>: ~5-10 credits per report (data collection + summary generation)
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Real Example: Habit Tracker Validation in Action
             </h2>
 
@@ -478,7 +479,7 @@ export default function LinnyAutomationArticle() {
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
-              <strong className="text-foreground">Week 3</strong>: Hit 104 signups total ✅. Started prepayment test. 12 conversions at $99/year (11.5% conversion rate ✅). Both thresholds passed.
+              <strong className="text-foreground">Week 3</strong>: Hit 104 signups total <Yes />. Started prepayment test. 12 conversions at $99/year (11.5% conversion rate <Yes />). Both thresholds passed.
             </p>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
@@ -494,25 +495,25 @@ export default function LinnyAutomationArticle() {
                 <div className="space-y-4">
                   <div className="flex justify-between items-center">
                     <span className="text-muted-foreground">Total signups</span>
-                    <span className="text-primary font-semibold">104/100 ✅</span>
+                    <span className="text-primary font-semibold">104/100 <Yes /></span>
                   </div>
                   <div className="flex justify-between items-center">
                     <span className="text-muted-foreground">Prepayment conversion</span>
-                    <span className="text-primary font-semibold">11.5%/10% ✅</span>
+                    <span className="text-primary font-semibold">11.5%/10% <Yes /></span>
                   </div>
                   <div className="flex justify-between items-center">
                     <span className="text-muted-foreground">DM reply rate</span>
-                    <span className="text-primary font-semibold">37%/20% ✅</span>
+                    <span className="text-primary font-semibold">37%/20% <Yes /></span>
                   </div>
                 </div>
                 <div className="space-y-4">
                   <div className="flex justify-between items-center">
                     <span className="text-muted-foreground">Founder time spent</span>
-                    <span className="text-primary font-semibold">5 hours total 🎉</span>
+                    <span className="text-primary font-semibold">5 hours total </span>
                   </div>
                   <div className="flex justify-between items-center">
                     <span className="text-muted-foreground">Time saved vs manual</span>
-                    <span className="text-primary font-semibold">155 hours 💰</span>
+                    <span className="text-primary font-semibold">155 hours </span>
                   </div>
                 </div>
               </div>
@@ -532,7 +533,7 @@ export default function LinnyAutomationArticle() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               How to Implement This (Step-by-Step)
             </h2>
 
@@ -540,7 +541,7 @@ export default function LinnyAutomationArticle() {
               Ready to automate your validation execution? Here's exactly how to do it:
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 1: Create Your Validation Plan (in Cursor)
             </h3>
 
@@ -548,7 +549,7 @@ export default function LinnyAutomationArticle() {
               Use your standard VALIDATION-PLAN-{`<slug>`}.md template. Define tests, thresholds, timeline, success criteria. Nothing changes here, this is still strategy work that requires human judgment.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 2: Output Lindy Automation Specs
             </h3>
 
@@ -585,7 +586,7 @@ export default function LinnyAutomationArticle() {
               Save as /docs/validation/LINDY-{`<slug>`}.md
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 3: Build Lindy Workflows
             </h3>
 
@@ -626,7 +627,7 @@ export default function LinnyAutomationArticle() {
               Repeat for DM outreach and daily summary automations.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 4: Monitor and Optimize
             </h3>
 
@@ -646,7 +647,7 @@ export default function LinnyAutomationArticle() {
               Total ongoing time commitment: ~30 minutes per day during validation period.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Credit Optimization (Keep Costs Reasonable)
             </h2>
 
@@ -685,7 +686,7 @@ export default function LinnyAutomationArticle() {
               For context, that's less than what most founders spend on a single ad test, and it saves 150+ hours of manual work.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               When This Approach Fails
             </h2>
 
@@ -748,26 +749,26 @@ export default function LinnyAutomationArticle() {
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">Use Lindy automation if</div>
                 <ul className="space-y-3 text-muted-foreground">
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span>You're validating multiple ideas simultaneously</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span>You need consistent execution over weeks</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span>Manual work is your bottleneck (not strategy)</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span>You value time over money ($200/hour vs $100/validation)</span>
                   </li>
                 </ul>
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What We've Learned After 6 Months
             </h2>
 
@@ -824,7 +825,7 @@ export default function LinnyAutomationArticle() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Bottom Line
             </h2>
 
@@ -861,20 +862,20 @@ export default function LinnyAutomationArticle() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
           </div>
 
           {/* CTA Card */}
           <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-            <h3 className="text-2xl font-bold text-foreground mb-4">Ready to Automate Your Validation?</h3>
+            <h3 className="text-2xl font-medium text-foreground mb-4">Ready to Automate Your Validation?</h3>
             <p className="text-muted-foreground mb-6">
               Want the exact Lindy automation specs we use for waitlist nurture, DM outreach, and daily reporting? 
               I've packaged them into templates you can copy and customize for your validations.
             </p>
-            <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+            <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 Open the Lindy templates
             </Link>
           </div>

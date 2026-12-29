@@ -60,10 +60,10 @@ export default function Subscribe() {
           </div>
 
           <div className="lg:col-span-6 lg:col-start-7">
-            <div className="rounded-sm border border-ink/15 bg-studio-card p-7 text-ink md:p-10">
+            <div className="ds-card ds-card--default p-7 md:p-10">
               <h2
                 id="subscribe-form-heading"
-                className="text-xl font-semibold text-foreground"
+                className="text-xl font-medium text-foreground"
               >
                 Get the next one
               </h2>
@@ -87,7 +87,7 @@ export default function Subscribe() {
                 <li key={issue.slug}>
                   <Link
                     href={`/pulse/${issue.slug}`}
-                    className="group flex flex-col sm:flex-row sm:items-start gap-2 sm:gap-6 rounded-xl border border-border/60 bg-background/40 px-5 py-4 transition-colors hover:border-primary/60 hover:bg-muted/40"
+                    className="group flex flex-col sm:flex-row sm:items-start gap-2 sm:gap-6 rounded-lg border border-border/60 bg-background/40 px-5 py-4 transition-colors hover:border-primary/60 hover:bg-muted/40"
                   >
                     <span className="shrink-0 text-sm text-muted-foreground pt-0.5 min-w-[90px]">
                       {formatWeekOf(issue.weekOf)}

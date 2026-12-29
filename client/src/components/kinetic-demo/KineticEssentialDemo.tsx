@@ -117,7 +117,7 @@ export default function KineticEssentialDemo() {
 
       <div
         className="kx-frame"
-        data-direction="essential"
+        data-kx-direction="essential"
         data-preset={preset}
         data-theme={theme}
         data-density={density}
@@ -187,6 +187,7 @@ export default function KineticEssentialDemo() {
               role="tabpanel"
               id={`${uid}-panel`}
               aria-labelledby={`${uid}-tab-${TABS.indexOf(tab)}`}
+              tabIndex={0}
               className="kx-table-wrap"
             >
               <table className="kx-table">

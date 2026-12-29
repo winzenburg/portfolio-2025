@@ -15,6 +15,8 @@
  *   node scripts/notify-subscribers.js                    # notify about the newest article
  *   node scripts/notify-subscribers.js --slug some-slug    # notify about a specific article
  *   node scripts/notify-subscribers.js --dry-run           # preview the email, send nothing
+ *   node scripts/notify-subscribers.js --dry-run --html out.html
+ *                                                          # also write the email to a file, to look at
  *   node scripts/notify-subscribers.js --force             # resend even if already logged as sent
  *   node scripts/notify-subscribers.js --test-email you@example.com
  *                                                          # send a single preview copy to one
@@ -37,6 +39,17 @@ import { fileURLToPath } from 'url';
 import { dirname } from 'path';
 import dotenv from 'dotenv';
 import { Resend } from 'resend';
+import {
+  SITE_URL,
+  button,
+  card,
+  escapeHtml,
+  eyebrow,
+  image,
+  layout,
+  paragraph,
+  title,
+} from './lib/email-kit.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
@@ -47,7 +60,6 @@ if (fs.existsSync(dotenvPath)) {
   dotenv.config({ path: dotenvPath });
 }
 
-const SITE_URL = 'https://winzenburg.com';
 const LOG_PATH = path.join(rootDir, 'logs', 'newsletter-notifications.json');
 const DEFAULT_FROM = 'Ryan Winzenburg <newsletter@winzenburg.com>';
 
@@ -57,6 +69,8 @@ const force = args.includes('--force');
 const slugFlagIndex = args.indexOf('--slug');
 const targetSlug = slugFlagIndex !== -1 ? args[slugFlagIndex + 1] : null;
 const testEmailFlagIndex = args.indexOf('--test-email');
+const htmlFlagIndex = args.indexOf('--html');
+const htmlPath = htmlFlagIndex !== -1 ? args[htmlFlagIndex + 1] : null;
 const testEmail = testEmailFlagIndex !== -1 ? args[testEmailFlagIndex + 1] : null;
 
 /**
@@ -111,49 +125,24 @@ function buildEmailHtml(article) {
   const heroUrl = article.heroImage
     ? (article.heroImage.startsWith('http') ? article.heroImage : `${SITE_URL}${article.heroImage}`)
     : null;
+  const name = escapeHtml(article.title);
 
-  return `
-<!DOCTYPE html>
-<html>
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-</head>
-<body style="margin:0; padding:0; background-color:#020617; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
-  <div style="max-width:600px; margin:0 auto; padding:32px 20px;">
-    <div style="text-align:center; margin-bottom:24px;">
-      <a href="${SITE_URL}" style="color:#67e8f9; text-decoration:none; font-size:14px; font-weight:600; letter-spacing:0.05em; text-transform:uppercase;">Ryan Winzenburg</a>
-    </div>
-
-    <div style="background-color:#0f172a; border:1px solid #1e293b; border-radius:16px; overflow:hidden;">
-      ${heroUrl ? `<img src="${heroUrl}" alt="${article.title}" style="width:100%; display:block; max-height:280px; object-fit:cover;" />` : ''}
-      <div style="padding:32px;">
-        <p style="color:#67e8f9; font-size:13px; font-weight:600; text-transform:uppercase; letter-spacing:0.05em; margin:0 0 12px 0;">
-          New Article &middot; ${article.category}
-        </p>
-        <h1 style="color:#ffffff; font-size:26px; line-height:1.3; margin:0 0 16px 0;">
-          ${article.title}
-        </h1>
-        <p style="color:#cbd5e1; font-size:16px; line-height:1.6; margin:0 0 28px 0;">
-          ${article.excerpt}
-        </p>
-        <p style="color:#64748b; font-size:14px; margin:0 0 28px 0;">
-          ${article.date} &middot; ${article.readTime}
-        </p>
-        <a href="${articleUrl}" style="display:inline-block; background-color:#0891b2; color:#ffffff; text-decoration:none; font-weight:600; font-size:15px; padding:14px 28px; border-radius:10px;">
-          Read the full article &rarr;
-        </a>
-      </div>
-    </div>
-
-    <div style="text-align:center; margin-top:32px; color:#475569; font-size:12px; line-height:1.6;">
-      <p style="margin:0 0 8px 0;">You're getting this because you subscribed at winzenburg.com.</p>
-      <p style="margin:0;"><a href="{{{RESEND_UNSUBSCRIBE_URL}}}" style="color:#64748b; text-decoration:underline;">Unsubscribe</a></p>
-    </div>
-  </div>
-</body>
-</html>
-`.trim();
+  return layout({
+    subject: `New article: ${name}`,
+    preheader: escapeHtml(article.excerpt),
+    body: card(
+      [
+        eyebrow(`New article &middot; ${escapeHtml(article.category)}`),
+        title(name),
+        paragraph(escapeHtml(article.excerpt)),
+        paragraph(`${article.date} &middot; ${article.readTime}`, { size: 15, gap: 28 }),
+        button(articleUrl, 'Read the full article'),
+      ].join('\n'),
+      { image: heroUrl ? image(heroUrl, article.title) : '' },
+    ),
+    reason: "You're getting this because you subscribed at winzenburg.com.",
+    unsubscribeUrl: '{{{RESEND_UNSUBSCRIBE_URL}}}',
+  });
 }
 
 function buildEmailText(article) {
@@ -215,6 +204,10 @@ async function main() {
     console.log(subject);
     console.log('\n--- TEXT PREVIEW ---');
     console.log(text);
+    if (htmlPath) {
+      fs.writeFileSync(htmlPath, html);
+      console.log(`\nEmail written to ${htmlPath}`);
+    }
     console.log('\n[DRY RUN] Nothing was sent, nothing was logged.');
     return;
   }

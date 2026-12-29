@@ -1,3 +1,4 @@
+import { No, Yes } from "@/components/Mark";
 import ResponsiveNav from "@/components/ResponsiveNav";
 import { Link } from "wouter";
 import { ArrowLeft, ArrowRight } from "lucide-react";
@@ -50,7 +51,7 @@ export default function DebuggingAIWorkflows() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               Debugging AI Workflows Without Chaos: Evidence, Snapshots, and Minimal Endpoints
             </h1>
 
@@ -76,7 +77,7 @@ export default function DebuggingAIWorkflows() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What "Debuggable" Actually Means
             </h2>
 
@@ -94,23 +95,23 @@ export default function DebuggingAIWorkflows() {
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">You Need To Know</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">What input did we send?</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">What output did we receive?</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">When did we send it?</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">What failed (category)?</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">What is the recovery path?</span>
                   </div>
                 </div>
@@ -119,30 +120,30 @@ export default function DebuggingAIWorkflows() {
                 <div className="text-destructive font-semibold mb-4 uppercase text-sm tracking-wider">You Don't Need</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Full raw prompts everywhere</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Secret keys in logs</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">A giant admin UI</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">PII in debugging logs</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Unstructured log streams</span>
                   </div>
                 </div>
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Snapshots as the Primary Unit of Evidence
             </h2>
 
@@ -174,12 +175,12 @@ export default function DebuggingAIWorkflows() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Minimal Endpoints: Fetch by ID, Don't Rerun
             </h2>
 
@@ -202,7 +203,7 @@ export default function DebuggingAIWorkflows() {
               The fetch-by-id pattern also reduces the temptation to spam retries. When users can't recover without regenerating, they retry aggressively. This burns cost and can trigger rate limits. When they can fetch existing results, they have an alternative that's both cheaper and more likely to succeed.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Guardrails for Debug Endpoints
             </h2>
 
@@ -237,7 +238,7 @@ export default function DebuggingAIWorkflows() {
               </ul>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Normalize Errors into a Small Taxonomy
             </h2>
 
@@ -284,7 +285,7 @@ export default function DebuggingAIWorkflows() {
               This normalization keeps product UX calm and supportable. Users see consistent, helpful messages instead of cryptic provider errors. Support teams can triage based on category without reading technical details. And your monitoring can aggregate errors meaningfully.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Debug Checklist for AI Steps
             </h2>
 
@@ -323,7 +324,7 @@ export default function DebuggingAIWorkflows() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Trade-offs
             </h2>
 
@@ -367,9 +368,9 @@ export default function DebuggingAIWorkflows() {
             </div>
 
             <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-              <h3 className="text-2xl font-bold text-foreground mb-4">AI failures nobody can reproduce</h3>
+              <h3 className="text-2xl font-medium text-foreground mb-4">AI failures nobody can reproduce</h3>
               <p className="text-muted-foreground mb-6">If your team ships AI features and cannot explain why one failed, I can help you design the evidence trail before the next incident. Thirty minutes, no deck.</p>
-              <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+              <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 Talk through your product bet
               </Link>
             </div>

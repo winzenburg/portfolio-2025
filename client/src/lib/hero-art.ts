@@ -102,6 +102,12 @@ const HEROES: Record<string, HeroSpec> = {
   "/images/articles/ask-for-the-worst-month-hero.webp": { width: 2880, height: 1615, focus: "55% 60%" },
   "/images/articles/autonomy-is-earned-hero.webp": { width: 2880, height: 1615, focus: "45% 55%" },
   "/images/articles/what-does-one-decision-cost-hero.webp": { width: 2880, height: 1620, focus: "55% 50%" },
+  "/images/articles/a-website-is-a-living-product-hero.webp": {
+    width: 1280,
+    height: 720,
+    focus: "50% 50%",
+    responsive: false,
+  },
   "/images/articles/micro-interactions-hero.webp": { width: 2880, height: 1615, focus: "45% 60%" },
   "/images/articles/monetization-strategy-hero.webp": { width: 2880, height: 1615, focus: "55% 55%" },
   "/images/articles/mvp-strategy-hero.webp": { width: 2880, height: 1615, focus: "50% 65%" },

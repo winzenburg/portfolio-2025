@@ -1,6 +1,6 @@
 {
   "$schema_note": "Canonical identity facts for winzenburg.com GEO. Keep identical to LinkedIn. No invented metrics. Ventures are entity stubs that link OUT to product sites. Canonical Brand Hub URL is /about.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-25",
   "person": {
     "legalName": "Ryan Winzenburg",
     "url": "https://winzenburg.com",
@@ -79,6 +79,11 @@
       "caseStudyUrl": "/case-study/foundpath"
     }
   ],
+  "kineticUi": {
+    "name": "Kinetic UI",
+    "url": "https://kinetic-ui.com",
+    "note": "Foundpath, Casimir Systems / Casimir Intelligence, and Winzinvest are built with Kinetic UI."
+  },
   "flagshipArticles": [
     {
       "title": "AI Isn't a Feature. It's a Workflow Problem.",

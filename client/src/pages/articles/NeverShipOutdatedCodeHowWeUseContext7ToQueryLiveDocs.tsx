@@ -1,3 +1,4 @@
+import { Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight, Calendar, Clock } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -52,7 +53,7 @@ export default function Context7LiveDocs() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               Never Ship Outdated Code: How We Use Context7 to Query Live Docs
             </h1>
 
@@ -98,7 +99,7 @@ export default function Context7LiveDocs() {
               Now when I ask for Tailwind v4 code, Context7 fetches the current docs, and Claude generates code that matches the latest API. Zero outdated patterns. Zero time wasted debugging version mismatches.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Problem: AI Training Data is Always Stale (And Expensive)
             </h2>
 
@@ -202,7 +203,7 @@ export default function Context7LiveDocs() {
               Real talk: After getting burned a few times, developers stop trusting AI for code generation. The promise of AI-assisted development breaks down.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Solution: Context7 MCP (Query Live Docs Before Generating Code)
             </h2>
 
@@ -268,7 +269,7 @@ export default function Context7LiveDocs() {
               Key difference: AI reads the latest docs <em>before</em> generating code, not after you've already spent an hour debugging.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Real Example: The Supabase RLS Drama
             </h2>
 
@@ -280,7 +281,7 @@ export default function Context7LiveDocs() {
               Context: Building a multi-tenant SaaS backend on Supabase. Need to create RLS policies for a `projects` table.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Without Context7 (The Pain)
             </h3>
 
@@ -290,7 +291,7 @@ export default function Context7LiveDocs() {
 
             <div className="my-8 bg-muted/50 border border-border rounded-lg p-6">
               <div className="text-muted-foreground text-sm mb-2">Outdated syntax (Supabase ~6 months ago)</div>
-              <pre className="text-muted-foreground overflow-x-auto">
+              <pre tabIndex={0} className="text-muted-foreground overflow-x-auto">
 {`CREATE POLICY "Users see own org projects"
   ON projects
   FOR SELECT
@@ -308,7 +309,7 @@ export default function Context7LiveDocs() {
             </p>
 
             <div className="my-8 bg-destructive/20 border border-destructive/30 rounded-lg p-6">
-              <pre className="text-destructive overflow-x-auto">
+              <pre tabIndex={0} className="text-destructive overflow-x-auto">
 {`ERROR: function current_user_id() does not exist
 HINT: No function matches the given name and argument types.`}
               </pre>
@@ -318,7 +319,7 @@ HINT: No function matches the given name and argument types.`}
               Cue 30 minutes of Googling to discover Supabase changed `current_user_id()` to `auth.uid()`.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               With Context7 (The Relief)
             </h3>
 
@@ -331,7 +332,7 @@ HINT: No function matches the given name and argument types.`}
             </p>
 
             <div className="my-8 bg-primary/5 border border-primary/20 rounded-lg p-6">
-              <pre className="text-primary overflow-x-auto">
+              <pre tabIndex={0} className="text-primary overflow-x-auto">
 {`Context7: Fetch the latest Supabase documentation for Row Level Security (RLS).
 Focus on auth functions and policy syntax for multi-tenant apps.`}
               </pre>
@@ -342,7 +343,7 @@ Focus on auth functions and policy syntax for multi-tenant apps.`}
             </p>
 
             <div className="my-8 bg-primary/5 border border-primary/20 rounded-lg p-6">
-              <pre className="text-primary overflow-x-auto">
+              <pre tabIndex={0} className="text-primary overflow-x-auto">
 {`Using the Context7 docs above, generate RLS policies for a projects table.
 Users should only see projects for organizations they're members of.`}
               </pre>
@@ -354,7 +355,7 @@ Users should only see projects for organizations they're members of.`}
 
             <div className="my-8 bg-muted/50 border border-border rounded-lg p-6">
               <div className="text-muted-foreground text-sm mb-2">Current syntax (from Context7 docs)</div>
-              <pre className="text-muted-foreground overflow-x-auto">
+              <pre tabIndex={0} className="text-muted-foreground overflow-x-auto">
 {`CREATE POLICY "Users see own org projects"
   ON projects
   FOR SELECT
@@ -379,7 +380,7 @@ Users should only see projects for organizations they're members of.`}
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Libraries We Context7 Constantly
             </h2>
 
@@ -389,7 +390,7 @@ Users should only see projects for organizations they're members of.`}
 
             <div className="space-y-6 my-8">
               <div className="bg-muted/30 border border-border rounded-lg p-6">
-                <h3 className="text-xl font-bold text-primary mb-3">1. Tailwind CSS v4</h3>
+                <h3 className="text-xl font-medium text-primary mb-3">1. Tailwind CSS v4</h3>
                 <p className="text-muted-foreground mb-2">
                   <strong className="text-foreground">Why:</strong> Major breaking changes from v3. Config structure, plugin API, and imports all changed.
                 </p>
@@ -399,7 +400,7 @@ Users should only see projects for organizations they're members of.`}
               </div>
 
               <div className="bg-muted/30 border border-border rounded-lg p-6">
-                <h3 className="text-xl font-bold text-primary mb-3">2. Next.js 15 (App Router)</h3>
+                <h3 className="text-xl font-medium text-primary mb-3">2. Next.js 15 (App Router)</h3>
                 <p className="text-muted-foreground mb-2">
                   <strong className="text-foreground">Why:</strong> App Router patterns evolve rapidly. The metadata API changes every few months.
                 </p>
@@ -409,7 +410,7 @@ Users should only see projects for organizations they're members of.`}
               </div>
 
               <div className="bg-muted/30 border border-border rounded-lg p-6">
-                <h3 className="text-xl font-bold text-primary mb-3">3. Supabase (Auth, RLS, Edge Functions)</h3>
+                <h3 className="text-xl font-medium text-primary mb-3">3. Supabase (Auth, RLS, Edge Functions)</h3>
                 <p className="text-muted-foreground mb-2">
                   <strong className="text-foreground">Why:</strong> Supabase updates frequently. Auth API, RLS syntax, Edge Functions, all moving targets.
                 </p>
@@ -444,7 +445,7 @@ Users should only see projects for organizations they're members of.`}
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               How to Add Context7 to Your Workflow
             </h2>
 
@@ -452,7 +453,7 @@ Users should only see projects for organizations they're members of.`}
               Here's how to implement this (spoiler: it's easier than you think):
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 1: Check Your AI Tool
             </h3>
 
@@ -463,15 +464,15 @@ Users should only see projects for organizations they're members of.`}
             <div className="my-6 bg-muted/30 border border-border rounded-lg p-6">
               <ul className="space-y-3 text-muted-foreground">
                 <li className="flex items-start gap-3">
-                  <span className="text-primary">✓</span>
+                  <span className="text-primary"><Yes /></span>
                   <span>Cursor: Yes (built-in)</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-primary">✓</span>
+                  <span className="text-primary"><Yes /></span>
                   <span>Claude chat: Via browser extension</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-amber-700">~</span>
+                  <span className="text-warning">~</span>
                   <span>VS Code with Copilot: Limited (via extensions)</span>
                 </li>
               </ul>
@@ -481,7 +482,7 @@ Users should only see projects for organizations they're members of.`}
               If your tool doesn't support Context7, you can do manual doc lookup, just copy current docs into your AI chat before asking for code.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 2: Update Your Dev Quality Template
             </h3>
 
@@ -490,7 +491,7 @@ Users should only see projects for organizations they're members of.`}
             </p>
 
             <div className="my-8 bg-muted/50 border border-border rounded-lg p-6">
-              <pre className="text-muted-foreground overflow-x-auto text-sm">
+              <pre tabIndex={0} className="text-muted-foreground overflow-x-auto text-sm">
 {`## Libraries & Context7 Queries
 
 ### Libraries Used
@@ -507,7 +508,7 @@ Before writing code: Query Context7 for each library above`}
               </pre>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Step 3: Make It a Standard Step
             </h3>
 
@@ -544,7 +545,7 @@ Before writing code: Query Context7 for each library above`}
               That's it. No debugging, no manual doc reading.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               When Context7 Isn't Worth It
             </h2>
 
@@ -584,7 +585,7 @@ Before writing code: Query Context7 for each library above`}
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Bottom Line
             </h2>
 
@@ -618,19 +619,19 @@ Before writing code: Query Context7 for each library above`}
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
           </div>
 
           {/* CTA Card */}
           <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-            <h3 className="text-2xl font-bold text-foreground mb-4">The Context7 workflow</h3>
+            <h3 className="text-2xl font-medium text-foreground mb-4">The Context7 workflow</h3>
             <p className="text-muted-foreground mb-6">
               Want the exact Context7 queries we use for Tailwind, Next.js, and Supabase? Plus our dev quality template with Context7 integration?
             </p>
-            <Link href="/contact?playbook=context7-starter" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+            <Link href="/contact?playbook=context7-starter" className="ds-button ds-button--primary ds-button--lg">
                 Open the Context7 starter kit
             </Link>
           </div>

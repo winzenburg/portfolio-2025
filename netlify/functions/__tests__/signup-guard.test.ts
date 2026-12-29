@@ -275,3 +275,76 @@ describe("heuristics", () => {
     expect(verifyFormToken(token, t0 + 5000, "other")).toBe("invalid");
   });
 });
+
+describe("subscribe-weekly-scan from kinetic-ui.com", () => {
+  const KINETIC = { origin: "https://www.kinetic-ui.com", "x-nf-client-connection-ip": "203.0.113.20" };
+
+  function resendContactBodies(): Record<string, unknown>[] {
+    return fetchMock.mock.calls
+      .filter(([url]) => String(url).endsWith("/contacts"))
+      .map(([, init]) => JSON.parse(String((init as RequestInit).body)) as Record<string, unknown>);
+  }
+
+  afterEach(() => {
+    delete process.env.RESEND_KINETIC_MCP_SEGMENT_ID;
+  });
+
+  it("answers the preflight with CORS headers for kinetic-ui.com only", async () => {
+    const ok = await weeklyScanHandler({ httpMethod: "OPTIONS", body: null, headers: KINETIC });
+    expect(ok.statusCode).toBe(204);
+    expect(ok.headers["Access-Control-Allow-Origin"]).toBe("https://www.kinetic-ui.com");
+
+    const other = await weeklyScanHandler({
+      httpMethod: "OPTIONS",
+      body: null,
+      headers: { origin: "https://evil.example" },
+    });
+    expect(other.headers["Access-Control-Allow-Origin"]).toBeUndefined();
+
+    const plainHttp = await weeklyScanHandler({
+      httpMethod: "OPTIONS",
+      body: null,
+      headers: { origin: "http://kinetic-ui.com" },
+    });
+    expect(plainHttp.headers["Access-Control-Allow-Origin"]).toBeUndefined();
+  });
+
+  it("adds a kinetic-ui.com signup to the Signal Over Noise segment", async () => {
+    const tokenRes = await weeklyScanHandler({ httpMethod: "GET", body: null, headers: KINETIC });
+    expect(tokenRes.headers["Access-Control-Allow-Origin"]).toBe("https://www.kinetic-ui.com");
+    const { formToken } = JSON.parse(tokenRes.body) as { formToken: string };
+    vi.advanceTimersByTime(8000);
+    const res = await post(weeklyScanHandler as Handler, { email: "dev@example.com", formToken, source: "kinetic-ui-mcp" }, KINETIC);
+    expect(res.status).toBe(200);
+    const [body] = resendContactBodies();
+    expect(body.segments).toEqual([{ id: "1c45d141-2cfa-40bc-b78d-e3c838ef5164" }]);
+  });
+
+  it("also adds the Kinetic UI MCP segment when it is configured", async () => {
+    process.env.RESEND_KINETIC_MCP_SEGMENT_ID = "seg-mcp";
+    const formToken = await getToken(weeklyScanHandler as Handler);
+    vi.advanceTimersByTime(8000);
+    await post(weeklyScanHandler as Handler, { email: "dev@example.com", formToken, source: "kinetic-ui-mcp" }, KINETIC);
+    const [body] = resendContactBodies();
+    expect(body.segments).toEqual([{ id: "1c45d141-2cfa-40bc-b78d-e3c838ef5164" }, { id: "seg-mcp" }]);
+  });
+
+  it("ignores an unknown source", async () => {
+    process.env.RESEND_KINETIC_MCP_SEGMENT_ID = "seg-mcp";
+    const formToken = await getToken(weeklyScanHandler as Handler);
+    vi.advanceTimersByTime(8000);
+    await post(weeklyScanHandler as Handler, { email: "dev@example.com", formToken, source: "__proto__" }, KINETIC);
+    const [body] = resendContactBodies();
+    expect(body.segments).toEqual([{ id: "1c45d141-2cfa-40bc-b78d-e3c838ef5164" }]);
+  });
+
+  it("still blocks other sites, and kinetic-ui.com on the Articles list", async () => {
+    const formToken = await getToken(weeklyScanHandler as Handler);
+    vi.advanceTimersByTime(8000);
+    const evil = await post(weeklyScanHandler as Handler, { email: "dev@example.com", formToken }, { origin: "https://evil.example" });
+    expect(evil.status).toBe(403);
+    const articles = await post(subscribeHandler as Handler, { email: "dev@example.com", formToken }, KINETIC);
+    expect(articles.status).toBe(403);
+    expect(resendCalls()).toBe(0);
+  });
+});

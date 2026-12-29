@@ -20,11 +20,12 @@ export default function AutonomyIsEarned() {
     <div className="min-h-screen bg-background">
       <ResponsiveNav currentPage="articles" />
 
+      {/* Literal strings here: generate-indexable-html.mjs reads these tags from source and can't resolve constants. */}
       <Helmet>
-        <title>{`${ARTICLE_TITLE} | Ryan Winzenburg`}</title>
-        <meta name="description" content={ARTICLE_DESCRIPTION} />
-        <meta property="og:title" content={ARTICLE_TITLE} />
-        <meta property="og:description" content={ARTICLE_DESCRIPTION} />
+        <title>Autonomy Is Earned | Ryan Winzenburg</title>
+        <meta name="description" content="The real decision about an AI agent isn't whether to use it. It's how much it may do alone today, and what evidence moves it up to the next rung." />
+        <meta property="og:title" content="Autonomy Is Earned" />
+        <meta property="og:description" content="The real decision about an AI agent isn't whether to use it. It's how much it may do alone today, and what evidence moves it up to the next rung." />
         <meta property="og:url" content="https://winzenburg.com/articles/autonomy-is-earned" />
         <meta property="og:image" content="https://winzenburg.com/images/articles/autonomy-is-earned-hero.webp" />
         <meta property="og:image:alt" content={HERO_ALT} />
@@ -75,7 +76,7 @@ export default function AutonomyIsEarned() {
           </div>
 
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight text-balance">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight text-balance">
               {ARTICLE_TITLE}
             </h1>
 
@@ -95,7 +96,7 @@ export default function AutonomyIsEarned() {
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               I think of that as a ladder. Every agent gets one before it gets a budget.
             </p>
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6 text-balance">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6 text-balance">
               What a Good Operator Already Does
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
@@ -104,7 +105,7 @@ export default function AutonomyIsEarned() {
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               That&apos;s a ladder, even if nobody called it one. It&apos;s also how most of us bring on a new hire. Nobody gets the company card on their first day. They draft, someone checks, and the checking gets lighter as the work keeps coming back right.
             </p>
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6 text-balance">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6 text-balance">
               What Happens Without One
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
@@ -118,7 +119,7 @@ export default function AutonomyIsEarned() {
                 Nobody gets the company card on their first day. Agents shouldn&apos;t either.
               </p>
             </blockquote>
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6 text-balance">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6 text-balance">
               The Ladder
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
@@ -153,7 +154,7 @@ export default function AutonomyIsEarned() {
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               Two kinds of work should stay on rung two the longest: anything that spends money and anything the public will see. That&apos;s exactly where heyyyy kept its humans.
             </p>
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6 text-balance">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6 text-balance">
               What Counts as Evidence
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
@@ -162,19 +163,19 @@ export default function AutonomyIsEarned() {
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               The judging is blind. A domain expert compares the agent&apos;s answer with a baseline on the same real case, without knowing which is which. That&apos;s slower than a demo. It&apos;s also the only way I know to get a number you can trust when you decide how much room to give an agent.
             </p>
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6 text-balance">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6 text-balance">
               Who Sets the Spending Limit
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               One of the topics on a Latent Space episode with LangChain this month was a question every operator should be asking: who sets the spending limit on an agent? My answer is the person who owns the outcome, written down before the agent runs, the same way a purchasing card has a limit and a named owner. If no one is willing to own that number, the agent isn&apos;t ready for rung three, however good the demo looked.
             </p>
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6 text-balance">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6 text-balance">
               Rungs Go Both Ways
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               An agent can also move down. When the process changes, a new product launches, a policy shifts or the data underneath looks different, the evidence that earned the rung no longer describes the work. Drop the agent a rung, let it prove itself on the new cases and move it back up. That&apos;s not a failure. It&apos;s the same thing you&apos;d do with a good employee who just changed roles.
             </p>
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6 text-balance">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6 text-balance">
               Where to Start
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
@@ -183,7 +184,7 @@ export default function AutonomyIsEarned() {
             <p className="text-muted-foreground leading-relaxed mb-6 text-pretty">
               If you&apos;re about to fund an AI workflow and want that evidence before you give it more room, <Link href="/consulting#product-validation" className="text-primary underline underline-offset-4 hover:text-primary/80">Product Validation</Link> is built for exactly this: four weeks, your expert judging real cases blind, and a scorecard you keep.
             </p>
-            <h3 className="text-xl font-bold text-foreground mt-12 mb-4">
+            <h3 className="text-xl font-medium text-foreground mt-12 mb-4">
               References
             </h3>
             <ol className="text-muted-foreground text-sm space-y-2 list-decimal pl-6">

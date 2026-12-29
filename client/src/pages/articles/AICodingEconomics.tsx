@@ -50,7 +50,7 @@ export default function AICodingEconomics() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Economics of AI-Assisted Coding: When $40 Beats 6 Hours
             </h1>
 
@@ -70,7 +70,7 @@ export default function AICodingEconomics() {
               This isn't another article about "AI will change everything" with no specifics. This is a cost-benefit analysis with real numbers, real trade-offs, and a framework for deciding when AI coding makes economic sense. AI coding doesn't always win, but when it does, the margin is enormous.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Traditional Economics: Time Is the Real Cost
             </h2>
 
@@ -131,7 +131,7 @@ export default function AICodingEconomics() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The AI-Assisted Economics: A Different Equation
             </h2>
 
@@ -239,7 +239,7 @@ export default function AICodingEconomics() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Real ROI: Parallel Execution
             </h2>
 
@@ -314,7 +314,7 @@ export default function AICodingEconomics() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               When the Math Breaks Down
             </h2>
 
@@ -322,7 +322,7 @@ export default function AICodingEconomics() {
               I'd be lying if I said AI-assisted coding always wins economically. There are clear cases where the traditional approach makes more sense:
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Case 1: High-Risk Changes
             </h3>
 
@@ -330,7 +330,7 @@ export default function AICodingEconomics() {
               Authentication systems. Payment processing. Security-critical code. The cost of getting these wrong is catastrophic. Even if an autonomous agent could build them for $40, the risk isn't worth it. These features need human judgment at every step. The "savings" evaporate the moment you have a security incident.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Case 2: Novel Architecture
             </h3>
 
@@ -338,7 +338,7 @@ export default function AICodingEconomics() {
               When you're inventing new patterns or exploring unfamiliar technical territory, AI agents struggle. They excel at pattern matching and replication. They're weak at pattern invention. I spent $80 and 12 hours trying to get an agent to build a novel real-time collaboration feature. Should have just coded it myself in 8 hours.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Case 3: Unclear Requirements
             </h3>
 
@@ -346,7 +346,7 @@ export default function AICodingEconomics() {
               If you're still figuring out what to build, autonomous agents waste money on false starts. You need the feedback loop of interactive development. Write some code, see how it feels, adjust course. Autonomous builds require clear requirements upfront.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Case 4: Very Simple Features
             </h3>
 
@@ -379,7 +379,7 @@ export default function AICodingEconomics() {
               </ul>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Hidden Costs (And Why They Don't Matter)
             </h2>
 
@@ -387,7 +387,7 @@ export default function AICodingEconomics() {
               Let's talk about the costs people worry about but shouldn't:
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               "What if the code quality is worse?"
             </h3>
 
@@ -395,7 +395,7 @@ export default function AICodingEconomics() {
               I measured this. I ran the same linters, the same test suites, the same code review standards on both human-written and AI-generated code. The results: AI-generated code is comparable in quality when you provide good specifications. Sometimes better (more consistent patterns, fewer typos, better test coverage). Sometimes worse (unusual edge cases, over-engineering). On average? About the same.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               "What if I need to refactor later?"
             </h3>
 
@@ -403,7 +403,7 @@ export default function AICodingEconomics() {
               This is the right concern for the wrong reasons. Yes, you'll refactor. But you'd refactor human-written code too. Code written quickly always needs refinement as requirements evolve. The question isn't "will I refactor", it's "did this code get me to market faster?" If yes, the refactoring cost is just business as usual.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               "What about learning and skill development?"
             </h3>
 
@@ -411,7 +411,7 @@ export default function AICodingEconomics() {
               This one's real. If you're junior and trying to learn, manually coding everything has educational value. But if you're already competent? Coding boilerplate CRUD occupies time you could spend on architecture, system design, or user behavior.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Compounding Advantage
             </h2>
 
@@ -476,7 +476,7 @@ export default function AICodingEconomics() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Decision Framework
             </h2>
 
@@ -519,9 +519,9 @@ export default function AICodingEconomics() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
@@ -551,9 +551,9 @@ export default function AICodingEconomics() {
 
           {/* CTA Card */}
           <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-            <h3 className="text-2xl font-bold text-foreground mb-4">Where AI coding pays off</h3>
+            <h3 className="text-2xl font-medium text-foreground mb-4">Where AI coding pays off</h3>
             <p className="text-muted-foreground mb-6">If your team is about to fund an AI feature and nobody has agreed on the job it does for the user, that is where I start. Thirty minutes, no deck.</p>
-            <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+            <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 Talk through your product bet
             </Link>
           </div>

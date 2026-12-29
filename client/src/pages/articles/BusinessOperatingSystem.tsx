@@ -50,7 +50,7 @@ export default function BusinessOperatingSystem() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Business Operating System: A Weekly Loop for Shipping and Learning
             </h1>
 
@@ -80,7 +80,7 @@ export default function BusinessOperatingSystem() {
               What I'm sharing here is a lightweight Business Operating System, a weekly loop that I've used to run product teams, build AI workflows, and ship products at velocity. It's not theoretical. Every element exists because I've seen what breaks without it.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Failure Modes Every Team Hits
             </h2>
 
@@ -134,7 +134,7 @@ export default function BusinessOperatingSystem() {
               A Business Operating System is a response to these failure modes. It's not about adding process for its own sake. It's about building the minimum structure required to ship consistently and learn faster than your market changes.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Loop in One Sentence
             </h2>
 
@@ -146,7 +146,7 @@ export default function BusinessOperatingSystem() {
               That sentence is the whole game. Everything else in this article is implementation detail. But the implementation matters because it's where teams typically fail. They understand the concept but struggle to make it real week after week.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Five Modules That Make It Work
             </h2>
 
@@ -155,7 +155,7 @@ export default function BusinessOperatingSystem() {
             </p>
 
             {/* Module 1 */}
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               1. Weekly Orchestration
             </h3>
 
@@ -168,7 +168,7 @@ export default function BusinessOperatingSystem() {
             </p>
 
             {/* Module 2 */}
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               2. Data (What's True)
             </h3>
 
@@ -181,7 +181,7 @@ export default function BusinessOperatingSystem() {
             </p>
 
             {/* Module 3 */}
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               3. Execution (What We Will Do)
             </h3>
 
@@ -194,7 +194,7 @@ export default function BusinessOperatingSystem() {
             </p>
 
             {/* Module 4 */}
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               4. Issues (What Blocks Outcomes)
             </h3>
 
@@ -207,7 +207,7 @@ export default function BusinessOperatingSystem() {
             </p>
 
             {/* Module 5 */}
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               5. Process + People (How Work Compounds)
             </h3>
 
@@ -221,12 +221,12 @@ export default function BusinessOperatingSystem() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Weekly Cadence
             </h2>
 
@@ -256,7 +256,7 @@ export default function BusinessOperatingSystem() {
               </div>
             </div>
 
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               Monday: Plan (15-30 minutes)
             </h3>
 
@@ -268,7 +268,7 @@ export default function BusinessOperatingSystem() {
               I've found the most important part of Monday planning isn't the planning itself, it's looking at the calendar and protecting time for deep work before anything else gets scheduled. If the calendar can't hold the work, the plan is fantasy.
             </p>
 
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               Mid-week: Capture Issues Async
             </h3>
 
@@ -276,7 +276,7 @@ export default function BusinessOperatingSystem() {
               The rule here is simple: don't hold issues in your head. When a problem shows up, write it in one sentence, attach evidence, and link it to the metric or outcome it threatens. This prevents the end-of-week "everything is on fire" meeting where issues emerge that should have been visible earlier.
             </p>
 
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               Thursday/Friday: Issues Meeting (30-45 minutes)
             </h3>
 
@@ -284,7 +284,7 @@ export default function BusinessOperatingSystem() {
               This meeting is a decision engine, not a discussion club. You select 1-3 issues by impact and urgency, commit to 1-3 next actions total (not 12), and escalate to deeper problem-solving if an issue is recurring or ambiguous. The hard limit on actions is what makes this meeting work.
             </p>
 
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               Friday: Review (10-20 minutes)
             </h3>
 
@@ -294,12 +294,12 @@ export default function BusinessOperatingSystem() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               A Real Example
             </h2>
 
@@ -341,7 +341,7 @@ export default function BusinessOperatingSystem() {
               This isn't elaborate process. This is the minimum system that keeps you focused and honest. The learning about empty state copy directly informed the next week's experiment, that's the compounding effect in action.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               How to Start Next Week
             </h2>
 
@@ -376,7 +376,7 @@ export default function BusinessOperatingSystem() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Trade-offs
             </h2>
 
@@ -388,7 +388,7 @@ export default function BusinessOperatingSystem() {
               There's also risk of "process theater", going through the motions without using the outputs. The cadence must remain small and outcome-driven. The moment it becomes about the artifacts rather than the results, you've lost the plot.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What I've Learned Running This System
             </h2>
 
@@ -428,9 +428,9 @@ export default function BusinessOperatingSystem() {
             </div>
 
             <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-              <h3 className="text-2xl font-bold text-foreground mb-4">When good decisions never become shipped work</h3>
+              <h3 className="text-2xl font-medium text-foreground mb-4">When good decisions never become shipped work</h3>
               <p className="text-muted-foreground mb-6">If your product org plans good outcomes and keeps missing them, I can look at how decisions turn into weekly work. Thirty minutes, no deck.</p>
-              <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+              <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                   Talk through your product bet
               </Link>
             </div>

@@ -23,7 +23,7 @@ export default function Privacy() {
           <p className="mb-6 text-sm text-muted-foreground">
             Last updated October 19, 2026.
           </p>
-          <h1 className="mb-6 text-4xl font-bold tracking-tight text-foreground md:text-5xl">
+          <h1 className="mb-6 text-4xl font-medium tracking-tight text-foreground md:text-5xl">
             Privacy
           </h1>
           <p className="mb-6 text-lg leading-relaxed text-muted-foreground">
@@ -53,7 +53,7 @@ export default function Privacy() {
                 the page type, title, and path. Article slug when there is one.
               </p>
               <p>
-                Other events the code sends: cta_click, nav_click,
+                Other events the code sends: cta_click, nav_click, call_booked,
                 article_card_click, case_study_click, external_link_click,
                 articles_category_filter, playbook_request_click. A contact
                 submit records whether a playbook was requested and the intent.
@@ -62,6 +62,18 @@ export default function Privacy() {
                 address. The assessment records a start, and on completion the
                 total, the level, and the weakest dimension. Individual answers
                 are not sent.
+              </p>
+              <p>
+                Book a call buttons open Calendly in a window on this page.
+                Calendly&apos;s own script loads from assets.calendly.com only
+                when you point at or click one of those buttons. When a call is
+                booked, the site sends call_booked with the button and page it
+                came from. Your name, email and answers stay with Calendly and
+                are not sent to PostHog.
+              </p>
+              <p>
+                Analytics run on winzenburg.com only. Previews and test copies
+                of the site send nothing.
               </p>
               <p>
                 Person profiles are set to identified_only. This site does not

@@ -1,3 +1,4 @@
+import { No, Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -52,7 +53,7 @@ export default function CompleteWorkflowPost() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Complete Workflow: Discovery to Deployment in 2025
             </h1>
           </div>
@@ -76,7 +77,7 @@ export default function CompleteWorkflowPost() {
           </p>
 
           <div className="bg-primary/5 p-6 rounded-lg my-8">
-            <h3 className="text-lg font-semibold mb-4 text-primary">The System at a Glance</h3>
+            <h3 className="text-lg font-medium mb-4 text-primary">The System at a Glance</h3>
             <ul className="space-y-2 text-primary">
               <li><strong>25 specialized AI agents</strong> coordinated by a single orchestrator</li>
               <li><strong>8 mandatory quality gates</strong> that ideas must pass through</li>
@@ -96,8 +97,8 @@ export default function CompleteWorkflowPost() {
             Remember those choose-your-own-adventure books? Our workflow is like that, except the wrong choices get killed at hard gates instead of leading to dragon encounters.
           </p>
 
-          <div className="bg-muted p-6 rounded-lg font-mono text-sm my-8 text-muted-foreground">
-            <div className="text-center">
+          <div tabIndex={0} role="region" aria-label="Workflow diagram, scrolls sideways" className="my-8 overflow-x-auto rounded-lg bg-muted p-6 font-mono text-sm text-muted-foreground">
+            <div className="w-max min-w-full text-center">
               Portfolio → Discovery → Validation → Build → Scale<br/>
               &nbsp;&nbsp;&nbsp;↓&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↓&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↓&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↓&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;↓<br/>
               GATE 1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GATE 2-5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GATE 6-7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GATE 8&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ongoing<br/>
@@ -143,15 +144,15 @@ export default function CompleteWorkflowPost() {
           </p>
 
           <div className="bg-muted/50 p-6 rounded-lg my-8">
-            <h3 className="text-lg font-semibold mb-3 text-green-900">Portfolio Gate Results</h3>
+            <h3 className="text-lg font-medium mb-3 text-success">Portfolio Gate Results</h3>
             <div className="grid grid-cols-3 gap-4 text-center">
               <div>
                 <div className="text-2xl font-bold text-foreground">23</div>
-                <div className="text-sm text-green-300">Ideas Scored</div>
+                <div className="text-sm text-success">Ideas Scored</div>
               </div>
               <div>
-                <div className="text-2xl font-bold text-red-200">7</div>
-                <div className="text-sm text-red-300">Killed at Gate 1</div>
+                <div className="text-2xl font-bold text-destructive">7</div>
+                <div className="text-sm text-destructive">Killed at Gate 1</div>
               </div>
               <div>
                 <div className="text-2xl font-bold text-foreground">~150</div>
@@ -184,7 +185,7 @@ export default function CompleteWorkflowPost() {
             Example output from a productivity app for burned-out remote workers:
           </p>
 
-          <blockquote className="border-l-4 border-neutral-300 pl-6 italic my-6">
+          <blockquote className="border-l-4 border-border pl-6 italic my-6">
             <p>
               <strong>Community Landscape:</strong><br/>
               • r/productivity: 2.1M members, 15K active daily<br/>
@@ -221,7 +222,7 @@ export default function CompleteWorkflowPost() {
             Example from the habit tracker:
           </p>
 
-          <blockquote className="border-l-4 border-neutral-300 pl-6 italic my-6">
+          <blockquote className="border-l-4 border-border pl-6 italic my-6">
             <p>
               <strong>Primary Job</strong>: "Track habits without judgment"<br/><br/>
               <strong>When</strong>: Daily morning and evening check-ins<br/>
@@ -238,7 +239,7 @@ export default function CompleteWorkflowPost() {
           </p>
 
           <div className="bg-muted/50 p-6 rounded-lg my-8">
-            <h4 className="font-semibold text-yellow-900 mb-2"></h4>
+            <h4 className="font-semibold text-warning mb-2"></h4>
             <p className="text-lg italic text-primary">
               "The questions lead to better decisions. The AI just helps you ask them."
             </p>
@@ -321,8 +322,8 @@ export default function CompleteWorkflowPost() {
             <h4 className="font-semibold mb-3"> Before vs. After Brand System</h4>
             <div className="grid md:grid-cols-2 gap-6">
               <div>
-                <h5 className="font-medium text-red-200 mb-2">❌ Before (Habit Tracker)</h5>
-                <ul className="text-sm space-y-1 text-red-300">
+                <h5 className="font-medium text-destructive mb-2"><No /> Before (Habit Tracker)</h5>
+                <ul className="text-sm space-y-1 text-destructive">
                   <li>"Crush your goals!"</li>
                   <li>"Build unstoppable momentum!"</li>
                   <li>"Never break your streak!"</li>
@@ -330,8 +331,8 @@ export default function CompleteWorkflowPost() {
                 </ul>
               </div>
               <div>
-                <h5 className="font-medium text-foreground mb-2">✅ After (Brand System)</h5>
-                <ul className="text-sm space-y-1 text-green-300">
+                <h5 className="font-medium text-foreground mb-2"><Yes /> After (Brand System)</h5>
+                <ul className="text-sm space-y-1 text-success">
                   <li>"How did today feel?"</li>
                   <li>"Progress, not perfection"</li>
                   <li>Soft slate blue (#6B7AA1)</li>
@@ -421,7 +422,7 @@ export default function CompleteWorkflowPost() {
             Sample conversation:
           </p>
 
-          <blockquote className="border-l-4 border-neutral-300 pl-6 my-6">
+          <blockquote className="border-l-4 border-border pl-6 my-6">
             <p>
               <strong>Me</strong>: "I have an idea for a habit tracker app."<br/><br/>
               
@@ -444,21 +445,21 @@ export default function CompleteWorkflowPost() {
           </p>
 
           <div className="bg-muted p-6 rounded-lg my-8">
-            <h3 className="text-lg font-semibold mb-4 text-primary">Portfolio Performance</h3>
+            <h3 className="text-lg font-medium mb-4 text-primary">Portfolio Performance</h3>
             <ul className="space-y-2 text-muted-foreground">
               <li>• 23 ideas scored, 7 killed at portfolio gate (saved ~150 hours)</li>
               <li>• 16 proceeded to discovery, 9 killed/pivoted at discovery gate</li>
               <li>• 7 proceeded to validation</li>
             </ul>
             
-            <h3 className="text-lg font-semibold mb-4 mt-6 text-primary">Validation & Build</h3>
+            <h3 className="text-lg font-medium mb-4 mt-6 text-primary">Validation & Build</h3>
             <ul className="space-y-2 text-muted-foreground">
               <li>• 4 passed validation thresholds, 3 currently in validation</li>
               <li>• 3 products in production, 1 shipped to 100% of users</li>
               <li>• Zero P0 security incidents (Security Gate caught 12 critical issues)</li>
             </ul>
             
-            <h3 className="text-lg font-semibold mb-4 mt-6 text-primary">Time to Ship</h3>
+            <h3 className="text-lg font-medium mb-4 mt-6 text-primary">Time to Ship</h3>
             <ul className="space-y-2 text-muted-foreground">
               <li>• Old way: 6-12 months</li>
               <li>• New way: 2-4 months</li>

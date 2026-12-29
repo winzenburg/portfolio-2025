@@ -1,3 +1,4 @@
+import { No, Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -58,7 +59,7 @@ export default function IntegrationDocsThatWork() {
           </div>
 
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               Integration Documentation That Developers Actually Read
             </h1>
 
@@ -87,7 +88,7 @@ export default function IntegrationDocsThatWork() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Traditional Approach (That Doesn't Work)
             </h2>
 
@@ -96,7 +97,7 @@ export default function IntegrationDocsThatWork() {
             </p>
 
             <div className="my-8 bg-destructive/10 border border-destructive/30 rounded-lg p-6">
-              <div className="text-destructive font-semibold mb-4">❌ Traditional API Doc Structure</div>
+              <div className="text-destructive font-semibold mb-4"><No /> Traditional API Doc Structure</div>
               <ul className="space-y-3 text-muted-foreground text-sm">
                 <li className="flex items-start gap-3">
                   <span className="text-destructive mt-1">1.</span>
@@ -133,7 +134,7 @@ export default function IntegrationDocsThatWork() {
               This structure optimizes for completeness. It doesn't optimize for "I need to get this working in 20 minutes."
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Goal-Oriented Approach (That Actually Works)
             </h2>
 
@@ -142,7 +143,7 @@ export default function IntegrationDocsThatWork() {
             </p>
 
             <div className="my-8 bg-primary/5 border border-primary/20 rounded-lg p-6">
-              <div className="text-primary font-semibold mb-4">✓ Goal-Oriented Doc Structure</div>
+              <div className="text-primary font-semibold mb-4"><Yes /> Goal-Oriented Doc Structure</div>
               <ul className="space-y-3 text-muted-foreground text-sm">
                 <li className="flex items-start gap-3">
                   <span className="text-primary mt-1">1.</span>
@@ -171,7 +172,7 @@ export default function IntegrationDocsThatWork() {
               The developer journey: Find their use case in common tasks. Copy the code example. Adjust for their needs. Working in 18 minutes. Reference docs exist if they need them, but most developers never go there.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Quick Start: 5 Minutes to Success
             </h2>
 
@@ -219,7 +220,7 @@ export default function IntegrationDocsThatWork() {
               <div className="space-y-6 text-sm">
                 <div>
                   <div className="text-foreground font-semibold mb-2">1. Install (30 seconds)</div>
-                  <pre className="bg-background border border-border rounded p-3 text-xs text-muted-foreground overflow-x-auto">
+                  <pre tabIndex={0} className="bg-background border border-border rounded p-3 text-xs text-muted-foreground overflow-x-auto">
 {`npm install @yourapi/client`}
                   </pre>
                 </div>
@@ -231,7 +232,7 @@ export default function IntegrationDocsThatWork() {
 
                 <div>
                   <div className="text-foreground font-semibold mb-2">3. Make your first request (2 minutes)</div>
-                  <pre className="bg-background border border-border rounded p-3 text-xs text-muted-foreground overflow-x-auto">
+                  <pre tabIndex={0} className="bg-background border border-border rounded p-3 text-xs text-muted-foreground overflow-x-auto">
 {`import { YourAPI } from '@yourapi/client';
 
 const client = new YourAPI('your-api-key-here');
@@ -245,7 +246,7 @@ console.log(account);
 
                 <div>
                   <div className="text-foreground font-semibold mb-2">4. You should see:</div>
-                  <pre className="bg-background border border-green-300 rounded p-3 text-xs text-green-700">
+                  <pre tabIndex={0} className="bg-background border border-success-line rounded p-3 text-xs text-success">
 {`✓ Account ID: acc_123
 ✓ Status: active
 
@@ -265,7 +266,7 @@ Success! You're ready to integrate.`}
               Notice: No conceptual explanation. No architecture diagrams. Just working code with expected output. The developer has a win in 4 minutes.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Common Tasks: The "How Do I..." Section
             </h2>
 
@@ -299,7 +300,7 @@ Success! You're ready to integrate.`}
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Cookbook: Copy-Paste Solutions
             </h2>
 
@@ -347,7 +348,7 @@ Success! You're ready to integrate.`}
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Error Messages: The Hidden Documentation
             </h2>
 
@@ -357,8 +358,8 @@ Success! You're ready to integrate.`}
 
             <div className="my-12 grid md:grid-cols-2 gap-6">
               <div className="bg-destructive/10 border border-destructive/30 rounded-lg p-6">
-                <div className="text-destructive font-semibold mb-4">❌ Bad Error Message</div>
-                <pre className="bg-background border border-border rounded p-3 text-xs text-destructive mb-3">
+                <div className="text-destructive font-semibold mb-4"><No /> Bad Error Message</div>
+                <pre tabIndex={0} className="bg-background border border-border rounded p-3 text-xs text-destructive mb-3">
 {`{
   "error": "invalid_request",
   "code": 400
@@ -367,8 +368,8 @@ Success! You're ready to integrate.`}
                 <p className="text-muted-foreground text-sm">What's invalid? How do I fix it? No idea.</p>
               </div>
               <div className="bg-primary/5 border border-primary/20 rounded-lg p-6">
-                <div className="text-primary font-semibold mb-4">✓ Good Error Message</div>
-                <pre className="bg-background border border-border rounded p-3 text-xs text-primary mb-3">
+                <div className="text-primary font-semibold mb-4"><Yes /> Good Error Message</div>
+                <pre tabIndex={0} className="bg-background border border-border rounded p-3 text-xs text-primary mb-3">
 {`{
   "error": "invalid_request",
   "message": "amount must be an integer in cents",
@@ -381,7 +382,7 @@ Success! You're ready to integrate.`}
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Framework-Specific Guides
             </h2>
 
@@ -415,7 +416,7 @@ Success! You're ready to integrate.`}
               Each guide should be a complete, working implementation for that framework. Not generic code with notes like "adapt this for your framework."
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Testing Your Docs: The 20-Minute Rule
             </h2>
 
@@ -445,7 +446,7 @@ Success! You're ready to integrate.`}
               If they can't, your docs failed. Watch where they get stuck. That's where you need better examples, clearer explanations, or more obvious navigation.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Metrics That Matter
             </h2>
 
@@ -471,7 +472,7 @@ Success! You're ready to integrate.`}
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Common Documentation Mistakes
             </h2>
 
@@ -500,9 +501,9 @@ Success! You're ready to integrate.`}
             </div>
 
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
@@ -527,9 +528,9 @@ Success! You're ready to integrate.`}
           </div>
 
           <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-            <h3 className="text-2xl font-bold text-foreground mb-4">Integrations that stall on the docs</h3>
+            <h3 className="text-2xl font-medium text-foreground mb-4">Integrations that stall on the docs</h3>
             <p className="text-muted-foreground mb-6">If partners take hours to integrate with your product, the docs are part of the product experience. I can help you find where they get stuck. Thirty minutes, no deck.</p>
-            <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+            <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 Talk through your product bet
             </Link>
           </div>

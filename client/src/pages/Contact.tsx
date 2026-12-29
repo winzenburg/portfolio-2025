@@ -1,3 +1,4 @@
+import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -218,11 +219,11 @@ export default function Contact() {
       <Section id="contact-form" tone="slate" labelledBy="contact-form-heading">
         <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-7">
-            <div className="mb-6 rounded-sm border border-ink/15 bg-studio-card p-6 text-ink md:p-7">
-              <p className="text-sm font-medium uppercase tracking-[0.14em] text-muted-foreground">
+            <div className="ds-card ds-card--default mb-6 p-6 md:p-7">
+              <p className="text-sm font-medium uppercase tracking-[0.1em] text-muted-foreground">
                 Prefer a call
               </p>
-              <p className="mt-2 leading-relaxed text-ink-muted">
+              <p className="mt-2 leading-relaxed text-muted-foreground">
                 Book a 30-minute conversation. No deck. Bring the product
                 decision you are weighing.
               </p>
@@ -241,10 +242,10 @@ export default function Contact() {
                 </a>
               </Button>
             </div>
-            <div className="rounded-sm border border-ink/15 bg-studio-card p-7 text-ink md:p-10">
+            <div className="ds-card ds-card--default p-7 md:p-10">
               <h2
                 id="contact-form-heading"
-                className="text-2xl font-bold text-foreground"
+                className="text-2xl font-medium text-foreground"
               >
                 {playbookInfo ? "Request your playbook" : copy.formHeading}
               </h2>
@@ -252,9 +253,9 @@ export default function Contact() {
               {/* Always mounted so the confirmation is announced when it lands. */}
               <div aria-live="polite">
                 {submitted ? (
-                  <div className="mt-6 border-l-2 border-verm-text bg-studio-card p-6 text-ink md:p-7">
-                    <h3 className="text-xl font-bold text-ink">Message sent</h3>
-                    <p className="mt-2 max-w-md leading-relaxed text-ink">
+                  <div className="mt-6 border-l-2 border-clay bg-card p-6 text-foreground md:p-7">
+                    <h3 className="text-xl font-medium text-foreground">Message sent</h3>
+                    <p className="mt-2 max-w-md leading-relaxed text-foreground">
                       {intent === "consulting" ? (
                         <>Thanks. I&apos;ll reply and we&apos;ll find a 30-minute slot.</>
                       ) : (
@@ -281,7 +282,7 @@ export default function Contact() {
                   {/* role="alert" so a failed send is announced straight away. */}
                   <div role="alert">
                     {submitFailed ? (
-                      <div className="mt-6 border-l-2 border-verm-text p-5 text-ink">
+                      <div className="mt-6 border-l-2 border-clay p-5 text-foreground">
                         <p className="font-bold">That didn&apos;t send.</p>
                         <p className="mt-1 leading-relaxed">
                           Nothing was lost, so you can try again. If it keeps
@@ -374,12 +375,12 @@ export default function Contact() {
                     </p>
                     <div className="grid gap-6 sm:grid-cols-2">
                       <div>
-                        <label
+                        <Label
                           htmlFor="name"
-                          className="mb-2 block text-sm font-medium text-muted-foreground"
+                          className="mb-2 block"
                         >
                           Name *
-                        </label>
+                        </Label>
                         <Input
                           id="name"
                           name="name"
@@ -392,12 +393,12 @@ export default function Contact() {
                         />
                       </div>
                       <div>
-                        <label
+                        <Label
                           htmlFor="email"
-                          className="mb-2 block text-sm font-medium text-muted-foreground"
+                          className="mb-2 block"
                         >
                           Email *
-                        </label>
+                        </Label>
                         <Input
                           id="email"
                           name="email"
@@ -410,12 +411,12 @@ export default function Contact() {
                         />
                       </div>
                       <div>
-                        <label
+                        <Label
                           htmlFor="company"
-                          className="mb-2 block text-sm font-medium text-muted-foreground"
+                          className="mb-2 block"
                         >
                           Company
-                        </label>
+                        </Label>
                         <Input
                           id="company"
                           name="company"
@@ -427,12 +428,12 @@ export default function Contact() {
                         />
                       </div>
                       <div>
-                        <label
+                        <Label
                           htmlFor="role"
-                          className="mb-2 block text-sm font-medium text-muted-foreground"
+                          className="mb-2 block"
                         >
                           Role
-                        </label>
+                        </Label>
                         <Input
                           id="role"
                           name="role"
@@ -445,12 +446,12 @@ export default function Contact() {
                       </div>
                     </div>
                     <div>
-                      <label
+                      <Label
                         htmlFor="timing"
-                        className="mb-2 block text-sm font-medium text-muted-foreground"
+                        className="mb-2 block"
                       >
                         Rough timing
-                      </label>
+                      </Label>
                       <select
                         id="timing"
                         name="timing"
@@ -458,7 +459,7 @@ export default function Contact() {
                         onChange={(e) =>
                           setFormData({ ...formData, timing: e.target.value })
                         }
-                        className="border-input h-11 w-full rounded-md border bg-transparent px-3 text-base text-foreground"
+                        className="ds-input ds-input--md"
                       >
                         <option value="">Optional</option>
                         <option value="this-month">This month</option>
@@ -467,12 +468,12 @@ export default function Contact() {
                       </select>
                     </div>
                     <div>
-                      <label
+                      <Label
                         htmlFor="message"
-                        className="mb-2 block text-sm font-medium text-muted-foreground"
+                        className="mb-2 block"
                       >
                         {copy.messageLabel} *
-                      </label>
+                      </Label>
                       <Textarea
                         id="message"
                         name="message"
@@ -513,8 +514,8 @@ export default function Contact() {
           </div>
 
           <div className="space-y-6 lg:col-span-5">
-            <div className="rounded-xl border border-border/60 bg-background/40 p-7">
-              <h3 className="mb-5 text-xs uppercase tracking-[0.16em] text-muted-foreground">
+            <div className="rounded-lg border border-border/60 bg-background/40 p-7">
+              <h3 className="mb-5 text-xs uppercase tracking-[0.1em] text-muted-foreground">
                 Direct lines
               </h3>
               <ul className="divide-y divide-border/60 border-t border-border/60">
@@ -567,8 +568,8 @@ export default function Contact() {
               </ul>
             </div>
 
-            <div className="rounded-xl border border-border/60 bg-background/40 p-7">
-              <h3 className="mb-5 text-xs uppercase tracking-[0.16em] text-muted-foreground">
+            <div className="rounded-lg border border-border/60 bg-background/40 p-7">
+              <h3 className="mb-5 text-xs uppercase tracking-[0.1em] text-muted-foreground">
                 What to expect
               </h3>
               <ul className="space-y-3 border-t border-border/60 pt-5">

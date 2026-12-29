@@ -1,0 +1,197 @@
+/*
+ * Brand layer: Ryan Winzenburg's brand on top of Kinetic UI Essential.
+ *
+ * The same kind of file a client gets. Components and page styles never hold a
+ * color; they read Kinetic UI's role names, and this file says what each role
+ * is in light, in dark, and on the one soft blue band.
+ *
+ * How the colors were set (OKLCH):
+ * - Cobalt leads. It's the only color for buttons and links.
+ * - Clay supports: labels and small marks. It has the same color strength as
+ *   the cobalt (chroma 0.105), so the two sit together and neither shouts.
+ * - Success, caution and problem share one strength too, and never decorate.
+ * - No pure black or white behind text. On dark, text is held to about 9 to 11:1
+ *   and set slightly heavier, because brighter text glows and blurs
+ *   (halation), most of all for people with astigmatism.
+ *
+ * Every text and background pair below clears WCAG AA (4.5:1). Control edges
+ * clear 3:1. scripts/check-brand-contrast.mjs checks them.
+ */
+
+:root[data-brand="winzenburg"] {
+  --ds-sig-typography-font-family-display: "Fraunces", Georgia, serif;
+  --ds-sig-typography-font-family-heading: "Fraunces", Georgia, serif;
+  --ds-sig-typography-font-family-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --ds-sig-radius-sm: 4px;
+  --ds-sig-radius-md: 6px;
+  --ds-sig-radius-lg: 8px;
+  --ds-sig-radius-xl: 12px;
+  --ds-sig-radius-control: 6px;
+  --ds-font-weight-regular: 400;
+}
+
+/* Light: the default. */
+:root[data-brand="winzenburg"] {
+  --ds-color-bg: #fbf8f2;
+  --ds-color-bg-surface: #fefdfa;
+  --ds-color-bg-sunken: #f3f0e7;
+  --ds-color-bg-muted: #f3f0e7;
+  --ds-color-bg-elevated: #fefefc;
+  --ds-color-fg: #1d2b3b;
+  --ds-color-fg-muted: #475463;
+  --ds-color-fg-subtle: #475463;
+  --ds-color-border: #dedad1;
+  --ds-color-border-light: #dedad1;
+  --ds-color-border-muted: #dedad1;
+  --ds-color-border-strong: #c2bdb2;
+  --ds-color-border-input: #81796d;
+  --ds-color-brand-primary: #255088;
+  --ds-color-brand-on-primary: #ffffff;
+  --ds-color-brand-accent: #944c30;
+  --ds-color-focus: #255088;
+  --ds-color-scrim: rgb(29 43 59 / 0.45);
+  --ds-color-status-success: #30724e;
+  --ds-color-status-on-success: #ffffff;
+  --ds-color-status-success-fg: #1e5a3c;
+  --ds-color-status-success-bg: #e5f5ea;
+  --brand-success-line: #a1c9b0;
+  --ds-color-status-warning: #c08e43;
+  --ds-color-status-on-warning: #1d2b3b;
+  --ds-color-status-warning-fg: #6e4b10;
+  --ds-color-status-warning-bg: #fbf0d9;
+  --brand-warning-line: #ddc08c;
+  --ds-color-status-danger: #a43b38;
+  --ds-color-status-on-danger: #ffffff;
+  --ds-color-status-error-fg: #8e3231;
+  --ds-color-status-error-bg: #fdeceb;
+  --brand-danger-line: #e9b5b3;
+  --ds-color-status-info: #255088;
+  --ds-color-status-on-info: #ffffff;
+  --ds-color-error: #a43b38;
+
+  --brand-note-tint: #e8f1fb;
+  --brand-note-line: #acc7e4;
+  --brand-clay-tint: #fbede5;
+  --brand-clay-line: #e6bda9;
+  --brand-clay-mark: #cc7a54;
+
+  --ds-elevation-1-surface: #fefdfa;
+  --ds-elevation-2-surface: #fefefc;
+  --ds-elevation-3-surface: #fefefc;
+  --ds-shadow-xs: 0 1px 2px rgb(29 43 59 / 0.05);
+  --ds-shadow-sm: 0 1px 2px rgb(29 43 59 / 0.05);
+  --ds-shadow-md: 0 2px 8px -2px rgb(29 43 59 / 0.10);
+  --ds-shadow-lg: 0 10px 24px -8px rgb(29 43 59 / 0.16);
+  --ds-focus-color: #255088;
+}
+
+/* Dark: follows the visitor's device, or the switch in the header. */
+:root[data-brand="winzenburg"][data-theme="dark"] {
+  --ds-color-bg: #1d2833;
+  --ds-color-bg-surface: #283440;
+  --ds-color-bg-sunken: #242f3b;
+  --ds-color-bg-muted: #242f3b;
+  --ds-color-bg-elevated: #2d3b48;
+  --ds-color-fg: #dcd9d2;
+  --ds-color-fg-muted: #bdb8af;
+  --ds-color-fg-subtle: #bdb8af;
+  --ds-color-border: #3f4c59;
+  --ds-color-border-light: #3f4c59;
+  --ds-color-border-muted: #3f4c59;
+  --ds-color-border-strong: #586572;
+  --ds-color-border-input: #7d8792;
+  --ds-color-brand-primary: #91bff0;
+  --ds-color-brand-on-primary: #14202d;
+  --ds-color-brand-accent: #e6ac86;
+  --ds-color-focus: #91bff0;
+  --ds-color-scrim: rgb(10 15 21 / 0.6);
+  --ds-color-status-success: #7cc499;
+  --ds-color-status-on-success: #14202d;
+  --ds-color-status-success-fg: #8fcfa8;
+  --ds-color-status-success-bg: #283d34;
+  --brand-success-line: #446352;
+  --ds-color-status-warning: #dcb46e;
+  --ds-color-status-on-warning: #14202d;
+  --ds-color-status-warning-fg: #e0bf84;
+  --ds-color-status-warning-bg: #423826;
+  --brand-warning-line: #6d5b3d;
+  --ds-color-status-danger: #e99390;
+  --ds-color-status-on-danger: #14202d;
+  --ds-color-status-error-fg: #f0a8a5;
+  --ds-color-status-error-bg: #4c3131;
+  --brand-danger-line: #815151;
+  --ds-color-status-info: #91bff0;
+  --ds-color-status-on-info: #14202d;
+  --ds-color-error: #e99390;
+
+  --brand-note-tint: #283c51;
+  --brand-note-line: #496684;
+  --brand-clay-tint: #47352a;
+  --brand-clay-line: #755644;
+  --brand-clay-mark: #d18c65;
+
+  --ds-elevation-1-surface: #283440;
+  --ds-elevation-2-surface: #2d3b48;
+  --ds-elevation-3-surface: #2d3b48;
+  --ds-shadow-xs: none;
+  --ds-shadow-sm: none;
+  --ds-shadow-md: 0 4px 10px -4px rgb(0 0 0 / 0.35);
+  --ds-shadow-lg: 0 10px 24px -8px rgb(0 0 0 / 0.45);
+  --ds-focus-color: #91bff0;
+}
+
+/* The band: one softer blue section that closes a page. Everything inside it
+   reads the same role names, so cards, links and buttons need no special case. */
+:root[data-brand="winzenburg"] .site-band {
+  --ds-color-bg: #26384c;
+  --ds-color-bg-surface: #2f4357;
+  --ds-color-bg-sunken: #2c3f53;
+  --ds-color-bg-muted: #2c3f53;
+  --ds-color-bg-elevated: #33475b;
+  --ds-color-fg: #e7e2da;
+  --ds-color-fg-muted: #d3cfc5;
+  --ds-color-fg-subtle: #d3cfc5;
+  --ds-color-border: #4a5d71;
+  --ds-color-border-light: #4a5d71;
+  --ds-color-border-muted: #4a5d71;
+  --ds-color-border-strong: #63778c;
+  --ds-color-border-input: #8b9aab;
+  --ds-color-brand-primary: #a5ccf4;
+  --ds-color-brand-on-primary: #14202d;
+  --ds-color-brand-accent: #ebb896;
+  --ds-color-focus: #a5ccf4;
+  --ds-color-scrim: rgb(10 15 21 / 0.6);
+  --ds-color-status-success: #7cc499;
+  --ds-color-status-on-success: #14202d;
+  --ds-color-status-success-fg: #8fcfa8;
+  --ds-color-status-success-bg: #283d34;
+  --brand-success-line: #446352;
+  --ds-color-status-warning: #dcb46e;
+  --ds-color-status-on-warning: #14202d;
+  --ds-color-status-warning-fg: #e0bf84;
+  --ds-color-status-warning-bg: #423826;
+  --brand-warning-line: #6d5b3d;
+  --ds-color-status-danger: #e99390;
+  --ds-color-status-on-danger: #14202d;
+  --ds-color-status-error-fg: #f0a8a5;
+  --ds-color-status-error-bg: #4c3131;
+  --brand-danger-line: #815151;
+  --ds-color-status-info: #a5ccf4;
+  --ds-color-status-on-info: #14202d;
+  --ds-color-error: #e99390;
+
+  --brand-note-tint: #283c51;
+  --brand-note-line: #496684;
+  --brand-clay-tint: #47352a;
+  --brand-clay-line: #755644;
+  --brand-clay-mark: #d18c65;
+
+  --ds-elevation-1-surface: #2f4357;
+  --ds-elevation-2-surface: #33475b;
+  --ds-elevation-3-surface: #33475b;
+  --ds-shadow-xs: none;
+  --ds-shadow-sm: none;
+  --ds-shadow-md: 0 4px 10px -4px rgb(0 0 0 / 0.35);
+  --ds-shadow-lg: 0 10px 24px -8px rgb(0 0 0 / 0.45);
+  --ds-focus-color: #a5ccf4;
+}

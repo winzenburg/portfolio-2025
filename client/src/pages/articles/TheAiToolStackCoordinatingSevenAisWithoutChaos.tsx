@@ -52,7 +52,7 @@ export default function AIToolStackArticle() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The AI Tool Stack: Coordinating Seven AIs Without Chaos
             </h1>
           </div>
@@ -62,8 +62,8 @@ export default function AIToolStackArticle() {
 
         {/* Hero Section */}
         <div className="mb-12">
-          <div className="bg-primary/5 rounded-xl p-8 mb-8">
-            <h2 className="text-2xl font-bold text-foreground mb-4">
+          <div className="bg-primary/5 rounded-lg p-8 mb-8">
+            <h2 className="text-2xl font-medium text-foreground mb-4">
               Using multiple AI tools sounds like a nightmare. Here's how I orchestrate them with clear lanes and zero overlap.
             </h2>
           </div>
@@ -89,7 +89,7 @@ export default function AIToolStackArticle() {
 
         <p>Now I run the opposite: <strong>a coordinated AI tool stack with clear lanes, explicit handoffs, and systematic routing</strong>.</p>
 
-        <div className="bg-muted/50 border-l-4 border-green-400 px-6 pt-4 pb-5 my-8">
+        <div className="bg-muted/50 border-l-4 border-success-solid px-6 pt-4 pb-5 my-8">
           <p className="text-primary font-semibold">
             "Each tool has a single purpose. No overlap. Information flows through a documented pipeline."
           </p>
@@ -135,8 +135,8 @@ export default function AIToolStackArticle() {
 
         <p><strong>No System of Record</strong>: Your best insights live in ChatGPT conversations from three months ago. Good luck finding them. Knowledge becomes tribal, trapped in chat logs that nobody can search.</p>
 
-        <div className="bg-destructive/20 border-l-4 border-red-400 px-6 pt-4 pb-5 my-8">
-          <p className="text-red-300">
+        <div className="bg-destructive/20 border-l-4 border-destructive-solid px-6 pt-4 pb-5 my-8">
+          <p className="text-destructive">
             <strong></strong> The real cost of chaos: I tracked my tool usage for one week. 47% of queries were duplicates across different tools. That's $200/month in wasted API credits.
           </p>
         </div>
@@ -163,7 +163,7 @@ export default function AIToolStackArticle() {
 
         <p>Each tool has a single, non-overlapping purpose. Here's my current setup:</p>
 
-        <div className="overflow-x-auto my-8">
+        <div tabIndex={0} role="region" aria-label="Table, scrolls sideways" className="overflow-x-auto my-8">
           <table className="min-w-full bg-muted border border-border">
             <thead className="bg-muted/30">
               <tr>
@@ -172,7 +172,7 @@ export default function AIToolStackArticle() {
                 <th className="px-6 py-3 text-left text-xs font-medium text-muted-foreground uppercase tracking-wider">Never Used For</th>
               </tr>
             </thead>
-            <tbody className="bg-muted divide-y divide-slate-700">
+            <tbody className="bg-muted divide-y divide-border">
               <tr>
                 <td className="px-6 py-4 whitespace-nowrap font-medium text-foreground">Manus.im</td>
                 <td className="px-6 py-4 text-sm text-foreground">Niche narrative research, pain mining, JTBD seeds</td>
@@ -336,7 +336,7 @@ export default function AIToolStackArticle() {
         <p><strong>Workflow examples</strong>:</p>
 
         <div className="bg-muted/50 rounded-lg p-6 my-8">
-          <h4 className="font-semibold text-green-900 mb-3">Variant generation:</h4>
+          <h4 className="font-semibold text-success mb-3">Variant generation:</h4>
           <p className="text-primary mb-2"><strong>Prompt</strong>: "Generate 20 headline variants for a habit tracker targeting burned-out remote workers. Emphasize calm, non-judgmental tone."</p>
           <p className="text-primary mb-2"><strong>Output</strong>: 20 headlines in 30 seconds</p>
           <p className="text-primary"><strong>Next</strong>: Human selects top 5 → Claude refines → Cursor saves final</p>
@@ -352,7 +352,7 @@ export default function AIToolStackArticle() {
 
         <p>Claude is my "convergent thinking" machine. When I need depth, nuance, and critical analysis, Claude is mandatory.</p>
 
-        <div className="bg-muted/50 border-l-4 border-yellow-400 px-6 pt-4 pb-5 my-8">
+        <div className="bg-muted/50 border-l-4 border-warning-solid px-6 pt-4 pb-5 my-8">
           <p className="text-primary font-semibold">
             "Claude critique saved me from launching a fundamentally flawed pricing strategy. ChatGPT would have said it looked great."
           </p>
@@ -360,7 +360,7 @@ export default function AIToolStackArticle() {
 
         <p><strong>Mandatory Claude review workflow</strong>:</p>
 
-        <div className="bg-amber-50 rounded-lg p-6 my-8">
+        <div className="bg-warning-tint rounded-lg p-6 my-8">
           <p className="font-semibold mb-2">Context: Opportunity Score = 8.2, considering PROCEED verdict</p>
           <p className="mb-2"><strong>Prompt</strong>: "Red-team this opportunity analysis. Challenge assumptions. What could I be missing?"</p>
           <p className="mb-2"><strong>Output</strong>: Critical review, alternative interpretations, risk assessment</p>
@@ -383,7 +383,7 @@ export default function AIToolStackArticle() {
 
         <p>Here's how I decide which tool to use (I literally have this printed next to my monitor):</p>
 
-        <div className="bg-indigo-50 rounded-lg p-6 my-8">
+        <div className="bg-note-tint rounded-lg p-6 my-8">
           <div className="font-mono text-sm">
             <p><strong>START → Need content/assets?</strong></p>
             <div className="ml-4 mt-2">
@@ -408,7 +408,7 @@ export default function AIToolStackArticle() {
 
         <p><strong>For overlapping cases</strong> (ChatGPT vs Claude):</p>
 
-        <div className="bg-indigo-50 rounded-lg p-6 my-8">
+        <div className="bg-note-tint rounded-lg p-6 my-8">
           <div className="font-mono text-sm">
             <p><strong>Need text generation?</strong></p>
             <div className="ml-4 mt-2">
@@ -428,7 +428,7 @@ export default function AIToolStackArticle() {
 
         <div className="grid md:grid-cols-2 gap-6 my-8">
           <div className="bg-muted/50 border border-border rounded-lg p-6">
-            <h4 className="font-semibold text-green-900 mb-3">Efficiency Gains</h4>
+            <h4 className="font-semibold text-success mb-3">Efficiency Gains</h4>
             <ul className="text-primary space-y-2">
               <li>Discovery phase: 8-12 hours (was 20-30 hours)</li>
               <li>Landing page copy: 2 hours (was 6-8 hours)</li>
@@ -446,12 +446,12 @@ export default function AIToolStackArticle() {
           </div>
         </div>
 
-        <div className="bg-purple-50 border border-purple-200 rounded-lg p-6 my-8">
-          <h4 className="font-semibold text-purple-900 mb-3">ROI Analysis</h4>
-          <p className="text-purple-800 mb-2"><strong>Cost</strong>: $260-340/month for 7-tool stack</p>
-          <p className="text-purple-800 mb-2"><strong>Time saved</strong>: ~40 hours/month</p>
-          <p className="text-purple-800 mb-2"><strong>Value</strong>: ~$8,000/month (at $200/hr)</p>
-          <p className="text-purple-800 font-semibold"><strong>ROI</strong>: 30x return on investment</p>
+        <div className="bg-clay-tint border border-clay-line rounded-lg p-6 my-8">
+          <h4 className="font-semibold text-clay mb-3">ROI Analysis</h4>
+          <p className="text-clay mb-2"><strong>Cost</strong>: $260-340/month for 7-tool stack</p>
+          <p className="text-clay mb-2"><strong>Time saved</strong>: ~40 hours/month</p>
+          <p className="text-clay mb-2"><strong>Value</strong>: ~$8,000/month (at $200/hr)</p>
+          <p className="text-clay font-semibold"><strong>ROI</strong>: 30x return on investment</p>
         </div>
 
         <p>But the biggest win isn't the numbers, it's the decision clarity. I never wonder "which tool should I use?" anymore. I never lose insights in chat logs. I never waste time reconciling conflicting outputs from different tools.</p>
@@ -528,7 +528,7 @@ export default function AIToolStackArticle() {
 
         <p><strong>Target</strong>: &lt;$500/month for 5-7 tool stack (reasonable for a small team or solo founder).</p>
 
-        <div className="bg-muted/50 border-l-4 border-yellow-400 px-6 pt-4 pb-5 my-8">
+        <div className="bg-muted/50 border-l-4 border-warning-solid px-6 pt-4 pb-5 my-8">
           <p className="text-primary">
             <strong>Time investment</strong>: 10-15 hours upfront to design the system. I spent a weekend documenting tool lanes, routing rules, and handoff protocols. Best weekend I've spent this year.
           </p>
@@ -596,8 +596,8 @@ export default function AIToolStackArticle() {
 
         <p>Using multiple AI tools sounds like a nightmare. With clear lanes, explicit routing, and systematic handoffs, it becomes a competitive advantage.</p>
 
-        <div className="bg-indigo-50 border-l-4 border-indigo-400 px-6 pt-4 pb-5 my-8">
-          <p className="text-indigo-800 font-semibold text-lg">
+        <div className="bg-note-tint border-l-4 border-primary px-6 pt-4 pb-5 my-8">
+          <p className="text-primary font-semibold text-lg">
             "The future isn't about finding the one perfect AI tool, it's about orchestrating multiple specialized tools into a coherent workflow."
           </p>
         </div>
@@ -607,13 +607,13 @@ export default function AIToolStackArticle() {
         <p>Stop treating AI tools like a collection. Start treating them like a team.</p>
 
         {/* CTA Section */}
-        <div className="bg-gradient-to-r from-blue-600 to-indigo-600 rounded-xl p-8 text-foreground mt-12">
-          <h3 className="text-2xl font-bold mb-4">Ready to coordinate your AI tool chaos?</h3>
-          <p className="text-blue-100 mb-6">
+        <div className="site-band mt-12 rounded-lg p-8">
+          <h3 className="text-2xl font-medium mb-4">Ready to coordinate your AI tool chaos?</h3>
+          <p className="mb-6 text-muted-foreground">
             The AI Tool Orchestration Framework includes tool lane templates, routing decision trees, 
             and how I keep the cost down.
           </p>
-          <button className="bg-muted text-primary font-semibold px-6 py-3 rounded-lg hover:bg-primary/5 transition-colors">
+          <button type="button" className="ds-button ds-button--primary ds-button--lg">
             Open the framework
           </button>
         </div>

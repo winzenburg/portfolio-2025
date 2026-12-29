@@ -1,57 +1,88 @@
 import * as React from "react";
-import { Slot } from "@radix-ui/react-slot";
-import { cva, type VariantProps } from "class-variance-authority";
-
+import {
+  Button as KineticButton,
+  buttonVariants as kineticButtonVariants,
+  type ButtonSize,
+  type ButtonVariant,
+} from "@/kinetic/components/Button";
 import { cn } from "@/lib/utils";
 
-const buttonVariants = cva(
-  "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-sm border border-transparent font-sans text-[15px] font-medium tracking-wide transition-colors duration-200 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus aria-invalid:border-destructive",
-  {
-    variants: {
-      variant: {
-        default: "bg-navy text-band hover:bg-ink",
-        destructive:
-          "bg-destructive text-white hover:bg-destructive/90",
-        outline:
-          "border-line bg-transparent text-ink hover:border-navy hover:bg-navy hover:text-band",
-        secondary:
-          "border-line bg-transparent text-ink hover:border-ink hover:bg-paper",
-        ghost: "border-transparent text-ink hover:bg-ink/5",
-        link: "border-transparent text-cobalt underline-offset-4 hover:underline",
-      },
-      size: {
-        default: "min-h-11 px-5 py-2 has-[>svg]:px-4",
-        sm: "min-h-9 gap-1.5 px-3 text-sm has-[>svg]:px-2.5",
-        lg: "min-h-12 px-6 text-[17px] has-[>svg]:px-5",
-        icon: "size-11",
-        "icon-sm": "size-9",
-        "icon-lg": "size-12",
-      },
-    },
-    defaultVariants: {
-      variant: "default",
-      size: "default",
-    },
-  }
-);
+/**
+ * The site's button is Kinetic UI's. This file only keeps the names the pages
+ * already use (`default`, `outline`, `ghost`, `icon`) and maps them across.
+ */
+type Variant =
+  | "default"
+  | "destructive"
+  | "outline"
+  | "secondary"
+  | "ghost"
+  | "link";
+type Size = "default" | "sm" | "lg" | "icon" | "icon-sm" | "icon-lg";
+
+const VARIANTS: Record<Exclude<Variant, "link">, ButtonVariant> = {
+  default: "primary",
+  destructive: "destructive",
+  outline: "secondary",
+  secondary: "secondary",
+  ghost: "tertiary",
+};
+
+const SIZES: Record<Size, { size: ButtonSize; className?: string }> = {
+  default: { size: "md" },
+  sm: { size: "sm" },
+  lg: { size: "lg" },
+  icon: { size: "md", className: "size-11 p-0" },
+  "icon-sm": { size: "sm", className: "size-9 p-0" },
+  "icon-lg": { size: "lg", className: "size-12 p-0" },
+};
+
+const LINK =
+  "inline-flex min-h-11 items-center gap-2 font-semibold text-primary underline-offset-4 hover:underline";
+
+interface VariantOptions {
+  variant?: Variant | null;
+  size?: Size | null;
+  className?: string;
+}
+
+function buttonVariants({ variant, size, className }: VariantOptions = {}) {
+  if (variant === "link") return cn(LINK, className);
+  const mapped = SIZES[size ?? "default"];
+  return cn(
+    kineticButtonVariants({
+      variant: VARIANTS[variant ?? "default"],
+      size: mapped.size,
+    }),
+    mapped.className,
+    className
+  );
+}
 
 function Button({
   className,
   variant,
   size,
   asChild = false,
+  type,
   ...props
-}: React.ComponentProps<"button"> &
-  VariantProps<typeof buttonVariants> & {
-    asChild?: boolean;
-  }) {
-  const Comp = asChild ? Slot : "button";
+}: React.ComponentProps<"button"> & VariantOptions & { asChild?: boolean }) {
+  const mapped = SIZES[size ?? "default"];
 
   return (
-    <Comp
+    <KineticButton
       data-slot="button"
       data-variant={variant ?? "default"}
-      className={cn(buttonVariants({ variant, size, className }))}
+      variant={variant === "link" ? "tertiary" : VARIANTS[variant ?? "default"]}
+      size={mapped.size}
+      asChild={asChild}
+      // A bare <button> in a form submits it, and pages here rely on that.
+      type={type ?? "submit"}
+      className={cn(
+        variant === "link" && "ds-button--link",
+        mapped.className,
+        className
+      )}
       {...props}
     />
   );

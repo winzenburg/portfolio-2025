@@ -1,3 +1,4 @@
+import { Caution, No, Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -52,7 +53,7 @@ export default function KillGreenlightRitual() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Kill/Greenlight Ritual: Staying Ruthless About Portfolio Quality
             </h1>
           </div>
@@ -75,10 +76,10 @@ export default function KillGreenlightRitual() {
           When I finally forced myself to look at the numbers honestly, the story was brutal:
         </p>
 
-        <div className="bg-destructive/20 border-l-4 border-red-400 px-6 pt-4 pb-5 my-8">
+        <div className="bg-destructive/20 border-l-4 border-destructive-solid px-6 pt-4 pb-5 my-8">
           <div className="space-y-2">
-            <p className="text-red-300 font-medium">The Hard Truth:</p>
-            <ul className="text-red-200 space-y-1">
+            <p className="text-destructive font-medium">The Hard Truth:</p>
+            <ul className="text-destructive space-y-1">
               <li><strong>Portfolio Score:</strong> 22/40 (barely above my kill threshold of 20)</li>
               <li><strong>Opportunity Score:</strong> 7.2/10 (below my 8.0 proceed threshold)</li>
               <li><strong>Validation Results:</strong> 200 signups (needed 500), 4% prepayment conversion (needed 10%)</li>
@@ -98,7 +99,7 @@ export default function KillGreenlightRitual() {
           Two weeks later, I started working on a habit tracker that scored 32/40 with an 8.5/10 opportunity score. It hit every validation threshold in four weeks. Now it's in production.
         </p>
 
-        <div className="bg-muted/50 border-l-4 border-green-400 px-6 pt-4 pb-5 my-8">
+        <div className="bg-muted/50 border-l-4 border-success-solid px-6 pt-4 pb-5 my-8">
           <p className="text-primary font-medium mb-2">The Breakthrough Realization:</p>
           <p className="text-foreground">
             The meal planner would have consumed six more months and failed anyway. The habit tracker succeeded because I started it instead of doubling down on mediocrity.
@@ -324,14 +325,14 @@ export default function KillGreenlightRitual() {
           <ul className="mb-4 space-y-1">
             <li>Score: 32/40 (Top Priority)</li>
             <li>Opportunity Score: 8.5/10 (above threshold)</li>
-            <li>Validation: 104 signups (threshold: 100 ✅), 11.5% prepayment (threshold: 10% ✅)</li>
+            <li>Validation: 104 signups (threshold: 100 <Yes />), 11.5% prepayment (threshold: 10% <Yes />)</li>
             <li>Velocity: Hit thresholds in week 3 (ahead of 4-week plan)</li>
           </ul>
 
           <p className="mb-2"><strong>My internal monologue:</strong></p>
           <p className="mb-4 italic">"Validation passed. Users are paying. Feedback is enthusiastic. This is a no-brainer."</p>
 
-          <div className="bg-green-100 p-3 rounded border-l-4 border-green-400">
+          <div className="bg-success-tint p-3 rounded border-l-4 border-success-solid">
             <p className="text-primary font-medium">Decision: GREENLIGHT → Move to build phase</p>
           </div>
         </div>
@@ -343,7 +344,7 @@ export default function KillGreenlightRitual() {
           <ul className="mb-4 space-y-1">
             <li>Score: 22/40 (Medium Priority, barely above kill threshold)</li>
             <li>Opportunity Score: 7.2/10 (below 8.0 threshold)</li>
-            <li>Validation: 200 signups (threshold: 500 ❌), 4% prepayment (threshold: 10% ❌)</li>
+            <li>Validation: 200 signups (threshold: 500 <No />), 4% prepayment (threshold: 10% <No />)</li>
             <li>Velocity: Week 4, significantly behind pace</li>
           </ul>
 
@@ -358,8 +359,8 @@ export default function KillGreenlightRitual() {
             <li>Better idea waiting in backlog (fintech SaaS, score 28/40)</li>
           </ul>
 
-          <div className="bg-red-100 p-3 rounded border-l-4 border-red-400">
-            <p className="text-red-300 font-medium">Decision: KILL → Not worth 4 more weeks</p>
+          <div className="bg-destructive-tint p-3 rounded border-l-4 border-destructive-solid">
+            <p className="text-destructive font-medium">Decision: KILL → Not worth 4 more weeks</p>
           </div>
         </div>
 
@@ -380,15 +381,15 @@ export default function KillGreenlightRitual() {
         <div className="bg-muted/50 p-6 rounded-lg font-mono text-sm my-8">
           <div className="mb-4 font-sans font-semibold">Friday Review Dashboard:</div>
           <div className="space-y-2">
-            <div>📊 Habit Tracker (Score: 32/40 ⭐⭐⭐⭐⭐)</div>
-            <div className="ml-4">Verdict: ✅ PROCEED</div>
-            <div className="ml-4">Validation: 7/7 docs ✅</div>
+            <div>Habit Tracker (Score: 32/40)</div>
+            <div className="ml-4">Verdict: <Yes /> PROCEED</div>
+            <div className="ml-4">Validation: 7/7 docs <Yes /></div>
             <div className="mt-2"></div>
-            <div>📊 Meal Planner (Score: 22/40 ⭐⭐⭐)</div>
-            <div className="ml-4">Verdict: ⚠️ PIVOT (behind pace)</div>
+            <div>Meal Planner (Score: 22/40)</div>
+            <div className="ml-4">Verdict: <Caution /> PIVOT (behind pace)</div>
             <div className="ml-4">Validation: 5/7 docs (results weak)</div>
             <div className="mt-2"></div>
-            <div>📊 Freelancer PM (Score: 28/40 ⭐⭐⭐⭐)</div>
+            <div>Freelancer PM (Score: 28/40)</div>
             <div className="ml-4">Verdict: (pending Opp Score)</div>
             <div className="ml-4">Discovery: 3/4 docs</div>
           </div>
@@ -602,7 +603,7 @@ Date: 2025-12-02`}</div>
           The solution isn't more discipline, it's better systems. Weekly kill/greenlight reviews with clear criteria and visible data make tough decisions easier.
         </p>
 
-        <div className="bg-muted/50 border-l-4 border-green-400 px-6 pt-4 pb-5 my-8">
+        <div className="bg-muted/50 border-l-4 border-success-solid px-6 pt-4 pb-5 my-8">
           <p className="text-primary font-medium mb-2">The Killer Insight:</p>
           <p className="text-foreground">
             Killing bad ideas isn't about admitting failure, it's about protecting your ability to recognize and execute on exceptional opportunities.
@@ -618,12 +619,12 @@ Date: 2025-12-02`}</div>
         </p>
 
         <div className="mt-12 p-6 bg-muted/30 rounded-lg">
-          <h3 className="text-lg font-semibold mb-4">Want the Kill/Greenlight Framework?</h3>
+          <h3 className="text-lg font-medium mb-4">Want the Kill/Greenlight Framework?</h3>
           <p className="mb-4">
             I've documented the exact process, criteria, and templates I use for weekly portfolio reviews. 
             The process, criteria, and templates from my weekly portfolio reviews are written up.
           </p>
-          <div className="flex gap-4">
+          <div className="flex flex-wrap gap-4">
             <span className="inline-block bg-muted/50 border border-border text-muted-foreground px-4 py-2 rounded-lg text-sm">Framework Template</span>
             <span className="inline-block bg-muted/50 border border-border text-muted-foreground px-4 py-2 rounded-lg text-sm">Kill Criteria Checklist</span>
             <span className="inline-block bg-muted/50 border border-border text-muted-foreground px-4 py-2 rounded-lg text-sm">Hub Integration Guide</span>

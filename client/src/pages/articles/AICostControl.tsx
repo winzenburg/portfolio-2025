@@ -1,3 +1,4 @@
+import { Yes } from "@/components/Mark";
 import ResponsiveNav from "@/components/ResponsiveNav";
 import { Link } from "wouter";
 import { ArrowLeft, ArrowRight } from "lucide-react";
@@ -50,7 +51,7 @@ export default function AICostControl() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               AI Cost Control That Doesn't Break Velocity
             </h1>
 
@@ -80,7 +81,7 @@ export default function AICostControl() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Three Levers of AI Cost
             </h2>
 
@@ -107,7 +108,7 @@ export default function AICostControl() {
               </div>
             </div>
 
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               Lever 1: Reduce Calls
             </h3>
 
@@ -119,7 +120,7 @@ export default function AICostControl() {
               This sounds obvious, but it's remarkable how many systems lack these pathways. Users trigger regeneration because there's no way to fetch what was already generated. Operations run twice because the first result wasn't stored in a discoverable way. The "just run it again" pattern becomes the default, and costs multiply.
             </p>
 
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               Lever 2: Reduce Tokens
             </h3>
 
@@ -131,7 +132,7 @@ export default function AICostControl() {
               I've seen prompts that include thousands of tokens of context that the model never actually uses. The context is there "just in case," but it adds up fast. Being disciplined about what goes into a prompt requires more design work upfront but pays off in every subsequent call.
             </p>
 
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               Lever 3: Reduce Waste
             </h3>
 
@@ -141,12 +142,12 @@ export default function AICostControl() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Budgeting That Actually Works
             </h2>
 
@@ -177,7 +178,7 @@ export default function AICostControl() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Caching: The Underrated Superpower
             </h2>
 
@@ -191,15 +192,15 @@ export default function AICostControl() {
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">Cache These</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Deterministic transforms (normalization, parsing)</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Stable inputs (summaries that rarely change)</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Fetch-by-id results (external system is source of truth)</span>
                   </div>
                 </div>
@@ -227,7 +228,7 @@ export default function AICostControl() {
               Avoid caching anything that depends on secrets or user-private context unless you isolate by tenant or user. This sounds obvious but it's easy to accidentally cache something that contains PII or credentials, creating both a security risk and a correctness bug when the wrong data gets served to the wrong user.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Import-First Pattern
             </h2>
 
@@ -246,7 +247,7 @@ export default function AICostControl() {
               This is why I always build import pathways alongside generation pathways. The import path handles failures gracefully, reduces cost, and improves debuggability. It's more work to build both, but the payoff is enormous in production systems that need to stay reliable and affordable.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               A Cost Checklist for AI Steps
             </h2>
 
@@ -285,7 +286,7 @@ export default function AICostControl() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Trade-offs
             </h2>
 
@@ -325,9 +326,9 @@ export default function AICostControl() {
             </p>
 
             <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-              <h3 className="text-2xl font-bold text-foreground mb-4">When the AI bill grows faster than usage</h3>
+              <h3 className="text-2xl font-medium text-foreground mb-4">When the AI bill grows faster than usage</h3>
               <p className="text-muted-foreground mb-6">If retries and rework are driving your AI costs, I can help you find where in the workflow it starts. Thirty minutes, no deck.</p>
-              <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+              <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 Talk through your product bet
               </Link>
             </div>

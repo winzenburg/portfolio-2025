@@ -1,3 +1,4 @@
+import { No, Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -50,7 +51,7 @@ export default function ChoosingAICodingMode() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               Choosing Your AI Coding Mode: Interactive vs Autonomous
             </h1>
 
@@ -74,7 +75,7 @@ export default function ChoosingAICodingMode() {
               I've run over 100 builds across both modes. I've wasted money on autonomous builds that should have been interactive. I've wasted time on interactive sessions that should have been autonomous. This article is the decision framework I wish I'd had from the start.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Understanding the Two Modes
             </h2>
 
@@ -82,7 +83,7 @@ export default function ChoosingAICodingMode() {
               Let's be precise about what each mode actually is:
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Interactive Mode: Human-in-the-Loop
             </h3>
 
@@ -120,7 +121,7 @@ export default function ChoosingAICodingMode() {
               Think of interactive mode as collaborative problem-solving. You provide strategic direction. The AI handles tactical execution. But you're driving the entire time.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Autonomous Mode: Specification-Driven
             </h3>
 
@@ -165,7 +166,7 @@ export default function ChoosingAICodingMode() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Decision Framework
             </h2>
 
@@ -173,7 +174,7 @@ export default function ChoosingAICodingMode() {
               After 100+ builds, I've identified five factors that predict which mode will succeed. Here they are, in order of importance:
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Factor 1: Requirements Clarity (Most Important)
             </h3>
 
@@ -183,7 +184,7 @@ export default function ChoosingAICodingMode() {
 
             <div className="my-12 grid md:grid-cols-2 gap-6">
               <div className="bg-primary/5 border border-primary/20 rounded-lg p-6">
-                <div className="text-primary font-semibold mb-4">✓ Clear Requirements → Autonomous</div>
+                <div className="text-primary font-semibold mb-4"><Yes /> Clear Requirements → Autonomous</div>
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-start gap-3">
                     <span className="text-primary mt-1">→</span>
@@ -200,7 +201,7 @@ export default function ChoosingAICodingMode() {
                 </ul>
               </div>
               <div className="bg-destructive/10 border border-destructive/30 rounded-lg p-6">
-                <div className="text-destructive font-semibold mb-4">✗ Vague Requirements → Interactive</div>
+                <div className="text-destructive font-semibold mb-4"><No /> Vague Requirements → Interactive</div>
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-start gap-3">
                     <span className="text-destructive mt-1">→</span>
@@ -222,7 +223,7 @@ export default function ChoosingAICodingMode() {
               The test: if a junior developer could read your requirements and build the feature without asking clarifying questions, your requirements are clear enough for autonomous mode.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Factor 2: Exploration vs Execution
             </h3>
 
@@ -277,7 +278,7 @@ export default function ChoosingAICodingMode() {
               </div>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Factor 3: Risk Level
             </h3>
 
@@ -290,19 +291,19 @@ export default function ChoosingAICodingMode() {
                 <div className="text-destructive font-semibold mb-4">High Risk → Interactive Always</div>
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-start gap-3">
-                    <span className="text-destructive mt-1">✗</span>
+                    <span className="text-destructive mt-1"><No /></span>
                     <span className="text-muted-foreground">Authentication/authorization logic</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-destructive mt-1">✗</span>
+                    <span className="text-destructive mt-1"><No /></span>
                     <span className="text-muted-foreground">Payment processing</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-destructive mt-1">✗</span>
+                    <span className="text-destructive mt-1"><No /></span>
                     <span className="text-muted-foreground">Database migrations on production data</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-destructive mt-1">✗</span>
+                    <span className="text-destructive mt-1"><No /></span>
                     <span className="text-muted-foreground">Security-critical features</span>
                   </li>
                 </ul>
@@ -311,26 +312,26 @@ export default function ChoosingAICodingMode() {
                 <div className="text-primary font-semibold mb-4">Low Risk → Autonomous OK</div>
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span className="text-muted-foreground">Read-only dashboards</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span className="text-muted-foreground">UI components with no business logic</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span className="text-muted-foreground">Internal tools and admin features</span>
                   </li>
                   <li className="flex items-start gap-3">
-                    <span className="text-primary mt-1">✓</span>
+                    <span className="text-primary mt-1"><Yes /></span>
                     <span className="text-muted-foreground">New features in staging environments</span>
                   </li>
                 </ul>
               </div>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Factor 4: Codebase Familiarity
             </h3>
 
@@ -352,7 +353,7 @@ export default function ChoosingAICodingMode() {
               </div>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Factor 5: Time Arbitrage Opportunity
             </h3>
 
@@ -377,7 +378,7 @@ export default function ChoosingAICodingMode() {
               </ul>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Decision Tree
             </h2>
 
@@ -388,7 +389,7 @@ export default function ChoosingAICodingMode() {
             <div className="my-10 bg-muted/50 border border-border rounded-lg p-8">
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary/20 border border-cyan-500 flex items-center justify-center text-primary font-bold">
+                  <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary/20 border border-primary flex items-center justify-center text-primary font-bold">
                     1
                   </div>
                   <div>
@@ -401,7 +402,7 @@ export default function ChoosingAICodingMode() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary/20 border border-cyan-500 flex items-center justify-center text-primary font-bold">
+                  <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary/20 border border-primary flex items-center justify-center text-primary font-bold">
                     2
                   </div>
                   <div>
@@ -414,7 +415,7 @@ export default function ChoosingAICodingMode() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary/20 border border-cyan-500 flex items-center justify-center text-primary font-bold">
+                  <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary/20 border border-primary flex items-center justify-center text-primary font-bold">
                     3
                   </div>
                   <div>
@@ -427,7 +428,7 @@ export default function ChoosingAICodingMode() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary/20 border border-cyan-500 flex items-center justify-center text-primary font-bold">
+                  <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary/20 border border-primary flex items-center justify-center text-primary font-bold">
                     4
                   </div>
                   <div>
@@ -440,7 +441,7 @@ export default function ChoosingAICodingMode() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary/20 border border-cyan-500 flex items-center justify-center text-primary font-bold">
+                  <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary/20 border border-primary flex items-center justify-center text-primary font-bold">
                     5
                   </div>
                   <div>
@@ -454,7 +455,7 @@ export default function ChoosingAICodingMode() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Real Examples: Right and Wrong Choices
             </h2>
 
@@ -462,26 +463,26 @@ export default function ChoosingAICodingMode() {
               Let me show you where I got this right and where I got it wrong:
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
-              ✅ Right Choice: Admin Dashboard (Autonomous)
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
+              <Yes /> Right Choice: Admin Dashboard (Autonomous)
             </h3>
 
             <div className="my-8 bg-primary/5 border border-primary/20 rounded-lg p-6">
               <div className="space-y-3 text-sm">
                 <div className="flex items-start gap-2">
-                  <span className="text-primary">✓</span>
+                  <span className="text-primary"><Yes /></span>
                   <span className="text-muted-foreground"><strong className="text-foreground">Clear requirements:</strong> "Dashboard shows 5 metrics: active users, revenue, signups, churn, NPS"</span>
                 </div>
                 <div className="flex items-start gap-2">
-                  <span className="text-primary">✓</span>
+                  <span className="text-primary"><Yes /></span>
                   <span className="text-muted-foreground"><strong className="text-foreground">Low risk:</strong> Read-only internal tool</span>
                 </div>
                 <div className="flex items-start gap-2">
-                  <span className="text-primary">✓</span>
+                  <span className="text-primary"><Yes /></span>
                   <span className="text-muted-foreground"><strong className="text-foreground">Existing patterns:</strong> "Follow structure of AnalyticsDashboard.tsx"</span>
                 </div>
                 <div className="flex items-start gap-2">
-                  <span className="text-primary">✓</span>
+                  <span className="text-primary"><Yes /></span>
                   <span className="text-muted-foreground"><strong className="text-foreground">Good arbitrage:</strong> Built overnight while I slept</span>
                 </div>
               </div>
@@ -490,50 +491,50 @@ export default function ChoosingAICodingMode() {
               </div>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
-              ❌ Wrong Choice: Real-Time Collaboration (Autonomous)
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
+              <No /> Wrong Choice: Real-Time Collaboration (Autonomous)
             </h3>
 
             <div className="my-8 bg-destructive/10 border border-destructive/30 rounded-lg p-6">
               <div className="space-y-3 text-sm">
                 <div className="flex items-start gap-2">
-                  <span className="text-destructive">✗</span>
+                  <span className="text-destructive"><No /></span>
                   <span className="text-muted-foreground"><strong className="text-foreground">Vague requirements:</strong> "Add real-time collaboration like Figma"</span>
                 </div>
                 <div className="flex items-start gap-2">
-                  <span className="text-destructive">✗</span>
+                  <span className="text-destructive"><No /></span>
                   <span className="text-muted-foreground"><strong className="text-foreground">Medium-high risk:</strong> Complex state synchronization</span>
                 </div>
                 <div className="flex items-start gap-2">
-                  <span className="text-destructive">✗</span>
+                  <span className="text-destructive"><No /></span>
                   <span className="text-muted-foreground"><strong className="text-foreground">No patterns:</strong> Nothing similar in codebase</span>
                 </div>
                 <div className="flex items-start gap-2">
-                  <span className="text-destructive">✗</span>
+                  <span className="text-destructive"><No /></span>
                   <span className="text-muted-foreground"><strong className="text-foreground">Exploratory:</strong> Figuring out approach as I go</span>
                 </div>
               </div>
-              <div className="mt-4 pt-4 border-t border-red-700/50">
+              <div className="mt-4 pt-4 border-t border-destructive-line">
                 <div className="text-foreground font-semibold">Result: $80 wasted, 3 failed attempts, should have been interactive</div>
               </div>
             </div>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
-              ✅ Right Choice: API Authentication (Interactive)
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
+              <Yes /> Right Choice: API Authentication (Interactive)
             </h3>
 
             <div className="my-8 bg-primary/5 border border-primary/20 rounded-lg p-6">
               <div className="space-y-3 text-sm">
                 <div className="flex items-start gap-2">
-                  <span className="text-primary">✓</span>
+                  <span className="text-primary"><Yes /></span>
                   <span className="text-muted-foreground"><strong className="text-foreground">High risk:</strong> Security-critical authentication logic</span>
                 </div>
                 <div className="flex items-start gap-2">
-                  <span className="text-primary">✓</span>
+                  <span className="text-primary"><Yes /></span>
                   <span className="text-muted-foreground"><strong className="text-foreground">Needed oversight:</strong> Review every security decision</span>
                 </div>
                 <div className="flex items-start gap-2">
-                  <span className="text-primary">✓</span>
+                  <span className="text-primary"><Yes /></span>
                   <span className="text-muted-foreground"><strong className="text-foreground">Interactive valuable:</strong> Caught two security issues during review</span>
                 </div>
               </div>
@@ -549,7 +550,7 @@ export default function ChoosingAICodingMode() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Hybrid Approach
             </h2>
 
@@ -580,7 +581,7 @@ export default function ChoosingAICodingMode() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Common Mistakes and How to Avoid Them
             </h2>
 
@@ -606,7 +607,7 @@ export default function ChoosingAICodingMode() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Strategic Insight
             </h2>
 
@@ -636,9 +637,9 @@ export default function ChoosingAICodingMode() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
@@ -665,9 +666,9 @@ export default function ChoosingAICodingMode() {
 
           {/* CTA Card */}
           <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-            <h3 className="text-2xl font-bold text-foreground mb-4">Deciding how much to hand to agents</h3>
+            <h3 className="text-2xl font-medium text-foreground mb-4">Deciding how much to hand to agents</h3>
             <p className="text-muted-foreground mb-6">If your team is about to fund an AI feature and nobody has agreed on the job it does for the user, that is where I start. Thirty minutes, no deck.</p>
-            <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+            <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 Talk through your product bet
             </Link>
           </div>

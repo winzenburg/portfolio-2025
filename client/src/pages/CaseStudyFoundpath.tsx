@@ -1,3 +1,4 @@
+import CaseStudyTop from "@/components/CaseStudyTop";
 import { Link } from "wouter";
 import HeroImage from "@/components/HeroImage";
 import PageSeo from "@/components/PageSeo";
@@ -49,50 +50,28 @@ export default function CaseStudyFoundpath() {
         jsonLd={caseStudyJsonLd}
       />
 
-      <div className="fixed top-6 left-6 z-50">
-        <Link
-          href="/work"
-          className="flex items-center gap-2 rounded-full border border-ink/15 bg-paper px-4 py-2 text-ink shadow-sm transition-colors duration-200 hover:border-ink/35 hover:bg-studio-card"
-        >
-          <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={2}
-              d="M10 19l-7-7m0 0l7-7m-7 7h18"
-            />
-          </svg>
-          <span className="text-sm font-medium">Back to Work</span>
-        </Link>
-      </div>
+      <CaseStudyTop />
 
-      <section
-        className="studio-case-hero studio-case-hero--framed relative flex min-h-[70vh] items-center justify-center overflow-hidden"
-        style={{ "--case-hero-matte": "#fbf6ea" } as React.CSSProperties}
-      >
-        <div className="absolute inset-0">
+      <section className="studio-case-hero studio-case-hero--framed">
+        <div className="studio-case-art">
           <HeroImage
             src="/images/foundpath-hero-2026.webp"
             alt="Foundpath homepage leading with individuals: You know what you're done with. Find out what you want next."
             sizes="100vw"
-            className="h-full w-full object-contain"
+            className="h-full w-full"
           />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-b from-background/20 via-background/60 to-background" />
-        <div className="relative z-10 mx-auto max-w-4xl px-6 pb-16 pt-24 text-center">
-          <div className="mb-6 inline-block rounded-full border border-amber-500/30 bg-amber-500/15 px-4 py-2">
-            <span className="text-sm font-medium tracking-wider text-amber-700">
+        <div className="studio-case-copy mx-auto max-w-4xl px-6 text-center">
+          <p className="mb-5 text-xs font-semibold uppercase tracking-[0.1em] text-clay">
               Founder work · AI-native product · 2026
-            </span>
-          </div>
+            </p>
 
-          <h1 className="mb-4 font-serif text-5xl font-bold tracking-tight md:text-7xl">
+          <h1 className="mb-6 text-balance font-display text-4xl md:text-6xl">
             Foundpath
           </h1>
           <p className="mb-3 text-sm font-medium uppercase tracking-widest text-muted-foreground">
             Validating an AI-assisted interview
           </p>
-          <div className="mx-auto mb-8 h-px w-12 bg-amber-600" />
           <p className="mx-auto mb-10 max-w-2xl text-xl leading-relaxed text-muted-foreground">
             Foundpath is guided interviews and workbooks for finding meaningful
             work at any point, including a guided interview of about 45 minutes
@@ -107,7 +86,7 @@ export default function CaseStudyFoundpath() {
               href="https://foundpath.app"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-lg bg-amber-600 px-6 py-3 font-semibold text-black transition-colors hover:bg-amber-500"
+              className="ds-button ds-button--primary ds-button--lg"
             >
               View Foundpath
               <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -124,7 +103,7 @@ export default function CaseStudyFoundpath() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => trackCalendlyClick("Talk through your product bet")}
-              className="inline-flex items-center gap-2 rounded-lg border border-border bg-muted px-6 py-3 font-semibold text-foreground transition-colors hover:bg-white/15"
+              className="ds-button ds-button--secondary ds-button--lg"
             >
               Talk through your product bet
             </a>
@@ -134,14 +113,14 @@ export default function CaseStudyFoundpath() {
 
       <div className="mx-auto max-w-4xl px-6 py-16">
         <section className="mb-16">
-          <h2 className="mb-6 font-serif text-4xl font-bold">The product bet</h2>
+          <h2 className="mb-6 font-display text-4xl font-medium">The product bet</h2>
           <div className="prose prose-lg max-w-none">
             <p className="mb-4 leading-relaxed text-muted-foreground">
               <a
                 href="https://foundpath.app"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-amber-700 underline-offset-4 hover:underline"
+                className="text-warning underline-offset-4 hover:underline"
               >
                 Foundpath
               </a>{" "}
@@ -160,7 +139,7 @@ export default function CaseStudyFoundpath() {
           </div>
         </section>
 
-        <figure className="mb-16 overflow-hidden rounded-lg border border-amber-700/40">
+        <figure className="mb-16 overflow-hidden rounded-lg border border-warning-line">
           <img
             loading="lazy"
             src={`${BASE}images/08_interview_ui.webp`}
@@ -174,7 +153,7 @@ export default function CaseStudyFoundpath() {
         </figure>
 
         <section className="mb-16">
-          <h2 className="mb-6 font-serif text-4xl font-bold">What I tested</h2>
+          <h2 className="mb-6 font-display text-4xl font-medium">What I tested</h2>
           <div className="prose prose-lg max-w-none">
             <p className="mb-4 leading-relaxed text-muted-foreground">
               In a free beta with no marketing, 12 of 30 real users completed
@@ -204,7 +183,7 @@ export default function CaseStudyFoundpath() {
         </section>
 
         <section className="mb-16">
-          <h2 className="mb-6 font-serif text-4xl font-bold">What changed</h2>
+          <h2 className="mb-6 font-display text-4xl font-medium">What changed</h2>
           <div className="prose prose-lg max-w-none">
             <p className="mb-4 leading-relaxed text-muted-foreground">
               After the beta I pointed the product at coaches. The written
@@ -223,7 +202,7 @@ export default function CaseStudyFoundpath() {
         </section>
 
         <div className="mb-16 grid gap-8 md:grid-cols-2">
-          <figure className="overflow-hidden rounded-lg border border-amber-700/40">
+          <figure className="overflow-hidden rounded-lg border border-warning-line">
             <img
               loading="lazy"
               src={`${BASE}images/foundpath_invite_form.webp`}
@@ -235,7 +214,7 @@ export default function CaseStudyFoundpath() {
               only. Sending a private link uses one report credit.
             </figcaption>
           </figure>
-          <figure className="overflow-hidden rounded-lg border border-amber-700/40">
+          <figure className="overflow-hidden rounded-lg border border-warning-line">
             <img
               loading="lazy"
               src={`${BASE}images/foundpath_brief_sample.webp`}
@@ -248,7 +227,7 @@ export default function CaseStudyFoundpath() {
                 href="https://foundpath.app/sample-brief"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-amber-700 underline-offset-4 hover:underline"
+                className="text-warning underline-offset-4 hover:underline"
               >
                 foundpath.app/sample-brief
               </a>
@@ -258,7 +237,7 @@ export default function CaseStudyFoundpath() {
         </div>
 
         <section className="mb-16">
-          <h2 className="mb-6 font-serif text-4xl font-bold">Where it landed</h2>
+          <h2 className="mb-6 font-display text-4xl font-medium">Where it landed</h2>
           <div className="prose prose-lg max-w-none">
             <p className="leading-relaxed text-muted-foreground">
               The live product now leads with individuals finding meaningful
@@ -269,8 +248,8 @@ export default function CaseStudyFoundpath() {
           </div>
         </section>
 
-        <section className="rounded-xl border border-amber-600/40 bg-gradient-to-br from-amber-900/10 to-orange-900/10 p-8 md:p-10">
-          <h2 className="mb-4 font-serif text-3xl font-bold">
+        <section className="rounded-lg border border-warning-line bg-warning-tint p-8 md:p-10">
+          <h2 className="mb-4 font-display text-3xl font-medium">
             Have a product bet to test?
           </h2>
           <p className="mb-6 leading-relaxed text-muted-foreground">
@@ -285,13 +264,13 @@ export default function CaseStudyFoundpath() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => trackCalendlyClick("Talk through your product bet")}
-              className="inline-flex items-center justify-center gap-2 rounded-lg bg-amber-600 px-6 py-3 font-semibold text-black transition-colors hover:bg-amber-500"
+              className="ds-button ds-button--primary ds-button--lg"
             >
               Talk through your product bet
             </a>
             <Link
               href="/consulting#product-validation"
-              className="inline-flex items-center justify-center gap-2 rounded-lg border border-border bg-muted px-6 py-3 font-semibold text-foreground transition-colors hover:bg-white/15"
+              className="ds-button ds-button--secondary ds-button--lg"
             >
               See Product Validation
             </Link>

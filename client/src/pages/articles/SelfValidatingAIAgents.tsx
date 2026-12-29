@@ -1,3 +1,4 @@
+import { No, Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -45,7 +46,7 @@ export default function SelfValidatingAIAgents() {
           </div>
 
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               Self-Validating AI Agents: When Acceptance Criteria Become Tests
             </h1>
 
@@ -74,7 +75,7 @@ export default function SelfValidatingAIAgents() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Self-Validation Loop
             </h2>
 
@@ -85,7 +86,7 @@ export default function SelfValidatingAIAgents() {
             <div className="my-10 bg-muted/50 border border-border rounded-lg p-8">
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary/20 border border-cyan-500 flex items-center justify-center text-primary font-bold">
+                  <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary/20 border border-primary flex items-center justify-center text-primary font-bold">
                     1
                   </div>
                   <div>
@@ -95,7 +96,7 @@ export default function SelfValidatingAIAgents() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary/20 border border-cyan-500 flex items-center justify-center text-primary font-bold">
+                  <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary/20 border border-primary flex items-center justify-center text-primary font-bold">
                     2
                   </div>
                   <div>
@@ -105,7 +106,7 @@ export default function SelfValidatingAIAgents() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary/20 border border-cyan-500 flex items-center justify-center text-primary font-bold">
+                  <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary/20 border border-primary flex items-center justify-center text-primary font-bold">
                     3
                   </div>
                   <div>
@@ -115,7 +116,7 @@ export default function SelfValidatingAIAgents() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary/20 border border-cyan-500 flex items-center justify-center text-primary font-bold">
+                  <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary/20 border border-primary flex items-center justify-center text-primary font-bold">
                     4
                   </div>
                   <div>
@@ -130,7 +131,7 @@ export default function SelfValidatingAIAgents() {
               The magic is in step 2. When acceptance criteria are specific, testable, and unambiguous, agents can reliably convert them into validation logic.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Types of Testable Acceptance Criteria
             </h2>
 
@@ -138,7 +139,7 @@ export default function SelfValidatingAIAgents() {
               Not all acceptance criteria are equally testable. Here are the four types that enable self-validation:
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Type 1: Programmatically Verifiable
             </h3>
 
@@ -150,19 +151,19 @@ export default function SelfValidatingAIAgents() {
               <div className="text-primary font-semibold mb-4">Examples of Programmatically Testable Criteria:</div>
               <ul className="space-y-3 text-muted-foreground text-sm">
                 <li className="flex items-start gap-3">
-                  <span className="text-primary mt-1">✓</span>
+                  <span className="text-primary mt-1"><Yes /></span>
                   <span>"API endpoint returns 200 status for valid requests"</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-primary mt-1">✓</span>
+                  <span className="text-primary mt-1"><Yes /></span>
                   <span>"Database query returns exactly 10 most recent items ordered by created_at DESC"</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-primary mt-1">✓</span>
+                  <span className="text-primary mt-1"><Yes /></span>
                   <span>"Form validation rejects empty email fields with error message 'Email is required'"</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-primary mt-1">✓</span>
+                  <span className="text-primary mt-1"><Yes /></span>
                   <span>"Component renders without errors when data prop is empty array"</span>
                 </li>
               </ul>
@@ -172,7 +173,7 @@ export default function SelfValidatingAIAgents() {
               Agents can write and run unit tests for these automatically. High confidence, zero human intervention.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Type 2: Structurally Verifiable
             </h3>
 
@@ -184,19 +185,19 @@ export default function SelfValidatingAIAgents() {
               <div className="text-primary font-semibold mb-4">Examples of Structurally Testable Criteria:</div>
               <ul className="space-y-3 text-muted-foreground text-sm">
                 <li className="flex items-start gap-3">
-                  <span className="text-primary mt-1">✓</span>
+                  <span className="text-primary mt-1"><Yes /></span>
                   <span>"Component file exists at src/components/analytics/Chart.tsx"</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-primary mt-1">✓</span>
+                  <span className="text-primary mt-1"><Yes /></span>
                   <span>"Component exports a default React function component named Chart"</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-primary mt-1">✓</span>
+                  <span className="text-primary mt-1"><Yes /></span>
                   <span>"TypeScript types defined in types/analytics.ts include ChartData interface"</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-primary mt-1">✓</span>
+                  <span className="text-primary mt-1"><Yes /></span>
                   <span>"Database migration file created in migrations/2026_01_11_add_analytics_table.sql"</span>
                 </li>
               </ul>
@@ -206,7 +207,7 @@ export default function SelfValidatingAIAgents() {
               Agents can verify these by checking the filesystem and parsing code. Simple validation, high reliability.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Type 3: Visually Verifiable
             </h3>
 
@@ -218,19 +219,19 @@ export default function SelfValidatingAIAgents() {
               <div className="text-primary font-semibold mb-4">Examples of Visually Testable Criteria:</div>
               <ul className="space-y-3 text-muted-foreground text-sm">
                 <li className="flex items-start gap-3">
-                  <span className="text-primary mt-1">✓</span>
-                  <span>"Button has className 'bg-blue-500 hover:bg-blue-600 px-4 py-2 rounded'"</span>
+                  <span className="text-primary mt-1"><Yes /></span>
+                  <span>"Button has className 'bg-primary hover:bg-primary px-4 py-2 rounded'"</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-primary mt-1">✓</span>
+                  <span className="text-primary mt-1"><Yes /></span>
                   <span>"Chart renders with height of 300px as specified in CSS"</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-primary mt-1">✓</span>
+                  <span className="text-primary mt-1"><Yes /></span>
                   <span>"Layout uses CSS Grid with grid-template-columns: '1fr 1fr' on desktop"</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-primary mt-1">✓</span>
+                  <span className="text-primary mt-1"><Yes /></span>
                   <span>"Mobile layout switches to single column at max-width: 768px breakpoint"</span>
                 </li>
               </ul>
@@ -240,7 +241,7 @@ export default function SelfValidatingAIAgents() {
               Agents can validate these by checking className assignments, CSS properties, or running visual regression tests. Medium confidence, requires rendering environment.
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               Type 4: Manually Verifiable (Less Ideal)
             </h3>
 
@@ -270,7 +271,7 @@ export default function SelfValidatingAIAgents() {
               These can't be automatically validated with high confidence, but they're specific enough that agents rarely get them wrong. You verify these during your 20-minute manual testing phase.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Real Example: Self-Validating Build
             </h2>
 
@@ -313,31 +314,31 @@ export default function SelfValidatingAIAgents() {
                   <div className="bg-muted/50 border border-border rounded p-4">
                     <div className="text-primary text-sm mb-2">Test 1: Component Existence</div>
                     <code className="text-xs text-muted-foreground">assert(exists('src/pages/TaskList.tsx'))</code>
-                    <div className="text-green-700 text-xs mt-1">✓ PASS</div>
+                    <div className="text-success text-xs mt-1"><Yes /> PASS</div>
                   </div>
 
                   <div className="bg-muted/50 border border-border rounded p-4">
                     <div className="text-primary text-sm mb-2">Test 2: Dropdown Options</div>
                     <code className="text-xs text-muted-foreground">assert(dropdown.options === ["All", "High", "Medium", "Low", "None"])</code>
-                    <div className="text-green-700 text-xs mt-1">✓ PASS</div>
+                    <div className="text-success text-xs mt-1"><Yes /> PASS</div>
                   </div>
 
                   <div className="bg-muted/50 border border-border rounded p-4">
                     <div className="text-primary text-sm mb-2">Test 3: Filter Logic</div>
                     <code className="text-xs text-muted-foreground">assert(filterTasks(tasks, "high").every(t =&gt; t.priority === "high"))</code>
-                    <div className="text-green-700 text-xs mt-1">✓ PASS</div>
+                    <div className="text-success text-xs mt-1"><Yes /> PASS</div>
                   </div>
 
                   <div className="bg-muted/50 border border-border rounded p-4">
                     <div className="text-primary text-sm mb-2">Test 4: URL State Persistence</div>
                     <code className="text-xs text-muted-foreground">assert(window.location.search === "?priority=high")</code>
-                    <div className="text-green-700 text-xs mt-1">✓ PASS</div>
+                    <div className="text-success text-xs mt-1"><Yes /> PASS</div>
                   </div>
 
                   <div className="bg-muted/50 border border-border rounded p-4">
                     <div className="text-primary text-sm mb-2">Test 5: Design System Usage</div>
                     <code className="text-xs text-muted-foreground">assert(imports.includes("@/components/ui/Select"))</code>
-                    <div className="text-green-700 text-xs mt-1">✓ PASS</div>
+                    <div className="text-success text-xs mt-1"><Yes /> PASS</div>
                   </div>
                 </div>
               </div>
@@ -357,7 +358,7 @@ export default function SelfValidatingAIAgents() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               When Self-Validation Catches Errors
             </h2>
 
@@ -372,13 +373,13 @@ export default function SelfValidatingAIAgents() {
                 <div className="bg-destructive/10 border border-destructive/30 rounded p-4">
                   <div className="text-destructive text-sm mb-2">Iteration 1: Initial Implementation</div>
                   <p className="text-muted-foreground text-xs mb-2">Agent implemented filter logic but forgot URL state persistence</p>
-                  <div className="text-destructive text-xs">✗ Test 4 FAILED: URL not updating</div>
+                  <div className="text-destructive text-xs"><No /> Test 4 FAILED: URL not updating</div>
                 </div>
 
-                <div className="bg-cyan-900/10 border border-primary/15 rounded p-4">
+                <div className="bg-note-tint border border-primary/15 rounded p-4">
                   <div className="text-primary text-sm mb-2">Iteration 2: Self-Correction</div>
                   <p className="text-muted-foreground text-xs mb-2">Agent analyzed failure, added URL state sync with useSearchParams</p>
-                  <div className="text-green-700 text-xs">✓ All tests PASSED</div>
+                  <div className="text-success text-xs"><Yes /> All tests PASSED</div>
                 </div>
               </div>
 
@@ -388,7 +389,7 @@ export default function SelfValidatingAIAgents() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Writing Criteria for Self-Validation
             </h2>
 
@@ -403,11 +404,11 @@ export default function SelfValidatingAIAgents() {
                   <p className="text-muted-foreground text-sm mb-2">Each criterion must have exactly two possible outcomes: it passes or it fails. No "partially correct."</p>
                   <div className="grid md:grid-cols-2 gap-4 mt-3">
                     <div className="bg-destructive/10 border border-destructive/30 rounded p-3">
-                      <div className="text-destructive text-xs mb-1">❌ Not Binary:</div>
+                      <div className="text-destructive text-xs mb-1"><No /> Not Binary:</div>
                       <p className="text-muted-foreground text-xs">"Dropdown should look reasonable"</p>
                     </div>
-                    <div className="bg-cyan-900/10 border border-primary/15 rounded p-3">
-                      <div className="text-primary text-xs mb-1">✓ Binary:</div>
+                    <div className="bg-note-tint border border-primary/15 rounded p-3">
+                      <div className="text-primary text-xs mb-1"><Yes /> Binary:</div>
                       <p className="text-muted-foreground text-xs">"Dropdown uses className 'w-48 h-10 border rounded'"</p>
                     </div>
                   </div>
@@ -420,11 +421,11 @@ export default function SelfValidatingAIAgents() {
                   <p className="text-muted-foreground text-sm mb-2">Each criterion can be tested without depending on other criteria passing first.</p>
                   <div className="grid md:grid-cols-2 gap-4 mt-3">
                     <div className="bg-destructive/10 border border-destructive/30 rounded p-3">
-                      <div className="text-destructive text-xs mb-1">❌ Dependent:</div>
+                      <div className="text-destructive text-xs mb-1"><No /> Dependent:</div>
                       <p className="text-muted-foreground text-xs">"After previous steps work, save button appears"</p>
                     </div>
-                    <div className="bg-cyan-900/10 border border-primary/15 rounded p-3">
-                      <div className="text-primary text-xs mb-1">✓ Independent:</div>
+                    <div className="bg-note-tint border border-primary/15 rounded p-3">
+                      <div className="text-primary text-xs mb-1"><Yes /> Independent:</div>
                       <p className="text-muted-foreground text-xs">"Save button exists with id='save-btn'"</p>
                     </div>
                   </div>
@@ -437,11 +438,11 @@ export default function SelfValidatingAIAgents() {
                   <p className="text-muted-foreground text-sm mb-2">Criteria should translate naturally to code assertions or test expectations.</p>
                   <div className="grid md:grid-cols-2 gap-4 mt-3">
                     <div className="bg-destructive/10 border border-destructive/30 rounded p-3">
-                      <div className="text-destructive text-xs mb-1">❌ Hard to Assert:</div>
+                      <div className="text-destructive text-xs mb-1"><No /> Hard to Assert:</div>
                       <p className="text-muted-foreground text-xs">"Page loads fast"</p>
                     </div>
-                    <div className="bg-cyan-900/10 border border-primary/15 rounded p-3">
-                      <div className="text-primary text-xs mb-1">✓ Assertion-Friendly:</div>
+                    <div className="bg-note-tint border border-primary/15 rounded p-3">
+                      <div className="text-primary text-xs mb-1"><Yes /> Assertion-Friendly:</div>
                       <p className="text-muted-foreground text-xs">"Page load time {"<"} 2 seconds (Lighthouse score)"</p>
                     </div>
                   </div>
@@ -449,7 +450,7 @@ export default function SelfValidatingAIAgents() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Economics of Self-Validation
             </h2>
 
@@ -535,7 +536,7 @@ export default function SelfValidatingAIAgents() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Limitations of Self-Validation
             </h2>
 
@@ -546,19 +547,19 @@ export default function SelfValidatingAIAgents() {
             <div className="my-8 bg-muted/30 border border-border rounded-lg p-6">
               <ul className="space-y-3 text-muted-foreground text-sm">
                 <li className="flex items-start gap-3">
-                  <span className="text-destructive mt-1">✗</span>
+                  <span className="text-destructive mt-1"><No /></span>
                   <span><strong className="text-foreground">UX Quality:</strong> Agents can verify a button exists, not whether its placement feels right</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-destructive mt-1">✗</span>
+                  <span className="text-destructive mt-1"><No /></span>
                   <span><strong className="text-foreground">Edge Cases:</strong> Unusual input combinations that weren't specified in criteria</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-destructive mt-1">✗</span>
+                  <span className="text-destructive mt-1"><No /></span>
                   <span><strong className="text-foreground">Performance:</strong> Code might work but run slowly (unless you specify performance criteria)</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-destructive mt-1">✗</span>
+                  <span className="text-destructive mt-1"><No /></span>
                   <span><strong className="text-foreground">Accessibility:</strong> Semantic HTML and ARIA labels (unless explicitly in criteria)</span>
                 </li>
               </ul>
@@ -569,9 +570,9 @@ export default function SelfValidatingAIAgents() {
             </p>
 
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
@@ -596,9 +597,9 @@ export default function SelfValidatingAIAgents() {
           </div>
 
           <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-            <h3 className="text-2xl font-bold text-foreground mb-4">Acceptance criteria an agent can test</h3>
+            <h3 className="text-2xl font-medium text-foreground mb-4">Acceptance criteria an agent can test</h3>
             <p className="text-muted-foreground mb-6">If your team is about to fund an AI feature and nobody has agreed on the job it does for the user, that is where I start. Thirty minutes, no deck.</p>
-            <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+            <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 Talk through your product bet
             </Link>
           </div>

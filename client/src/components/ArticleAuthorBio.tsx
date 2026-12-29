@@ -20,10 +20,10 @@ export default function ArticleAuthorBio() {
   return (
     <>
       <aside
-        className="mt-12 rounded-sm border border-ink/15 bg-paper px-5 py-5 text-ink sm:px-6"
+        className="mt-12 rounded-sm border border-border bg-background px-5 py-5 text-foreground sm:px-6"
         aria-label="Next step"
       >
-        <p className="text-sm leading-relaxed text-ink-muted">
+        <p className="text-sm leading-relaxed text-muted-foreground">
           Testing a product idea before you fund it?{" "}
           <Link
             href="/consulting#product-validation"
@@ -55,12 +55,12 @@ export default function ArticleAuthorBio() {
         <div className="flex flex-col gap-5 sm:flex-row sm:items-start">
           <span
             aria-hidden="true"
-            className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full border border-primary/40 bg-primary/10 font-['Playfair_Display'] text-xl font-semibold text-primary"
+            className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full border border-primary/40 bg-primary/10 font-display text-xl font-semibold text-primary"
           >
             RW
           </span>
           <div>
-            <p className="mb-2 text-xs uppercase tracking-[0.16em] text-muted-foreground">
+            <p className="mb-2 text-xs uppercase tracking-[0.1em] text-muted-foreground">
               Written by
             </p>
             <p className="text-lg font-semibold leading-snug text-foreground">

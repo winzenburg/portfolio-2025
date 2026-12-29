@@ -52,7 +52,7 @@ export default function Article() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Results: What We've Learned Building This System
             </h1>
           </div>
@@ -63,10 +63,10 @@ export default function Article() {
       {/* Hero Section */}
       <div className="mb-12">
         <div className="mb-8">
-          <span className="inline-block rounded-full bg-purple-50 border border-purple-300 px-3 py-1 text-sm font-medium text-purple-800 mb-4">
+          <span className="inline-block rounded-full bg-clay-tint border border-clay-line px-3 py-1 text-sm font-medium text-clay mb-4">
             AI Workflow
           </span>
-          <h1 className="text-4xl font-bold tracking-tight text-foreground mb-4">
+          <h1 className="text-4xl font-medium tracking-tight text-foreground mb-4">
             Building a Product Creation Engine: What Actually Works (And What Doesn't)
           </h1>
           <p className="text-xl text-muted-foreground leading-relaxed">
@@ -116,7 +116,7 @@ export default function Article() {
           We learned which frameworks actually work, the expensive mistakes we made so you don't have to, and why AI orchestration matters more than you'd expect.
         </p>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
           What Actually Works: The Four Pillars
         </h2>
 
@@ -124,7 +124,7 @@ export default function Article() {
           After testing dozens of approaches (and failing spectacularly at most of them), we've landed on four components that consistently deliver results. Think of these as the load-bearing walls of our product creation system.
         </p>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+        <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
           1. Dual-Filter Validation (Or: Why Single Checkpoints Are a Trap)
         </h3>
 
@@ -144,7 +144,7 @@ export default function Article() {
           This is where our dual-filter approach comes in. We validate for two completely different things:
         </p>
 
-        <div className="bg-primary/5 border-l-4 border-blue-400 px-6 pt-4 pb-5 my-8">
+        <div className="bg-primary/5 border-l-4 border-primary px-6 pt-4 pb-5 my-8">
           <h4 className="font-semibold text-primary mb-2">The Heat Filter</h4>
           <p className="text-primary mb-4">
             Does a tribe of real humans urgently want this problem solved?
@@ -154,8 +154,8 @@ export default function Article() {
           </p>
         </div>
 
-        <div className="bg-muted/50 border-l-4 border-green-400 px-6 pt-4 pb-5 my-8">
-          <h4 className="font-semibold text-green-900 mb-2">The Durability Filter</h4>
+        <div className="bg-muted/50 border-l-4 border-success-solid px-6 pt-4 pb-5 my-8">
+          <h4 className="font-semibold text-success mb-2">The Durability Filter</h4>
           <p className="text-primary mb-4">
             Will this problem still matter (and generate revenue) 12-36 months from now?
           </p>
@@ -164,7 +164,7 @@ export default function Article() {
           </p>
         </div>
 
-        <div className="not-prose my-10 rounded-xl border border-border/50 bg-muted/30 p-6">
+        <div className="not-prose my-10 rounded-lg border border-border/50 bg-muted/30 p-6">
           <div className="flex items-start justify-between gap-4">
             <div>
               <div className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
@@ -174,13 +174,13 @@ export default function Article() {
                 Heat is common. Durability is rare.
               </div>
             </div>
-            <div className="rounded-full border border-purple-300 bg-purple-50 px-3 py-1 text-xs font-semibold text-purple-800">
+            <div className="rounded-full border border-clay-line bg-clay-tint px-3 py-1 text-xs font-semibold text-clay">
               System results
             </div>
           </div>
 
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
-            <div className="rounded-lg border border-primary/15 bg-cyan-900/10 p-4">
+            <div className="rounded-lg border border-primary/15 bg-note-tint p-4">
               <div className="text-sm font-semibold text-primary">Pass Heat Filter</div>
               <div className="mt-2 flex items-end gap-2">
                 <div className="text-3xl font-bold text-foreground">73%</div>
@@ -191,14 +191,14 @@ export default function Article() {
               </div>
             </div>
 
-            <div className="rounded-lg border border-green-700/30 bg-green-50 p-4">
-              <div className="text-sm font-semibold text-green-300">Pass Durability Filter</div>
+            <div className="rounded-lg border border-success-line bg-success-tint p-4">
+              <div className="text-sm font-semibold text-success">Pass Durability Filter</div>
               <div className="mt-2 flex items-end gap-2">
                 <div className="text-3xl font-bold text-foreground">31%</div>
                 <div className="pb-1 text-sm text-muted-foreground">of ideas</div>
               </div>
               <div className="mt-3 h-2 w-full rounded-full bg-muted/70">
-                <div className="h-2 rounded-full bg-green-500" style={{ width: "31%" }} />
+                <div className="h-2 rounded-full bg-success-solid" style={{ width: "31%" }} />
               </div>
             </div>
           </div>
@@ -216,7 +216,7 @@ export default function Article() {
           "The question he didn't ask: 'Will they still want this in 18 months?'"
         </blockquote>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+        <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
           2. AI Orchestration (More Than Better Prompting)
         </h3>
 
@@ -251,7 +251,7 @@ export default function Article() {
           We've cut our validation time from 6 weeks to 6 days, with better quality outputs than our manual process ever produced.
         </p>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+        <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
           3. Portfolio Approach (Because All-In Bets Are for Casinos)
         </h3>
 
@@ -284,7 +284,7 @@ export default function Article() {
           Counterintuitively, having multiple options makes you less attached to any single idea. You can be honest about what's working and what isn't.
         </p>
 
-        <div className="not-prose my-10 rounded-xl border border-border/50 bg-muted/30 p-6">
+        <div className="not-prose my-10 rounded-lg border border-border/50 bg-muted/30 p-6">
           <div className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
             Portfolio throughput
           </div>
@@ -299,13 +299,13 @@ export default function Article() {
               <div className="mt-1 text-sm text-muted-foreground">in flight at any time</div>
             </div>
 
-            <div className="rounded-lg border border-red-700/30 bg-destructive/10 p-4">
-              <div className="text-sm font-semibold text-red-300">Killed fast</div>
+            <div className="rounded-lg border border-destructive-line bg-destructive/10 p-4">
+              <div className="text-sm font-semibold text-destructive">Killed fast</div>
               <div className="mt-2 text-3xl font-bold text-foreground">67%</div>
               <div className="mt-1 text-sm text-muted-foreground">within 30 days</div>
             </div>
 
-            <div className="rounded-lg border border-primary/15 bg-cyan-900/10 p-4">
+            <div className="rounded-lg border border-primary/15 bg-note-tint p-4">
               <div className="text-sm font-semibold text-primary">Reach build</div>
               <div className="mt-2 text-3xl font-bold text-foreground">2-3</div>
               <div className="mt-1 text-sm text-muted-foreground">per cycle</div>
@@ -313,7 +313,7 @@ export default function Article() {
           </div>
         </div>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+        <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
           4. Documentation as a Feature (Not a Chore)
         </h3>
 
@@ -344,7 +344,7 @@ export default function Article() {
           "Documentation is compound learning."
         </blockquote>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
           What Doesn't Work: Expensive Lessons
         </h2>
 
@@ -352,7 +352,7 @@ export default function Article() {
           Now for the fun part, all the ways we screwed this up before getting it right. Consider this your shortcut to our hard-earned wisdom.
         </p>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+        <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
           The Ad-Hoc AI Disaster
         </h3>
 
@@ -368,7 +368,7 @@ export default function Article() {
           Lesson learned: AI without orchestration is like having a brilliant intern with ADHD and no supervision.
         </p>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+        <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
           The Single-Idea Trap
         </h3>
 
@@ -388,7 +388,7 @@ export default function Article() {
           Having multiple ideas doesn't make you uncommitted, it makes you honest.
         </p>
 
-        <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+        <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
           The Build-First Temptation
         </h3>
 
@@ -404,7 +404,7 @@ export default function Article() {
           The antidote? Force yourself to validate market fit before writing a single line of production code. Mock-ups and prototypes? Sure. Full features? Not until you've proven demand.
         </p>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
           The Core Principles That Actually Matter
         </h2>
 
@@ -421,28 +421,28 @@ export default function Article() {
           </div>
 
           <div className="bg-muted/50 p-6 rounded-lg">
-            <h4 className="font-semibold text-green-900 mb-2">AI Needs Systems, Not More Prompts</h4>
+            <h4 className="font-semibold text-success mb-2">AI Needs Systems, Not More Prompts</h4>
             <p className="text-primary">
               Individual AI tools are powerful. Orchestrated AI systems change the work.
             </p>
           </div>
 
-          <div className="bg-purple-50 p-6 rounded-lg">
-            <h4 className="font-semibold text-purple-900 mb-2">Portfolio Thinking Reduces Attachment</h4>
-            <p className="text-purple-800">
+          <div className="bg-clay-tint p-6 rounded-lg">
+            <h4 className="font-semibold text-clay mb-2">Portfolio Thinking Reduces Attachment</h4>
+            <p className="text-clay">
               Multiple ideas in your pipeline make you ruthless about quality and honest about what's working.
             </p>
           </div>
 
-          <div className="bg-orange-900/20 p-6 rounded-lg">
-            <h4 className="font-semibold text-orange-900 mb-2">Documentation Compounds Learning</h4>
-            <p className="text-orange-300">
+          <div className="bg-warning-tint p-6 rounded-lg">
+            <h4 className="font-semibold text-warning mb-2">Documentation Compounds Learning</h4>
+            <p className="text-warning">
               Every decision becomes input for future decisions. Your past self becomes your best consultant.
             </p>
           </div>
         </div>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
           What's Next: The Roadmap
         </h2>
 
@@ -462,7 +462,7 @@ export default function Article() {
           <strong>Community-driven features:</strong> What if other product creators could contribute to and benefit from our validation system? Still early, but fascinating possibilities.
         </p>
 
-        <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+        <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
           The Real Takeaway
         </h2>
 
@@ -494,13 +494,13 @@ export default function Article() {
       {/* CTA Section */}
       <div className="mt-16 border-t border-border pt-8">
         <div className="bg-primary/5 rounded-lg p-8">
-          <h3 className="text-2xl font-bold text-foreground mb-4">
+          <h3 className="text-2xl font-medium text-foreground mb-4">
             Want the Complete Framework?
           </h3>
           <p className="text-foreground mb-6">
             The validation templates, AI orchestration playbooks, and portfolio tools from the product creation engine are available.
           </p>
-          <Link href="/contact?playbook=complete-system" className="inline-block bg-blue-600 text-primary-foreground px-6 py-3 rounded-lg font-medium hover:bg-blue-700 transition-colors">
+          <Link href="/contact?playbook=complete-system" className="ds-button ds-button--primary ds-button--lg">
               Open the complete system
           </Link>
         </div>

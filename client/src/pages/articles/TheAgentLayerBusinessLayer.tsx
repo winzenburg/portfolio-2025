@@ -1,3 +1,4 @@
+import { No, Yes } from "@/components/Mark";
 import { ArrowLeft } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -13,15 +14,15 @@ export default function TheAgentLayerBusinessLayer() {
       <ResponsiveNav currentPage="articles" />
 
       <Helmet>
-        <title>The Agent Layer Is Becoming the Business Layer | Ryan Winzenburg</title>
+        <title>Agent Layer and Business Layer: Agent Design Is Org Design</title>
         <meta
           name="description"
-          content="Agents are taking on coordination work that used to live in handoffs and job descriptions, so agent design is org design."
+          content="Agents are absorbing coordination work that lived in handoffs and job descriptions. Why agent design is org design, and why bounded agents beat broad ones."
         />
-        <meta property="og:title" content="The Agent Layer Is Becoming the Business Layer" />
+        <meta property="og:title" content="Agent Layer and Business Layer: Agent Design Is Org Design" />
         <meta
           property="og:description"
-          content="Agents are taking on coordination work that used to live in handoffs and job descriptions, so agent design is org design."
+          content="Agents are absorbing coordination work that lived in handoffs and job descriptions. Why agent design is org design, and why bounded agents beat broad ones."
         />
         <meta property="og:url" content="https://winzenburg.com/articles/the-agent-layer-is-becoming-the-business-layer" />
         <meta property="og:image" content="https://winzenburg.com/images/articles/the-agent-layer-is-becoming-the-business-layer-hero.webp" />
@@ -32,7 +33,7 @@ export default function TheAgentLayerBusinessLayer() {
           "@context": "https://schema.org",
           "@type": "Article",
           headline: "The Agent Layer Is Becoming the Business Layer",
-          description: "Agents are taking on coordination work that used to live in handoffs and job descriptions, so agent design is org design.",
+          description: "Agents are absorbing coordination work that lived in handoffs and job descriptions. Why agent design is org design, and why bounded agents beat broad ones.",
           author: { "@type": "Person", name: "Ryan Winzenburg", url: "https://winzenburg.com" },
           datePublished: "2026-08-11",
           url: "https://winzenburg.com/articles/the-agent-layer-is-becoming-the-business-layer",
@@ -65,7 +66,7 @@ export default function TheAgentLayerBusinessLayer() {
           </div>
 
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Agent Layer Is Becoming the Business Layer
             </h1>
 
@@ -92,7 +93,7 @@ export default function TheAgentLayerBusinessLayer() {
               That's a different kind of change than adding AI to a product, and it's why so many pilots look sharp in a demo and thin in production. A model can generate an answer. It can't tell you which source of truth wins, which action it's permitted to take, what "good" looks like here, who owns the decision, or what to do when it isn't sure. Those are operating-design questions. We've been handing them to a model and hoping.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Bounded beats broad
             </h2>
 
@@ -108,7 +109,7 @@ export default function TheAgentLayerBusinessLayer() {
               Feature-level AI makes an individual faster. This changes what the organization can move through in a week.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What's actually being unbundled
             </h2>
 
@@ -128,7 +129,7 @@ export default function TheAgentLayerBusinessLayer() {
               Which means the org chart stops being the only accurate picture of how work moves through the business. There's a second map now: which agents own which recurring workflows, what systems they can touch, what information they can see, where their authority stops, and who answers for the outcome. Almost nobody has drawn that map yet. In most companies, nobody has been asked to.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Context is the constraint, not capability
             </h2>
 
@@ -150,7 +151,7 @@ export default function TheAgentLayerBusinessLayer() {
               That documentation is the difference between a few isolated AI wins and something that compounds.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Where this goes wrong
             </h2>
 
@@ -175,28 +176,28 @@ export default function TheAgentLayerBusinessLayer() {
             </p>
 
             <div className="my-10 grid md:grid-cols-2 gap-6">
-              <div className="bg-muted/30 border border-cyan-800/40 rounded-lg p-6">
+              <div className="bg-muted/30 border border-note-line rounded-lg p-6">
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">Decision-support agent</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Assemble evidence, surface alternatives, name the gaps, preserve provenance</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Quietly make the call</span>
                   </div>
                 </div>
               </div>
-              <div className="bg-muted/30 border border-cyan-800/40 rounded-lg p-6">
+              <div className="bg-muted/30 border border-note-line rounded-lg p-6">
                 <div className="text-primary font-semibold mb-4 uppercase text-sm tracking-wider">Financial operations agent</div>
                 <div className="space-y-3 text-sm">
                   <div className="flex items-start gap-2">
-                    <span className="text-primary">✓</span>
+                    <span className="text-primary"><Yes /></span>
                     <span className="text-muted-foreground">Monitor, reconcile, explain, and flag exceptions</span>
                   </div>
                   <div className="flex items-start gap-2">
-                    <span className="text-destructive">✗</span>
+                    <span className="text-destructive"><No /></span>
                     <span className="text-muted-foreground">Present an unverified conclusion as advice</span>
                   </div>
                 </div>
@@ -208,12 +209,12 @@ export default function TheAgentLayerBusinessLayer() {
             </p>
 
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The part we haven't decided
             </h2>
 

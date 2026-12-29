@@ -79,7 +79,7 @@ export default function Pulse20260921() {
             <p className="text-sm font-medium tracking-widest text-primary uppercase mb-4">
               Signal Over Noise
             </p>
-            <h1 className="text-3xl md:text-4xl font-bold text-foreground leading-tight mb-5">
+            <h1 className="text-3xl md:text-4xl font-medium text-foreground leading-tight mb-5">
               Week of September 21, 2026
             </h1>
             <div className="rounded-lg border border-border/60 bg-muted/60 px-5 py-4">
@@ -105,10 +105,10 @@ export default function Pulse20260921() {
             {/* Signal 1 */}
             <div className="rounded-lg border border-border/50 bg-muted/40 px-6 py-5 mb-6 not-prose">
               <div className="flex items-center gap-3 mb-3">
-                <span className="text-xs font-bold tracking-wider text-red-700 bg-red-50 border border-red-200 rounded px-2 py-0.5">
+                <span className="text-xs font-bold tracking-wider text-destructive bg-destructive-tint border border-destructive-line rounded px-2 py-0.5">
                   HIGH
                 </span>
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   Agent runtimes are shifting from demos to an operating layer
                 </h3>
               </div>
@@ -145,10 +145,10 @@ export default function Pulse20260921() {
             {/* Signal 2 */}
             <div className="rounded-lg border border-border/50 bg-muted/40 px-6 py-5 mb-6 not-prose">
               <div className="flex items-center gap-3 mb-3">
-                <span className="text-xs font-bold tracking-wider text-red-700 bg-red-50 border border-red-200 rounded px-2 py-0.5">
+                <span className="text-xs font-bold tracking-wider text-destructive bg-destructive-tint border border-destructive-line rounded px-2 py-0.5">
                   HIGH
                 </span>
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   AI-native product production is collapsing into a coordinated pipeline
                 </h3>
               </div>
@@ -186,10 +186,10 @@ export default function Pulse20260921() {
             {/* Signal 3 */}
             <div className="rounded-lg border border-border/50 bg-muted/40 px-6 py-5 mb-6 not-prose">
               <div className="flex items-center gap-3 mb-3">
-                <span className="text-xs font-bold tracking-wider text-amber-700 bg-amber-50 border border-amber-200 rounded px-2 py-0.5">
+                <span className="text-xs font-bold tracking-wider text-warning bg-warning-tint border border-warning-line rounded px-2 py-0.5">
                   EMERGING
                 </span>
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   Agent governance is becoming a revenue prerequisite
                 </h3>
               </div>
@@ -221,10 +221,10 @@ export default function Pulse20260921() {
             {/* Signal 4 */}
             <div className="rounded-lg border border-border/50 bg-muted/40 px-6 py-5 mb-6 not-prose">
               <div className="flex items-center gap-3 mb-3">
-                <span className="text-xs font-bold tracking-wider text-blue-700 bg-blue-50 border border-blue-200 rounded px-2 py-0.5">
+                <span className="text-xs font-bold tracking-wider text-primary bg-note-tint border border-note-line rounded px-2 py-0.5">
                   MEDIUM
                 </span>
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   Solo economics are moving from "build faster" to repeatable loops
                 </h3>
               </div>
@@ -260,10 +260,10 @@ export default function Pulse20260921() {
             {/* Signal 5 */}
             <div className="rounded-lg border border-border/50 bg-muted/40 px-6 py-5 mb-10 not-prose">
               <div className="flex items-center gap-3 mb-3">
-                <span className="text-xs font-bold tracking-wider text-blue-700 bg-blue-50 border border-blue-200 rounded px-2 py-0.5">
+                <span className="text-xs font-bold tracking-wider text-primary bg-note-tint border border-note-line rounded px-2 py-0.5">
                   MEDIUM
                 </span>
-                <h3 className="text-base font-semibold text-foreground leading-snug">
+                <h3 className="text-base font-medium text-foreground leading-snug">
                   Model novelty is a commodity input; interchangeability is the asset
                 </h3>
               </div>
@@ -298,7 +298,7 @@ export default function Pulse20260921() {
 
             {/* Watchlist */}
             <div className="my-10 border-t border-border pt-10 not-prose">
-              <h2 className="text-xl font-bold text-foreground mb-5">Curated watchlist</h2>
+              <h2 className="text-xl font-medium text-foreground mb-5">Curated watchlist</h2>
               <ol className="space-y-3">
                 <li className="flex items-start gap-3">
                   <span className="text-muted-foreground text-sm font-mono mt-0.5 shrink-0">01</span>

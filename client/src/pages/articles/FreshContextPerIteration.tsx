@@ -1,3 +1,4 @@
+import { Caution, No, Yes } from "@/components/Mark";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -45,7 +46,7 @@ export default function FreshContextPerIteration() {
           </div>
 
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               Fresh Context Per Iteration: Why Autonomous Agents Don't Break Like Long Sessions
             </h1>
 
@@ -74,7 +75,7 @@ export default function FreshContextPerIteration() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What Is Context Pollution?
             </h2>
 
@@ -89,7 +90,7 @@ export default function FreshContextPerIteration() {
             <div className="my-10 bg-muted/50 border border-border rounded-lg p-8">
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-12 h-12 rounded-full bg-green-500/20 border border-green-500 flex items-center justify-center text-green-700 font-bold">
+                  <div className="flex-shrink-0 w-12 h-12 rounded-full bg-success-tint border border-success-solid flex items-center justify-center text-success font-bold">
                     0-30m
                   </div>
                   <div>
@@ -99,7 +100,7 @@ export default function FreshContextPerIteration() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-12 h-12 rounded-full bg-amber-100 border border-amber-400 flex items-center justify-center text-amber-700 font-bold">
+                  <div className="flex-shrink-0 w-12 h-12 rounded-full bg-warning-tint border border-warning-solid flex items-center justify-center text-warning font-bold">
                     1-2h
                   </div>
                   <div>
@@ -109,7 +110,7 @@ export default function FreshContextPerIteration() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-12 h-12 rounded-full bg-orange-100 border border-orange-400 flex items-center justify-center text-orange-700 font-bold">
+                  <div className="flex-shrink-0 w-12 h-12 rounded-full bg-warning-tint border border-warning-solid flex items-center justify-center text-warning font-bold">
                     2-3h
                   </div>
                   <div>
@@ -119,7 +120,7 @@ export default function FreshContextPerIteration() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-12 h-12 rounded-full bg-red-500/20 border border-red-500 flex items-center justify-center text-destructive font-bold">
+                  <div className="flex-shrink-0 w-12 h-12 rounded-full bg-destructive-tint border border-destructive-solid flex items-center justify-center text-destructive font-bold">
                     3h+
                   </div>
                   <div>
@@ -134,7 +135,7 @@ export default function FreshContextPerIteration() {
               The decline is exponential. Each bad decision based on polluted context creates more pollution for future decisions. By hour 4, you're spending more time correcting the agent than you would spend coding manually.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Why Fresh Context Changes Everything
             </h2>
 
@@ -169,7 +170,7 @@ export default function FreshContextPerIteration() {
               Each iteration is as good as the first one. The 13th story gets the same quality as Story 1. No degradation. No context pollution. No "the agent is getting confused."
             </p>
 
-            <h3 className="text-2xl font-bold text-primary mt-8 mb-4">
+            <h3 className="text-2xl font-medium text-primary mt-8 mb-4">
               The Key Insight: Context as Codebase State, Not Conversation History
             </h3>
 
@@ -179,7 +180,7 @@ export default function FreshContextPerIteration() {
 
             <div className="my-12 grid md:grid-cols-2 gap-6">
               <div className="bg-destructive/10 border border-destructive/30 rounded-lg p-6">
-                <div className="text-destructive font-semibold mb-4">❌ Interactive Session Context</div>
+                <div className="text-destructive font-semibold mb-4"><No /> Interactive Session Context</div>
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-start gap-3">
                     <span className="text-destructive mt-1">•</span>
@@ -205,7 +206,7 @@ export default function FreshContextPerIteration() {
                 <div className="mt-4 text-muted-foreground text-sm">Signal-to-noise ratio: Declining</div>
               </div>
               <div className="bg-primary/5 border border-primary/20 rounded-lg p-6">
-                <div className="text-primary font-semibold mb-4">✓ Autonomous Fresh Context</div>
+                <div className="text-primary font-semibold mb-4"><Yes /> Autonomous Fresh Context</div>
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-start gap-3">
                     <span className="text-primary mt-1">•</span>
@@ -236,7 +237,7 @@ export default function FreshContextPerIteration() {
               The codebase already reflects the completed work from Stories 1-4. The agent doesn't need to replay the journey, it just needs to see the destination.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Real Example: Quality Degradation in Long Sessions
             </h2>
 
@@ -250,22 +251,22 @@ export default function FreshContextPerIteration() {
               <div className="space-y-4 text-sm">
                 <div className="bg-muted/50 border border-border rounded p-4">
                   <div className="text-foreground mb-2">Hour 1: Building User Settings Form</div>
-                  <p className="text-muted-foreground">Agent suggests validation pattern. I reject it, request a different approach. We implement Plan B. <span className="text-green-700">✓ Works great</span></p>
+                  <p className="text-muted-foreground">Agent suggests validation pattern. I reject it, request a different approach. We implement Plan B. <span className="text-success"><Yes /> Works great</span></p>
                 </div>
 
                 <div className="bg-muted/50 border border-border rounded p-4">
                   <div className="text-foreground mb-2">Hour 2: Building Admin Settings Form</div>
-                  <p className="text-muted-foreground">Agent suggests the SAME validation pattern I rejected in Hour 1. I remind it we're using Plan B. It corrects. <span className="text-amber-700">⚠ Minor pollution</span></p>
+                  <p className="text-muted-foreground">Agent suggests the SAME validation pattern I rejected in Hour 1. I remind it we're using Plan B. It corrects. <span className="text-warning"><Caution /> Minor pollution</span></p>
                 </div>
 
                 <div className="bg-muted/50 border border-border rounded p-4">
                   <div className="text-foreground mb-2">Hour 3: Building Account Settings Form</div>
-                  <p className="text-muted-foreground">Agent implements validation but references function names that don't exist, from our Hour 1 false start. I spend 15 minutes debugging before realizing the functions were never created. <span className="text-orange-700">⚠ Context pollution</span></p>
+                  <p className="text-muted-foreground">Agent implements validation but references function names that don't exist, from our Hour 1 false start. I spend 15 minutes debugging before realizing the functions were never created. <span className="text-warning"><Caution /> Context pollution</span></p>
                 </div>
 
                 <div className="bg-muted/50 border border-border rounded p-4">
                   <div className="text-foreground mb-2">Hour 4: Building Profile Settings Form</div>
-                  <p className="text-muted-foreground">Agent is confused. Mixes patterns from all three previous forms. References both rejected Plan A AND current Plan B approaches. Creates hybrid that doesn't work. I spend 40 minutes untangling. <span className="text-destructive">✗ Severe pollution</span></p>
+                  <p className="text-muted-foreground">Agent is confused. Mixes patterns from all three previous forms. References both rejected Plan A AND current Plan B approaches. Creates hybrid that doesn't work. I spend 40 minutes untangling. <span className="text-destructive"><No /> Severe pollution</span></p>
                 </div>
               </div>
 
@@ -283,24 +284,24 @@ export default function FreshContextPerIteration() {
               <div className="text-primary font-semibold mb-4">Autonomous Build (Overnight)</div>
               
               <div className="space-y-4 text-sm">
-                <div className="bg-muted/50 border border-cyan-800/30 rounded p-4">
+                <div className="bg-muted/50 border border-note-line rounded p-4">
                   <div className="text-foreground mb-2">Story 1: User Settings Form</div>
-                  <p className="text-muted-foreground">PRD specifies validation approach. Agent implements exactly as specified. Fresh context. <span className="text-green-700">✓ Perfect</span></p>
+                  <p className="text-muted-foreground">PRD specifies validation approach. Agent implements exactly as specified. Fresh context. <span className="text-success"><Yes /> Perfect</span></p>
                 </div>
 
-                <div className="bg-muted/50 border border-cyan-800/30 rounded p-4">
+                <div className="bg-muted/50 border border-note-line rounded p-4">
                   <div className="text-foreground mb-2">Story 2: Admin Settings Form</div>
-                  <p className="text-muted-foreground">New agent instance. Reads PRD: "Follow validation pattern from UserSettingsForm.tsx". Sees completed code from Story 1. Replicates. Fresh context. <span className="text-green-700">✓ Perfect</span></p>
+                  <p className="text-muted-foreground">New agent instance. Reads PRD: "Follow validation pattern from UserSettingsForm.tsx". Sees completed code from Story 1. Replicates. Fresh context. <span className="text-success"><Yes /> Perfect</span></p>
                 </div>
 
-                <div className="bg-muted/50 border border-cyan-800/30 rounded p-4">
+                <div className="bg-muted/50 border border-note-line rounded p-4">
                   <div className="text-foreground mb-2">Story 3: Account Settings Form</div>
-                  <p className="text-muted-foreground">Another new instance. Same pattern reference. No memory of false starts or rejected approaches. Just clean implementation. Fresh context. <span className="text-green-700">✓ Perfect</span></p>
+                  <p className="text-muted-foreground">Another new instance. Same pattern reference. No memory of false starts or rejected approaches. Just clean implementation. Fresh context. <span className="text-success"><Yes /> Perfect</span></p>
                 </div>
 
-                <div className="bg-muted/50 border border-cyan-800/30 rounded p-4">
+                <div className="bg-muted/50 border border-note-line rounded p-4">
                   <div className="text-foreground mb-2">Story 4: Profile Settings Form</div>
-                  <p className="text-muted-foreground">Yet another fresh instance. Pattern is now proven 3 times. Agent replicates cleanly. No confusion. Fresh context. <span className="text-green-700">✓ Perfect</span></p>
+                  <p className="text-muted-foreground">Yet another fresh instance. Pattern is now proven 3 times. Agent replicates cleanly. No confusion. Fresh context. <span className="text-success"><Yes /> Perfect</span></p>
                 </div>
               </div>
 
@@ -316,7 +317,7 @@ export default function FreshContextPerIteration() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Math: Why Context Resets Beat Long Sessions
             </h2>
 
@@ -331,28 +332,28 @@ export default function FreshContextPerIteration() {
                   <div className="flex justify-between items-center">
                     <span className="text-muted-foreground">First 30 minutes:</span>
                     <div className="flex items-center gap-2">
-                      <div className="w-24 h-2 bg-green-500 rounded"></div>
+                      <div className="w-24 h-2 bg-success-solid rounded"></div>
                       <span className="text-foreground">95%</span>
                     </div>
                   </div>
                   <div className="flex justify-between items-center">
                     <span className="text-muted-foreground">Hour 1-2:</span>
                     <div className="flex items-center gap-2">
-                      <div className="w-20 h-2 bg-yellow-500 rounded"></div>
+                      <div className="w-20 h-2 bg-warning-solid rounded"></div>
                       <span className="text-foreground">85%</span>
                     </div>
                   </div>
                   <div className="flex justify-between items-center">
                     <span className="text-muted-foreground">Hour 2-3:</span>
                     <div className="flex items-center gap-2">
-                      <div className="w-16 h-2 bg-orange-500 rounded"></div>
+                      <div className="w-16 h-2 bg-warning-solid rounded"></div>
                       <span className="text-foreground">70%</span>
                     </div>
                   </div>
                   <div className="flex justify-between items-center">
                     <span className="text-muted-foreground">Hour 3+:</span>
                     <div className="flex items-center gap-2">
-                      <div className="w-12 h-2 bg-red-500 rounded"></div>
+                      <div className="w-12 h-2 bg-destructive-solid rounded"></div>
                       <span className="text-foreground">50%</span>
                     </div>
                   </div>
@@ -403,7 +404,7 @@ export default function FreshContextPerIteration() {
               That 20-point quality difference compounds. Higher quality means less debugging, less rework, less time spent correcting mistakes. The ROI of fresh context is sustained productivity, beyond reliability alone.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               When Interactive Sessions Still Make Sense
             </h2>
 
@@ -444,7 +445,7 @@ export default function FreshContextPerIteration() {
               But for repetitive implementation work with clear requirements? Fresh context wins. Every time.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Hybrid Approach
             </h2>
 
@@ -475,7 +476,7 @@ export default function FreshContextPerIteration() {
               This gives you the best of both worlds: interactive exploration when you need it, fresh context for scale.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Implementation: How to Enable Fresh Context
             </h2>
 
@@ -514,9 +515,9 @@ export default function FreshContextPerIteration() {
             </div>
 
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
             <p className="text-muted-foreground leading-relaxed mb-6">
@@ -541,9 +542,9 @@ export default function FreshContextPerIteration() {
           </div>
 
           <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-            <h3 className="text-2xl font-bold text-foreground mb-4">Agents that drift in long sessions</h3>
+            <h3 className="text-2xl font-medium text-foreground mb-4">Agents that drift in long sessions</h3>
             <p className="text-muted-foreground mb-6">If your team is about to fund an AI feature and nobody has agreed on the job it does for the user, that is where I start. Thirty minutes, no deck.</p>
-            <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+            <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 Talk through your product bet
             </Link>
           </div>

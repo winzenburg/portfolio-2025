@@ -1,4 +1,6 @@
+import { Yes } from "@/components/Mark";
 import React from 'react';
+import CaseStudyTop from "@/components/CaseStudyTop";
 import { Link } from 'wouter';
 import HeroImage from "@/components/HeroImage";
 import PageSeo from "@/components/PageSeo";
@@ -41,41 +43,27 @@ const CaseStudyKinlet: React.FC = () => {
         ogType="article"
         jsonLd={caseStudyJsonLd}
       />
-      {/* Back Link */}
-      <div className="fixed top-6 left-6 z-50">
-        <Link href="/work" className="flex items-center gap-2 rounded-full border border-ink/15 bg-paper px-4 py-2 text-ink shadow-sm transition-colors duration-200 hover:border-ink/35 hover:bg-studio-card">
-            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-            </svg>
-            <span className="text-sm font-medium">Back to Work</span>
-        </Link>
-      </div>
+      <CaseStudyTop />
 
       {/* Hero Section */}
-      <section
-        className="studio-case-hero studio-case-hero--framed relative h-[60vh] flex items-center justify-center overflow-hidden"
-        style={{ "--case-hero-matte": "#f0d1a5" } as React.CSSProperties}
-      >
-        <div className="absolute inset-0">
+      <section className="studio-case-hero studio-case-hero--framed">
+        <div className="studio-case-art">
           <HeroImage
             src="/images/kinlet-hero-2026.webp"
             alt="Kinlet landing page hero"
             sizes="100vw"
-            className="h-full w-full object-contain"
+            className="h-full w-full"
           />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-b from-background/30 via-background/60 to-background" />
-        <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
-          <div className="inline-block px-4 py-2 bg-purple-500/20 border border-purple-500/30 rounded-full mb-6">
-            <span className="text-purple-700 text-sm font-medium">Hero Project · 2026</span>
-          </div>
+        <div className="studio-case-copy max-w-4xl mx-auto px-6 text-center">
+          <p className="mb-5 text-xs font-semibold uppercase tracking-[0.1em] text-clay">Hero Project · 2026</p>
           <div className="flex items-center justify-center gap-4 mb-6">
             <img loading="lazy" 
               src={`${import.meta.env.BASE_URL}images/kinlet-logo.svg`}
               alt="Kinlet Logo"
-              className="h-16 w-16"
+              className="h-16 w-16 shrink-0 rounded-lg bg-white p-2"
             />
-            <h1 className="font-['Playfair_Display'] text-5xl md:text-6xl font-bold">
+            <h1 className="mb-6 text-balance font-display text-4xl md:text-6xl">
               Kinlet: removing demo features that failed caregiver use
             </h1>
           </div>
@@ -84,18 +72,18 @@ const CaseStudyKinlet: React.FC = () => {
           </p>
           
           {/* Key Metrics */}
-          <div className="grid grid-cols-3 gap-6 max-w-3xl mx-auto">
-            <div className="bg-muted backdrop-blur-sm border border-border rounded-lg p-6">
-              <div className="text-3xl font-bold text-purple-700 mb-2">Live</div>
-              <div className="text-sm text-foreground/70">Matching, messaging, admin</div>
+          <div className="grid gap-4 sm:grid-cols-3 max-w-3xl mx-auto">
+            <div className="rounded-lg border border-border bg-card p-6">
+              <div className="font-display text-3xl font-medium text-foreground mb-2">Live</div>
+              <div className="text-sm text-muted-foreground">Matching, messaging, admin</div>
             </div>
-            <div className="bg-muted backdrop-blur-sm border border-border rounded-lg p-6">
-              <div className="text-3xl font-bold text-purple-700 mb-2">Solo</div>
-              <div className="text-sm text-foreground/70">Full-Stack + AI</div>
+            <div className="rounded-lg border border-border bg-card p-6">
+              <div className="font-display text-3xl font-medium text-foreground mb-2">Solo</div>
+              <div className="text-sm text-muted-foreground">Full-Stack + AI</div>
             </div>
-            <div className="bg-muted backdrop-blur-sm border border-border rounded-lg p-6">
-              <div className="text-3xl font-bold text-purple-700 mb-2">18</div>
-              <div className="text-sm text-foreground/70">DB Migrations</div>
+            <div className="rounded-lg border border-border bg-card p-6">
+              <div className="font-display text-3xl font-medium text-foreground mb-2">18</div>
+              <div className="text-sm text-muted-foreground">DB Migrations</div>
             </div>
           </div>
         </div>
@@ -106,7 +94,7 @@ const CaseStudyKinlet: React.FC = () => {
         
         {/* The Challenge */}
         <section className="mb-16">
-          <h2 className="font-['Playfair_Display'] text-4xl font-bold mb-6">The Challenge</h2>
+          <h2 className="font-display text-4xl font-medium mb-6">The Challenge</h2>
           <div className="prose prose-lg max-w-none">
             <p className="text-muted-foreground leading-relaxed mb-4">
               Dementia caregivers face crushing isolation. They're managing medications, doctor visits, and emotional meltdowns while their own mental health deteriorates. Generic Facebook groups with thousands of strangers don't provide real support. Two-hour support meetings that require leaving the house don't fit their fragmented schedules. Professional therapy is expensive and often unavailable.
@@ -120,17 +108,17 @@ const CaseStudyKinlet: React.FC = () => {
 
         {/* The Solution */}
         <section className="mb-16">
-          <h2 className="font-['Playfair_Display'] text-4xl font-bold mb-6">The Solution: Kinlet</h2>
+          <h2 className="font-display text-4xl font-medium mb-6">The Solution: Kinlet</h2>
           
-          <div className="bg-gradient-to-r from-purple-500/10 to-indigo-500/10 border border-purple-500/30 rounded-lg p-6 mb-8">
-            <h3 className="text-xl font-bold mb-3 text-purple-700">What is Kinlet?</h3>
+          <div className="bg-clay-tint border border-clay-line rounded-lg p-6 mb-8">
+            <h3 className="text-xl font-medium mb-3 text-clay">What is Kinlet?</h3>
             <p className="text-muted-foreground leading-relaxed">
               Kinlet is a private peer support platform that connects dementia caregivers in small, AI-matched groups of 4-6 people facing similar challenges. It combines intelligent matching algorithms with AI-assisted content moderation and a 15-minute daily check-in ritual, delivering safe, meaningful connection that fits into a caregiver's chaotic schedule.
             </p>
           </div>
 
           {/* Landing Page Screenshot */}
-          <div className="mb-8 rounded-lg overflow-hidden border border-purple-500/30">
+          <div className="mb-8 rounded-lg overflow-hidden border border-clay-line">
             <img loading="lazy" 
               src={`${import.meta.env.BASE_URL}images/kinlet-landing.webp`}
               alt="Kinlet Landing Page - Stop feeling alone in your caregiving journey"
@@ -143,19 +131,19 @@ const CaseStudyKinlet: React.FC = () => {
 
           <div className="grid md:grid-cols-3 gap-6 mb-8">
             <div className="bg-muted border border-border rounded-lg p-6">
-              <h4 className="text-lg font-bold mb-3 text-purple-700">Precise Matching</h4>
+              <h4 className="text-lg font-bold mb-3 text-clay">Precise Matching</h4>
               <p className="text-muted-foreground text-sm">
                 AI analyzes caregiver situations (relationship type, dementia stage, specific challenges) to create micro-groups where everyone actually "gets it", no random strangers
               </p>
             </div>
             <div className="bg-muted border border-border rounded-lg p-6">
-              <h4 className="text-lg font-bold mb-3 text-purple-700">AI Safety Layer</h4>
+              <h4 className="text-lg font-bold mb-3 text-clay">AI Safety Layer</h4>
               <p className="text-muted-foreground text-sm">
                 Real-time content moderation catches medical misinformation, crisis signals, and harassment before they escalate, keeping conversations safe without heavy human oversight
               </p>
             </div>
             <div className="bg-muted border border-border rounded-lg p-6">
-              <h4 className="text-lg font-bold mb-3 text-purple-700">Daily Ritual</h4>
+              <h4 className="text-lg font-bold mb-3 text-clay">Daily Ritual</h4>
               <p className="text-muted-foreground text-sm">
                 15-minute structured check-ins provide consistent connection without overwhelming caregivers who already have no time
               </p>
@@ -165,7 +153,7 @@ const CaseStudyKinlet: React.FC = () => {
 
         {/* MVP Features Built */}
         <section className="mb-16">
-          <h2 className="font-['Playfair_Display'] text-4xl font-bold mb-6">MVP Features Built</h2>
+          <h2 className="font-display text-4xl font-medium mb-6">MVP Features Built</h2>
           <div className="prose prose-lg max-w-none mb-8">
             <p className="text-muted-foreground leading-relaxed">
               I built a complete peer support platform from scratch, including onboarding, AI matching, group messaging, admin tools, and analytics. Every feature is production-ready and actively being used by caregivers.
@@ -173,7 +161,7 @@ const CaseStudyKinlet: React.FC = () => {
           </div>
 
           {/* Onboarding Screenshot */}
-          <div className="mb-12 rounded-lg overflow-hidden border border-purple-500/30">
+          <div className="mb-12 rounded-lg overflow-hidden border border-clay-line">
             <img loading="lazy" 
               src={`${import.meta.env.BASE_URL}images/kinlet-onboarding.webp`}
               alt="Kinlet 5-step onboarding flow showing care journey selection"
@@ -186,41 +174,41 @@ const CaseStudyKinlet: React.FC = () => {
 
           <div className="grid md:grid-cols-2 gap-6 mb-12">
             {/* User-Facing Features */}
-            <div className="bg-muted border border-purple-500/30 rounded-lg p-6">
-              <h3 className="text-xl font-bold mb-4 text-purple-700">Caregiver Experience</h3>
+            <div className="bg-muted border border-clay-line rounded-lg p-6">
+              <h3 className="text-xl font-medium mb-4 text-clay">Caregiver Experience</h3>
               <ul className="space-y-3 text-muted-foreground text-sm">
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">✓</span>
+                  <span className="text-clay mt-1"><Yes /></span>
                   <div>
                     <strong>5-Step Onboarding:</strong> Relationship type, dementia stage, care duration, challenges, availability
                   </div>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">✓</span>
+                  <span className="text-clay mt-1"><Yes /></span>
                   <div>
                     <strong>AI Matching:</strong> Compatibility scoring based on 8+ factors (19%-73% range)
                   </div>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">✓</span>
+                  <span className="text-clay mt-1"><Yes /></span>
                   <div>
                     <strong>Group Messaging:</strong> Real-time chat with reactions, replies, threading
                   </div>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">✓</span>
+                  <span className="text-clay mt-1"><Yes /></span>
                   <div>
                     <strong>Profile Management:</strong> Update challenges, availability, preferences
                   </div>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">✓</span>
+                  <span className="text-clay mt-1"><Yes /></span>
                   <div>
                     <strong>Email Notifications:</strong> Group invites, new messages, activity summaries
                   </div>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">✓</span>
+                  <span className="text-clay mt-1"><Yes /></span>
                   <div>
                     <strong>Crisis Resources:</strong> 988 Suicide & Crisis Lifeline, Alzheimer's Association 24/7 hotline
                   </div>
@@ -229,41 +217,41 @@ const CaseStudyKinlet: React.FC = () => {
             </div>
 
             {/* Admin Tools */}
-            <div className="bg-muted border border-purple-500/30 rounded-lg p-6">
-              <h3 className="text-xl font-bold mb-4 text-purple-700">Admin Tools</h3>
+            <div className="bg-muted border border-clay-line rounded-lg p-6">
+              <h3 className="text-xl font-medium mb-4 text-clay">Admin Tools</h3>
               <ul className="space-y-3 text-muted-foreground text-sm">
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">✓</span>
+                  <span className="text-clay mt-1"><Yes /></span>
                   <div>
                     <strong>Matching Dashboard:</strong> Sort by join date, relationship, dementia stage with live compatibility scores
                   </div>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">✓</span>
+                  <span className="text-clay mt-1"><Yes /></span>
                   <div>
                     <strong>Group Analytics:</strong> Message volume, response times, participation rates, peak activity times
                   </div>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">✓</span>
+                  <span className="text-clay mt-1"><Yes /></span>
                   <div>
                     <strong>Profile Management:</strong> View, edit, and manage all caregiver profiles
                   </div>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">✓</span>
+                  <span className="text-clay mt-1"><Yes /></span>
                   <div>
                     <strong>Moderation Queue:</strong> Flag content, review reports, manage violations
                   </div>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">✓</span>
+                  <span className="text-clay mt-1"><Yes /></span>
                   <div>
                     <strong>Waitlist Management:</strong> Send invites, track referrals, manage confirmations
                   </div>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">✓</span>
+                  <span className="text-clay mt-1"><Yes /></span>
                   <div>
                     <strong>Email Templates:</strong> Automated group invites, reminders, digests
                   </div>
@@ -273,7 +261,7 @@ const CaseStudyKinlet: React.FC = () => {
           </div>
 
           {/* Matching Dashboard Screenshot */}
-          <div className="mb-12 rounded-lg overflow-hidden border border-purple-500/30">
+          <div className="mb-12 rounded-lg overflow-hidden border border-clay-line">
             <img loading="lazy" 
               src={`${import.meta.env.BASE_URL}images/kinlet-matching.webp`}
               alt="AI-powered matching dashboard showing compatibility scores"
@@ -285,7 +273,7 @@ const CaseStudyKinlet: React.FC = () => {
           </div>
 
           {/* Analytics Screenshot */}
-          <div className="mb-12 rounded-lg overflow-hidden border border-purple-500/30">
+          <div className="mb-12 rounded-lg overflow-hidden border border-clay-line">
             <img loading="lazy" 
               src={`${import.meta.env.BASE_URL}images/kinlet-analytics.webp`}
               alt="Group analytics showing message volume and participation"
@@ -297,7 +285,7 @@ const CaseStudyKinlet: React.FC = () => {
           </div>
 
           {/* Roadmap Screenshot */}
-          <div className="mb-8 rounded-lg overflow-hidden border border-purple-500/30">
+          <div className="mb-8 rounded-lg overflow-hidden border border-clay-line">
             <img loading="lazy" 
               src={`${import.meta.env.BASE_URL}images/kinlet-roadmap.webp`}
               alt="Public product roadmap showing development phases"
@@ -311,13 +299,13 @@ const CaseStudyKinlet: React.FC = () => {
 
         {/* The Product Breakthrough */}
         <section className="mb-16">
-          <h2 className="font-['Playfair_Display'] text-4xl font-bold mb-6">The Product Breakthrough</h2>
+          <h2 className="font-display text-4xl font-medium mb-6">The Product Breakthrough</h2>
           
-          <div className="bg-gradient-to-r from-amber-500/10 to-orange-500/10 border border-amber-500/30 rounded-lg p-8 mb-8">
+          <div className="bg-warning-tint border border-warning-line rounded-lg p-8 mb-8">
             <div className="flex items-start gap-4 mb-6">
-              <div className="text-4xl">💡</div>
+              <div className="text-4xl"></div>
               <div>
-                <h3 className="text-2xl font-bold mb-3 text-amber-700">Research-Validated MVP Must-Haves</h3>
+                <h3 className="text-2xl font-medium mb-3 text-warning">Research-Validated MVP Must-Haves</h3>
                 <p className="text-muted-foreground leading-relaxed mb-4">
                   After building the core platform, I realized something critical: <strong>peer support groups fail when messages go unanswered or feel too generic.</strong> I studied caregiver research (including "The 36-Hour Day") and identified 5 features that would determine whether Kinlet succeeded or failed.
                 </p>
@@ -330,19 +318,19 @@ const CaseStudyKinlet: React.FC = () => {
             {/* Impact Metrics */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
               <div className="bg-muted rounded-lg p-4 text-center">
-                <div className="text-2xl font-bold text-amber-700">6 hrs</div>
+                <div className="text-2xl font-bold text-warning">6 hrs</div>
                 <div className="text-sm text-muted-foreground">Build Time</div>
               </div>
               <div className="bg-muted rounded-lg p-4 text-center">
-                <div className="text-2xl font-bold text-amber-700">80%+</div>
+                <div className="text-2xl font-bold text-warning">80%+</div>
                 <div className="text-sm text-muted-foreground">Response Rate Target</div>
               </div>
               <div className="bg-muted rounded-lg p-4 text-center">
-                <div className="text-2xl font-bold text-amber-700">&lt;5%</div>
+                <div className="text-2xl font-bold text-warning">&lt;5%</div>
                 <div className="text-sm text-muted-foreground">Unanswered Messages</div>
               </div>
               <div className="bg-muted rounded-lg p-4 text-center">
-                <div className="text-2xl font-bold text-amber-700">90%+</div>
+                <div className="text-2xl font-bold text-warning">90%+</div>
                 <div className="text-sm text-muted-foreground">Week 3 Retention Goal</div>
               </div>
             </div>
@@ -351,13 +339,13 @@ const CaseStudyKinlet: React.FC = () => {
             <div className="space-y-4">
               <div className="bg-muted rounded-lg p-4">
                 <div className="flex items-start gap-3">
-                  <div className="flex-shrink-0 w-8 h-8 bg-amber-500/20 rounded-lg flex items-center justify-center">
-                    <span className="text-amber-700 font-bold">1</span>
+                  <div className="flex-shrink-0 w-8 h-8 bg-warning-tint rounded-lg flex items-center justify-center">
+                    <span className="text-warning font-bold">1</span>
                   </div>
                   <div className="flex-1">
-                    <h4 className="font-bold text-amber-700 mb-1">Challenge Tags</h4>
+                    <h4 className="font-bold text-warning mb-1">Challenge Tags</h4>
                     <p className="text-sm text-muted-foreground mb-2">
-                      9 research-validated tags (🌅 Sundowning, 🔁 Repetitive questions, 😔 Grief day, 💼 Work/life balance, etc.) make support <em>specific</em>, not generic. Target: 60%+ tag usage.
+                      9 research-validated tags (Sundowning, Repetitive questions, Grief day, Work/life balance, etc.) make support <em>specific</em>, not generic. Target: 60%+ tag usage.
                     </p>
                     <p className="text-sm text-muted-foreground">
                       <strong>Why it matters:</strong> Caregivers need support for specific struggles, not "I'm having a hard day."
@@ -368,13 +356,13 @@ const CaseStudyKinlet: React.FC = () => {
 
               <div className="bg-muted rounded-lg p-4">
                 <div className="flex items-start gap-3">
-                  <div className="flex-shrink-0 w-8 h-8 bg-amber-500/20 rounded-lg flex items-center justify-center">
-                    <span className="text-amber-700 font-bold">2</span>
+                  <div className="flex-shrink-0 w-8 h-8 bg-warning-tint rounded-lg flex items-center justify-center">
+                    <span className="text-warning font-bold">2</span>
                   </div>
                   <div className="flex-1">
-                    <h4 className="font-bold text-amber-700 mb-1">Small Win Celebrations</h4>
+                    <h4 className="font-bold text-warning mb-1">Small Win Celebrations</h4>
                     <p className="text-sm text-muted-foreground mb-2">
-                      Mood tracking with 3 options: ✨ Small win! 🎉, 💪 Hanging in there, 😔 Having a hard day. Prevents doom spiral by balancing 70% hard days with 15-20% small wins.
+                      Mood tracking with 3 options: Small win, Hanging in there, Having a hard day. Prevents doom spiral by balancing 70% hard days with 15-20% small wins.
                     </p>
                     <p className="text-sm text-muted-foreground">
                       <strong>Why it matters:</strong> All doom = unsustainable. Celebrating small moments is crucial for sustainable caregiving.
@@ -385,11 +373,11 @@ const CaseStudyKinlet: React.FC = () => {
 
               <div className="bg-muted rounded-lg p-4">
                 <div className="flex items-start gap-3">
-                  <div className="flex-shrink-0 w-8 h-8 bg-amber-500/20 rounded-lg flex items-center justify-center">
-                    <span className="text-amber-700 font-bold">3</span>
+                  <div className="flex-shrink-0 w-8 h-8 bg-warning-tint rounded-lg flex items-center justify-center">
+                    <span className="text-warning font-bold">3</span>
                   </div>
                   <div className="flex-1">
-                    <h4 className="font-bold text-amber-700 mb-1">Response Prompts</h4>
+                    <h4 className="font-bold text-warning mb-1">Response Prompts</h4>
                     <p className="text-sm text-muted-foreground mb-2">
                       Contextual response suggestions based on tags and mood. Example for Sundowning: "The 4pm-8pm window is brutal. I know exactly what you mean." Target: response rate from about 40% to 80% or higher.
                     </p>
@@ -402,11 +390,11 @@ const CaseStudyKinlet: React.FC = () => {
 
               <div className="bg-muted rounded-lg p-4">
                 <div className="flex items-start gap-3">
-                  <div className="flex-shrink-0 w-8 h-8 bg-amber-500/20 rounded-lg flex items-center justify-center">
-                    <span className="text-amber-700 font-bold">4</span>
+                  <div className="flex-shrink-0 w-8 h-8 bg-warning-tint rounded-lg flex items-center justify-center">
+                    <span className="text-warning font-bold">4</span>
                   </div>
                   <div className="flex-1">
-                    <h4 className="font-bold text-amber-700 mb-1">Unanswered Alerts</h4>
+                    <h4 className="font-bold text-warning mb-1">Unanswered Alerts</h4>
                     <p className="text-sm text-muted-foreground mb-2">
                       Client-side detection of messages with 0 reactions after 2 hours. Alert banner: "Someone could use some support." Ensures &lt;5% of messages go unanswered.
                     </p>
@@ -419,11 +407,11 @@ const CaseStudyKinlet: React.FC = () => {
 
               <div className="bg-muted rounded-lg p-4">
                 <div className="flex items-start gap-3">
-                  <div className="flex-shrink-0 w-8 h-8 bg-amber-500/20 rounded-lg flex items-center justify-center">
-                    <span className="text-amber-700 font-bold">5</span>
+                  <div className="flex-shrink-0 w-8 h-8 bg-warning-tint rounded-lg flex items-center justify-center">
+                    <span className="text-warning font-bold">5</span>
                   </div>
                   <div className="flex-1">
-                    <h4 className="font-bold text-amber-700 mb-1">Burnout Detection</h4>
+                    <h4 className="font-bold text-warning mb-1">Burnout Detection</h4>
                     <p className="text-sm text-muted-foreground mb-2">
                       Mood pattern analysis triggers self-care nudges after 7 consecutive "hard days" or 14 days without a small win. Links to respite care, self-care tips, and 24/7 helpline.
                     </p>
@@ -435,9 +423,9 @@ const CaseStudyKinlet: React.FC = () => {
               </div>
             </div>
 
-            <div className="mt-6 pt-6 border-t border-amber-500/30">
+            <div className="mt-6 pt-6 border-t border-warning-line">
               <p className="text-sm text-muted-foreground">
-                <strong className="text-amber-700">The Hypothesis:</strong> Without these features, Kinlet is just another forum. <em>With</em> these features, Kinlet solves what caregiver research says people actually need: specific understanding, balanced perspective, helpful responses, no one ignored, and burnout prevention.
+                <strong className="text-warning">The Hypothesis:</strong> Without these features, Kinlet is just another forum. <em>With</em> these features, Kinlet solves what caregiver research says people actually need: specific understanding, balanced perspective, helpful responses, no one ignored, and burnout prevention.
               </p>
             </div>
           </div>
@@ -445,7 +433,7 @@ const CaseStudyKinlet: React.FC = () => {
 
         {/* The AI-Native Build Process */}
         <section className="mb-16">
-          <h2 className="font-['Playfair_Display'] text-4xl font-bold mb-6">The AI-Native Build Process</h2>
+          <h2 className="font-display text-4xl font-medium mb-6">The AI-Native Build Process</h2>
           <div className="prose prose-lg max-w-none mb-8">
             <p className="text-muted-foreground leading-relaxed">
               I built Kinlet from scratch using an AI-augmented workflow. Design and implementation happened in the same pass, and I reviewed the work before it shipped.
@@ -454,13 +442,13 @@ const CaseStudyKinlet: React.FC = () => {
 
           <div className="space-y-6">
             {/* Week 1 */}
-            <div className="bg-muted border border-purple-500/30 rounded-lg p-6">
+            <div className="bg-muted border border-clay-line rounded-lg p-6">
               <div className="flex items-start gap-4">
-                <div className="flex-shrink-0 w-12 h-12 bg-purple-500/20 rounded-lg flex items-center justify-center">
-                  <span className="text-purple-700 font-bold text-xl">1</span>
+                <div className="flex-shrink-0 w-12 h-12 bg-clay-tint rounded-lg flex items-center justify-center">
+                  <span className="text-clay font-bold text-xl">1</span>
                 </div>
                 <div className="flex-1">
-                  <h3 className="text-xl font-bold mb-2 text-purple-700">Week 1: Foundation (Sprint 0)</h3>
+                  <h3 className="text-xl font-medium mb-2 text-clay">Week 1: Foundation (Sprint 0)</h3>
                   <p className="text-muted-foreground mb-3">
                     Product strategy, technical architecture, landing page, waitlist functionality, brand identity, legal docs (privacy/terms), and deployment infrastructure. Launched validation campaign and started collecting caregiver signups.
                   </p>
@@ -472,13 +460,13 @@ const CaseStudyKinlet: React.FC = () => {
             </div>
 
             {/* Week 2-4 */}
-            <div className="bg-muted border border-purple-500/30 rounded-lg p-6">
+            <div className="bg-muted border border-clay-line rounded-lg p-6">
               <div className="flex items-start gap-4">
-                <div className="flex-shrink-0 w-12 h-12 bg-purple-500/20 rounded-lg flex items-center justify-center">
-                  <span className="text-purple-700 font-bold text-xl">2-4</span>
+                <div className="flex-shrink-0 w-12 h-12 bg-clay-tint rounded-lg flex items-center justify-center">
+                  <span className="text-clay font-bold text-xl">2-4</span>
                 </div>
                 <div className="flex-1">
-                  <h3 className="text-xl font-bold mb-2 text-purple-700">Weeks 2-4: MVP Build (Phase 2)</h3>
+                  <h3 className="text-xl font-medium mb-2 text-clay">Weeks 2-4: MVP Build (Phase 2)</h3>
                   <p className="text-muted-foreground mb-3">
                     Built complete product: 5-step onboarding wizard, AI-powered matching algorithm with compatibility scoring, group messaging with reactions and threading, admin dashboard with analytics (message volume, participation, peak times), profile management, moderation queue, automated email notifications, and cron jobs for digests and reminders.
                   </p>
@@ -490,13 +478,13 @@ const CaseStudyKinlet: React.FC = () => {
             </div>
 
             {/* Current */}
-            <div className="bg-muted border border-green-500/30 rounded-lg p-6">
+            <div className="bg-muted border border-success-line rounded-lg p-6">
               <div className="flex items-start gap-4">
-                <div className="flex-shrink-0 w-12 h-12 bg-green-500/20 rounded-lg flex items-center justify-center">
-                  <span className="text-green-700 font-bold text-xl">✓</span>
+                <div className="flex-shrink-0 w-12 h-12 bg-success-tint rounded-lg flex items-center justify-center">
+                  <span className="text-success font-bold text-xl"><Yes /></span>
                 </div>
                 <div className="flex-1">
-                  <h3 className="text-xl font-bold mb-2 text-green-700">Current: Live MVP</h3>
+                  <h3 className="text-xl font-medium mb-2 text-success">Current: Live MVP</h3>
                   <p className="text-muted-foreground mb-3">
                     Platform is live with active users. Groups are being created and matched, caregivers are messaging daily, analytics show 50% active participation, and the matching algorithm is producing 19%-73% compatibility scores across diverse caregiver profiles.
                   </p>
@@ -511,92 +499,92 @@ const CaseStudyKinlet: React.FC = () => {
 
         {/* The Technical Stack */}
         <section className="mb-16">
-          <h2 className="font-['Playfair_Display'] text-4xl font-bold mb-6">The Technical Stack</h2>
+          <h2 className="font-display text-4xl font-medium mb-6">The Technical Stack</h2>
           
           <div className="grid md:grid-cols-2 gap-6 mb-8">
             <div className="bg-muted border border-border rounded-lg p-6">
-              <h3 className="text-lg font-bold mb-4 text-purple-700">Frontend & Framework</h3>
+              <h3 className="text-lg font-medium mb-4 text-clay">Frontend & Framework</h3>
               <ul className="space-y-2 text-muted-foreground">
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">•</span>
+                  <span className="text-clay mt-1">•</span>
                   <span>Next.js 15 (App Router)</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">•</span>
+                  <span className="text-clay mt-1">•</span>
                   <span>TypeScript (strict mode)</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">•</span>
+                  <span className="text-clay mt-1">•</span>
                   <span>Tailwind CSS v4</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">•</span>
+                  <span className="text-clay mt-1">•</span>
                   <span>React 18</span>
                 </li>
               </ul>
             </div>
 
             <div className="bg-muted border border-border rounded-lg p-6">
-              <h3 className="text-lg font-bold mb-4 text-purple-700">Backend & Data</h3>
+              <h3 className="text-lg font-medium mb-4 text-clay">Backend & Data</h3>
               <ul className="space-y-2 text-muted-foreground">
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">•</span>
+                  <span className="text-clay mt-1">•</span>
                   <span>Supabase (PostgreSQL)</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">•</span>
+                  <span className="text-clay mt-1">•</span>
                   <span>Drizzle ORM</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">•</span>
+                  <span className="text-clay mt-1">•</span>
                   <span>tRPC for type-safe APIs</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">•</span>
+                  <span className="text-clay mt-1">•</span>
                   <span>Zod for validation</span>
                 </li>
               </ul>
             </div>
 
             <div className="bg-muted border border-border rounded-lg p-6">
-              <h3 className="text-lg font-bold mb-4 text-purple-700">AI & Intelligence</h3>
+              <h3 className="text-lg font-medium mb-4 text-clay">AI & Intelligence</h3>
               <ul className="space-y-2 text-muted-foreground">
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">•</span>
+                  <span className="text-clay mt-1">•</span>
                   <span>Anthropic Claude Sonnet 4</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">•</span>
+                  <span className="text-clay mt-1">•</span>
                   <span>AI matching algorithm</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">•</span>
+                  <span className="text-clay mt-1">•</span>
                   <span>Real-time content moderation</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">•</span>
+                  <span className="text-clay mt-1">•</span>
                   <span>Crisis signal detection</span>
                 </li>
               </ul>
             </div>
 
             <div className="bg-muted border border-border rounded-lg p-6">
-              <h3 className="text-lg font-bold mb-4 text-purple-700">Infrastructure & Tools</h3>
+              <h3 className="text-lg font-medium mb-4 text-clay">Infrastructure & Tools</h3>
               <ul className="space-y-2 text-muted-foreground">
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">•</span>
+                  <span className="text-clay mt-1">•</span>
                   <span>Vercel (hosting + CI/CD)</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">•</span>
+                  <span className="text-clay mt-1">•</span>
                   <span>Clerk (authentication)</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">•</span>
+                  <span className="text-clay mt-1">•</span>
                   <span>PostHog (analytics)</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <span className="text-purple-700 mt-1">•</span>
+                  <span className="text-clay mt-1">•</span>
                   <span>Resend (transactional email)</span>
                 </li>
               </ul>
@@ -604,24 +592,24 @@ const CaseStudyKinlet: React.FC = () => {
           </div>
 
           {/* Development Process */}
-          <div className="bg-gradient-to-r from-purple-500/10 to-indigo-500/10 border border-purple-500/30 rounded-lg p-6">
-            <h3 className="text-lg font-bold mb-4">AI-Augmented Development Process</h3>
+          <div className="bg-clay-tint border border-clay-line rounded-lg p-6">
+            <h3 className="text-lg font-medium mb-4">AI-Augmented Development Process</h3>
             <div className="space-y-3 text-muted-foreground">
               <div className="flex items-start gap-3">
-                <div className="flex-shrink-0 w-6 h-6 bg-purple-500/20 rounded flex items-center justify-center text-purple-700 text-sm font-bold">✓</div>
-                <span><strong className="text-purple-700">Claude + Cursor:</strong> Primary development environment with AI pair programming</span>
+                <div className="flex-shrink-0 w-6 h-6 bg-clay-tint rounded flex items-center justify-center text-clay text-sm font-bold"><Yes /></div>
+                <span><strong className="text-clay">Claude + Cursor:</strong> Primary development environment with AI pair programming</span>
               </div>
               <div className="flex items-start gap-3">
-                <div className="flex-shrink-0 w-6 h-6 bg-purple-500/20 rounded flex items-center justify-center text-purple-700 text-sm font-bold">✓</div>
-                <span><strong className="text-purple-700">Strategic Oversight:</strong> Human-driven architecture decisions, ethical boundaries, UX strategy</span>
+                <div className="flex-shrink-0 w-6 h-6 bg-clay-tint rounded flex items-center justify-center text-clay text-sm font-bold"><Yes /></div>
+                <span><strong className="text-clay">Strategic Oversight:</strong> Human-driven architecture decisions, ethical boundaries, UX strategy</span>
               </div>
               <div className="flex items-start gap-3">
-                <div className="flex-shrink-0 w-6 h-6 bg-purple-500/20 rounded flex items-center justify-center text-purple-700 text-sm font-bold">✓</div>
-                <span><strong className="text-purple-700">AI Execution:</strong> Boilerplate code, type definitions, documentation, test scenarios</span>
+                <div className="flex-shrink-0 w-6 h-6 bg-clay-tint rounded flex items-center justify-center text-clay text-sm font-bold"><Yes /></div>
+                <span><strong className="text-clay">AI Execution:</strong> Boilerplate code, type definitions, documentation, test scenarios</span>
               </div>
               <div className="flex items-start gap-3">
-                <div className="flex-shrink-0 w-6 h-6 bg-purple-500/20 rounded flex items-center justify-center text-purple-700 text-sm font-bold">✓</div>
-                <span><strong className="text-purple-700">Quality Gates:</strong> Type safety (zero `any` types), accessibility compliance, security best practices</span>
+                <div className="flex-shrink-0 w-6 h-6 bg-clay-tint rounded flex items-center justify-center text-clay text-sm font-bold"><Yes /></div>
+                <span><strong className="text-clay">Quality Gates:</strong> Type safety (zero `any` types), accessibility compliance, security best practices</span>
               </div>
             </div>
           </div>
@@ -629,7 +617,7 @@ const CaseStudyKinlet: React.FC = () => {
 
         {/* The Innovation */}
         <section className="mb-16">
-          <h2 className="font-['Playfair_Display'] text-4xl font-bold mb-6">The Innovation: Ethical AI for Mental Health</h2>
+          <h2 className="font-display text-4xl font-medium mb-6">The Innovation: Ethical AI for Mental Health</h2>
           
           <div className="prose prose-lg max-w-none mb-8">
             <p className="text-muted-foreground leading-relaxed">
@@ -638,8 +626,8 @@ const CaseStudyKinlet: React.FC = () => {
           </div>
 
           <div className="space-y-6">
-            <div className="bg-muted border-l-4 border-purple-500 rounded-r-lg p-6">
-              <h3 className="text-lg font-bold mb-2 text-purple-700">AI Matching That Respects Context</h3>
+            <div className="bg-muted border-l-4 border-clay-mark rounded-r-lg p-6">
+              <h3 className="text-lg font-medium mb-2 text-clay">AI Matching That Respects Context</h3>
               <p className="text-muted-foreground mb-3">
                 The matching algorithm understands nuanced differences instead of grouping people randomly: an adult child caring for a parent faces different challenges than a spouse in 24/7 care. Early-stage dementia has different needs than late-stage. The AI creates groups where people actually understand each other's context.
               </p>
@@ -649,8 +637,8 @@ const CaseStudyKinlet: React.FC = () => {
             </div>
 
             {/* Brand Identity Section */}
-            <div className="bg-muted border-l-4 border-purple-500 rounded-r-lg p-6">
-              <h3 className="text-lg font-bold mb-2 text-purple-700">Brand Identity Design</h3>
+            <div className="bg-muted border-l-4 border-clay-mark rounded-r-lg p-6">
+              <h3 className="text-lg font-medium mb-2 text-clay">Brand Identity Design</h3>
               <div className="flex items-start gap-6">
                 <div className="flex-shrink-0">
                   <img loading="lazy" 
@@ -670,8 +658,8 @@ const CaseStudyKinlet: React.FC = () => {
               </div>
             </div>
 
-            <div className="bg-muted border-l-4 border-purple-500 rounded-r-lg p-6">
-              <h3 className="text-lg font-bold mb-2 text-purple-700">Content Moderation With Empathy</h3>
+            <div className="bg-muted border-l-4 border-clay-mark rounded-r-lg p-6">
+              <h3 className="text-lg font-medium mb-2 text-clay">Content Moderation With Empathy</h3>
               <p className="text-muted-foreground mb-3">
                 The AI moderation system doesn't just flag violations, it understands context. Someone sharing they're "at the end of their rope" isn't necessarily in crisis, but if combined with other signals (isolation, sleep deprivation, specific language patterns), the AI reviews the message and flags the risky ones. This enables safety without the false positives that make automated moderation feel oppressive.
               </p>
@@ -680,8 +668,8 @@ const CaseStudyKinlet: React.FC = () => {
               </div>
             </div>
 
-            <div className="bg-muted border-l-4 border-purple-500 rounded-r-lg p-6">
-              <h3 className="text-lg font-bold mb-2 text-purple-700">Clear Non-Medical Boundaries</h3>
+            <div className="bg-muted border-l-4 border-clay-mark rounded-r-lg p-6">
+              <h3 className="text-lg font-medium mb-2 text-clay">Clear Non-Medical Boundaries</h3>
               <p className="text-muted-foreground mb-3">
                 From the first screen, Kinlet makes clear what it is and isn't. It's peer support, not therapy. It's emotional connection, not medical advice. The AI moderation actively catches and flags when users drift into giving medical recommendations, gently redirecting to "sharing my experience" language instead.
               </p>
@@ -690,8 +678,8 @@ const CaseStudyKinlet: React.FC = () => {
               </div>
             </div>
 
-            <div className="bg-muted border-l-4 border-purple-500 rounded-r-lg p-6">
-              <h3 className="text-lg font-bold mb-2 text-purple-700">Privacy-First Architecture</h3>
+            <div className="bg-muted border-l-4 border-clay-mark rounded-r-lg p-6">
+              <h3 className="text-lg font-medium mb-2 text-clay">Privacy-First Architecture</h3>
               <p className="text-muted-foreground">
                 Groups are private by default. No public profiles. No searchable history. Caregivers share deeply personal struggles, the platform architecture respects that vulnerability. AI processing happens in real-time and doesn't create persistent analysis profiles that could be breached or misused.
               </p>
@@ -701,40 +689,40 @@ const CaseStudyKinlet: React.FC = () => {
 
         {/* What This Demonstrates */}
         <section className="mb-16">
-          <h2 className="font-['Playfair_Display'] text-4xl font-bold mb-6">What This Demonstrates</h2>
+          <h2 className="font-display text-4xl font-medium mb-6">What This Demonstrates</h2>
           
           <div className="grid md:grid-cols-2 gap-6 mb-8">
-            <div className="bg-gradient-to-br from-purple-500/10 to-indigo-500/10 border border-purple-500/30 rounded-lg p-6">
-              <h3 className="text-lg font-bold mb-3 text-purple-700">Full-Stack AI-Native Development</h3>
+            <div className="bg-clay-tint border border-clay-line rounded-lg p-6">
+              <h3 className="text-lg font-medium mb-3 text-clay">Full-Stack AI-Native Development</h3>
               <p className="text-muted-foreground text-sm">
                 I can build production-ready SaaS products from scratch as a solo founder, from product strategy and UX design to full-stack development and AI integration. This isn't prototyping, it's shipping.
               </p>
             </div>
 
-            <div className="bg-gradient-to-br from-purple-500/10 to-indigo-500/10 border border-purple-500/30 rounded-lg p-6">
-              <h3 className="text-lg font-bold mb-3 text-purple-700">Product Thinking + Technical Execution</h3>
+            <div className="bg-clay-tint border border-clay-line rounded-lg p-6">
+              <h3 className="text-lg font-medium mb-3 text-clay">Product Thinking + Technical Execution</h3>
               <p className="text-muted-foreground text-sm">
                 Kinlet demonstrates both strategic product vision (jobs-to-be-done, persona development, validation methodology) and technical execution (clean architecture, type safety, scalable infrastructure). I bridge the designer-developer gap.
               </p>
             </div>
 
-            <div className="bg-gradient-to-br from-purple-500/10 to-indigo-500/10 border border-purple-500/30 rounded-lg p-6">
-              <h3 className="text-lg font-bold mb-3 text-purple-700">Ethical AI Integration</h3>
+            <div className="bg-clay-tint border border-clay-line rounded-lg p-6">
+              <h3 className="text-lg font-medium mb-3 text-clay">Ethical AI Integration</h3>
               <p className="text-muted-foreground text-sm">
                 AI isn't magic, it's a tool that requires careful implementation. Kinlet shows how to use AI for matching and moderation in sensitive contexts, with clear boundaries and user trust.
               </p>
             </div>
 
-            <div className="bg-gradient-to-br from-purple-500/10 to-indigo-500/10 border border-purple-500/30 rounded-lg p-6">
-              <h3 className="text-lg font-bold mb-3 text-purple-700">Speed Without Sacrifice</h3>
+            <div className="bg-clay-tint border border-clay-line rounded-lg p-6">
+              <h3 className="text-lg font-medium mb-3 text-clay">Speed Without Sacrifice</h3>
               <p className="text-muted-foreground text-sm">
                 The codebase has zero `any` types, comprehensive documentation, proper validation schemas, and production-grade infrastructure.
               </p>
             </div>
           </div>
 
-          <div className="bg-purple-500/10 border border-purple-500/30 rounded-lg p-6">
-            <h3 className="text-lg font-bold mb-3 text-purple-700">The Bigger Picture</h3>
+          <div className="bg-clay-tint border border-clay-line rounded-lg p-6">
+            <h3 className="text-lg font-medium mb-3 text-clay">The Bigger Picture</h3>
             <p className="text-muted-foreground leading-relaxed mb-3">
               Kinlet is proof that the economics of software have fundamentally shifted, beyond being a case study in AI-augmented development. What used to require a team of specialists and months of runway can now be accomplished by a designer-developer with product vision and AI fluency.
             </p>
@@ -746,43 +734,43 @@ const CaseStudyKinlet: React.FC = () => {
 
         {/* Current Status */}
         <section className="mb-16">
-          <h2 className="font-['Playfair_Display'] text-4xl font-bold mb-6">Current Status & Metrics</h2>
+          <h2 className="font-display text-4xl font-medium mb-6">Current Status & Metrics</h2>
           
-          <div className="bg-gradient-to-r from-purple-500/20 to-indigo-500/20 border border-purple-500/30 rounded-lg p-8">
+          <div className="bg-clay-tint border border-clay-line rounded-lg p-8">
             <div className="grid md:grid-cols-4 gap-6 mb-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-700 mb-2">Live MVP</div>
+                <div className="text-3xl font-bold text-success mb-2">Live MVP</div>
                 <div className="text-sm text-foreground/70">Production Active</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-purple-700 mb-2">50%</div>
+                <div className="text-3xl font-bold text-clay mb-2">50%</div>
                 <div className="text-sm text-foreground/70">Active Participation</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-purple-700 mb-2">19-73%</div>
+                <div className="text-3xl font-bold text-clay mb-2">19-73%</div>
                 <div className="text-sm text-foreground/70">Match Scores</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-purple-700 mb-2">5h</div>
+                <div className="text-3xl font-bold text-clay mb-2">5h</div>
                 <div className="text-sm text-foreground/70">Avg Response Time</div>
               </div>
             </div>
 
             <div className="space-y-4 text-muted-foreground mb-6">
               <p>
-                <strong className="text-green-700">Live MVP:</strong> Full platform is live and actively being used. Caregivers are onboarding, groups are being matched, messages are flowing daily, and analytics show healthy engagement patterns.
+                <strong className="text-success">Live MVP:</strong> Full platform is live and actively being used. Caregivers are onboarding, groups are being matched, messages are flowing daily, and analytics show healthy engagement patterns.
               </p>
               <p>
-                <strong className="text-purple-700">Technical Achievement:</strong> Built a production-grade SaaS platform with AI matching, real-time messaging, admin tools, analytics dashboards, automated emails, and moderation, as a solo founder.
+                <strong className="text-clay">Technical Achievement:</strong> Built a production-grade SaaS platform with AI matching, real-time messaging, admin tools, analytics dashboards, automated emails, and moderation, as a solo founder.
               </p>
               <p>
-                <strong className="text-purple-700">Open Source Framework:</strong> The entire codebase, workflow, and system architecture is available on GitHub. Every pattern, integration, and AI workflow is documented and replicable.
+                <strong className="text-clay">Open Source Framework:</strong> The entire codebase, workflow, and system architecture is available on GitHub. Every pattern, integration, and AI workflow is documented and replicable.
               </p>
             </div>
 
             <div className="grid md:grid-cols-2 gap-4 mb-6">
               <div className="bg-muted rounded-lg p-4">
-                <div className="text-sm font-semibold text-purple-700 mb-2">Next Phase: Intelligence & Automation</div>
+                <div className="text-sm font-semibold text-clay mb-2">Next Phase: Intelligence & Automation</div>
                 <ul className="text-sm text-muted-foreground space-y-1">
                   <li>• AI affinity monitoring (detect struggling caregivers)</li>
                   <li>• AI-powered matching (automate group creation)</li>
@@ -791,7 +779,7 @@ const CaseStudyKinlet: React.FC = () => {
                 </ul>
               </div>
               <div className="bg-muted rounded-lg p-4">
-                <div className="text-sm font-semibold text-purple-700 mb-2">Future: Ritual & Rhythm</div>
+                <div className="text-sm font-semibold text-clay mb-2">Future: Ritual & Rhythm</div>
                 <ul className="text-sm text-muted-foreground space-y-1">
                   <li>• Guided daily check-ins (15-minute ritual)</li>
                   <li>• Weekly group themes (structured connection)</li>
@@ -801,12 +789,12 @@ const CaseStudyKinlet: React.FC = () => {
               </div>
             </div>
 
-            <div className="flex gap-4 pt-6 border-t border-purple-500/30">
+            <div className="flex gap-4 pt-6 border-t border-clay-line">
               <a
                 href="https://kinlet.care"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-purple-700 hover:text-purple-300 transition-colors font-semibold text-lg"
+                className="inline-flex items-center gap-2 text-clay hover:text-clay transition-colors font-semibold text-lg"
               >
                 View Live Platform →
               </a>
@@ -815,14 +803,14 @@ const CaseStudyKinlet: React.FC = () => {
         </section>
 
         {/* CTA */}
-        <section className="bg-gradient-to-r from-purple-500/20 to-indigo-500/20 border border-purple-500/30 rounded-lg p-8 text-center">
-          <h2 className="font-['Playfair_Display'] text-3xl font-bold mb-4">
+        <section className="bg-clay-tint border border-clay-line rounded-lg p-8 text-center">
+          <h2 className="font-display text-3xl font-medium mb-4">
             Planning an AI feature for people in a hard moment
           </h2>
           <p className="text-muted-foreground mb-6 max-w-2xl mx-auto">
             Kinlet taught me where AI helps caregivers and where a person has to stay involved. If your team is weighing that trade-off in a product, I can help you test it before the build.
           </p>
-          <Link href="/contact?intent=consulting" className="inline-block px-8 py-3 bg-purple-600 hover:bg-purple-500 text-foreground font-semibold rounded-lg transition-colors cursor-pointer">
+          <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
               Let's Talk
           </Link>
         </section>

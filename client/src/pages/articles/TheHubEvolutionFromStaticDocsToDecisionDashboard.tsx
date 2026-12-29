@@ -1,3 +1,5 @@
+import { Caution, No, Yes } from "@/components/Mark";
+import { Folder } from "lucide-react";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAuthorBio from "@/components/ArticleAuthorBio";
@@ -52,7 +54,7 @@ export default function Article() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               The Hub Evolution: From Static Docs to Decision Dashboard
             </h1>
           </div>
@@ -79,7 +81,7 @@ export default function Article() {
           So we built the opposite: <strong>The Hub</strong>, a living, real-time portfolio dashboard that surfaces every idea, every doc, every validation result, and every verdict in one searchable interface.
         </p>
 
-        <div className="bg-primary/5 border-l-4 border-blue-400 px-6 pt-4 pb-5 my-8">
+        <div className="bg-primary/5 border-l-4 border-primary px-6 pt-4 pb-5 my-8">
           <div className="flex">
             <div className="ml-3">
               <p className="text-sm text-foreground font-medium mb-2">PULL QUOTE</p>
@@ -235,13 +237,13 @@ export default function Article() {
 
         <div className="bg-muted/30 p-6 rounded-lg font-mono text-sm my-6">
           <div className="border border-border p-4 mb-4">
-            <div className="font-bold">🎯 Habit Tracker for Remote Workers</div>
-            <div className="mt-2">Score: 32/40 ⭐⭐⭐⭐⭐ Top Priority</div>
-            <div>Verdict: ✅ PROCEED</div>
+            <div className="font-bold">Habit Tracker for Remote Workers</div>
+            <div className="mt-2">Score: 32/40 Top Priority</div>
+            <div>Verdict: <Yes /> PROCEED</div>
             <div className="mt-2">
-              📂 Discovery: 4/4 docs<br/>
-              📂 Validation: 7/7 docs<br/>
-              📂 Build: 3/8 docs (in progress)
+              <Folder className="inline-block size-[1.1em] align-[-0.15em]" aria-hidden="true" /> Discovery: 4/4 docs<br/>
+              <Folder className="inline-block size-[1.1em] align-[-0.15em]" aria-hidden="true" /> Validation: 7/7 docs<br/>
+              <Folder className="inline-block size-[1.1em] align-[-0.15em]" aria-hidden="true" /> Build: 3/8 docs (in progress)
             </div>
             <div className="mt-2">[View Details →]</div>
           </div>
@@ -265,8 +267,8 @@ export default function Article() {
         </p>
 
         <div className="bg-muted/30 p-4 rounded-lg font-mono text-sm my-6">
-          [All Ideas: 16]  [⭐ Top Priority: 7]<br/>
-          [✅ Proceed: 7]  [⚠️ Pivot: 9]
+          [All Ideas: 16]  [ Top Priority: 7]<br/>
+          [<Yes /> Proceed: 7]  [<Caution /> Pivot: 9]
         </div>
 
         <p>
@@ -291,14 +293,14 @@ export default function Article() {
           The Hub API scans our filesystem and finds all the docs automatically:
         </p>
 
-        <div className="bg-gray-900 text-gray-100 p-4 rounded-lg text-sm font-mono my-6">
-          <div className="text-green-700">// Scan /projects folder for project directories</div>
+        <div className="bg-muted text-muted-foreground p-4 rounded-lg text-sm font-mono my-6">
+          <div className="text-success">// Scan /projects folder for project directories</div>
           <div>const projectFolders = fs.readdirSync('projects');</div>
           <br/>
-          <div className="text-green-700">// Scan /docs/portfolio for portfolio score files</div>
+          <div className="text-success">// Scan /docs/portfolio for portfolio score files</div>
           <div>const portfolioScores = fs.readdirSync('docs/portfolio');</div>
           <br/>
-          <div className="text-green-700">// For each project, find all docs</div>
+          <div className="text-success">// For each project, find all docs</div>
           <div>const projects = projectFolders.map(folder =&gt; &#123;</div>
           <div>  const discoveryDocs = findDocs(`projects/$&#123;folder&#125;`, 'discovery');</div>
           <div>  const validationDocs = findDocs(`projects/$&#123;folder&#125;`, 'validation');</div>
@@ -314,13 +316,13 @@ export default function Article() {
           For each portfolio score doc, we extract the important bits:
         </p>
 
-        <div className="bg-gray-900 text-gray-100 p-4 rounded-lg text-sm font-mono my-6">
-          <div className="text-green-700">// Extract score (regex: "## Score: 32/40")</div>
+        <div className="bg-muted text-muted-foreground p-4 rounded-lg text-sm font-mono my-6">
+          <div className="text-success">// Extract score (regex: "## Score: 32/40")</div>
           <div>const scoreMatch = content.match(/## Score:\s*(\d+)\/40/);</div>
           <div>const score = scoreMatch ? parseInt(scoreMatch[1]) : null;</div>
           <br/>
-          <div className="text-green-700">// Extract verdict (regex: "### Verdict: ✅ **PROCEED**")</div>
-          <div>const verdictMatch = content.match(/### Verdict:\s*[✅⚠️❌]?\s*\*?\*?([A-Z]+)\*?\*?/i);</div>
+          <div className="text-success">// Extract verdict (regex: "### Verdict: <Yes /> **PROCEED**")</div>
+          <div>const verdictMatch = content.match(/### Verdict:\s*[<Yes /><Caution /><No />]?\s*\*?\*?([A-Z]+)\*?\*?/i);</div>
         </div>
 
         <p>
@@ -534,8 +536,8 @@ export default function Article() {
           Here's a simplified version of our API route:
         </p>
 
-        <div className="bg-gray-900 text-gray-100 p-4 rounded-lg text-sm font-mono my-6">
-          <div className="text-green-700">// /app/api/hub/projects/route.ts</div>
+        <div className="bg-muted text-muted-foreground p-4 rounded-lg text-sm font-mono my-6">
+          <div className="text-success">// /app/api/hub/projects/route.ts</div>
           <div>export async function GET() &#123;</div>
           <div>&nbsp;&nbsp;const portfolioDir = path.join(process.cwd(), 'docs/portfolio');</div>
           <div>&nbsp;&nbsp;const files = fs.readdirSync(portfolioDir);</div>
@@ -546,7 +548,7 @@ export default function Article() {
           <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;const content = fs.readFileSync(path.join(portfolioDir, file), 'utf-8');</div>
           <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;const slug = file.replace('PORTFOLIO-SCORE-', '').replace('.md', '');</div>
           <br/>
-          <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span className="text-green-700">// Extract score</span></div>
+          <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span className="text-success">// Extract score</span></div>
           <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;const scoreMatch = content.match(/## Score:\s*(\d+)\/40/);</div>
           <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;const score = scoreMatch ? parseInt(scoreMatch[1]) : null;</div>
           <br/>
@@ -578,7 +580,7 @@ export default function Article() {
           The filtering happens client-side (fast, no network requests):
         </p>
 
-        <div className="bg-gray-900 text-gray-100 p-4 rounded-lg text-sm font-mono my-6">
+        <div className="bg-muted text-muted-foreground p-4 rounded-lg text-sm font-mono my-6">
           <div>const filteredProjects = projects.filter(p =&gt; &#123;</div>
           <div>&nbsp;&nbsp;if (filter === 'all') return true;</div>
           <div>&nbsp;&nbsp;if (filter === 'priority') return p.score &gt;= 30;</div>
@@ -660,7 +662,7 @@ export default function Article() {
           Here's what I've learned building the Hub: <strong>documentation should drive decisions, not gather dust</strong>.
         </p>
 
-        <div className="bg-primary/5 border-l-4 border-blue-400 px-6 pt-4 pb-5 my-8">
+        <div className="bg-primary/5 border-l-4 border-primary px-6 pt-4 pb-5 my-8">
           <div className="flex">
             <div className="ml-3">
               <p className="text-sm text-foreground font-medium mb-2">PULL QUOTE</p>
@@ -722,17 +724,17 @@ export default function Article() {
 
         <div className="bg-muted/30 border border-border p-8 rounded-lg my-12">
           <div className="text-center">
-            <h3 className="text-lg font-semibold text-foreground mb-4">
+            <h3 className="text-lg font-medium text-foreground mb-4">
               Want to Build Your Own Hub?
             </h3>
             <p className="text-muted-foreground mb-6">
               I'm working on open-sourcing our Hub implementation. Get notified when it's ready, plus get access to our documentation templates and naming conventions.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button className="bg-blue-600 hover:bg-blue-700 text-primary-foreground px-6 py-3 rounded-lg font-medium">
+              <button className="ds-button ds-button--primary ds-button--lg">
                 Open the Hub template
               </button>
-              <button className="bg-muted/50 hover:bg-muted text-foreground px-6 py-3 rounded-lg font-medium">
+              <button className="ds-button ds-button--secondary ds-button--lg">
                 View Live Demo
               </button>
             </div>

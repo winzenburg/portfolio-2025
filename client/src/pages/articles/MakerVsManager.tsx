@@ -50,7 +50,7 @@ export default function MakerVsManager() {
 
           {/* Article Title */}
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               Maker vs Manager: How to Protect Deep Work in a Weekly Operating System
             </h1>
 
@@ -76,7 +76,7 @@ export default function MakerVsManager() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Two Modes of Work
             </h2>
 
@@ -118,7 +118,7 @@ export default function MakerVsManager() {
               Both modes are necessary. The failure isn't manager mode itself, it's letting manager mode consume all available time. When meetings and messages fill every gap, there's nowhere left for the deep work that produces outcomes. You end up coordinating work without ever doing work.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Time Protection Rule
             </h2>
 
@@ -130,7 +130,7 @@ export default function MakerVsManager() {
               I learned this the hard way. For years, I would commit to outcomes and then try to fit them into whatever time remained after meetings. It rarely worked. Now I invert the process: first I protect the time, then I commit to what the time can hold.
             </p>
 
-            <h3 className="text-2xl font-semibold text-foreground mt-10 mb-4">
+            <h3 className="text-2xl font-medium text-foreground mt-10 mb-4">
               What a Deep Work Block Actually Looks Like
             </h3>
 
@@ -167,12 +167,12 @@ export default function MakerVsManager() {
 
             {/* Section Divider */}
             <div className="my-16 flex items-center gap-4">
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
               <div className="text-muted-foreground text-sm">•••</div>
-              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-slate-700 to-transparent"></div>
+              <div className="flex-1 h-px bg-gradient-to-r from-transparent via-border to-transparent"></div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Batching Manager Work
             </h2>
 
@@ -203,7 +203,7 @@ export default function MakerVsManager() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               A Weekly Calendar Pattern
             </h2>
 
@@ -245,7 +245,7 @@ export default function MakerVsManager() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The Reality of Emergencies
             </h2>
 
@@ -257,7 +257,7 @@ export default function MakerVsManager() {
               When genuine emergencies do occur, the operating system helps rather than hinders. You can re-plan honestly because you know what you were supposed to accomplish. You can make conscious trade-offs because you know what you're giving up. The system isn't a fantasy calendar, it's a recovery mechanism that helps you respond to reality without losing all structure.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Limitations
             </h2>
 
@@ -297,9 +297,9 @@ export default function MakerVsManager() {
             </div>
 
             <div className="bg-primary/8 border border-primary/20 rounded-lg p-8 my-12 text-center">
-              <h3 className="text-2xl font-bold text-foreground mb-4">A calendar that crowds out the work</h3>
+              <h3 className="text-2xl font-medium text-foreground mb-4">A calendar that crowds out the work</h3>
               <p className="text-muted-foreground mb-6">If your product org plans good outcomes and keeps missing them, I can look at how decisions turn into weekly work. Thirty minutes, no deck.</p>
-              <Link href="/contact?intent=consulting" className="inline-block bg-primary hover:bg-primary/90 text-primary-foreground font-semibold px-8 py-3 rounded-lg transition-colors">
+              <Link href="/contact?intent=consulting" className="ds-button ds-button--primary ds-button--lg">
                 Talk through your product bet
               </Link>
             </div>

@@ -58,7 +58,7 @@ export default function AskingBetterStrategicQuestions() {
           </div>
 
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               Asking Better Strategic Questions About AI in Product Design
             </h1>
 
@@ -91,7 +91,7 @@ export default function AskingBetterStrategicQuestions() {
               The companies that benefit most from AI won't be the ones figuring out how to preserve the status quo a little longer. They'll be the ones asking how to create more value.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What can we build now that we couldn't build before?
             </h2>
 
@@ -108,7 +108,7 @@ export default function AskingBetterStrategicQuestions() {
             </p>
 
             <div className="my-8 bg-muted border border-primary/20 rounded-lg p-6">
-              <h3 className="text-lg font-semibold text-primary mb-4">What faster exploration makes possible</h3>
+              <h3 className="text-lg font-medium text-primary mb-4">What faster exploration makes possible</h3>
               <div className="space-y-3">
                 <div className="flex items-start gap-3 text-muted-foreground">
                   <span className="text-primary mt-1 text-lg leading-none">→</span>
@@ -129,7 +129,7 @@ export default function AskingBetterStrategicQuestions() {
               </div>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Where are smart people being blocked?
             </h2>
 
@@ -149,7 +149,7 @@ export default function AskingBetterStrategicQuestions() {
               Those people have real domain knowledge, and AI makes it easier for that knowledge to turn into working prototypes and real solutions, without waiting six months for an engineering allocation that may never come.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               How do we help the people who already understand the problems best?
             </h2>
 
@@ -169,7 +169,7 @@ export default function AskingBetterStrategicQuestions() {
               Because speed matters. When iteration cycles get compressed from months to days, the entire operating model shifts. You no longer need to place a handful of big bets each year and hope they work out. You can run small bets, learn faster, and improve continuously. That's a fundamentally different way to build product.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The bottleneck has moved
             </h2>
 
@@ -198,7 +198,7 @@ export default function AskingBetterStrategicQuestions() {
               AI increases the value of good design leadership, it doesn't reduce it. In fact, it raises the bar. Because when the tools become more accessible, the differentiator becomes decision quality. Better thinking. Better priorities. Better understanding of the user. AI generates options. Humans choose.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Quality isn't a premium anymore
             </h2>
 
@@ -214,7 +214,7 @@ export default function AskingBetterStrategicQuestions() {
               Which means the baseline rises for everyone. Mediocre execution becomes harder to defend. If everyone can move faster, the advantage shifts to the teams that make better choices and create better experiences. The table stakes just went up.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Raise the ambition
             </h2>
 
@@ -227,7 +227,7 @@ export default function AskingBetterStrategicQuestions() {
             </p>
 
             <div className="my-8 bg-muted border border-primary/20 rounded-lg p-6">
-              <h3 className="text-lg font-semibold text-primary mb-4">Better questions to be asking</h3>
+              <h3 className="text-lg font-medium text-primary mb-4">Better questions to be asking</h3>
               <div className="space-y-3">
                 <div className="flex items-start gap-3 text-muted-foreground">
                   <span className="text-primary mt-1 text-lg leading-none">→</span>

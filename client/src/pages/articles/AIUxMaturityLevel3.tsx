@@ -64,7 +64,7 @@ export default function AIUxMaturityLevel3() {
           </div>
 
           <div className="mb-12">
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="text-4xl md:text-5xl font-medium text-foreground mb-6 leading-tight">
               AI Won't Get You to UX Maturity Level 5. It Will Get You to Level 3.
             </h1>
 
@@ -76,7 +76,7 @@ export default function AIUxMaturityLevel3() {
           <div className="prose prose-lg max-w-none [&_p]:mb-6 [&_p:last-child]:mb-0 [&_blockquote]:my-8 [&_blockquote:last-child]:mb-0">
 
             <div className="my-10 bg-muted/40 border border-border/50 rounded-lg p-6">
-              <h3 className="text-sm font-semibold text-muted-foreground uppercase tracking-wider mb-5">NNG UX Maturity Scale</h3>
+              <h3 className="text-sm font-medium text-muted-foreground uppercase tracking-wider mb-5">NNG UX Maturity Scale</h3>
               <div className="space-y-3">
                 {[
                   { level: "Level 2", label: "Deficient", desc: "UX brought in after decisions. Execution-only. No discovery, no seat at the table.", active: false, dim: true },
@@ -85,7 +85,7 @@ export default function AIUxMaturityLevel3() {
                 ].map((row) => (
                   <div
                     key={row.level}
-                    className={`flex items-start gap-4 rounded-lg px-4 py-3 ${row.active ? "bg-primary/5 border border-cyan-700/40" : "border border-transparent"}`}
+                    className={`flex items-start gap-4 rounded-lg px-4 py-3 ${row.active ? "bg-primary/5 border border-note-line" : "border border-transparent"}`}
                   >
                     <div className={`text-xs font-bold uppercase tracking-wider pt-0.5 w-16 shrink-0 ${row.active ? "text-primary" : row.dim ? "text-muted-foreground" : "text-muted-foreground"}`}>
                       {row.level}
@@ -95,7 +95,7 @@ export default function AIUxMaturityLevel3() {
                       <div className={`text-sm leading-relaxed ${row.active ? "text-muted-foreground" : "text-muted-foreground"}`}>{row.desc}</div>
                     </div>
                     {row.active && (
-                      <div className="ml-auto shrink-0 text-xs font-semibold text-primary bg-primary/8 border border-cyan-700/40 rounded-full px-3 py-1">
+                      <div className="ml-auto shrink-0 text-xs font-semibold text-primary bg-primary/8 border border-note-line rounded-full px-3 py-1">
                         The real target
                       </div>
                     )}
@@ -108,7 +108,7 @@ export default function AIUxMaturityLevel3() {
               The pitch for Level 5 is appealing. Automated insight, user-driven everything, strategy on tap. But organizations can't absorb that much change at once, and proposing it that way gets you a polite no. The real opportunity is smaller and more useful: use AI to bridge Level 2 to Level 3. Not to replace the job, but to do the part of the job the business has never funded.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The catch-22 that's kept teams stuck
             </h2>
 
@@ -126,7 +126,7 @@ export default function AIUxMaturityLevel3() {
               That's what changes everything. You stop waiting for a funded discovery sprint. You run a lightweight version before the sprint planning meeting and show up with something real.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Why this doesn't trigger the same resistance
             </h2>
 
@@ -139,7 +139,7 @@ export default function AIUxMaturityLevel3() {
             </p>
 
             <div className="my-10 grid md:grid-cols-2 gap-5">
-              <div className="bg-muted/30 border border-cyan-800/40 rounded-lg p-5">
+              <div className="bg-muted/30 border border-note-line rounded-lg p-5">
                 <div className="text-primary font-semibold text-sm uppercase tracking-wider mb-3">High trust</div>
                 <p className="text-muted-foreground text-sm leading-relaxed">
                   Insight lands as support. The PM reads the data as help winning a decision, not as a challenge to their ownership of it.
@@ -157,7 +157,7 @@ export default function AIUxMaturityLevel3() {
               This matters because AI makes it easy to generate a lot of insight quickly. The output is only as useful as the relationship it's landing in.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               What AI actually enables at Level 3
             </h2>
 
@@ -166,7 +166,7 @@ export default function AIUxMaturityLevel3() {
             </p>
 
             <div className="my-8 bg-muted border border-primary/20 rounded-lg p-6">
-              <h3 className="text-lg font-semibold text-primary mb-5">Discovery that doesn't require a budget line</h3>
+              <h3 className="text-lg font-medium text-primary mb-5">Discovery that doesn't require a budget line</h3>
               <div className="space-y-6">
                 <div>
                   <div className="text-foreground font-semibold mb-2">JTBD from existing data</div>
@@ -193,7 +193,7 @@ export default function AIUxMaturityLevel3() {
               The shift this creates: you stop bringing a persona deck to the meeting and start bringing a sentence. "The data says users are actually hiring us to do this, not that." That's a move from the solution space to the problem space, and it's the thing Level 3 requires.
             </p>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               You still own the validation
             </h2>
 
@@ -211,7 +211,7 @@ export default function AIUxMaturityLevel3() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               The part that's easy to skip
             </h2>
 
@@ -224,7 +224,7 @@ export default function AIUxMaturityLevel3() {
             </p>
 
             <div className="my-10 bg-muted/40 border border-border/50 rounded-lg p-6">
-              <h3 className="text-sm font-semibold text-muted-foreground uppercase tracking-wider mb-5">The full chain</h3>
+              <h3 className="text-sm font-medium text-muted-foreground uppercase tracking-wider mb-5">The full chain</h3>
               <div className="space-y-3">
                 {[
                   "AI compresses discovery time",
@@ -233,7 +233,7 @@ export default function AIUxMaturityLevel3() {
                   "Landed insight starts changing decisions",
                 ].map((step, i) => (
                   <div key={step} className="flex items-start gap-3">
-                    <div className="w-6 h-6 rounded-full bg-cyan-900/40 border border-cyan-700/40 flex items-center justify-center shrink-0 mt-0.5">
+                    <div className="w-6 h-6 rounded-full bg-note-tint border border-note-line flex items-center justify-center shrink-0 mt-0.5">
                       <span className="text-primary text-xs font-bold">{i + 1}</span>
                     </div>
                     <span className="text-muted-foreground text-sm leading-relaxed">{step}</span>
@@ -245,7 +245,7 @@ export default function AIUxMaturityLevel3() {
               </p>
             </div>
 
-            <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
+            <h2 className="text-3xl font-medium text-foreground mt-12 mb-6">
               Don't confuse production with progress
             </h2>
 

@@ -3,7 +3,20 @@ import posthog from "posthog-js";
 const POSTHOG_KEY = "phc_xOzbNL7vMBFgbZshZEcs3LIvAwBjNvQLVo0bERsv53k";
 const POSTHOG_HOST = "https://us.posthog.com";
 
+/**
+ * Only the live site counts. Local dev, Netlify deploy previews and the
+ * build's own prerender pass (headless Chrome on 127.0.0.1) send nothing.
+ */
+const PRODUCTION_HOSTS = new Set(["winzenburg.com", "www.winzenburg.com"]);
+
+export function isProductionHost(hostname: string): boolean {
+  return PRODUCTION_HOSTS.has(hostname);
+}
+
 export function initPostHog() {
+  if (typeof window === "undefined") return;
+  if (!isProductionHost(window.location.hostname)) return;
+  if (navigator.webdriver) return;
   posthog.init(POSTHOG_KEY, {
     api_host: POSTHOG_HOST,
     person_profiles: "identified_only",

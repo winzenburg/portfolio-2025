@@ -1,5 +1,8 @@
+import { Label } from "@/components/ui/label";
+import { Input } from "@/components/ui/input";
 import { useId, useState, type FormEvent } from "react";
 import { Link } from "wouter";
+import { trackNewsletterSignup } from "@/lib/analytics";
 import { Button } from "@/components/ui/button";
 import { SignupHoneypot, TurnstileWidget } from "@/components/SignupBotFields";
 import { useSignupGuard } from "@/lib/signupGuard";
@@ -10,9 +13,6 @@ type SubscribeResponse = {
   success?: boolean;
   error?: string;
 };
-
-const FIELD_CLASS =
-  "w-full rounded-lg border border-border bg-muted/60 px-4 py-3 text-foreground placeholder:text-muted-foreground outline-none transition-colors focus-visible:border-primary focus-visible:ring-[3px] focus-visible:ring-ring/50 disabled:opacity-50";
 
 function isSubscribeResponse(value: unknown): value is SubscribeResponse {
   if (typeof value !== "object" || value === null) {
@@ -77,6 +77,7 @@ export function WeeklyPulseSignupForm() {
       }
 
       setStatus("success");
+      trackNewsletterSignup();
     } catch (error) {
       setStatus("error");
       setErrorMessage(
@@ -91,9 +92,9 @@ export function WeeklyPulseSignupForm() {
     <>
       <div aria-live="polite">
         {status === "success" ? (
-          <div className="mt-6 border-l-2 border-verm-text p-6 text-ink">
-            <h3 className="text-lg font-bold text-ink">You&apos;re on the list.</h3>
-            <p className="mt-2 leading-relaxed text-ink">
+          <div className="mt-6 border-l-2 border-clay p-6 text-foreground">
+            <h3 className="text-lg font-medium text-foreground">You&apos;re on the list.</h3>
+            <p className="mt-2 leading-relaxed text-foreground">
               The next pulse drops this week. Check your inbox, including spam, in case it
               lands there the first time.
             </p>
@@ -111,13 +112,13 @@ export function WeeklyPulseSignupForm() {
         <form onSubmit={handleSubmit} className="relative mt-6 space-y-4">
           <SignupHoneypot inputRef={honeypotRef} />
           <div>
-            <label
+            <Label
               htmlFor={firstNameId}
-              className="mb-2 block text-sm font-medium text-muted-foreground"
+              className="mb-2 block"
             >
               First name <span className="font-normal text-muted-foreground">(optional)</span>
-            </label>
-            <input
+            </Label>
+            <Input
               id={firstNameId}
               name="firstName"
               type="text"
@@ -126,18 +127,17 @@ export function WeeklyPulseSignupForm() {
               placeholder="Alex"
               autoComplete="given-name"
               disabled={status === "loading"}
-              className={FIELD_CLASS}
             />
           </div>
 
           <div>
-            <label
+            <Label
               htmlFor={emailId}
-              className="mb-2 block text-sm font-medium text-muted-foreground"
+              className="mb-2 block"
             >
               Email address
-            </label>
-            <input
+            </Label>
+            <Input
               id={emailId}
               name="email"
               type="email"
@@ -149,7 +149,6 @@ export function WeeklyPulseSignupForm() {
               disabled={status === "loading"}
               aria-invalid={status === "error" || undefined}
               aria-describedby={status === "error" ? errorId : undefined}
-              className={FIELD_CLASS}
             />
           </div>
 
@@ -165,7 +164,7 @@ export function WeeklyPulseSignupForm() {
             <p
               id={errorId}
               role="alert"
-              className="border-l-2 border-verm-text px-4 py-3 text-sm text-ink"
+              className="border-l-2 border-clay px-4 py-3 text-sm text-foreground"
             >
               {errorMessage}
             </p>
@@ -187,16 +186,16 @@ export default function WeeklyPulseSignup() {
   return (
     <section
       aria-labelledby={headingId}
-      className="border border-ink/15 bg-studio-card p-8 text-ink md:p-12"
+      className="ds-card ds-card--default p-8 md:p-12"
     >
       <div className="mb-2 text-center">
-        <p className="mb-4 text-[13px] font-bold uppercase tracking-[0.14em] text-verm-text">
+        <p className="mb-4 text-xs font-bold uppercase tracking-[0.1em] text-clay">
           Newsletter
         </p>
-        <h2 id={headingId} className="mb-4 text-2xl font-bold text-ink md:text-3xl">
+        <h2 id={headingId} className="mb-4 text-2xl font-medium text-foreground md:text-3xl">
           Signal Over Noise
         </h2>
-        <p className="mx-auto max-w-xl text-lg leading-relaxed text-ink-muted">
+        <p className="mx-auto max-w-xl text-lg leading-relaxed text-muted-foreground">
           The week in AI and product strategy, for leaders who want outcomes.
         </p>
       </div>
