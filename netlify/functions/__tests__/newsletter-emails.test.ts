@@ -45,8 +45,10 @@ describe("welcome email", () => {
     const [email, ...rest] = sentEmails();
     expect(rest).toHaveLength(0);
     expect(email).toMatchObject({
+      from: "Ryan Winzenburg | Signal Over Noise <newsletter@winzenburg.com>",
       to: ["reader@example.com"],
       reply_to: "ryan@winzenburg.com",
+      headers: { "List-Unsubscribe": "<https://winzenburg.com/unsubscribe>" },
       subject: "Welcome to Signal Over Noise",
     });
     // Resend refuses a send that has both a template and html.

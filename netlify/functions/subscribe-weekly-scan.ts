@@ -10,8 +10,13 @@ import { welcomeEmail } from "../../scripts/lib/newsletter-emails.mjs";
 
 const RESEND_API_BASE = "https://api.resend.com";
 
+/** The weekly issue's own sender. A test welcome from ryan@ landed in Gmail's spam. */
+const FROM = "Ryan Winzenburg | Signal Over Noise <newsletter@winzenburg.com>";
+
 /** The welcome email says a reply comes to Ryan. */
 const REPLY_TO = "ryan@winzenburg.com";
+
+const UNSUBSCRIBE_URL = "https://winzenburg.com/unsubscribe";
 
 type NetlifyFunctionHandler = (event: GuardEvent) => Promise<GuardResponse>;
 
@@ -67,8 +72,6 @@ async function handle(event: GuardEvent): Promise<GuardResponse> {
   const topicId =
     process.env.RESEND_WEEKLY_SCAN_TOPIC_ID ??
     "5228eb84-30e6-4af9-a6f1-808387c8e58c";
-  const fromAddress =
-    process.env.RESEND_FROM ?? "Ryan Winzenburg | Signal Over Noise <ryan@winzenburg.com>";
 
   if (!apiKey) {
     console.error("Missing RESEND_API_KEY environment variable");
@@ -141,9 +144,10 @@ async function handle(event: GuardEvent): Promise<GuardResponse> {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          from: fromAddress,
+          from: FROM,
           to: [email],
           reply_to: REPLY_TO,
+          headers: { "List-Unsubscribe": `<${UNSUBSCRIBE_URL}>` },
           subject,
           html,
           text,
