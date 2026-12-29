@@ -100,7 +100,6 @@ export const defaultMessages = {
     step: 'Step {number}:',
   },
   formField: {
-    required: 'required',
     loading: 'Loading form field',
   },
   iconButton: {
@@ -137,7 +136,8 @@ export const defaultMessages = {
     capTab: 'Tab',
   },
   label: {
-    required: 'required',
+    required: '(required)',
+    optional: '(optional)',
   },
   marketingFooter: {
     navigation: 'Footer',

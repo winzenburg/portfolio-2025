@@ -5,7 +5,9 @@ import * as React from 'react';
 import * as LabelPrimitive from '@radix-ui/react-label';
 import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
+import { OptionalMark } from "./OptionalMark";
 import { useMessages } from "../messages";
+import { VisuallyHidden } from "./VisuallyHidden";
 
 const labelVariants = cva("ds-label", {
   variants: {
@@ -25,9 +27,11 @@ export interface LabelProps
     VariantProps<typeof labelVariants> {
   /**
    * Whether the associated form field is required
-   * Adds a visual indicator (asterisk) for required fields
+   * Screen readers hear it. Nothing shows, because most fields are required
    */
   required?: boolean;
+  /** Shows "(optional)" after the label. `required` wins if both are set. */
+  optional?: boolean;
   /**
    * Whether the associated form field is disabled
    * Reduces opacity to indicate non-interactive state
@@ -44,7 +48,7 @@ export interface LabelProps
  * - Radix UI: Proper label/control association with clicking behavior
  * - WCAG 2.2: Labels must be programmatically determinable (3.3.2)
  * - Material Design 3: 14px labels with medium weight, 8px spacing
- * - GitHub Primer: Required indicator, disabled state styling
+ * - GitHub Primer: Disabled state styling
  * - Shopify Polaris: Labels always visible (never use placeholder-only)
  *
  * @example
@@ -57,6 +61,10 @@ export interface LabelProps
  * <Label htmlFor="name" required>Full Name</Label>
  * <Input id="name" required />
  *
+ * // A field people can skip: "Phone (optional)"
+ * <Label htmlFor="phone" optional>Phone</Label>
+ * <Input id="phone" type="tel" />
+ *
  * // Disabled field
  * <Label htmlFor="readonly" disabled>Read-only Field</Label>
  * <Input id="readonly" disabled value="Cannot edit" />
@@ -65,7 +73,7 @@ export interface LabelProps
 export const Label = React.forwardRef<
   React.ElementRef<typeof LabelPrimitive.Root>,
   LabelProps
->(({ className, children, required, disabled, ...props }, ref) => {
+>(({ className, children, required, optional, disabled, ...props }, ref) => {
   const { t } = useMessages();
   // Build className with support for compound states (both required and disabled)
   const classes = cn(
@@ -82,7 +90,8 @@ export const Label = React.forwardRef<
       {...props}
     >
       {children}
-      {required && <span className="ds-label__required-indicator" aria-label={t('label.required')}>*</span>}
+      {required && <VisuallyHidden> {t('label.required')}</VisuallyHidden>}
+      {optional && !required && <OptionalMark />}
     </LabelPrimitive.Root>
   );
 });
