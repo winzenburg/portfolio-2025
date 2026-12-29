@@ -31,6 +31,7 @@
  *                              automation scripts on a different account)
  *   RESEND_AUDIENCE_ID        (same audience used by subscribe.ts / unsubscribe.ts)
  *   NEWSLETTER_FROM_EMAIL     (optional, defaults to below - must be a Resend-verified domain)
+ *   NEWSLETTER_ADDRESS        (mailing address in the footer; this repo is public, never write it here)
  */
 
 import fs from 'fs';
@@ -45,6 +46,7 @@ import {
   card,
   escapeHtml,
   eyebrow,
+  footerAddressText,
   image,
   layout,
   paragraph,
@@ -141,11 +143,13 @@ function buildEmailHtml(article) {
       { image: heroUrl ? image(heroUrl, article.title) : '' },
     ),
     reason: "You're getting this because you subscribed at winzenburg.com.",
+    address: process.env.NEWSLETTER_ADDRESS?.trim(),
     unsubscribeUrl: '{{{RESEND_UNSUBSCRIBE_URL}}}',
   });
 }
 
 function buildEmailText(article) {
+  const address = process.env.NEWSLETTER_ADDRESS?.trim();
   const articleUrl = `${SITE_URL}/articles/${article.slug}`;
   return `
 New Article: ${article.title}
@@ -157,7 +161,7 @@ Read the full article: ${articleUrl}
 
 ---
 You're getting this because you subscribed at winzenburg.com.
-Unsubscribe: {{{RESEND_UNSUBSCRIBE_URL}}}
+${address ? footerAddressText(address) + '\n' : ''}Unsubscribe: {{{RESEND_UNSUBSCRIBE_URL}}}
 `.trim();
 }
 
@@ -193,6 +197,11 @@ async function main() {
     console.log(`✅ Already notified subscribers about this article on ${sentLog[article.slug].sentAt}.`);
     console.log('   Pass --force to send again.');
     return;
+  }
+
+  if (!process.env.NEWSLETTER_ADDRESS?.trim()) {
+    console.error('Set NEWSLETTER_ADDRESS first: the footer needs it.');
+    process.exit(1);
   }
 
   const subject = `New article: ${article.title}`;

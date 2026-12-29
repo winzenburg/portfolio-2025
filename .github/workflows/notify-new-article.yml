@@ -67,6 +67,7 @@ jobs:
         env:
           NEWSLETTER_RESEND_API_KEY: ${{ secrets.NEWSLETTER_RESEND_API_KEY }}
           RESEND_AUDIENCE_ID: ${{ secrets.RESEND_AUDIENCE_ID }}
+          NEWSLETTER_ADDRESS: ${{ secrets.NEWSLETTER_ADDRESS }}
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             ARGS=()

@@ -10,6 +10,12 @@
  */
 export const SITE_URL = "https://winzenburg.com";
 
+// The mailing address US rules ask for in commercial email. This repo is
+// public, so callers pass it in from the NEWSLETTER_ADDRESS setting.
+const SENDER_NAME = "Ryan Winzenburg";
+export const footerAddressText = address =>
+  address ? SENDER_NAME + "\n" + address : "";
+
 export const COLORS = {
   page: "#fbf8f2",
   card: "#fefdfa",
@@ -93,6 +99,7 @@ export function layout({
   name = "Ryan Winzenburg",
   body,
   reason,
+  address,
   unsubscribeUrl,
 }) {
   return `<!DOCTYPE html>
@@ -128,7 +135,7 @@ export function layout({
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;"><tr><td align="left">
 <p style="margin:0 0 20px; font-family:${SERIF}; font-size:18px; line-height:1.3; font-weight:600;"><a class="e-text" href="${SITE_URL}" style="color:${COLORS.text}; text-decoration:none;">${name}</a></p>
 ${body}
-<p class="e-muted" style="margin:24px 0 0; font-family:${SANS}; font-size:14px; line-height:1.55; color:${COLORS.muted};">${reason}<br>${link(unsubscribeUrl, "Unsubscribe")}</p>
+<p class="e-muted" style="margin:24px 0 0; font-family:${SANS}; font-size:14px; line-height:1.55; color:${COLORS.muted};">${reason}<br>${address ? `${SENDER_NAME}<br>${escapeHtml(address)}<br>` : ""}${link(unsubscribeUrl, "Unsubscribe")}</p>
 </td></tr></table>
 </td></tr></table>
 </body>

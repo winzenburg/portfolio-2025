@@ -8,6 +8,7 @@ import {
   card,
   escapeHtml,
   eyebrow,
+  footerAddressText,
   heading,
   image,
   layout,
@@ -25,9 +26,14 @@ const REASON =
 /** Resend fills this in, but only for broadcasts. */
 const BROADCAST_UNSUBSCRIBE = "{{{RESEND_UNSUBSCRIBE_URL}}}";
 
+const footerText = (address, unsubscribeUrl) =>
+  [REASON, footerAddressText(address), `Unsubscribe: ${unsubscribeUrl}`]
+    .filter(Boolean)
+    .join("\n");
+
 const strong = html => `<strong style="font-weight:600;">${html}</strong>`;
 
-export function welcomeEmail() {
+export function welcomeEmail({ address } = {}) {
   const subject = `Welcome to ${NAME}`;
   const about =
     "Signal Over Noise is one email a week on AI and product strategy, for leaders who want outcomes. Each issue picks the few things worth acting on from the week's articles and videos.";
@@ -56,6 +62,7 @@ export function welcomeEmail() {
       ].join("\n")
     ),
     reason: REASON,
+    address,
     unsubscribeUrl,
   });
 
@@ -66,7 +73,7 @@ export function welcomeEmail() {
     `Read past issues: ${archiveUrl}`,
     reply,
     "Ryan",
-    `${REASON}\nUnsubscribe: ${unsubscribeUrl}`,
+    footerText(address, unsubscribeUrl),
   ].join("\n\n");
 
   return { subject, html, text };
@@ -130,7 +137,7 @@ const signalCard = (s, i) =>
   );
 
 /** `issue` is the JSON in emails/issues. `radar` and `hero` can be left out. */
-export function weeklyIssue(issue) {
+export function weeklyIssue(issue, { address } = {}) {
   const missing = REQUIRED.filter(key => !issue[key]?.length);
   if (missing.length) {
     throw new Error(`The issue is missing: ${missing.join(", ")}`);
@@ -182,6 +189,7 @@ export function weeklyIssue(issue) {
       .filter(Boolean)
       .join("\n"),
     reason: REASON,
+    address,
     unsubscribeUrl: BROADCAST_UNSUBSCRIBE,
   });
 
@@ -209,7 +217,7 @@ export function weeklyIssue(issue) {
     "Worth your time",
     ...issue.watch.map(w => `${w.title}\n${w.by}\n${w.why}\n${w.url}`),
     issue.method,
-    `${REASON}\nUnsubscribe: ${BROADCAST_UNSUBSCRIBE}`,
+    footerText(address, BROADCAST_UNSUBSCRIBE),
   ].join("\n\n");
 
   return { subject, html, text };
