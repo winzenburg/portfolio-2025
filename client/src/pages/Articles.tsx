@@ -55,6 +55,17 @@ interface Article {
 
 const articles: Article[] = [
   {
+    id: "63",
+    title: "The Agent Is the New User",
+    excerpt: "When AI agents run B2B software for people, UX has to serve both: machine-readable actions plus human previews, approvals, receipts and guardrails.",
+    date: "January 19, 2027",
+    readTime: "8 min read",
+    slug: "the-agent-is-the-new-user",
+    category: "Product Design",
+    heroImage: "/images/articles/the-agent-is-the-new-user-hero.webp",
+    heroAlt: "A blue robot carries two cardboard boxes beside a conveyor belt of cards stamped with a leaf symbol. At a wooden desk under a hanging lamp, a person stamps one of the cards, with an orange lever behind him."
+  },
+  {
     id: "62",
     title: "Why AI-Built Products Drift, and How to Stop It",
     excerpt: "AI tools build screens fast, and they often redraw parts your product already has. Here's what the evidence shows, why it happens, and four fixes you can start this month.",

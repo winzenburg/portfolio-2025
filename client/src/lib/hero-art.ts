@@ -19,6 +19,7 @@ export interface ResolvedHero extends HeroSpec {
 }
 
 const HEROES: Record<string, HeroSpec> = {
+  "/images/articles/the-agent-is-the-new-user-hero.webp": { width: 1280, height: 720, focus: "50% 50%", responsive: false },
   "/images/home-hero-climb.webp": { width: 2912, height: 2183, focus: "45% 50%" },
   "/images/home-hero-map.webp": {
     width: 796,
