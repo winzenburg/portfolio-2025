@@ -26,8 +26,12 @@ const COMPONENTS = [
   "ui/Input",
   "ui/Textarea",
   "ui/Label",
+  "ui/VisuallyHidden",
   "molecules/Badge",
 ];
+
+/** Shared helpers the components import from src/lib, copied next to them. */
+const LIB = ["OptionalMark"];
 
 if (!fs.existsSync(src)) {
   console.error(
@@ -57,6 +61,8 @@ for (const entry of COMPONENTS) {
       'from "@/lib/utils"'
     )
     .replace(/from (['"])(?:\.\.\/)+messages\1/g, 'from "../messages"')
+    .replace(/from (['"])(?:\.\.\/)+lib\/(\w+)\1/g, 'from "./$2"')
+    .replace(/from (['"])\.\.\/(?!messages\1)(\w+)\1/g, 'from "./$2"')
     .replace(
       /process\.env\.NODE_ENV === (['"])development\1/g,
       "import.meta.env.DEV"
@@ -74,6 +80,17 @@ for (const entry of COMPONENTS) {
   }
   css += `\n/* ---- ${name} ---- */\n${read(path.join(dir, `${name}.styles.css`))}`;
 }
+for (const name of LIB) {
+  const code = read(path.join(src, "lib", `${name}.tsx`))
+    .replace(/^import ['"][^'"]+\.css['"];?\n/gm, "")
+    .replace(/from (['"])\.\.\/messages\1/g, 'from "../messages"');
+  fs.writeFileSync(
+    path.join(out, "components", `${name}.tsx`),
+    `// ${NOTE}\n${code}`
+  );
+}
+css += `\n/* ---- field ---- */\n${read(path.join(src, "styles/field.css"))}`;
+
 for (const file of ["en.ts", "index.ts", "messages.tsx"]) {
   fs.writeFileSync(
     path.join(out, "messages", file),
