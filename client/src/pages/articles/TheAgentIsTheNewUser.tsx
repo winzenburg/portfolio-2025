@@ -10,7 +10,7 @@ import HeroImage from "@/components/HeroImage";
 const ARTICLE_TITLE = "The Agent Is the New User";
 
 const HERO_ALT =
-  "A blue robot carries two cardboard boxes beside a conveyor belt of cards stamped with a leaf symbol. At a wooden desk under a hanging lamp, a person stamps one of the cards, with an orange lever behind him.";
+  "A slim blue mechanical figure carries a parcel across a footbridge between two dark hills. On the left hill, a person in a red coat holds a long line attached to the figure.";
 
 const ARTICLE_DESCRIPTION =
   "When AI agents run B2B software for people, UX has to serve both: machine-readable actions plus human previews, approvals, receipts and guardrails.";
