@@ -181,6 +181,12 @@
 
   <!-- Articles (generated from Articles.tsx) -->
   <url>
+    <loc>https://winzenburg.com/articles/the-agent-is-the-new-user/</loc>
+    <lastmod>2027-01-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://winzenburg.com/articles/why-ai-built-products-drift/</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
