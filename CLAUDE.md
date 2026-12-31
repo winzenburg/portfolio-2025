@@ -218,12 +218,13 @@ The site runs on **Kinetic UI**, Ryan's design system. Colors, type, corners and
 | File | What it holds |
 |---|---|
 | `client/src/kinetic/tokens.css`, `components.css`, `components/` | Kinetic UI's free parts, copied by `pnpm sync-kinetic-ui`. Don't edit by hand. |
+| `client/src/signature/` | Kinetic UI Signature's components (Button, Card, Input, Textarea, Label, Badge), copied at build time by `scripts/fetch-signature.mjs` at the commit in `signature.lock.json`. Ignored by git, never committed. Setup: `docs/signature-token-setup.md`. |
 | `client/src/kinetic/brand-winzenburg.css` | This site's value for every role. Change colors here, then run `pnpm check-contrast`. |
 | `client/src/index.css` | Gives the roles their Tailwind names. |
 | `scripts/lib/email-kit.mjs` | The same light values, written out for emails. |
 | `scripts/lib/newsletter-emails.mjs` | The welcome email, sent by the sign-up form, and the weekly issue, built with `pnpm build-weekly-issue`. |
 
-This repo is public, so only Kinetic UI's free parts belong in it.
+This repo is public, so only Kinetic UI's free parts belong in it. Signature's parts arrive at build time and stay out of git.
 
 **Light and dark.** The visitor's device decides, and the sun and moon switch in the header overrides it. A script in `client/index.html` sets `data-theme` before the page paints. Roles switch by themselves, so don't add `dark:` classes.
 
