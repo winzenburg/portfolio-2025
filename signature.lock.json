@@ -1,0 +1,5 @@
+{
+  "repo": "winzenburg/kinetic-ui-signature",
+  "commit": "bd7f44eb72484c0f0655828aa97f04471ffc627d",
+  "note": "The Kinetic UI Signature commit this site builds with. Only this pin is kept here: scripts/fetch-signature.mjs copies the parts the site uses at build time, into folders git ignores. See docs/signature-token-setup.md."
+}
