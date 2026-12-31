@@ -4,11 +4,11 @@ import {
   buttonVariants as kineticButtonVariants,
   type ButtonSize,
   type ButtonVariant,
-} from "@/kinetic/components/Button";
+} from "@/signature/components/ui/Button/Button";
 import { cn } from "@/lib/utils";
 
 /**
- * The site's button is Kinetic UI's. This file only keeps the names the pages
+ * The site's button is Kinetic UI Signature's, copied in at build time. This file only keeps the names the pages
  * already use (`default`, `outline`, `ghost`, `icon`) and maps them across.
  */
 type Variant =

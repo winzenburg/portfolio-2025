@@ -1,6 +1,6 @@
 import { useDialogComposition } from "@/components/ui/dialog";
 import { useComposition } from "@/hooks/useComposition";
-import { Textarea as KineticTextarea } from "@/kinetic/components/Textarea";
+import { Textarea as KineticTextarea } from "@/signature/components/ui/Textarea/Textarea";
 import * as React from "react";
 
 function Textarea({

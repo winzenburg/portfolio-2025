@@ -1,15 +1,17 @@
 @import "tailwindcss";
 @import "tw-animate-css";
+@import "./signature/tokens.css";
 @import "./kinetic/tokens.css";
 @import "./kinetic/brand-winzenburg.css";
-@import "./kinetic/components.css" layer(components);
+@import "./signature/components.css" layer(components);
 
 /*
  * winzenburg.com on Kinetic UI.
  *
+ * signature/tokens.css          the few Signature tokens Essential lacks  } copied at build time by
+ * signature/components.css      Signature's components in use           } scripts/fetch-signature.mjs
  * kinetic/tokens.css            Kinetic UI Essential, copied by scripts/sync-kinetic-ui.mjs
  * kinetic/brand-winzenburg.css  this site's values for each role: light, dark, band
- * kinetic/components.css        the free components in use
  *
  * This file is the bridge: it gives those roles Tailwind names, so
  * `text-muted-foreground` or `bg-success-tint` follows light, dark and the band.

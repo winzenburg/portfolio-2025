@@ -1,4 +1,4 @@
-/** The site's card is Kinetic UI's. */
+/** The site's card is Kinetic UI Signature's, copied in at build time. */
 export {
   Card,
   CardContent,
@@ -6,4 +6,4 @@ export {
   CardFooter,
   CardHeader,
   CardTitle,
-} from "@/kinetic/components/Card";
+} from "@/signature/components/ui/Card/Card";
