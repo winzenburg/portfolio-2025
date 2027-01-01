@@ -36,6 +36,8 @@ Don't paste the token into a chat, an email or any file in this repository.
 
 **Deploys** > **Trigger deploy** > **Deploy site**. The log shows a line like `fetch-signature: 14 files, 10 stylesheets ... via KINETIC_SIGNATURE_TOKEN.` If the token is wrong or expired, the build stops and says so, and the live site stays as it was.
 
+A deploy or deploy preview that failed before the token was added won't fix itself: retry it from **Deploys** (Retry deploy), or push a new commit.
+
 When the token runs out, make a new one the same way and replace the value in Netlify.
 
 ## On your Mac
