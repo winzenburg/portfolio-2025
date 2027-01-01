@@ -72,8 +72,30 @@ function hasCommit(dir) {
   }
 }
 
+/** Asks GitHub's API what the token can see, so the error says what to fix first. */
+async function diagnose(token) {
+  const ask = url =>
+    fetch(url, {
+      headers: {
+        Authorization: `Bearer ${token}`,
+        Accept: "application/vnd.github+json",
+        "User-Agent": "fetch-signature",
+      },
+    }).then(r => r.status, () => 0);
+  const repo = await ask(`https://api.github.com/repos/${lock.repo}`);
+  if (repo === 401)
+    return "KINETIC_SIGNATURE_TOKEN is not a working GitHub token: it is mistyped, expired or revoked.";
+  if (repo === 404 || repo === 403)
+    return `KINETIC_SIGNATURE_TOKEN works but cannot see ${lock.repo}: give it access to that repository, with Contents read-only.`;
+  if (repo !== 200) return `GitHub did not answer a token check (status ${repo}).`;
+  const commit = await ask(`https://api.github.com/repos/${lock.repo}/commits/${lock.commit}`);
+  if (commit !== 200)
+    return `KINETIC_SIGNATURE_TOKEN can see ${lock.repo} but not commit ${lock.commit.slice(0, 7)} (status ${commit}): give it Contents read-only.`;
+  return "KINETIC_SIGNATURE_TOKEN can read the repository, so git itself failed on this machine.";
+}
+
 /** Finds a git checkout that holds the pinned commit. */
-function source() {
+async function source() {
   const local = process.env.SIGNATURE_DIR?.trim();
   if (local) {
     const dir = path.resolve(local.replace(/^~(?=$|\/)/, process.env.HOME ?? "~"));
@@ -109,6 +131,10 @@ function source() {
           lock.commit,
         ],
         {
+          // Ignore the build machine's own git settings, which can add a second
+          // login or rewrite github.com addresses and make GitHub refuse ours.
+          GIT_CONFIG_GLOBAL: "/dev/null",
+          GIT_CONFIG_NOSYSTEM: "1",
           GIT_CONFIG_COUNT: "1",
           GIT_CONFIG_KEY_0: "http.https://github.com/.extraheader",
           GIT_CONFIG_VALUE_0: `AUTHORIZATION: basic ${basic}`,
@@ -123,15 +149,16 @@ function source() {
         .trim()
         .split("\n")
         .pop();
+      const why = await diagnose(token);
       stop(
-        `could not fetch ${lock.repo} at ${lock.commit.slice(0, 7)} with KINETIC_SIGNATURE_TOKEN (${said}). Check that the token can read that repository and has not expired. See docs/signature-token-setup.md.`
+        `${why} (could not fetch ${lock.repo} at ${lock.commit.slice(0, 7)}: ${said}) See docs/signature-token-setup.md.`
       );
     }
   }
   return { dir, from: "KINETIC_SIGNATURE_TOKEN" };
 }
 
-const { dir, from } = source();
+const { dir, from } = await source();
 const files = new Set(
   git(dir, ["ls-tree", "-r", "--name-only", lock.commit, SRC, ...TOKENS])
     .split("\n")
