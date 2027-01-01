@@ -195,3 +195,19 @@
   --ds-shadow-lg: 0 10px 24px -8px rgb(0 0 0 / 0.45);
   --ds-focus-color: #a5ccf4;
 }
+
+/* Names Kinetic UI Signature's components read, set from the roles above so
+   they follow light, dark and the band. A tinted badge uses the status pairs. */
+:root[data-brand="winzenburg"],
+:root[data-brand="winzenburg"] .site-band {
+  --ds-color-brand-primary-text: var(--ds-color-brand-primary);
+  --ds-status-success-fill: var(--ds-color-status-success-bg);
+  --ds-status-success-text: var(--ds-color-status-success-fg);
+  --ds-status-warning-fill: var(--ds-color-status-warning-bg);
+  --ds-status-warning-text: var(--ds-color-status-warning-fg);
+  --ds-status-danger-fill: var(--ds-color-status-error-bg);
+  --ds-status-danger-text: var(--ds-color-status-error-fg);
+  --ds-status-info-fill: var(--brand-note-tint);
+  --ds-status-info-text: var(--ds-color-brand-primary);
+  --ds-motion-duration-100: 100ms;
+}

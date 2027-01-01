@@ -76,3 +76,7 @@ temp/
 
 # Built newsletter emails
 dist-emails/
+
+# Kinetic UI Signature: private, copied at build time by scripts/fetch-signature.mjs. Never commit.
+.signature/
+client/src/signature/

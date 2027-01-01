@@ -1,6 +1,6 @@
 import { useDialogComposition } from "@/components/ui/dialog";
 import { useComposition } from "@/hooks/useComposition";
-import { Input as KineticInput } from "@/kinetic/components/Input";
+import { Input as KineticInput } from "@/signature/components/ui/Input/Input";
 import * as React from "react";
 
 function Input({
